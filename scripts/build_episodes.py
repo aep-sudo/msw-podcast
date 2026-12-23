@@ -589,28 +589,9 @@ def write(path: Path, content: str) -> None:
 
 
 def main() -> int:
-    show_image, episodes = load_episodes(fetch_feed())
-    if not episodes:
-        print("Keine Episoden im Feed.", file=sys.stderr)
-        return 1
+    from build_preview import main as build_site
 
-    if EPISODES_DIR.exists():
-        shutil.rmtree(EPISODES_DIR)
-    EPISODES_DIR.mkdir(parents=True)
-
-    write(EPISODES_DIR / "index.html", render_index(episodes, show_image))
-    for index, episode in enumerate(episodes):
-        newer = episodes[index - 1] if index > 0 else None
-        older = episodes[index + 1] if index + 1 < len(episodes) else None
-        write(EPISODES_DIR / episode["slug"] / "index.html", render_episode(episode, newer, older))
-
-    write(ROOT / "sitemap.xml", render_sitemap(episodes))
-    write(
-        ROOT / "robots.txt",
-        "User-agent: *\nAllow: /\nSitemap: https://aep-sudo.github.io/msw-podcast/sitemap.xml\n",
-    )
-    print(f"{len(episodes)} Episodenseiten erzeugt.")
-    return 0
+    return build_site()
 
 
 if __name__ == "__main__":

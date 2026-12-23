@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Erzeugt die noindex-Vorschau unter /preview/ aus demselben RSS-Feed."""
+"""Erzeugt die öffentliche Startseite, Episoden, Ressorts und die Sitemap."""
 
 from __future__ import annotations
 
@@ -11,7 +11,7 @@ import shutil
 import sys
 import urllib.request
 from collections import Counter
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -23,6 +23,7 @@ from build_episodes import (  # noqa: E402
     fetch_feed,
     format_duration,
     german_date,
+    iso_date,
     load_episodes,
     load_transcript,
     plain_text,
@@ -30,8 +31,8 @@ from build_episodes import (  # noqa: E402
     sanitize,
 )
 
-PREVIEW = ROOT / "preview"
 SITE = "https://aep-sudo.github.io/msw-podcast"
+SHOW_NAME = "mauerstrassenwetten Podcast"
 
 # Hart codierte Apple-Podcasts-Bewertung, Stand der Vorgabe.
 CONTACT = "monchella420@gmail.com"
@@ -39,7 +40,7 @@ SPOTIFY_SHOW = "https://open.spotify.com/show/4F53gWxLNexCYxnEAkcfZe"
 
 
 def load_spotify() -> dict:
-    path = PREVIEW / "data" / "spotify.json"
+    path = ROOT / "data" / "spotify.json"
     if not path.is_file():
         return {
             "spotify_rating": None,
@@ -129,8 +130,7 @@ def excerpt(episode: dict, limit: int = 220) -> str:
     return text[: limit - 1].rsplit(" ", 1)[0] + "…"
 
 
-SITE_PREVIEW = SITE + "/preview/"
-OG_IMAGE = SITE_PREVIEW + "og.png"
+OG_IMAGE = SITE + "/og.png"
 
 PLATFORM_BRAND = {
     "Spotify": "#1ed760",
@@ -167,32 +167,35 @@ PLATFORM_ICON = {
 }
 
 
-def head(title: str, description: str, css_prefix: str, image: str = OG_IMAGE) -> str:
+def head(title: str, description: str, css_prefix: str, canonical: str, image: str = OG_IMAGE) -> str:
     font_prefix = css_prefix + "fonts/"
+    desc = html.escape(description, quote=True)
     return f"""<!DOCTYPE html>
 <html lang="de">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
 <title>{html.escape(title)}</title>
-<meta name="description" content="{html.escape(description, quote=True)}">
+<meta name="description" content="{desc}">
+<link rel="canonical" href="{html.escape(canonical, quote=True)}">
 <meta name="theme-color" content="#07060a">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="{SHOW_NAME}">
 <meta property="og:title" content="{html.escape(title, quote=True)}">
-<meta property="og:description" content="{html.escape(description, quote=True)}">
+<meta property="og:description" content="{desc}">
+<meta property="og:url" content="{html.escape(canonical, quote=True)}">
 <meta property="og:image" content="{html.escape(image, quote=True)}">
 <meta property="og:locale" content="de_DE">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{html.escape(title, quote=True)}">
-<meta name="twitter:description" content="{html.escape(description, quote=True)}">
+<meta name="twitter:description" content="{desc}">
 <meta name="twitter:image" content="{html.escape(image, quote=True)}">
-<link rel="icon" href="{css_prefix}../assets/favicon.png" type="image/png">
+<link rel="icon" href="{css_prefix}assets/favicon.png" type="image/png">
 <link rel="preload" href="{font_prefix}InstrumentSerif-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{font_prefix}Inter-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{font_prefix}JetBrainsMono-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="{css_prefix}preview.css" as="style">
-<link rel="stylesheet" href="{css_prefix}preview.css">
+<link rel="preload" href="{css_prefix}site.css" as="style">
+<link rel="stylesheet" href="{css_prefix}site.css">
 </head>
 <body>
 <a class="skip" href="#inhalt">Zum Inhalt</a>
@@ -216,10 +219,10 @@ def topbar(prefix: str, search_prefix: str) -> str:
 def footer(prefix: str) -> str:
     return f"""<footer class="footer">
   <p>Kontakt: <a href="mailto:{CONTACT}">{CONTACT}</a></p>
-  <p><a href="{FEED_URL}">RSS-Feed</a> · <a href="{prefix}../impressum.html">Impressum</a> · <a href="{prefix}../datenschutzerklaerung.html">Datenschutzerklärung</a></p>
-  <p>Vorschau. Nicht die öffentliche Startseite. Keine Anlageberatung.</p>
+  <p><a href="{FEED_URL}">RSS-Feed</a> · <a href="{prefix}impressum.html">Impressum</a> · <a href="{prefix}datenschutzerklaerung.html">Datenschutzerklärung</a></p>
+  <p>Keine Anlageberatung. Offizielles Format von r/mauerstrassenwetten.</p>
 </footer>
-<script src="{prefix}preview.js" defer></script>
+<script src="{prefix}site.js" defer></script>
 </body>
 </html>
 """
@@ -268,7 +271,7 @@ def year_chart(episodes: list[dict]) -> str:
 
 
 def cache_cover(url: str) -> str:
-    dest = PREVIEW / "media" / "cover.jpg"
+    dest = ROOT / "media" / "cover.jpg"
     dest.parent.mkdir(parents=True, exist_ok=True)
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 msw-podcast-preview"})
@@ -311,7 +314,7 @@ def render_home(episodes: list[dict], show_image: str, cover_src: str) -> str:
         )
 
     return (
-        head("mauerstrassenwetten Podcast · Vorschau", "Jeden Donnerstag: Märkte, Hebel und die Mauerstraße. Ungefiltert.", "")
+        head("mauerstrassenwetten Podcast", "Jeden Donnerstag: Märkte, Hebel und die Mauerstraße. Ungefiltert.", "", SITE + "/")
         + topbar("", "")
         + ticker("")
         + f"""<main class="wrap" id="inhalt">
@@ -365,7 +368,7 @@ def render_home(episodes: list[dict], show_image: str, cover_src: str) -> str:
     <div>
       <p class="kicker">MSW Musik</p>
       <h2>Grün bei Schließung</h2>
-      <p class="excerpt">Von u/Skandalbank. Die Hymne für jeden grünen Depot Tag.</p>
+      <p class="excerpt">Die Hymne für jeden grünen Depot Tag.</p>
       <div class="actions">
         <a class="btn primary" href="https://open.spotify.com/track/6GSvFtSczYIrEON5sxuQ1K" target="_blank" rel="noopener noreferrer">Spotify</a>
         <a class="btn" href="https://music.apple.com/de/album/gr%C3%BCn-bei-schlie%C3%9Fung/6817122887?i=6817122888" target="_blank" rel="noopener noreferrer">Apple Music</a>
@@ -410,7 +413,7 @@ def table_rows(episodes: list[dict], href_prefix: str) -> str:
 def render_index(episodes: list[dict]) -> str:
     options = "".join(f'<option value="{slug}">{html.escape(name)}</option>' for slug, name, _k in RESSORTS)
     return (
-        head("Alle Episoden · mauerstrassenwetten Podcast", "Sortierbare Episodenliste der Vorschau.", "../")
+        head("Alle Episoden · mauerstrassenwetten Podcast", "Alle Folgen vom mauerstrassenwetten Podcast, neueste zuerst.", "../", SITE + "/episoden/")
         + topbar("../", "../")
         + f"""<main class="wrap" id="inhalt">
   <p class="kicker">Daten</p>
@@ -437,7 +440,7 @@ def render_index(episodes: list[dict]) -> str:
 def render_ressort(slug: str, name: str, episodes: list[dict]) -> str:
     members = [ep for ep in episodes if slug in ep["ressorts"]]
     return (
-        head(f"{name} · mauerstrassenwetten Podcast", f"Folgen im Ressort {name}.", "../../")
+        head(f"{name} · mauerstrassenwetten Podcast", f"Folgen im Ressort {name}.", "../../", f"{SITE}/ressorts/{slug}/")
         + topbar("../../", "../../")
         + f"""<main class="wrap" id="inhalt">
   <p class="kicker">Ressort</p>
@@ -465,9 +468,31 @@ def render_episode(episode: dict, episodes: list[dict]) -> str:
     notes = sanitize(episode["description"]) or "<p>Keine Shownotes.</p>"
     transcript = load_transcript(episode["slug"])
     transcript_html = ""
+    transcript_text = ""
     if transcript:
-        rendered, _text = render_transcript(transcript)
+        rendered, transcript_text = render_transcript(transcript)
         transcript_html = rendered
+    canonical = f"{SITE}/episoden/{episode['slug']}/"
+    schema = {
+        "@context": "https://schema.org",
+        "@type": "PodcastEpisode",
+        "name": episode["title"],
+        "url": canonical,
+        "datePublished": episode["published"].astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "description": plain_text(episode["description"]),
+        "image": episode.get("image") or OG_IMAGE,
+        "partOfSeries": {"@type": "PodcastSeries", "name": SHOW_NAME, "url": SITE + "/"},
+        "associatedMedia": {
+            "@type": "AudioObject",
+            "contentUrl": episode["audio"],
+            "encodingFormat": "audio/mpeg",
+        },
+    }
+    if episode.get("label"):
+        schema["episodeNumber"] = episode["label"]
+    if transcript_text:
+        schema["transcript"] = transcript_text
+    schema_json = json.dumps(schema, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     primary = episode["ressorts"][0]
     related = [ep for ep in episodes if ep["slug"] != episode["slug"] and primary in ep["ressorts"]][:6]
     related_html = "".join(
@@ -475,7 +500,13 @@ def render_episode(episode: dict, episodes: list[dict]) -> str:
         for ep in related
     ) or "<p>Keine verwandten Folgen.</p>"
     return (
-        head(f"{episode['title']} · mauerstrassenwetten Podcast", excerpt(episode, 155), "../../", episode.get("image") or OG_IMAGE)
+        head(
+            f"{episode['title']} · mauerstrassenwetten Podcast",
+            excerpt(episode, 155),
+            "../../",
+            canonical,
+            episode.get("image") or OG_IMAGE,
+        )
         + topbar("../../", "../../")
         + f"""<main class="wrap" id="inhalt">
   <p class="kicker">Folge</p>
@@ -505,9 +536,31 @@ def render_episode(episode: dict, episodes: list[dict]) -> str:
   <p class="kicker">Verwandt · {html.escape(ressort_name(primary))}</p>
   <div class="related">{related_html}</div>
 </main>
+<script type="application/ld+json">{schema_json}</script>
 """
         + footer("../../")
     )
+
+
+def render_sitemap(episodes: list[dict]) -> str:
+    latest = iso_date(episodes[0]["published"]) if episodes else ""
+    urls = [(f"{SITE}/", latest), (f"{SITE}/episoden/", latest)]
+    for slug, _name, _keys in RESSORTS:
+        urls.append((f"{SITE}/ressorts/{slug}/", latest))
+    for episode in episodes:
+        urls.append((f"{SITE}/episoden/{episode['slug']}/", iso_date(episode["published"])))
+    lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    ]
+    for loc, lastmod in urls:
+        lines.append("  <url>")
+        lines.append(f"    <loc>{html.escape(loc)}</loc>")
+        lines.append(f"    <lastmod>{lastmod}</lastmod>")
+        lines.append("  </url>")
+    lines.append("</urlset>")
+    lines.append("")
+    return "\n".join(lines)
 
 
 def main() -> int:
@@ -519,28 +572,30 @@ def main() -> int:
         episode["ressorts"] = assign_ressorts(episode)
 
     for name in ("episoden", "ressorts"):
-        path = PREVIEW / name
+        path = ROOT / name
         if path.exists():
             shutil.rmtree(path)
 
     search = [
-        {
-            "title": ep["title"],
-            "href": f"episoden/{ep['slug']}/index.html",
-        }
+        {"title": ep["title"], "href": f"episoden/{ep['slug']}/index.html"}
         for ep in episodes
     ]
-    write(PREVIEW / "episodes.json", json.dumps(search, ensure_ascii=False))
+    write(ROOT / "episodes.json", json.dumps(search, ensure_ascii=False))
     cover_src = cache_cover(episodes[0].get("image") or show_image)
-    write(PREVIEW / "index.html", render_home(episodes, show_image, cover_src))
-    write(PREVIEW / "episoden" / "index.html", render_index(episodes))
+    write(ROOT / "index.html", render_home(episodes, show_image, cover_src))
+    write(ROOT / "episoden" / "index.html", render_index(episodes))
     for episode in episodes:
-        write(PREVIEW / "episoden" / episode["slug"] / "index.html", render_episode(episode, episodes))
+        write(ROOT / "episoden" / episode["slug"] / "index.html", render_episode(episode, episodes))
     for slug, name, _keys in RESSORTS:
-        write(PREVIEW / "ressorts" / slug / "index.html", render_ressort(slug, name, episodes))
+        write(ROOT / "ressorts" / slug / "index.html", render_ressort(slug, name, episodes))
+    write(ROOT / "sitemap.xml", render_sitemap(episodes))
+    write(
+        ROOT / "robots.txt",
+        "User-agent: *\nAllow: /\nSitemap: https://aep-sudo.github.io/msw-podcast/sitemap.xml\n",
+    )
 
     counts = {name: sum(1 for ep in episodes if slug in ep["ressorts"]) for slug, name, _k in RESSORTS}
-    print(f"Vorschau erzeugt: {len(episodes)} Folgen")
+    print(f"Seiten erzeugt: {len(episodes)} Folgen")
     for name, count in counts.items():
         print(f"  {name}: {count}")
     return 0

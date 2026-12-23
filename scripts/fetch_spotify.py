@@ -11,7 +11,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "preview" / "data" / "spotify.json"
+OUT = ROOT / "data" / "spotify.json"
 SHOW_URL = "https://open.spotify.com/show/4F53gWxLNexCYxnEAkcfZe"
 
 # Nur setzen, wenn ein Wert nicht öffentlich lesbar ist. Nicht erfinden.

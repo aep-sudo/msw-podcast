@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Holt verzögerte US-Kurse und schreibt preview/data/quotes.json."""
+"""Holt verzögerte US-Kurse und schreibt data/quotes.json."""
 
 from __future__ import annotations
 
@@ -13,7 +13,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "preview" / "data" / "quotes.json"
+OUT = ROOT / "data" / "quotes.json"
 
 # Anzeigename, Stooq-Symbol, Yahoo-Symbol, Gruppe
 SYMBOLS = [

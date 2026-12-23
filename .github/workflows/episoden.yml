@@ -19,14 +19,13 @@ jobs:
 
       - name: Episodenseiten erzeugen
         run: |
-          python3 scripts/build_episodes.py
           python3 scripts/build_preview.py
 
       - name: Änderungen committen
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add episoden sitemap.xml robots.txt transkripte preview
+          git add index.html episoden ressorts sitemap.xml robots.txt episodes.json media fonts data site.css site.js og.png
           if git diff --cached --quiet; then
             echo "Keine Änderungen."
             exit 0
