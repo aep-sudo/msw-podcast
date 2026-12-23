@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>MSW Terminal · Vorschau</title>
+<meta name="description" content="Vorschau der mauerstrassenwetten Podcast Terminal-Startseite.">
+<meta name="theme-color" content="#0c0912">
+<link rel="icon" href="../assets/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,650&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="preview.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html">
+    <img src="../assets/logo.jpg" alt="MSW Logo" width="36" height="36">
+    <strong>MSW <span>TERMINAL · VORSCHAU</span></strong>
+  </a>
+  <div class="clockbox">
+    <span class="clock" id="live-clock">--:--:-- FFM</span>
+    <span class="market closed" id="market-status">XETRA …</span>
+  </div>
+  <div class="search">
+    <label class="preview-flag" for="global-search">Suche</label>
+    <input id="global-search" type="search" placeholder="Folge suchen" autocomplete="off" data-src="episodes.json" data-index="episoden/index.html">
+    <div class="search-results" id="search-results" role="listbox"></div>
+  </div>
+</header>
+<div class="ticker" aria-hidden="true"><div class="ticker-track"><a class="quote" href="episoden/244-saidi-hat-frueher-gehebelt-und-heute-faehrt-er-seifenkisten-lambo/index.html"><b>▲ 244</b> #244 | Saidi hat früher gehebelt und heute fährt er Seifenkisten-Lambo +∞%</a><a class="quote" href="episoden/243-hebel-3-ist-fuer-bausparer-richy-von-der-boerse-stuttgart-ueber-rente-bitcoin-panik-go/index.html"><b>▲ 243</b> #243 | Hebel 3 ist für Bausparer?! Richy von der Börse Stuttgart über Rente, Bitcoin-Panik &amp; Gold +∞%</a><a class="quote" href="episoden/242-apple-kauft-openai-nikolaus-special-mit-nvidia-hearing-indien-options-hebelchinesen/index.html"><b>▲ 242</b> #242 | Apple kauft OpenAI?! Nikolaus Special mit Nvidia Hearing, Indien-Options &amp; Hebelchinesen +∞%</a><a class="quote" href="episoden/241-fluechten-die-rechenzentren-jetzt-ins-all/index.html"><b>▲ 241</b> #241 | Flüchten die Rechenzentren jetzt ins All? 🚀 +∞%</a><a class="quote" href="episoden/240-rif-in-frieden-warren-buffett/index.html"><b>▲ 240</b> #240 | RIF in Frieden Warren Buffett 😖 +∞%</a><a class="quote" href="episoden/239-stiftung-warentest-zerstoert-die-mauerstrasse/index.html"><b>▲ 239</b> #239 | Stiftung Warentest zerstört die Mauerstrasse +∞%</a><a class="quote" href="episoden/re-233-markus-koch-packt-aus-70-einzelaktien-trump-wahnsinn-warum-er-nie-in-rente-geht/index.html"><b>▲ RE 233</b> RE #233 | MARKUS KOCH packt aus: 70 % Einzelaktien, Trump-Wahnsinn &amp; warum er NIE in Rente geht! +∞%</a><a class="quote" href="episoden/238-sonderfolge-wir-sind-komplett-gefickt/index.html"><b>▲ 238</b> #238 | SONDERFOLGE: WIR SIND KOMPLETT GEFICKT. +∞%</a><a class="quote" href="episoden/237-madame-moneypenny-warum-mein-depot-langweiliger-ist-als-eures-und-trotzdem-laeuft-s/index.html"><b>▲ 237</b> #237 | Madame Moneypenny: Warum mein Depot langweiliger ist als eures (und trotzdem läuft’s) +∞%</a><a class="quote" href="episoden/236-christian-w-roehl-fast-pleite-mit-hebel-und-trotzdem-letf-fuer-den-sohn/index.html"><b>▲ 236</b> #236 | Christian W. Röhl: Fast pleite mit Hebel und trotzdem LETF für den Sohn +∞%</a><a class="quote" href="episoden/235-justetf-ceo-jannes-lorenzen-stellt-sich-der-mauerstrasse/index.html"><b>▲ 235</b> #235 | justETF-CEO Jannes Lorenzen stellt sich der Mauerstraße! +∞%</a><a class="quote" href="episoden/234-skin-in-the-game-oder-affiliate-masche-aleks-bleck-northern-finance-stellt-sich-uns/index.html"><b>▲ 234</b> #234 | Skin in the Game oder Affiliate-Masche? Aleks Bleck (Northern Finance) stellt sich uns! +∞%</a><a class="quote" href="episoden/233-markus-koch-packt-aus-70-einzelaktien-trump-wahnsinn-warum-er-nie-in-rente-geht/index.html"><b>▲ 233</b> #233 | MARKUS KOCH packt aus: 70 % Einzelaktien, Trump-Wahnsinn &amp; warum er NIE in Rente geht! +∞%</a><a class="quote" href="episoden/232-die-grosse-ueberraschung/index.html"><b>▲ 232</b> #232 | DIE GROßE ÜBERRASCHUNG 🚨 +∞%</a><a class="quote" href="episoden/231-ki-ist-tot-buffett-geht-nike-blutet-wir-boxspreaden-uns-in-die-superintelligenz/index.html"><b>▲ 231</b> #231 | KI ist tot, Buffett geht, Nike blutet: Wir boxspreaden uns in die Superintelligenz +∞%</a><a class="quote" href="episoden/230-uk-ist-fick-mdmx-kauft-trotzdem-3-bumsbuden-und-will-dass-du-die-exit-liquidity-bist/index.html"><b>▲ 230</b> #230 | UK ist Fick – MDMX kauft trotzdem 3 Bumsbuden und will, dass du die Exit-Liquidity bist +∞%</a><a class="quote" href="episoden/229-zertifikate-gott-tobias-kramer-rechnet-vor-warum-optionen-oft-der-schlechtere-deal-sin/index.html"><b>▲ 229</b> #229 | Zertifikate-Gott Tobias Kramer rechnet vor, warum Optionen oft der schlechtere Deal sind 😱 +∞%</a><a class="quote" href="episoden/228-wir-retten-die-usa-mit-12-diesel-apokalypse-fed-hike-uran-teenager/index.html"><b>▲ 228</b> #228 | Wir retten die USA mit 12 € 🇺🇸💰 (Diesel-Apokalypse, Fed-Hike &amp; Uran-Teenager) +∞%</a><a class="quote" href="episoden/244-saidi-hat-frueher-gehebelt-und-heute-faehrt-er-seifenkisten-lambo/index.html"><b>▲ 244</b> #244 | Saidi hat früher gehebelt und heute fährt er Seifenkisten-Lambo +∞%</a><a class="quote" href="episoden/243-hebel-3-ist-fuer-bausparer-richy-von-der-boerse-stuttgart-ueber-rente-bitcoin-panik-go/index.html"><b>▲ 243</b> #243 | Hebel 3 ist für Bausparer?! Richy von der Börse Stuttgart über Rente, Bitcoin-Panik &amp; Gold +∞%</a><a class="quote" href="episoden/242-apple-kauft-openai-nikolaus-special-mit-nvidia-hearing-indien-options-hebelchinesen/index.html"><b>▲ 242</b> #242 | Apple kauft OpenAI?! Nikolaus Special mit Nvidia Hearing, Indien-Options &amp; Hebelchinesen +∞%</a><a class="quote" href="episoden/241-fluechten-die-rechenzentren-jetzt-ins-all/index.html"><b>▲ 241</b> #241 | Flüchten die Rechenzentren jetzt ins All? 🚀 +∞%</a><a class="quote" href="episoden/240-rif-in-frieden-warren-buffett/index.html"><b>▲ 240</b> #240 | RIF in Frieden Warren Buffett 😖 +∞%</a><a class="quote" href="episoden/239-stiftung-warentest-zerstoert-die-mauerstrasse/index.html"><b>▲ 239</b> #239 | Stiftung Warentest zerstört die Mauerstrasse +∞%</a><a class="quote" href="episoden/re-233-markus-koch-packt-aus-70-einzelaktien-trump-wahnsinn-warum-er-nie-in-rente-geht/index.html"><b>▲ RE 233</b> RE #233 | MARKUS KOCH packt aus: 70 % Einzelaktien, Trump-Wahnsinn &amp; warum er NIE in Rente geht! +∞%</a><a class="quote" href="episoden/238-sonderfolge-wir-sind-komplett-gefickt/index.html"><b>▲ 238</b> #238 | SONDERFOLGE: WIR SIND KOMPLETT GEFICKT. +∞%</a><a class="quote" href="episoden/237-madame-moneypenny-warum-mein-depot-langweiliger-ist-als-eures-und-trotzdem-laeuft-s/index.html"><b>▲ 237</b> #237 | Madame Moneypenny: Warum mein Depot langweiliger ist als eures (und trotzdem läuft’s) +∞%</a><a class="quote" href="episoden/236-christian-w-roehl-fast-pleite-mit-hebel-und-trotzdem-letf-fuer-den-sohn/index.html"><b>▲ 236</b> #236 | Christian W. Röhl: Fast pleite mit Hebel und trotzdem LETF für den Sohn +∞%</a><a class="quote" href="episoden/235-justetf-ceo-jannes-lorenzen-stellt-sich-der-mauerstrasse/index.html"><b>▲ 235</b> #235 | justETF-CEO Jannes Lorenzen stellt sich der Mauerstraße! +∞%</a><a class="quote" href="episoden/234-skin-in-the-game-oder-affiliate-masche-aleks-bleck-northern-finance-stellt-sich-uns/index.html"><b>▲ 234</b> #234 | Skin in the Game oder Affiliate-Masche? Aleks Bleck (Northern Finance) stellt sich uns! +∞%</a><a class="quote" href="episoden/233-markus-koch-packt-aus-70-einzelaktien-trump-wahnsinn-warum-er-nie-in-rente-geht/index.html"><b>▲ 233</b> #233 | MARKUS KOCH packt aus: 70 % Einzelaktien, Trump-Wahnsinn &amp; warum er NIE in Rente geht! +∞%</a><a class="quote" href="episoden/232-die-grosse-ueberraschung/index.html"><b>▲ 232</b> #232 | DIE GROßE ÜBERRASCHUNG 🚨 +∞%</a><a class="quote" href="episoden/231-ki-ist-tot-buffett-geht-nike-blutet-wir-boxspreaden-uns-in-die-superintelligenz/index.html"><b>▲ 231</b> #231 | KI ist tot, Buffett geht, Nike blutet: Wir boxspreaden uns in die Superintelligenz +∞%</a><a class="quote" href="episoden/230-uk-ist-fick-mdmx-kauft-trotzdem-3-bumsbuden-und-will-dass-du-die-exit-liquidity-bist/index.html"><b>▲ 230</b> #230 | UK ist Fick – MDMX kauft trotzdem 3 Bumsbuden und will, dass du die Exit-Liquidity bist +∞%</a><a class="quote" href="episoden/229-zertifikate-gott-tobias-kramer-rechnet-vor-warum-optionen-oft-der-schlechtere-deal-sin/index.html"><b>▲ 229</b> #229 | Zertifikate-Gott Tobias Kramer rechnet vor, warum Optionen oft der schlechtere Deal sind 😱 +∞%</a><a class="quote" href="episoden/228-wir-retten-die-usa-mit-12-diesel-apokalypse-fed-hike-uran-teenager/index.html"><b>▲ 228</b> #228 | Wir retten die USA mit 12 € 🇺🇸💰 (Diesel-Apokalypse, Fed-Hike &amp; Uran-Teenager) +∞%</a></div></div><main class="wrap">
+  <p class="preview-flag">PREVIEW · NOINDEX</p>
+  <section class="lead">
+    <div>
+      <p class="kicker">Neueste Folge</p>
+      <h1>#244 | Saidi hat früher gehebelt und heute fährt er Seifenkisten-Lambo</h1>
+      <p class="meta">17. Dezember 2026 · 44 Min. 35 Sek.</p>
+      <p class="excerpt">Saidi von Finanztip kommt in die Mauerstraße, und natürlich fragen wir zuerst: Besparst du wirklich nur den Heiligen Gral oder gibt’s da ein geheimes Zockerdepot? Die Antwort: Früher Hebel-ETFs, zeitweise 30 bis 40…</p>
+      <div class="actions">
+        <a class="btn primary" href="episoden/244-saidi-hat-frueher-gehebelt-und-heute-faehrt-er-seifenkisten-lambo/index.html">Zur Folge</a>
+        <a class="btn" href="https://open.spotify.com/show/4F53gWxLNexCYxnEAkcfZe" target="_blank" rel="noopener noreferrer">Auf Spotify hören</a>
+      </div>
+    </div>
+    <div class="player-card">
+      <iframe title="Spotify Player" src="https://open.spotify.com/embed/show/4F53gWxLNexCYxnEAkcfZe" height="152" allow="encrypted-media" loading="lazy"></iframe>
+      <audio controls preload="none" src="https://anchor.fm/s/11b8b0d28/podcast/play/131584789/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F439660990-44100-1-976b824802928814.mp3">Audio nicht verfügbar.</audio>
+    </div>
+  </section>
+
+  <hr class="rule">
+  <div class="section-head"><h2>Weitere Folgen</h2><a href="episoden/index.html">Alle Episoden</a></div>
+  <div class="news-grid"><a class="news-card" href="episoden/243-hebel-3-ist-fuer-bausparer-richy-von-der-boerse-stuttgart-ueber-rente-bitcoin-panik-go/index.html">
+  <span class="kicker">#243</span>
+  <h3>#243 | Hebel 3 ist für Bausparer?! Richy von der Börse Stuttgart über Rente, Bitcoin-Panik &amp; Gold</h3>
+  <p>Er ist zurück: Richy von der Börse Stuttgart. Er macht das seit 2001, also länger als manche von euch einen…</p>
+  <span class="meta">10. Dezember 2026 · 1 Std. 0 Min.</span>
+</a><a class="news-card" href="episoden/242-apple-kauft-openai-nikolaus-special-mit-nvidia-hearing-indien-options-hebelchinesen/index.html">
+  <span class="kicker">#242</span>
+  <h3>#242 | Apple kauft OpenAI?! Nikolaus Special mit Nvidia Hearing, Indien-Options &amp; Hebelchinesen</h3>
+  <p>Nikolaus war da, der Wein floss, der Lebkuchen war suspekt und irgendwann sind wir alle drei gleichzeitig abgesunken.…</p>
+  <span class="meta">7. Dezember 2026 · 1 Std. 10 Min.</span>
+</a><a class="news-card" href="episoden/241-fluechten-die-rechenzentren-jetzt-ins-all/index.html">
+  <span class="kicker">#241</span>
+  <h3>#241 | Flüchten die Rechenzentren jetzt ins All? 🚀</h3>
+  <p>Das Trio ist zurück: Top Gear, nur ohne Autos und mit mehr roten Kerzen. Wir reden über Jensen Huang, den Abverkauf…</p>
+  <span class="meta">6. Dezember 2026 · 57 Min. 5 Sek.</span>
+</a><a class="news-card" href="episoden/240-rif-in-frieden-warren-buffett/index.html">
+  <span class="kicker">#240</span>
+  <h3>#240 | RIF in Frieden Warren Buffett 😖</h3>
+  <p>Sonderfolge vom Feinsten: Der gute Buffett ist von uns gegangen und das Mauerstraßenwetten-Team macht spontan…</p>
+  <span class="meta">2. Dezember 2026 · 1 Std. 1 Min.</span>
+</a><a class="news-card" href="episoden/239-stiftung-warentest-zerstoert-die-mauerstrasse/index.html">
+  <span class="kicker">#239</span>
+  <h3>#239 | Stiftung Warentest zerstört die Mauerstrasse</h3>
+  <p>Wir hatten leider mal wieder ein technischen Problem nach ca. 40 Minuten Aufnahme und mussten cutten, sorry :( Short…</p>
+  <span class="meta">26. November 2026 · 40 Min. 23 Sek.</span>
+</a><a class="news-card" href="episoden/re-233-markus-koch-packt-aus-70-einzelaktien-trump-wahnsinn-warum-er-nie-in-rente-geht/index.html">
+  <span class="kicker">#RE 233</span>
+  <h3>RE #233 | MARKUS KOCH packt aus: 70 % Einzelaktien, Trump-Wahnsinn &amp; warum er NIE in Rente geht!</h3>
+  <p>Reupload mit hoffentlich jetzt besserem Audio :) Danke für das Feedback! --- In dieser Folge sitzt die Legende…</p>
+  <span class="meta">24. November 2026 · 1 Std. 4 Min.</span>
+</a></div>
+
+  <hr class="rule">
+  <div class="section-head"><h2>MSW Terminal</h2></div>
+  <section class="terminal">
+    <div class="stats">
+      <div class="stat"><div class="label">Folgen</div><div class="value" data-count="241">0</div></div>
+      <div class="stat"><div class="label">Stunden</div><div class="value" data-count="254.5" data-decimals="1">0</div></div>
+      <div class="stat"><div class="label">Ø Länge</div><div class="value" data-count="63" data-suffix=" Min">0</div></div>
+      <div class="stat"><div class="label">Wochen on air</div><div class="value" data-count="287">0</div></div>
+      <div class="stat"><div class="label">Apple Bewertung</div><div class="value">4,6★</div></div>
+      <div class="stat"><div class="label">Apple Stimmen</div><div class="value" data-count="83">0</div></div>
+    </div>
+    <div>
+      <p class="kicker">Folgen pro Jahr</p>
+      <svg class="chart" viewBox="0 0 420 150" role="img" aria-label="Folgen pro Jahr"><rect x="16" y="93" width="58" height="25" fill="#ffd60a"></rect><text x="16" y="138">2021</text><text x="16" y="89">16</text><rect x="82" y="75" width="58" height="43" fill="#ffd60a"></rect><text x="82" y="138">2022</text><text x="82" y="71">27</text><rect x="148" y="65" width="58" height="53" fill="#ffd60a"></rect><text x="148" y="138">2023</text><text x="148" y="61">33</text><rect x="214" y="38" width="58" height="80" fill="#ffd60a"></rect><text x="214" y="138">2024</text><text x="214" y="34">50</text><rect x="280" y="33" width="58" height="85" fill="#ffd60a"></rect><text x="280" y="138">2025</text><text x="280" y="29">53</text><rect x="346" y="18" width="58" height="100" fill="#ffd60a"></rect><text x="346" y="138">2026</text><text x="346" y="14">62</text></svg>
+    </div>
+  </section>
+
+  <hr class="rule">
+  <div class="section-head"><h2>Ressorts</h2></div>
+  <div class="ressort-grid"><article class="ressort">
+  <div class="count">48 FOLGEN</div>
+  <h3><a href="ressorts/krypto/index.html">Krypto</a></h3>
+  <ol><li><a href="episoden/243-hebel-3-ist-fuer-bausparer-richy-von-der-boerse-stuttgart-ueber-rente-bitcoin-panik-go/index.html">#243 | Hebel 3 ist für Bausparer?! Richy von der Börse Stuttgart über Rente, Bitcoin-Panik &amp; Gold</a></li><li><a href="episoden/242-apple-kauft-openai-nikolaus-special-mit-nvidia-hearing-indien-options-hebelchinesen/index.html">#242 | Apple kauft OpenAI?! Nikolaus Special mit Nvidia Hearing, Indien-Options &amp; Hebelchinesen</a></li><li><a href="episoden/238-sonderfolge-wir-sind-komplett-gefickt/index.html">#238 | SONDERFOLGE: WIR SIND KOMPLETT GEFICKT.</a></li><li><a href="episoden/235-justetf-ceo-jannes-lorenzen-stellt-sich-der-mauerstrasse/index.html">#235 | justETF-CEO Jannes Lorenzen stellt sich der Mauerstraße!</a></li></ol>
+</article><article class="ressort">
+  <div class="count">57 FOLGEN</div>
+  <h3><a href="ressorts/meme-stocks/index.html">Meme-Stocks</a></h3>
+  <ol><li><a href="episoden/238-sonderfolge-wir-sind-komplett-gefickt/index.html">#238 | SONDERFOLGE: WIR SIND KOMPLETT GEFICKT.</a></li><li><a href="episoden/229-zertifikate-gott-tobias-kramer-rechnet-vor-warum-optionen-oft-der-schlechtere-deal-sin/index.html">#229 | Zertifikate-Gott Tobias Kramer rechnet vor, warum Optionen oft der schlechtere Deal sind 😱</a></li><li><a href="episoden/225-bitcoin-zum-mond-und-wir-waren-nicht-dabei-ki-hacker-gopro-wal-24-7-boerse/index.html">#225 | BITCOIN ZUM MOND – UND WIR WAREN NICHT DABEI! 🚀 | KI-Hacker, GoPro-Wal &amp; 24/7-Börse</a></li><li><a href="episoden/214-wir-infestieren-in-festgeld/index.html">#214 | WIR INFESTIEREN IN FESTGELD.</a></li></ol>
+</article><article class="ressort">
+  <div class="count">62 FOLGEN</div>
+  <h3><a href="ressorts/makro/index.html">Makro</a></h3>
+  <ol><li><a href="episoden/242-apple-kauft-openai-nikolaus-special-mit-nvidia-hearing-indien-options-hebelchinesen/index.html">#242 | Apple kauft OpenAI?! Nikolaus Special mit Nvidia Hearing, Indien-Options &amp; Hebelchinesen</a></li><li><a href="episoden/236-christian-w-roehl-fast-pleite-mit-hebel-und-trotzdem-letf-fuer-den-sohn/index.html">#236 | Christian W. Röhl: Fast pleite mit Hebel und trotzdem LETF für den Sohn</a></li><li><a href="episoden/232-die-grosse-ueberraschung/index.html">#232 | DIE GROßE ÜBERRASCHUNG 🚨</a></li><li><a href="episoden/231-ki-ist-tot-buffett-geht-nike-blutet-wir-boxspreaden-uns-in-die-superintelligenz/index.html">#231 | KI ist tot, Buffett geht, Nike blutet: Wir boxspreaden uns in die Superintelligenz</a></li></ol>
+</article><article class="ressort">
+  <div class="count">43 FOLGEN</div>
+  <h3><a href="ressorts/gaeste/index.html">Gäste</a></h3>
+  <ol><li><a href="episoden/235-justetf-ceo-jannes-lorenzen-stellt-sich-der-mauerstrasse/index.html">#235 | justETF-CEO Jannes Lorenzen stellt sich der Mauerstraße!</a></li><li><a href="episoden/234-skin-in-the-game-oder-affiliate-masche-aleks-bleck-northern-finance-stellt-sich-uns/index.html">#234 | Skin in the Game oder Affiliate-Masche? Aleks Bleck (Northern Finance) stellt sich uns!</a></li><li><a href="episoden/194-prof-marco-thomisch-im-ama-ueber-risikomanagement/index.html">#194 | PROF. MARCO THOMISCH im AMA über RISIKOMANAGEMENT</a></li><li><a href="episoden/192-zahlgraf-chemicalstats-ueber-gehebelte-etfs/index.html">#192 | ZAHLGRAF &amp; CHEMICALSTATS über GEHEBELTE ETFs</a></li></ol>
+</article><article class="ressort">
+  <div class="count">25 FOLGEN</div>
+  <h3><a href="ressorts/verluste-gains/index.html">Verluste &amp; Gains</a></h3>
+  <ol><li><a href="episoden/243-hebel-3-ist-fuer-bausparer-richy-von-der-boerse-stuttgart-ueber-rente-bitcoin-panik-go/index.html">#243 | Hebel 3 ist für Bausparer?! Richy von der Börse Stuttgart über Rente, Bitcoin-Panik &amp; Gold</a></li><li><a href="episoden/236-christian-w-roehl-fast-pleite-mit-hebel-und-trotzdem-letf-fuer-den-sohn/index.html">#236 | Christian W. Röhl: Fast pleite mit Hebel und trotzdem LETF für den Sohn</a></li><li><a href="episoden/235-justetf-ceo-jannes-lorenzen-stellt-sich-der-mauerstrasse/index.html">#235 | justETF-CEO Jannes Lorenzen stellt sich der Mauerstraße!</a></li><li><a href="episoden/234-skin-in-the-game-oder-affiliate-masche-aleks-bleck-northern-finance-stellt-sich-uns/index.html">#234 | Skin in the Game oder Affiliate-Masche? Aleks Bleck (Northern Finance) stellt sich uns!</a></li></ol>
+</article><article class="ressort">
+  <div class="count">182 FOLGEN</div>
+  <h3><a href="ressorts/maerkte/index.html">Märkte</a></h3>
+  <ol><li><a href="episoden/244-saidi-hat-frueher-gehebelt-und-heute-faehrt-er-seifenkisten-lambo/index.html">#244 | Saidi hat früher gehebelt und heute fährt er Seifenkisten-Lambo</a></li><li><a href="episoden/243-hebel-3-ist-fuer-bausparer-richy-von-der-boerse-stuttgart-ueber-rente-bitcoin-panik-go/index.html">#243 | Hebel 3 ist für Bausparer?! Richy von der Börse Stuttgart über Rente, Bitcoin-Panik &amp; Gold</a></li><li><a href="episoden/242-apple-kauft-openai-nikolaus-special-mit-nvidia-hearing-indien-options-hebelchinesen/index.html">#242 | Apple kauft OpenAI?! Nikolaus Special mit Nvidia Hearing, Indien-Options &amp; Hebelchinesen</a></li><li><a href="episoden/241-fluechten-die-rechenzentren-jetzt-ins-all/index.html">#241 | Flüchten die Rechenzentren jetzt ins All? 🚀</a></li></ol>
+</article></div>
+
+  <hr class="rule">
+  <div class="section-head"><h2>Hören auf</h2></div>
+  <div class="listen"><a href="https://open.spotify.com/show/4F53gWxLNexCYxnEAkcfZe" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://podcasts.apple.com/de/podcast/mauerstrassenwetten-podcast/id6849402416" target="_blank" rel="noopener noreferrer">Apple Podcasts</a><a href="https://www.youtube.com/channel/UCKLsFpd0BHsOrMY_cb8tZLA" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://music.amazon.de/podcasts/e2310931-097e-4c97-8c76-6b1a92ccd970" target="_blank" rel="noopener noreferrer">Amazon Music</a><a href="https://www.deezer.com/show/1003912842" target="_blank" rel="noopener noreferrer">Deezer</a><a href="https://tunein.com/radio/p4885604" target="_blank" rel="noopener noreferrer">TuneIn</a><a href="https://pca.st/itunes/6849402416" target="_blank" rel="noopener noreferrer">Pocket Casts</a><a href="https://castbox.fm/channel/id7538725" target="_blank" rel="noopener noreferrer">Castbox</a><a href="https://podcastaddict.com/podcast/mauerstrassenwetten-podcast/7450861" target="_blank" rel="noopener noreferrer">Podcast Addict</a><a href="https://www.iheart.com/podcast/269-mauerstrassenwetten-podcas-352809888/" target="_blank" rel="noopener noreferrer">iHeartRadio</a><a href="https://podcastindex.org/podcast/8164726" target="_blank" rel="noopener noreferrer">Podcast Index</a><a href="https://anchor.fm/s/11b8b0d28/podcast/rss" target="_blank" rel="noopener noreferrer">RSS</a></div>
+
+  <hr class="rule">
+  <section class="music">
+    <div>
+      <p class="kicker">MSW Musik</p>
+      <h2>Grün bei Schließung</h2>
+      <p class="excerpt">Von u/Skandalbank. Die Hymne für jeden grünen Depot Tag.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://open.spotify.com/track/6GSvFtSczYIrEON5sxuQ1K" target="_blank" rel="noopener noreferrer">Spotify</a>
+        <a class="btn" href="https://music.apple.com/de/album/gr%C3%BCn-bei-schlie%C3%9Fung/6817122887?i=6817122888" target="_blank" rel="noopener noreferrer">Apple Music</a>
+      </div>
+    </div>
+    <div class="tagrow">
+      <a class="tag" href="https://open.spotify.com/artist/68SB9lo98IauZxugk7CCTY" target="_blank" rel="noopener noreferrer">Spotify · monchella420</a>
+      <a class="tag" href="https://music.apple.com/de/artist/monchella420/1759540379" target="_blank" rel="noopener noreferrer">Apple Music · monchella420</a>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <p>Kontakt: <a href="mailto:alexander.pletter@gmail.com">alexander.pletter@gmail.com</a></p>
+  <p><a href="https://anchor.fm/s/11b8b0d28/podcast/rss">RSS-Feed</a> · <a href="../impressum.html">Impressum</a> · <a href="../datenschutzerklaerung.html">Datenschutzerklärung</a></p>
+  <p>Vorschau. Nicht die öffentliche Startseite. Keine Anlageberatung.</p>
+</footer>
+<script src="preview.js"></script>
+</body>
+</html>
