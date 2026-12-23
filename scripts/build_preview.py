@@ -32,7 +32,7 @@ PREVIEW = ROOT / "preview"
 SITE = "https://aep-sudo.github.io/msw-podcast"
 
 # Hart codierte Apple-Podcasts-Bewertung, Stand der Vorgabe.
-CONTACT = "alexander.pletter@gmail.com"
+CONTACT = "monchella420@gmail.com"
 SPOTIFY_SHOW = "https://open.spotify.com/show/4F53gWxLNexCYxnEAkcfZe"
 
 
