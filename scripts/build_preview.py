@@ -301,7 +301,7 @@ def recap_banner(episodes: list[dict]) -> str:
     return f"""<a class="recap-banner reveal" href="best-of-2026/index.html">
     <span class="kicker">Jahresrückblick</span>
     <strong>Jahresrückblick {YEAR}</strong>
-    <span>{len(year_eps)} Folgen, {hours} Stunden, {len(GUESTS)} Gäste →</span>
+    <span>Jetzt als Video · {len(year_eps)} Folgen, {hours} Stunden, {len(GUESTS)} Gäste →</span>
   </a>"""
 
 

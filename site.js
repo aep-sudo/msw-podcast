@@ -146,6 +146,25 @@
     return '<svg class="spark" viewBox="0 0 72 24" aria-hidden="true"><polyline fill="none" stroke="currentColor" stroke-width="1.5" points="' + pts + '"/></svg>';
   }
 
+  var film = document.querySelector("[data-yt]");
+  if (film) {
+    var play = film.querySelector(".yt-play");
+    if (play) {
+      play.addEventListener("click", function () {
+        var id = film.getAttribute("data-yt");
+        var title = film.getAttribute("data-title") || "YouTube-Video";
+        var iframe = document.createElement("iframe");
+        iframe.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(id) + "?autoplay=1&rel=0";
+        iframe.title = title;
+        iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+        iframe.allowFullscreen = true;
+        iframe.referrerPolicy = "strict-origin-when-cross-origin";
+        iframe.loading = "lazy";
+        film.replaceChildren(iframe);
+      });
+    }
+  }
+
   var copyBtn = document.getElementById("copy-link");
   var shareStatus = document.getElementById("share-status");
   if (copyBtn) {

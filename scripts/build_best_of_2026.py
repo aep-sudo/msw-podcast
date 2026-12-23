@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import html
+import json
 import re
 import sys
 from pathlib import Path
@@ -43,6 +44,15 @@ from build_preview import (  # noqa: E402
 YEAR = 2026
 PAGE = f"{SITE}/best-of-2026/"
 OG_IMAGE = f"{SITE}/og-best-of-2026.png"
+VIDEO_ID = "B0zW8Cmc92Q"
+VIDEO_TITLE = "Best of 2026 – die besten O-Töne des Jahres | mauerstrassenwetten Podcast"
+VIDEO_WATCH = f"https://www.youtube.com/watch?v={VIDEO_ID}"
+VIDEO_SHORT = f"https://youtu.be/{VIDEO_ID}"
+VIDEO_EMBED = f"https://www.youtube-nocookie.com/embed/{VIDEO_ID}"
+VIDEO_THUMB = f"https://i.ytimg.com/vi/{VIDEO_ID}/maxresdefault.jpg"
+VIDEO_DESCRIPTION = (
+    "Jahresrückblick 2026 des mauerstrassenwetten Podcast: die besten O-Töne des Jahres."
+)
 MONTHS = (
     "Januar", "Februar", "März", "April", "Mai", "Juni",
     "Juli", "August", "September", "Oktober", "November", "Dezember",
@@ -164,6 +174,21 @@ def locate_quote(slug: str, quote: str) -> float:
     raise SystemExit(f"Zeitstempel für Zitat nicht gefunden: {quote}")
 
 
+def video_json_ld() -> str:
+    payload = {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": VIDEO_TITLE,
+        "description": VIDEO_DESCRIPTION,
+        "thumbnailUrl": VIDEO_THUMB,
+        "uploadDate": "2026-12-23",
+        "duration": "PT10M29S",
+        "embedUrl": VIDEO_EMBED,
+        "contentUrl": VIDEO_WATCH,
+    }
+    return json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
+
+
 def head() -> str:
     title = "Das war 2026 · mauerstrassenwetten Podcast"
     description = "Jahresrückblick 2026 des mauerstrassenwetten Podcast. Folgen, Gäste und Zitate aus Feed und Transkripten."
@@ -183,11 +208,18 @@ def head() -> str:
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{PAGE}">
 <meta property="og:image" content="{OG_IMAGE}">
+<meta property="og:video" content="{VIDEO_EMBED}">
+<meta property="og:video:url" content="{VIDEO_EMBED}">
+<meta property="og:video:secure_url" content="{VIDEO_EMBED}">
+<meta property="og:video:type" content="text/html">
+<meta property="og:video:width" content="1280">
+<meta property="og:video:height" content="720">
 <meta property="og:locale" content="de_DE">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{html.escape(title, quote=True)}">
 <meta name="twitter:description" content="{desc}">
 <meta name="twitter:image" content="{OG_IMAGE}">
+<script type="application/ld+json">{video_json_ld()}</script>
 <link rel="icon" href="../assets/favicon.png" type="image/png">
 <link rel="preload" href="../fonts/InstrumentSerif-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/Inter-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -355,6 +387,20 @@ def render(episodes: list[dict]) -> str:
     <figure class="cover">
       <img src="../media/cover.jpg" alt="Cover des mauerstrassenwetten Podcast" width="640" height="640" fetchpriority="high">
     </figure>
+  </section>
+
+  <section class="section reveal recap-film" id="video">
+    <div class="section-head"><h2>{html.escape(VIDEO_TITLE)}</h2></div>
+    <div class="yt-facade" data-yt="{VIDEO_ID}" data-title="{html.escape(VIDEO_TITLE, quote=True)}">
+      <button class="yt-play" type="button" aria-label="Video abspielen: {html.escape(VIDEO_TITLE, quote=True)}">
+        <img src="{VIDEO_THUMB}" alt="" width="1280" height="720" loading="lazy" decoding="async">
+        <span class="yt-play-btn" aria-hidden="true"></span>
+      </button>
+      <noscript>
+        <iframe src="{VIDEO_EMBED}" title="{html.escape(VIDEO_TITLE, quote=True)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </noscript>
+    </div>
+    <p class="recap-film-link"><a href="{VIDEO_SHORT}" target="_blank" rel="noopener noreferrer">Auf YouTube ansehen</a></p>
   </section>
 
   <section class="section reveal" id="zahlen">
