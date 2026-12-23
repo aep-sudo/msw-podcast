@@ -478,6 +478,63 @@ html.js .reveal.in, html.js .hero { opacity: 1; transform: none; }
   font-variant-numeric: tabular-nums;
 }
 .recap-banner:hover { border-color: var(--accent); transform: translateY(-2px); }
+.recap-film h2 { font-size: clamp(1.45rem, 2.6vw, 2.1rem); line-height: 1.15; }
+.yt-facade {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: #07060a;
+  box-shadow: var(--shadow);
+}
+.yt-facade iframe,
+.yt-play,
+.yt-play img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.yt-play {
+  position: relative;
+  padding: 0;
+  cursor: pointer;
+  background: transparent;
+  color: inherit;
+}
+.yt-play img { object-fit: cover; }
+.yt-play-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 72px;
+  height: 72px;
+  border: 1px solid rgba(255, 63, 209, 0.75);
+  border-radius: 50%;
+  background: rgba(7, 6, 10, 0.72);
+  box-shadow: 0 0 0 8px rgba(255, 63, 209, 0.12);
+  transform: translate(-50%, -50%);
+}
+.yt-play-btn::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 54%;
+  border-style: solid;
+  border-width: 11px 0 11px 18px;
+  border-color: transparent transparent transparent #f6f1fa;
+  transform: translate(-50%, -50%);
+}
+.yt-play:hover .yt-play-btn,
+.yt-play:focus-visible .yt-play-btn {
+  border-color: var(--accent);
+  background: rgba(255, 63, 209, 0.22);
+}
+.yt-play:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.recap-film-link { margin: 14px 0 0; }
+.recap-film-link a { color: #ffd0f3; }
+.recap-film-link a:hover { color: var(--text); }
 .recap-note { margin: 12px 0 0; color: var(--faint); font-size: 14px; }
 .pick-grid, .quote-grid, .guest-grid { display: grid; gap: var(--space-3); }
 .pick-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
