@@ -1,0 +1,159 @@
+/* Episodenseiten und Episodenliste. Die Startseite bleibt unverändert. */
+
+.platforms { margin: 22px 0 22px; }
+.platforms-head {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--text-3);
+  margin: 0 0 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.platforms-head::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.platforms-head .prompt { color: var(--green); margin: 0; }
+.platform-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.link.link-mini { grid-template-columns: 36px 1fr; gap: 12px; padding: 12px 14px; }
+.link-mini .link-icon { width: 36px; height: 36px; border-radius: 10px; }
+.link-mini .link-icon svg { width: 19px; height: 19px; }
+.link-mini .link-title { font-size: 14.5px; }
+.link-mini .link-sub { font-size: 11.5px; }
+.link-mini:nth-last-child(-n+3) { grid-column: 1 / -1; }
+@media (max-width: 340px) { .platform-grid { grid-template-columns: 1fr; } }
+
+.wrap-episode { gap: 22px; }
+
+.ep-nav {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--text-2);
+}
+.ep-nav a { color: var(--text-2); border-bottom: 1px solid var(--line-strong); }
+.ep-nav a:hover { color: var(--green); border-color: var(--green); }
+.ep-nav .sep { margin: 0 8px; color: var(--text-3); }
+
+.ep-kicker {
+  margin: 0 0 8px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--green);
+}
+.ep-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(28px, 7vw, 42px);
+  line-height: 0.98;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  color: var(--text);
+}
+.ep-meta {
+  margin: 12px 0 0;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--text-2);
+}
+
+.player {
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.player audio { width: 100%; display: block; }
+.player-note {
+  margin: 10px 0 0;
+  font-size: 13px;
+  color: var(--text-3);
+}
+
+.shownotes {
+  color: var(--text-2);
+  font-size: 15.5px;
+  line-height: 1.6;
+}
+.shownotes p { margin: 0 0 12px; }
+.shownotes a {
+  color: var(--green-deep);
+  border-bottom: 1px solid color-mix(in srgb, var(--green-deep) 50%, transparent);
+}
+.shownotes a:hover { color: var(--green); }
+
+.ep-pager {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.ep-pager a, .ep-pager span {
+  display: block;
+  padding: 14px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  min-height: 74px;
+}
+.ep-pager span { opacity: 0.45; }
+.ep-pager .dir {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-3);
+  margin-bottom: 4px;
+}
+.ep-pager .name { color: var(--text); font-weight: 700; font-size: 14px; line-height: 1.35; }
+.ep-pager a:hover { border-color: var(--line-strong); background: var(--surface-hover); }
+@media (max-width: 420px) { .ep-pager { grid-template-columns: 1fr; } }
+
+.search-label {
+  display: block;
+  margin: 0 0 8px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+.search-input {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line-strong);
+  background: var(--bg-2);
+  color: var(--text);
+  font: inherit;
+}
+.search-input:focus {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+.search-status {
+  margin: 10px 0 0;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-3);
+}
+.episode-list { display: flex; flex-direction: column; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.episode-list a {
+  display: block;
+  padding: 14px 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.episode-list a:hover { background: var(--surface-hover); border-color: var(--line-strong); }
+.episode-list .ep-list-title { display: block; font-weight: 700; color: var(--text); }
+.episode-list .ep-list-meta {
+  display: block;
+  margin-top: 4px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-3);
+}
+.episode-list li[hidden] { display: none; }
