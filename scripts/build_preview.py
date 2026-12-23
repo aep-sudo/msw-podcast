@@ -202,13 +202,9 @@ def head(title: str, description: str, css_prefix: str, image: str = OG_IMAGE) -
 def topbar(prefix: str, search_prefix: str) -> str:
     return f"""<header class="topbar">
   <a class="brand" href="{prefix}index.html">
-    <img src="{prefix}media/logo.jpg" alt="" width="32" height="32">
-    <strong>MSW <span>PODCAST</span></strong>
+    <img src="{prefix}media/logo.jpg" alt="mauerstrassenwetten Podcast" width="32" height="32">
+    <strong>mauerstrassenwetten Podcast</strong>
   </a>
-  <div class="clockbox">
-    <span class="clock" id="live-clock">--:--:-- ET</span>
-    <span class="market closed" id="market-status">NYSE …</span>
-  </div>
   <div class="search">
     <input id="global-search" type="search" placeholder="Folge suchen" aria-label="Folge suchen" autocomplete="off" data-src="{search_prefix}episodes.json" data-index="{prefix}episoden/index.html">
     <div class="search-results" id="search-results" role="listbox"></div>
@@ -233,6 +229,7 @@ def ticker(prefix: str) -> str:
     return (
         f'<div class="ticker" aria-label="US-Kurse">'
         f'<div class="ticker-track" id="quote-ticker"><span class="quote">Kurse werden geladen</span></div>'
+        f'<p class="quote-stand" id="quote-stand" data-src="{prefix}data/quotes.json">Stand: … · verzögert</p>'
         f"</div>"
     )
 
@@ -349,24 +346,13 @@ def render_home(episodes: list[dict], show_image: str, cover_src: str) -> str:
     {platform_row()}
   </section>
 
-  <section class="section reveal" id="us-markets">
-    <div class="section-head"><h2>US-Märkte</h2><p class="quote-stand" id="quote-stand" data-src="data/quotes.json">Stand: … · verzögert</p></div>
-    <div class="market-panel">
-      <div>
-        <div class="index-grid" id="index-row"></div>
-        <div class="card">
-          <table class="mag7" id="mag7-table">
-            <thead><tr><th>Symbol</th><th>Kurs</th><th>Δ</th></tr></thead>
-            <tbody></tbody>
-          </table>
-        </div>
-      </div>
-      <div class="stat-grid">
-        <article class="card"><div class="label">Folgen</div><div class="value" data-count="{len(episodes)}">0</div></article>
-        <article class="card"><div class="label">Stunden</div><div class="value" data-count="{hours:.1f}" data-decimals="1">0</div></article>
-        <article class="card"><div class="label">Ø Länge</div><div class="value" data-count="{avg_min:.0f}" data-suffix=" Min">0</div></article>
-        {spotify_stats_html()}
-      </div>
+  <section class="section reveal" id="podcast-stats">
+    <div class="section-head"><h2>Podcast</h2></div>
+    <div class="stat-grid">
+      <article class="card"><div class="label">Folgen</div><div class="value" data-count="{len(episodes)}">0</div></article>
+      <article class="card"><div class="label">Stunden</div><div class="value" data-count="{hours:.1f}" data-decimals="1">0</div></article>
+      <article class="card"><div class="label">Ø Länge</div><div class="value" data-count="{avg_min:.0f}" data-suffix=" Min">0</div></article>
+      {spotify_stats_html()}
     </div>
   </section>
 
@@ -424,7 +410,7 @@ def table_rows(episodes: list[dict], href_prefix: str) -> str:
 def render_index(episodes: list[dict]) -> str:
     options = "".join(f'<option value="{slug}">{html.escape(name)}</option>' for slug, name, _k in RESSORTS)
     return (
-        head("Alle Episoden · MSW Vorschau", "Sortierbare Episodenliste der Vorschau.", "../")
+        head("Alle Episoden · mauerstrassenwetten Podcast", "Sortierbare Episodenliste der Vorschau.", "../")
         + topbar("../", "../")
         + f"""<main class="wrap" id="inhalt">
   <p class="kicker">Daten</p>
@@ -451,7 +437,7 @@ def render_index(episodes: list[dict]) -> str:
 def render_ressort(slug: str, name: str, episodes: list[dict]) -> str:
     members = [ep for ep in episodes if slug in ep["ressorts"]]
     return (
-        head(f"{name} · MSW Vorschau", f"Folgen im Ressort {name}.", "../../")
+        head(f"{name} · mauerstrassenwetten Podcast", f"Folgen im Ressort {name}.", "../../")
         + topbar("../../", "../../")
         + f"""<main class="wrap" id="inhalt">
   <p class="kicker">Ressort</p>
@@ -489,7 +475,7 @@ def render_episode(episode: dict, episodes: list[dict]) -> str:
         for ep in related
     ) or "<p>Keine verwandten Folgen.</p>"
     return (
-        head(f"{episode['title']} · MSW Vorschau", excerpt(episode, 155), "../../", episode.get("image") or OG_IMAGE)
+        head(f"{episode['title']} · mauerstrassenwetten Podcast", excerpt(episode, 155), "../../", episode.get("image") or OG_IMAGE)
         + topbar("../../", "../../")
         + f"""<main class="wrap" id="inhalt">
   <p class="kicker">Folge</p>

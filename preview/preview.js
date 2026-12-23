@@ -2,28 +2,6 @@
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (!reduce) document.documentElement.classList.add("js");
 
-  function newYorkNow() {
-    return new Date(new Date().toLocaleString("en-US", { timeZone: "America/New_York" }));
-  }
-
-  function tickClock() {
-    var clock = document.getElementById("live-clock");
-    var market = document.getElementById("market-status");
-    if (!clock || !market) return;
-    var now = newYorkNow();
-    var hh = String(now.getHours()).padStart(2, "0");
-    var mm = String(now.getMinutes()).padStart(2, "0");
-    var ss = String(now.getSeconds()).padStart(2, "0");
-    clock.textContent = hh + ":" + mm + ":" + ss + " ET";
-    var day = now.getDay();
-    var mins = now.getHours() * 60 + now.getMinutes();
-    var open = day >= 1 && day <= 5 && mins >= 9 * 60 + 30 && mins < 16 * 60;
-    market.textContent = open ? "NYSE OPEN" : "NYSE CLOSED";
-    market.className = "market " + (open ? "open" : "closed");
-  }
-  tickClock();
-  setInterval(tickClock, 1000);
-
   function formatCount(value, decimals, suffix) {
     return value.toFixed(decimals).replace(".", ",") + suffix;
   }
@@ -186,20 +164,6 @@
         if (when && !isNaN(when.getTime())) {
           var label = when.toLocaleTimeString("de-DE", { timeZone: "America/New_York", hour: "2-digit", minute: "2-digit" });
           stand.textContent = "Stand: " + label + " ET · verzögert";
-        }
-        var indexRow = document.getElementById("index-row");
-        if (indexRow) {
-          indexRow.innerHTML = quotes.filter(function (q) { return q.group === "index" || q.group === "crypto"; }).map(function (q) {
-            var cls = dirClass(q.change_pct);
-            return '<article class="card idx ' + cls + '"><div class="sym">' + (q.name || q.symbol) + '</div><div class="px">' + fmtPrice(q.price) + '</div><div>' + arrow(q.change_pct) + " " + fmtPct(q.change_pct) + "</div>" + sparkline(q.spark, q.change_pct) + "</article>";
-          }).join("");
-        }
-        var mag = document.querySelector("#mag7-table tbody");
-        if (mag) {
-          mag.innerHTML = quotes.filter(function (q) { return q.group === "mag7"; }).map(function (q) {
-            var cls = dirClass(q.change_pct);
-            return "<tr><td>" + q.symbol + "</td><td>" + fmtPrice(q.price) + '</td><td class="' + cls + '">' + fmtPct(q.change_pct) + "</td></tr>";
-          }).join("");
         }
       })
       .catch(function () {
