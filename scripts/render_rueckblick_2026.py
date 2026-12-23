@@ -20,9 +20,10 @@ DURATION = 30.5
 SAFE_TOP = 220
 SAFE_BOTTOM = 1540
 
-BOLD = "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"
+BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 SERIF = "/usr/share/fonts/truetype/noto/NotoSerif-Regular.ttf"
 MONO = "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-Bold.ttf"
+EMOJI_FONT = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
 
 PICKS = (
     "Gerd Kommer",
@@ -44,7 +45,7 @@ BITES = (
         "start": 1029.50,
         "duration": 3.40,
         "video_at": 2.55,
-        "text": "ob du wie du zu gehäbelten ETFs stehst. Du, mein Leben ist schon gefährlich genug.",
+        "text": "Wie du zu gehebelten ETFs stehst. Du, mein Leben ist schon gefährlich genug.",
     },
     {
         "episode": "225",
@@ -58,14 +59,14 @@ BITES = (
         "start": 3558.35,
         "duration": 4.00,
         "video_at": 20.05,
-        "text": "wenn das kommt, dann ist der TLT komplett gefickt.",
+        "text": "Wenn das kommt, dann ist der TLT komplett gefickt.",
     },
     {
         "episode": "237",
         "start": 763.40,
         "duration": 3.50,
         "video_at": 22.55,
-        "text": "Also mein Investment-Strategie ist super langweilig.",
+        "text": "Also meine Investment-Strategie ist super langweilig.",
     },
 )
 
@@ -93,24 +94,42 @@ def wrap(draw: ImageDraw.ImageDraw, text: str, face: ImageFont.FreeTypeFont, wid
 
 def caption(draw: ImageDraw.ImageDraw, text: str, y: int, size: int = 78, fill: str = "#ffffff") -> None:
     face = font(BOLD, size)
-    lines = wrap(draw, text, face, 920)
+    lines = wrap(draw, text, face, 940)
     line_h = int(size * 1.12)
     top = y - (len(lines) * line_h) // 2
-    top = max(SAFE_TOP, min(top, SAFE_BOTTOM - len(lines) * line_h))
+    top = max(SAFE_TOP + 70, min(top, SAFE_BOTTOM - len(lines) * line_h))
     for i, line in enumerate(lines):
         x = (W - draw.textlength(line, font=face)) / 2
         yy = top + i * line_h
-        draw.text((x, yy), line, font=face, fill=fill, stroke_width=8, stroke_fill="#07060a")
+        draw.text((x, yy), line, font=face, fill=fill, stroke_width=10, stroke_fill="#07060a")
 
 
-def background(cover: Image.Image, t: float, shake: tuple[int, int] = (0, 0)) -> Image.Image:
+def paste_emoji(img: Image.Image, char: str, xy: tuple[int, int], size: int) -> None:
+    face = ImageFont.truetype(EMOJI_FONT, 109)
+    canvas = Image.new("RGBA", (160, 160), (0, 0, 0, 0))
+    ImageDraw.Draw(canvas).text((8, 8), char, font=face, embedded_color=True)
+    canvas = canvas.resize((size, size), Image.Resampling.LANCZOS)
+    img.paste(canvas, xy, canvas)
+
+
+def draw_star(draw: ImageDraw.ImageDraw, cx: int, cy: int, radius: int, fill: str) -> None:
+    points = []
+    for i in range(10):
+        angle = math.radians(-90 + i * 36)
+        reach = radius if i % 2 == 0 else radius * 0.42
+        points.append((cx + reach * math.cos(angle), cy + reach * math.sin(angle)))
+    draw.polygon(points, fill=fill)
+
+
+def background(cover: Image.Image, t: float, shake: tuple[int, int] = (0, 0), zoom: float = 1.0) -> Image.Image:
     img = Image.new("RGB", (W, H), "#07060a")
     glow = Image.new("RGB", (W, H), "#07060a")
     gdraw = ImageDraw.Draw(glow)
     pulse = 40 + int(18 * math.sin(t * 6))
     gdraw.ellipse((620 - pulse, 40, 1180 + pulse, 620 + pulse), fill="#3a1030")
     img = Image.blend(img, glow, 0.85)
-    art = cover.resize((240, 240))
+    side = int(240 * zoom)
+    art = cover.resize((side, side))
     img.paste(art, (70 + shake[0], 310 + shake[1]))
     return img
 
@@ -141,8 +160,8 @@ def candle_chart(draw: ImageDraw.ImageDraw, progress: float, crash: bool) -> Non
             height = 36 + i * 18
         color = "#3dd68c" if up and not (crash and i > 8) else "#ff5d6c"
         if crash and i > 8:
-            y1 = top + 70 + (i - 8) * 36
-            y2 = y1 + height
+            y1 = top + 48 + (i - 8) * 28
+            y2 = min(bottom - 18, y1 + height)
         else:
             y2 = bottom - 30 - i * 16
             y1 = y2 - height
@@ -156,14 +175,13 @@ def scene_for(t: float) -> dict:
     if t < 5.0:
         return {"kind": "number", "value": "62", "label": "FOLGEN", "shake": True}
     if t < 7.6:
-        return {"kind": "pov"}
+        return {"kind": "pov", "shake": True}
     if t < 10.0:
         return {"kind": "number", "value": "23", "label": "GÄSTE", "shake": True}
     if t < 12.6:
-        return {"kind": "longest"}
+        return {"kind": "longest", "shake": True}
     if t < 16.6:
-        idx = min(9, int((t - 12.6) / 0.4))
-        return {"kind": "pick", "index": idx}
+        return {"kind": "pick", "progress": (t - 12.6) / 4.0}
     if t < 20.0:
         return {"kind": "stonks", "progress": (t - 16.6) / 3.4}
     if t < 22.4:
@@ -178,55 +196,84 @@ def scene_for(t: float) -> dict:
 def render_frame(t: float, cover: Image.Image, quotes: list[str]) -> Image.Image:
     scene = scene_for(t)
     shake = (0, 0)
-    if scene.get("shake"):
-        shake = (int(10 * math.sin(t * 55)), int(8 * math.cos(t * 47)))
-    img = background(cover, t, shake)
+    if scene.get("shake") or scene["kind"] in {"number", "pov", "longest", "spotify"}:
+        shake = (int(14 * math.sin(t * 55)), int(10 * math.cos(t * 47)))
+    zoom = 1.0
+    if t < 2.4:
+        zoom = 1.0 + 0.35 * min(1.0, t / 1.2)
+    elif t > 27.4:
+        zoom = 1.15 + 0.2 * math.sin((t - 27.4) * 8)
+    img = background(cover, t, shake, zoom)
     draw = ImageDraw.Draw(img)
     ticker(draw, t, quotes)
-    flash = any(abs(t - cut) < 0.05 for cut in (2.4, 5.0, 7.6, 10.0, 12.6, 16.6, 20.0, 22.4, 25.2, 27.4))
+    flash = any(abs(t - cut) < 0.07 for cut in (2.4, 5.0, 7.6, 10.0, 12.6, 16.6, 20.0, 22.4, 25.2, 27.4))
     if flash:
-        draw.rectangle((0, 0, W, H), fill="#ff3fd1")
+        draw.rectangle((0, 0, W, H), fill="#ffffff")
         draw = ImageDraw.Draw(img)
 
     kind = scene["kind"]
     if kind == "hook":
-        caption(draw, "Niemand:", 620, 64, "#b7adc4")
-        caption(draw, "mauerstrassenwetten Podcast 2026:", 860, 70)
+        caption(draw, "Niemand:", 680, 72, "#b7adc4")
+        caption(draw, "mauerstrassenwetten Podcast 2026:", 900, 78)
     elif kind == "number":
-        zoom = 1 + 0.08 * math.sin(t * 18)
-        caption(draw, scene["value"], 820, int(220 * zoom), "#ff3fd1")
-        caption(draw, scene["label"], 1080, 84)
+        punch = 1 + 0.16 * abs(math.sin(t * 16))
+        caption(draw, scene["value"], 820, int(250 * punch), "#ff3fd1")
+        caption(draw, scene["label"], 1100, 92)
     elif kind == "pov":
-        caption(draw, "67 STUNDEN", 700, 120, "#ff3fd1")
-        caption(draw, "POV: du hast 67 Stunden Podcast gehört statt zu arbeiten", 980, 58)
+        punch = 1 + 0.12 * abs(math.sin(t * 16))
+        caption(draw, "67 STUNDEN", 720, int(140 * punch), "#ff3fd1")
+        caption(draw, "POV: du hast 67 Stunden Podcast gehört statt zu arbeiten", 1000, 62)
     elif kind == "longest":
-        caption(draw, "LÄNGSTE FOLGE", 700, 64, "#b7adc4")
-        caption(draw, "#229", 860, 140, "#ff3fd1")
-        caption(draw, "2:45:39", 1060, 110)
+        caption(draw, "LÄNGSTE FOLGE", 700, 68, "#b7adc4")
+        caption(draw, "#229", 860, 160, "#ff3fd1")
+        caption(draw, "2:45:39", 1080, 120)
     elif kind == "pick":
-        caption(draw, "REDAKTIONSAUSWAHL", 680, 48, "#b7adc4")
-        caption(draw, f"{scene['index'] + 1:02d}  {PICKS[scene['index']]}", 900, 72)
+        caption(draw, "REDAKTIONSAUSWAHL", 620, 52, "#b7adc4")
+        scroll = scene["progress"] * 9
+        for i, name in enumerate(PICKS):
+            y = int(760 + (i - scroll) * 68)
+            if 640 <= y <= 1360:
+                active = abs(i - scroll) < 0.55
+                caption(draw, f"{i + 1:02d}  {name}", y, 52 if active else 40, "#ff3fd1" if active else "#ffffff")
     elif kind == "stonks":
-        caption(draw, "STONKS", 640, 110, "#3dd68c")
-        caption(draw, "Podcast-Stats gehen nur nach oben", 760, 44)
+        caption(draw, "STONKS", 640, 120, "#3dd68c")
+        caption(draw, "Podcast-Stats gehen nur nach oben", 760, 46)
         candle_chart(draw, scene["progress"], crash=False)
+        rocket_y = int(1180 - scene["progress"] * 420)
+        paste_emoji(img, "🚀", (860, rocket_y), 120)
+        draw = ImageDraw.Draw(img)
     elif kind == "crash":
-        caption(draw, "VERLUSTE & GAINS", 640, 78, "#ff5d6c")
-        caption(draw, "7 Folgen im Ressort", 760, 48)
+        caption(draw, "VERLUSTE & GAINS", 640, 84, "#ff5d6c")
+        caption(draw, "7 Folgen im Ressort", 760, 52)
         candle_chart(draw, 1, crash=True)
+        wobble = int(10 * math.sin(t * 40))
+        paste_emoji(img, "📉", (820 + wobble, 980), 130)
+        draw = ImageDraw.Draw(img)
     elif kind == "spotify":
-        caption(draw, "SPOTIFY", 700, 64, "#b7adc4")
-        caption(draw, "4,6★", 880, 160, "#ff3fd1")
-        caption(draw, "553 Bewertungen", 1080, 64)
+        caption(draw, "SPOTIFY", 680, 68, "#b7adc4")
+        punch = 1 + 0.1 * abs(math.sin(t * 14))
+        caption(draw, "4,6", 860, int(170 * punch), "#ff3fd1")
+        draw_star(draw, 700, 860, 46, "#ffd84d")
+        caption(draw, "553 Bewertungen", 1080, 68)
+        paste_emoji(img, "💎", (180, 1120), 110)
+        paste_emoji(img, "🙌", (790, 1120), 110)
+        rng = np.random.default_rng(int(t * 30))
+        for _ in range(28):
+            x = int(rng.integers(80, 1000))
+            y = int(SAFE_TOP + 80 + ((t * 220 + rng.integers(0, 900)) % 900))
+            if y < SAFE_BOTTOM - 40:
+                color = ("#ff3fd1", "#3dd68c", "#ffd84d", "#8b7cff")[int(rng.integers(0, 4))]
+                draw.rectangle((x, y, x + 14, y + 22), fill=color)
+        draw = ImageDraw.Draw(img)
     elif kind == "depot":
-        caption(draw, "Mein Depot vs.", 740, 72)
-        caption(draw, "meine Podcast-Stats", 880, 72, "#ff3fd1")
-        caption(draw, "62 Folgen. 67 Stunden. 23 Gäste.", 1060, 48)
+        caption(draw, "Mein Depot vs.", 760, 80)
+        caption(draw, "meine Podcast-Stats", 900, 80, "#ff3fd1")
+        caption(draw, "62 Folgen. 67 Stunden. 23 Gäste.", 1080, 52)
     else:
-        caption(draw, "Jetzt hören:", 700, 64, "#b7adc4")
-        caption(draw, "Spotify · Apple · YouTube", 840, 64)
-        caption(draw, "mauerstrassenwetten Podcast", 1020, 52)
-        caption(draw, "aep-sudo.github.io/msw-podcast", 1160, 40, "#ffd0f3")
+        caption(draw, "Jetzt hören:", 720, 68, "#b7adc4")
+        caption(draw, "Spotify · Apple · YouTube", 860, 68)
+        caption(draw, "mauerstrassenwetten Podcast", 1040, 56)
+        caption(draw, "aep-sudo.github.io/msw-podcast", 1180, 42, "#ffd0f3")
 
     for bite in BITES:
         if bite["video_at"] <= t <= bite["video_at"] + bite["duration"]:
