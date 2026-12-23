@@ -146,16 +146,6 @@
     return '<svg class="spark" viewBox="0 0 72 24" aria-hidden="true"><polyline fill="none" stroke="currentColor" stroke-width="1.5" points="' + pts + '"/></svg>';
   }
 
-  var recapVideo = document.getElementById("recap-video");
-  var recapSound = document.getElementById("recap-sound");
-  if (recapVideo && recapSound) {
-    recapSound.addEventListener("click", function () {
-      recapVideo.muted = !recapVideo.muted;
-      recapSound.textContent = recapVideo.muted ? "Ton an" : "Ton aus";
-      if (!recapVideo.muted) recapVideo.play();
-    });
-  }
-
   var copyBtn = document.getElementById("copy-link");
   var shareStatus = document.getElementById("share-status");
   if (copyBtn) {
