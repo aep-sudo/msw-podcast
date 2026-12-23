@@ -89,7 +89,7 @@
   grid-template-columns: 1fr 1fr;
   gap: 10px;
 }
-.ep-pager a, .ep-pager span {
+.ep-pager > a, .ep-pager > span {
   display: block;
   padding: 14px;
   background: var(--surface);
@@ -97,7 +97,7 @@
   border-radius: var(--radius-sm);
   min-height: 74px;
 }
-.ep-pager span { opacity: 0.45; }
+.ep-pager > span { opacity: 0.55; }
 .ep-pager .dir {
   display: block;
   font-family: var(--font-mono);
