@@ -23,6 +23,7 @@ BERLIN = ZoneInfo("Europe/Berlin")
 
 ROOT = Path(__file__).resolve().parents[1]
 EPISODES_DIR = ROOT / "episoden"
+TRANSCRIPTS_DIR = ROOT / "transkripte"
 
 ITUNES = "{http://www.itunes.com/dtds/podcast-1.0.dtd}"
 CONTENT = "{http://purl.org/rss/1.0/modules/content/}"
@@ -341,6 +342,74 @@ def platform_buttons() -> str:
     return "\n".join(rows)
 
 
+def load_transcript(slug: str) -> dict | None:
+    path = TRANSCRIPTS_DIR / f"{slug}.json"
+    if not path.is_file():
+        return None
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return None
+    segments = data.get("segments")
+    if not isinstance(segments, list) or not segments:
+        return None
+    return data
+
+
+def format_timestamp(seconds: float) -> str:
+    total = max(0, int(seconds))
+    hours, rem = divmod(total, 3600)
+    minutes, secs = divmod(rem, 60)
+    if hours:
+        return f"{hours}:{minutes:02d}:{secs:02d}"
+    return f"{minutes}:{secs:02d}"
+
+
+def transcript_paragraphs(segments: list[dict]) -> list[tuple[float, str]]:
+    paragraphs: list[tuple[float, str]] = []
+    buf: list[str] = []
+    start: float | None = None
+    last_break = 0.0
+    for segment in segments:
+        text = str(segment.get("text") or "").strip()
+        if not text:
+            continue
+        seg_start = float(segment.get("start") or 0.0)
+        seg_end = float(segment.get("end") or seg_start)
+        if start is None:
+            start = seg_start
+        buf.append(text)
+        if seg_end - start >= 42 or (seg_end - last_break >= 180 and seg_end - start >= 20):
+            paragraphs.append((start, " ".join(buf)))
+            last_break = seg_end
+            buf = []
+            start = None
+    if buf and start is not None:
+        paragraphs.append((start, " ".join(buf)))
+    return paragraphs
+
+
+def render_transcript(data: dict) -> tuple[str, str]:
+    paragraphs = transcript_paragraphs(data["segments"])
+    full_text = " ".join(text for _, text in paragraphs)
+    blocks = []
+    next_stamp = 0.0
+    for start, text in paragraphs:
+        stamp = ""
+        if start >= next_stamp:
+            stamp = f'<span class="transcript-time">{html.escape(format_timestamp(start))}</span> '
+            next_stamp = start + 180
+        blocks.append(f"    <p>{stamp}{html.escape(text)}</p>")
+    section = (
+        '  <details class="transcript">\n'
+        '    <summary><span class="prompt">$</span> Transkript</summary>\n'
+        '    <p class="transcript-note">Automatisch erstellt, kann Fehler enthalten.</p>\n'
+        + "\n".join(blocks)
+        + "\n  </details>\n"
+    )
+    return section, full_text
+
+
 def pager_link(episode: dict | None, direction: str, href_prefix: str) -> str:
     if episode is None:
         return f'<span><span class="dir">{direction}</span><span class="name">Keine weitere Folge</span></span>'
@@ -382,6 +451,12 @@ def render_episode(episode: dict, newer: dict | None, older: dict | None) -> str
     if duration_iso:
         schema["timeRequired"] = duration_iso
         schema["associatedMedia"]["duration"] = duration_iso
+    transcript = load_transcript(episode["slug"])
+    transcript_html = ""
+    if transcript:
+        rendered, transcript_text = render_transcript(transcript)
+        transcript_html = "\n" + rendered
+        schema["transcript"] = transcript_text
     schema_json = json.dumps(schema, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
     kicker = f"Folge {episode['label']}" if episode["label"] else "Folge"
@@ -416,7 +491,7 @@ def render_episode(episode: dict, newer: dict | None, older: dict | None) -> str
     <p class="platforms-head"><span class="prompt">$</span> Shownotes</p>
     {notes}
   </section>
-
+{transcript_html}
   <nav class="ep-pager" aria-label="Weitere Folgen">
     {pager_link(older, "Vorherige Folge", "../")}
     {pager_link(newer, "Nächste Folge", "../")}

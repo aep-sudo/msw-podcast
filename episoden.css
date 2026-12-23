@@ -84,6 +84,43 @@
 }
 .shownotes a:hover { color: var(--green); }
 
+.transcript {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  padding: 4px 16px 8px;
+}
+.transcript summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 12px 0;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text);
+}
+.transcript summary::-webkit-details-marker { display: none; }
+.transcript summary .prompt { color: var(--green); margin-right: 8px; }
+.transcript-note {
+  margin: 0 0 12px;
+  font-size: 13px;
+  color: var(--text-3);
+}
+.transcript p {
+  margin: 0 0 12px;
+  color: var(--text-2);
+  font-size: 15.5px;
+  line-height: 1.6;
+}
+.transcript-time {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--green-deep);
+  margin-right: 6px;
+}
+
 .ep-pager {
   display: grid;
   grid-template-columns: 1fr 1fr;
