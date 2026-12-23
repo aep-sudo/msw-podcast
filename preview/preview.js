@@ -1,5 +1,6 @@
 (function () {
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!reduce) document.documentElement.classList.add("js");
 
   function newYorkNow() {
     return new Date(new Date().toLocaleString("en-US", { timeZone: "America/New_York" }));
@@ -23,6 +24,10 @@
   tickClock();
   setInterval(tickClock, 1000);
 
+  function formatCount(value, decimals, suffix) {
+    return value.toFixed(decimals).replace(".", ",") + suffix;
+  }
+
   function countUp() {
     var nodes = document.querySelectorAll("[data-count]");
     nodes.forEach(function (node) {
@@ -30,7 +35,7 @@
       var decimals = Number(node.getAttribute("data-decimals") || "0");
       var suffix = node.getAttribute("data-suffix") || "";
       if (reduce || !isFinite(target)) {
-        node.textContent = target.toFixed(decimals).replace(".", ",") + suffix;
+        node.textContent = formatCount(target, decimals, suffix);
         return;
       }
       var start = performance.now();
@@ -38,13 +43,34 @@
       function frame(ts) {
         var p = Math.min(1, (ts - start) / dur);
         var value = target * (1 - Math.pow(1 - p, 3));
-        node.textContent = value.toFixed(decimals).replace(".", ",") + suffix;
+        node.textContent = formatCount(value, decimals, suffix);
         if (p < 1) requestAnimationFrame(frame);
       }
       requestAnimationFrame(frame);
     });
   }
   countUp();
+
+  function reveal() {
+    var nodes = document.querySelectorAll(".reveal");
+    if (reduce || !("IntersectionObserver" in window)) {
+      nodes.forEach(function (node) { node.classList.add("in"); });
+      return;
+    }
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    nodes.forEach(function (node) { observer.observe(node); });
+    window.setTimeout(function () {
+      nodes.forEach(function (node) { node.classList.add("in"); });
+    }, 1200);
+  }
+  reveal();
 
   var input = document.getElementById("global-search");
   var box = document.getElementById("search-results");
@@ -129,6 +155,18 @@
   function arrow(value) {
     return Number(value) < 0 ? "▼" : "▲";
   }
+  function sparkline(values, change) {
+    if (!values || values.length < 2) return "";
+    var min = Math.min.apply(null, values);
+    var max = Math.max.apply(null, values);
+    var span = max - min || 1;
+    var pts = values.map(function (value, index) {
+      var x = (index / (values.length - 1)) * 72;
+      var y = 22 - ((value - min) / span) * 18;
+      return x.toFixed(1) + "," + y.toFixed(1);
+    }).join(" ");
+    return '<svg class="spark" viewBox="0 0 72 24" aria-hidden="true"><polyline fill="none" stroke="currentColor" stroke-width="1.5" points="' + pts + '"/></svg>';
+  }
 
   var stand = document.getElementById("quote-stand");
   if (stand) {
@@ -153,7 +191,7 @@
         if (indexRow) {
           indexRow.innerHTML = quotes.filter(function (q) { return q.group === "index" || q.group === "crypto"; }).map(function (q) {
             var cls = dirClass(q.change_pct);
-            return '<div class="idx"><div class="sym">' + (q.name || q.symbol) + '</div><div class="px">' + fmtPrice(q.price) + '</div><div class="' + cls + '">' + arrow(q.change_pct) + " " + fmtPct(q.change_pct) + "</div></div>";
+            return '<article class="card idx ' + cls + '"><div class="sym">' + (q.name || q.symbol) + '</div><div class="px">' + fmtPrice(q.price) + '</div><div>' + arrow(q.change_pct) + " " + fmtPct(q.change_pct) + "</div>" + sparkline(q.spark, q.change_pct) + "</article>";
           }).join("");
         }
         var mag = document.querySelector("#mag7-table tbody");

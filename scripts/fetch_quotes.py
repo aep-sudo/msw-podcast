@@ -141,6 +141,16 @@ def previous_close_from_daily(result: dict) -> float | None:
     return float(previous)
 
 
+def spark_series(symbol: str) -> list[float]:
+    try:
+        result = yahoo_chart(symbol, "5d", "1d")
+    except Exception:  # noqa: BLE001 - Sparkline ist optional
+        return []
+    closes = ((result.get("indicators") or {}).get("quote") or [{}])[0].get("close") or []
+    values = [round(float(close), 4) for close in closes if close is not None]
+    return values[-8:]
+
+
 def yahoo_previous_close(symbol: str) -> tuple[float, float]:
     # range=1d: chartPreviousClose ist der Schluss des vorherigen Handelstags.
     # range=5d setzt chartPreviousClose auf den Schluss vor dem Fenster.
@@ -284,6 +294,14 @@ def main() -> int:
             print("Letzte gute quotes.json bleibt erhalten.")
             return 0
         return 1
+
+    yahoo_by_display = {display: yahoo for display, _stooq, yahoo, _group in SYMBOLS}
+    for item in quotes:
+        if item.get("spark"):
+            continue
+        spark = spark_series(yahoo_by_display.get(item["symbol"], item["symbol"]))
+        if spark:
+            item["spark"] = spark
 
     try:
         checked_against = crosscheck(quotes, source)

@@ -4,10 +4,12 @@
 from __future__ import annotations
 
 import html
+import io
 import json
 import re
 import shutil
 import sys
+import urllib.request
 from collections import Counter
 from datetime import datetime
 from pathlib import Path
@@ -62,11 +64,11 @@ def spotify_stats_html() -> str:
     followers = data.get("spotify_followers")
     if isinstance(rating, (int, float)):
         label = f"{rating:.1f}".replace(".", ",") + "★"
-        bits.append(f'<div class="stat"><div class="label">Spotify</div><div class="value">{html.escape(label)}</div></div>')
+        bits.append(f'<article class="card"><div class="label">Spotify</div><div class="value">{html.escape(label)}</div></article>')
     if isinstance(count, int):
-        bits.append(f'<div class="stat"><div class="label">Spotify Bewertungen</div><div class="value" data-count="{count}">0</div></div>')
+        bits.append(f'<article class="card"><div class="label">Spotify Bewertungen</div><div class="value" data-count="{count}">0</div></article>')
     if isinstance(followers, int):
-        bits.append(f'<div class="stat"><div class="label">Spotify Follower</div><div class="value" data-count="{followers}">0</div></div>')
+        bits.append(f'<article class="card"><div class="label">Spotify Follower</div><div class="value" data-count="{followers}">0</div></article>')
     return "".join(bits)
 
 PLATFORMS = [
@@ -127,7 +129,46 @@ def excerpt(episode: dict, limit: int = 220) -> str:
     return text[: limit - 1].rsplit(" ", 1)[0] + "…"
 
 
-def head(title: str, description: str, css_prefix: str) -> str:
+SITE_PREVIEW = SITE + "/preview/"
+OG_IMAGE = SITE_PREVIEW + "og.png"
+
+PLATFORM_BRAND = {
+    "Spotify": "#1ed760",
+    "Apple Podcasts": "#d56cff",
+    "YouTube": "#ff4d4d",
+    "Amazon Music": "#46c3ff",
+    "Deezer": "#a238ff",
+    "TuneIn": "#3ad0c8",
+    "Pocket Casts": "#f43e37",
+    "Castbox": "#f55b23",
+    "Podcast Addict": "#f4842d",
+    "iHeartRadio": "#c6002b",
+    "Podcast Index": "#f5c518",
+    "Podchaser": "#5b8cff",
+    "Podverse": "#7aa2ff",
+    "RSS": "#ff3fd1",
+}
+
+PLATFORM_ICON = {
+    "Spotify": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.6 14.4a.7.7 0 0 1-1 .2 8.4 8.4 0 0 0-8.3-.8.7.7 0 1 1-.5-1.3 9.8 9.8 0 0 1 9.7 1 .7.7 0 0 1 .1.9zm1.2-2.7a.9.9 0 0 1-1.2.3 10.4 10.4 0 0 0-10.3-1 .9.9 0 1 1-.7-1.6 12.2 12.2 0 0 1 12 1.2.9.9 0 0 1 .2 1.1zm.1-2.8a1 1 0 0 1-1.4.3 12.6 12.6 0 0 0-12.4-1.1 1 1 0 1 1-.8-1.9 14.6 14.6 0 0 1 14.4 1.3 1 1 0 0 1 .2 1.4z"/></svg>',
+    "Apple Podcasts": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0-2.2 11.6V17a2.2 2.2 0 0 0 4.4 0v-2.4A6 6 0 0 0 12 3zm0 2.2a3.8 3.8 0 0 1 1.4 7.3V17a1.4 1.4 0 0 1-2.8 0v-4.5A3.8 3.8 0 0 1 12 5.2zM7.2 16.4a6.8 6.8 0 0 0 9.6 0 .8.8 0 1 1 1.1 1.1 8.4 8.4 0 0 1-11.8 0 .8.8 0 0 1 1.1-1.1z"/></svg>',
+    "YouTube": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 5 12 5 12 5s-6 0-7.7.3A2.7 2.7 0 0 0 2.4 7.2 28 28 0 0 0 2 12a28 28 0 0 0 .4 4.8 2.7 2.7 0 0 0 1.9 1.9C6 19 12 19 12 19s6 0 7.7-.3a2.7 2.7 0 0 0 1.9-1.9A28 28 0 0 0 22 12a28 28 0 0 0-.4-4.8zM10 15.2V8.8L15.5 12 10 15.2z"/></svg>',
+    "Amazon Music": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15.5c4.8 2.6 11.2 2.6 16 0 .5-.3 1 .3.6.7-2.2 2.2-6.2 3.4-8.6 3.4s-6.4-1.2-8.6-3.4c-.4-.4.1-1 .6-.7zM15.2 6.2v7.1c0 .4-.3.7-.7.6l-1.3-.3a.6.6 0 0 1-.5-.6V8.1L9.4 9v5.6c0 .4-.3.6-.7.6l-1.3-.2a.6.6 0 0 1-.5-.6V7.2c0-.3.2-.6.5-.6l7.2-1.2c.4-.1.6.2.6.8z"/></svg>',
+    "Deezer": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 14h3v2H3zm0-3.5h3v2H3zM8 17h3v2H8zm0-3.5h3v2H8zm0-3.5h3v2H8zM13 17h3v2h-3zm0-3.5h3v2h-3zm0-3.5h3v2h-3zm0-3.5h3v2h-3zM18 17h3v2h-3zm0-3.5h3v2h-3zm0-3.5h3v2h-3zm0-3.5h3v2h-3zM18 3.5h3v2h-3z"/></svg>',
+    "TuneIn": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4a8 8 0 0 0-8 8h2a6 6 0 0 1 12 0h2a8 8 0 0 0-8-8zm0 4a4 4 0 0 0-4 4h2a2 2 0 0 1 4 0h2a4 4 0 0 0-4-4zm-1 6h2v6h-2z"/></svg>',
+    "Pocket Casts": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9h-2.2A6.8 6.8 0 1 1 12 5.2V3zm0 4.2A4.8 4.8 0 1 0 16.8 12H14.6A2.6 2.6 0 1 1 12 9.4V7.2z"/></svg>',
+    "Castbox": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2zm2 3v7h10V9H7zm2 2h2v3H9zm4 0h2v3h-2z"/></svg>',
+    "Podcast Addict": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a5 5 0 0 0-5 5v3a5 5 0 0 0 10 0V8a5 5 0 0 0-5-5zm-7 9h2a5 5 0 0 0 10 0h2a7 7 0 0 1-6 6.9V21h-2v-2.1A7 7 0 0 1 5 12z"/></svg>',
+    "iHeartRadio": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-9.2A3.8 3.8 0 0 1 12 8a3.8 3.8 0 0 1 7 2.8C19 15.6 12 20 12 20z"/></svg>',
+    "Podcast Index": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v2H5zm0 6h14v2H5zm0 6h9v2H5z"/></svg>',
+    "Podchaser": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 7v10l8 4 8-4V7l-8-4zm0 2.2 5.5 2.7L12 10.6 6.5 7.9 12 5.2zM6 9.4l5 2.5v6.2l-5-2.5V9.4zm12 0v6.2l-5 2.5v-6.2l5-2.5z"/></svg>',
+    "Podverse": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 .1 18A9 9 0 0 0 12 3zm0 2a7 7 0 0 1 6.3 4H14a3 3 0 0 0-3 2.2A3 3 0 0 0 8 9H5.7A7 7 0 0 1 12 5zm-7 7h2.2A3 3 0 0 0 11 14.8V19a7 7 0 0 1-6-7zm9 7v-4.2A3 3 0 0 0 16.8 12H19a7 7 0 0 1-6 7z"/></svg>',
+    "RSS": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 17.5A1.5 1.5 0 1 1 4.5 16 1.5 1.5 0 0 1 6 17.5zM4 10.2v2.2A7.6 7.6 0 0 1 11.6 20h2.2A9.8 9.8 0 0 0 4 10.2zM4 4v2.2A13.8 13.8 0 0 1 17.8 20H20A16 16 0 0 0 4 4z"/></svg>',
+}
+
+
+def head(title: str, description: str, css_prefix: str, image: str = OG_IMAGE) -> str:
+    font_prefix = css_prefix + "fonts/"
     return f"""<!DOCTYPE html>
 <html lang="de">
 <head>
@@ -136,21 +177,32 @@ def head(title: str, description: str, css_prefix: str) -> str:
 <meta name="robots" content="noindex,nofollow">
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(description, quote=True)}">
-<meta name="theme-color" content="#0c0912">
+<meta name="theme-color" content="#07060a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{html.escape(title, quote=True)}">
+<meta property="og:description" content="{html.escape(description, quote=True)}">
+<meta property="og:image" content="{html.escape(image, quote=True)}">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{html.escape(title, quote=True)}">
+<meta name="twitter:description" content="{html.escape(description, quote=True)}">
+<meta name="twitter:image" content="{html.escape(image, quote=True)}">
 <link rel="icon" href="{css_prefix}../assets/favicon.png" type="image/png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,650&display=swap" rel="stylesheet">
+<link rel="preload" href="{font_prefix}InstrumentSerif-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{font_prefix}Inter-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{font_prefix}JetBrainsMono-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{css_prefix}preview.css" as="style">
 <link rel="stylesheet" href="{css_prefix}preview.css">
 </head>
 <body>
+<a class="skip" href="#inhalt">Zum Inhalt</a>
 """
 
 
 def topbar(prefix: str, search_prefix: str) -> str:
     return f"""<header class="topbar">
   <a class="brand" href="{prefix}index.html">
-    <img src="{prefix}../assets/logo.jpg" alt="MSW Logo" width="36" height="36">
+    <img src="{prefix}media/logo.jpg" alt="" width="32" height="32">
     <strong>MSW <span>PODCAST</span></strong>
   </a>
   <div class="clockbox">
@@ -171,7 +223,7 @@ def footer(prefix: str) -> str:
   <p><a href="{FEED_URL}">RSS-Feed</a> · <a href="{prefix}../impressum.html">Impressum</a> · <a href="{prefix}../datenschutzerklaerung.html">Datenschutzerklärung</a></p>
   <p>Vorschau. Nicht die öffentliche Startseite. Keine Anlageberatung.</p>
 </footer>
-<script src="{prefix}preview.js"></script>
+<script src="{prefix}preview.js" defer></script>
 </body>
 </html>
 """
@@ -181,7 +233,6 @@ def ticker(prefix: str) -> str:
     return (
         f'<div class="ticker" aria-label="US-Kurse">'
         f'<div class="ticker-track" id="quote-ticker"><span class="quote">Kurse werden geladen</span></div>'
-        f'<p class="quote-stand" id="quote-stand" data-src="{prefix}data/quotes.json">Stand: … · verzögert</p>'
         f"</div>"
     )
 
@@ -190,10 +241,11 @@ def platform_row(compact: bool = False) -> str:
     cls = "listen compact" if compact else "listen"
     links = []
     for name, url in PLATFORMS:
+        brand = PLATFORM_BRAND.get(name, "#ff3fd1")
+        icon = PLATFORM_ICON.get(name, "")
         links.append(
-            f'<a href="{html.escape(url, quote=True)}" target="_blank" rel="noopener noreferrer">'
-            f'<span class="mark" aria-hidden="true">{html.escape(name[:1])}</span>'
-            f"<span>{html.escape(name)}</span></a>"
+            f'<a href="{html.escape(url, quote=True)}" target="_blank" rel="noopener noreferrer" style="--brand:{brand}">'
+            f"{icon}<span>{html.escape(name)}</span></a>"
         )
     return f'<div class="{cls}">{"".join(links)}</div>'
 
@@ -218,12 +270,29 @@ def year_chart(episodes: list[dict]) -> str:
     return f'<svg class="chart" viewBox="0 0 {width} {height}" role="img" aria-label="Folgen pro Jahr">{"".join(bars)}</svg>'
 
 
+def cache_cover(url: str) -> str:
+    dest = PREVIEW / "media" / "cover.jpg"
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 msw-podcast-preview"})
+        with urllib.request.urlopen(req, timeout=30) as response:
+            raw = response.read()
+        from PIL import Image
+        image = Image.open(io.BytesIO(raw)).convert("RGB")
+        image.thumbnail((800, 800))
+        image.save(dest, "JPEG", quality=82, optimize=True)
+        return "media/cover.jpg"
+    except Exception as exc:  # noqa: BLE001 - Cover darf remote bleiben
+        print(f"Cover nicht lokal gespeichert: {exc}", file=sys.stderr)
+        return url
+
+
 def write(path: Path, content: str) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(content, encoding="utf-8", newline="\n")
 
 
-def render_home(episodes: list[dict]) -> str:
+def render_home(episodes: list[dict], show_image: str, cover_src: str) -> str:
     latest = episodes[0]
     grid = episodes[1:4]
     total_seconds = sum(duration_seconds(ep["duration"]) for ep in episodes)
@@ -245,53 +314,68 @@ def render_home(episodes: list[dict]) -> str:
         )
 
     return (
-        head("MSW Terminal · Vorschau", "Vorschau der mauerstrassenwetten Podcast Terminal-Startseite.", "")
+        head("mauerstrassenwetten Podcast · Vorschau", "Jeden Donnerstag: Märkte, Hebel und die Mauerstraße. Ungefiltert.", "")
         + topbar("", "")
         + ticker("")
-        + f"""<main class="wrap">
-  <section class="lead">
+        + f"""<main class="wrap" id="inhalt">
+  <section class="hero reveal">
     <div>
-      <p class="kicker">Neueste Folge</p>
-      <h1>{html.escape(latest['title'])}</h1>
-      <p class="meta">{html.escape(german_date(latest['published']))} · {html.escape(format_duration(latest['duration']))}</p>
-      <p class="excerpt">{html.escape(excerpt(latest))}</p>
+      <p class="wordmark">mauerstrassenwetten Podcast</p>
+      <h1>Die Mauerstraße,<br><em>jeden Donnerstag.</em></h1>
+      <p class="lede">Märkte, Hebel und Community. Ungefiltert, auf Deutsch, ohne Anlageberatung.</p>
+      <div class="latest">
+        <p class="kicker">Neueste Folge</p>
+        <h2>{html.escape(latest['title'])}</h2>
+        <p class="meta">{html.escape(german_date(latest['published']))} · {html.escape(format_duration(latest['duration']))}</p>
+        <p class="excerpt">{html.escape(excerpt(latest))}</p>
+      </div>
       <div class="actions">
-        <a class="btn primary" href="episoden/{html.escape(latest['slug'], quote=True)}/index.html">Zur Folge</a>
-        <a class="btn" href="https://open.spotify.com/show/4F53gWxLNexCYxnEAkcfZe" target="_blank" rel="noopener noreferrer">Auf Spotify hören</a>
+        <a class="btn primary" href="https://open.spotify.com/show/4F53gWxLNexCYxnEAkcfZe" target="_blank" rel="noopener noreferrer">Spotify</a>
+        <a class="btn" href="https://podcasts.apple.com/de/podcast/mauerstrassenwetten-podcast/id6849402416" target="_blank" rel="noopener noreferrer">Apple Podcasts</a>
+        <a class="btn" href="https://www.youtube.com/channel/UCKLsFpd0BHsOrMY_cb8tZLA" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a class="btn" href="episoden/{html.escape(latest['slug'], quote=True)}/index.html">Zur Folge</a>
+      </div>
+      <div class="player-card">
+        <audio controls preload="none" src="{html.escape(latest['audio'], quote=True)}">Audio nicht verfügbar.</audio>
       </div>
     </div>
-    <div class="player-card">
-      <iframe title="Spotify Player" src="https://open.spotify.com/embed/show/4F53gWxLNexCYxnEAkcfZe" height="152" allow="encrypted-media" loading="lazy"></iframe>
-      <audio controls preload="none" src="{html.escape(latest['audio'], quote=True)}">Audio nicht verfügbar.</audio>
-    </div>
+    <figure class="cover">
+      <img src="{html.escape(cover_src, quote=True)}" alt="Cover der aktuellen Folge" width="640" height="640" fetchpriority="high">
+    </figure>
   </section>
 
-  <section class="listen-block">
+  <section class="section reveal" id="hoeren">
     <div class="section-head"><h2>Hören auf</h2></div>
     {platform_row()}
   </section>
 
-  <section class="terminal" id="us-markets">
-    <div>
-      <p class="kicker">US-Märkte</p>
-      <div class="index-row" id="index-row"></div>
-      <table class="mag7" id="mag7-table">
-        <thead><tr><th>Symbol</th><th>Kurs</th><th>Δ</th></tr></thead>
-        <tbody></tbody>
-      </table>
-    </div>
-    <div class="stats">
-      <div class="stat"><div class="label">Folgen</div><div class="value" data-count="{len(episodes)}">0</div></div>
-      <div class="stat"><div class="label">Stunden</div><div class="value" data-count="{hours:.1f}" data-decimals="1">0</div></div>
-      <div class="stat"><div class="label">Ø Länge</div><div class="value" data-count="{avg_min:.0f}" data-suffix=" Min">0</div></div>
-      {spotify_stats_html()}
+  <section class="section reveal" id="us-markets">
+    <div class="section-head"><h2>US-Märkte</h2><p class="quote-stand" id="quote-stand" data-src="data/quotes.json">Stand: … · verzögert</p></div>
+    <div class="market-panel">
+      <div>
+        <div class="index-grid" id="index-row"></div>
+        <div class="card">
+          <table class="mag7" id="mag7-table">
+            <thead><tr><th>Symbol</th><th>Kurs</th><th>Δ</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="stat-grid">
+        <article class="card"><div class="label">Folgen</div><div class="value" data-count="{len(episodes)}">0</div></article>
+        <article class="card"><div class="label">Stunden</div><div class="value" data-count="{hours:.1f}" data-decimals="1">0</div></article>
+        <article class="card"><div class="label">Ø Länge</div><div class="value" data-count="{avg_min:.0f}" data-suffix=" Min">0</div></article>
+        {spotify_stats_html()}
+      </div>
     </div>
   </section>
 
-  <div class="section-head"><h2>Weitere Folgen</h2><a href="episoden/index.html">Alle Episoden</a></div>
-  <div class="news-grid">{''.join(cards)}</div>
+  <section class="section reveal">
+    <div class="section-head"><h2>Weitere Folgen</h2><a href="episoden/index.html">Alle Episoden</a></div>
+    <div class="news-grid">{''.join(cards)}</div>
+  </section>
 
-  <section class="music">
+  <section class="music reveal">
     <div>
       <p class="kicker">MSW Musik</p>
       <h2>Grün bei Schließung</h2>
@@ -340,9 +424,9 @@ def table_rows(episodes: list[dict], href_prefix: str) -> str:
 def render_index(episodes: list[dict]) -> str:
     options = "".join(f'<option value="{slug}">{html.escape(name)}</option>' for slug, name, _k in RESSORTS)
     return (
-        head("Alle Episoden · MSW Terminal Vorschau", "Sortierbare Episodenliste der Vorschau.", "../")
+        head("Alle Episoden · MSW Vorschau", "Sortierbare Episodenliste der Vorschau.", "../")
         + topbar("../", "../")
-        + f"""<main class="wrap">
+        + f"""<main class="wrap" id="inhalt">
   <p class="kicker">Daten</p>
   <h1>Alle Episoden</h1>
   <p class="meta">{len(episodes)} Folgen · Spaltenkopf klicken zum Sortieren</p>
@@ -367,9 +451,9 @@ def render_index(episodes: list[dict]) -> str:
 def render_ressort(slug: str, name: str, episodes: list[dict]) -> str:
     members = [ep for ep in episodes if slug in ep["ressorts"]]
     return (
-        head(f"{name} · MSW Terminal Vorschau", f"Folgen im Ressort {name}.", "../../")
+        head(f"{name} · MSW Vorschau", f"Folgen im Ressort {name}.", "../../")
         + topbar("../../", "../../")
-        + f"""<main class="wrap">
+        + f"""<main class="wrap" id="inhalt">
   <p class="kicker">Ressort</p>
   <h1>{html.escape(name)}</h1>
   <p class="meta">{len(members)} Folgen</p>
@@ -405,9 +489,9 @@ def render_episode(episode: dict, episodes: list[dict]) -> str:
         for ep in related
     ) or "<p>Keine verwandten Folgen.</p>"
     return (
-        head(f"{episode['title']} · MSW Terminal Vorschau", excerpt(episode, 155), "../../")
+        head(f"{episode['title']} · MSW Vorschau", excerpt(episode, 155), "../../", episode.get("image") or OG_IMAGE)
         + topbar("../../", "../../")
-        + f"""<main class="wrap">
+        + f"""<main class="wrap" id="inhalt">
   <p class="kicker">Folge</p>
   <h1>{html.escape(episode['title'])}</h1>
   <div class="ep-head">
@@ -441,7 +525,7 @@ def render_episode(episode: dict, episodes: list[dict]) -> str:
 
 
 def main() -> int:
-    _show_image, episodes = load_episodes(fetch_feed())
+    show_image, episodes = load_episodes(fetch_feed())
     if not episodes:
         print("Keine Episoden.", file=sys.stderr)
         return 1
@@ -461,7 +545,8 @@ def main() -> int:
         for ep in episodes
     ]
     write(PREVIEW / "episodes.json", json.dumps(search, ensure_ascii=False))
-    write(PREVIEW / "index.html", render_home(episodes))
+    cover_src = cache_cover(episodes[0].get("image") or show_image)
+    write(PREVIEW / "index.html", render_home(episodes, show_image, cover_src))
     write(PREVIEW / "episoden" / "index.html", render_index(episodes))
     for episode in episodes:
         write(PREVIEW / "episoden" / episode["slug"] / "index.html", render_episode(episode, episodes))
