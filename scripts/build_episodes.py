@@ -399,7 +399,7 @@ def render_transcript(data: dict) -> tuple[str, str]:
         if start >= next_stamp:
             stamp = f'<span class="transcript-time">{html.escape(format_timestamp(start))}</span> '
             next_stamp = start + 180
-        blocks.append(f"    <p>{stamp}{html.escape(text)}</p>")
+        blocks.append(f'    <p id="t{int(start)}">{stamp}{html.escape(text)}</p>')
     section = (
         '  <details class="transcript">\n'
         '    <summary><span class="prompt">$</span> Transkript</summary>\n'

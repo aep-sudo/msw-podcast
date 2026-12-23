@@ -449,6 +449,49 @@ html.js .reveal.in, html.js .hero { opacity: 1; transform: none; }
   h1 { font-size: 2.5rem; }
   .wrap { padding-top: 32px; }
 }
+.recap-note { margin: 12px 0 0; color: var(--faint); font-size: 14px; }
+.pick-grid, .quote-grid, .guest-grid { display: grid; gap: var(--space-3); }
+.pick-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.quote-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.guest-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.pick-card, .quote-card, .guest-card, .month-card {
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+.pick-card h3, .month-card h3 { font-size: 1.45rem; line-height: 1.15; margin-top: 8px; }
+.pick-card .actions { margin-top: 16px; }
+.timeline { display: grid; gap: 14px; }
+.month-card { display: grid; grid-template-columns: 140px minmax(0, 1fr); gap: 18px; }
+.month-name { font-family: var(--display); font-size: 1.8rem; }
+.month-eps { display: grid; gap: 14px; }
+.month-eps a { color: inherit; }
+.quote-card blockquote { margin: 0; font-family: var(--display); font-size: clamp(1.4rem, 2.4vw, 1.9rem); line-height: 1.2; }
+.quote-card p { margin: 14px 0 0; }
+.guest-card { display: block; color: inherit; }
+.guest-card strong { display: block; font-family: var(--display); font-size: 1.35rem; font-weight: 400; }
+.guest-card span { display: block; margin-top: 6px; color: var(--faint); font-family: var(--mono); font-size: 12px; }
+.chart-wrap { overflow-x: auto; }
+.chart-wrap svg { width: 100%; height: auto; display: block; }
+.share-box {
+  padding: 28px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: linear-gradient(180deg, rgba(255, 63, 209, 0.08), transparent 70%), var(--bg-elev);
+}
+.share-status { min-height: 1.4em; margin: 12px 0 0; color: var(--muted); font-size: 14px; }
+.stat-grid.recap-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.longest-title { margin: 8px 0 0; color: var(--muted); font-size: 14px; line-height: 1.35; }
+
+@media (max-width: 980px) {
+  .pick-grid, .quote-grid, .guest-grid, .stat-grid.recap-stats { grid-template-columns: 1fr 1fr; }
+  .month-card { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .pick-grid, .quote-grid, .guest-grid, .stat-grid.recap-stats { grid-template-columns: 1fr; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .ticker-track, .reveal, html.js .reveal { animation: none; transition: none; }

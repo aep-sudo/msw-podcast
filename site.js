@@ -146,6 +146,22 @@
     return '<svg class="spark" viewBox="0 0 72 24" aria-hidden="true"><polyline fill="none" stroke="currentColor" stroke-width="1.5" points="' + pts + '"/></svg>';
   }
 
+  var copyBtn = document.getElementById("copy-link");
+  var shareStatus = document.getElementById("share-status");
+  if (copyBtn) {
+    copyBtn.addEventListener("click", function () {
+      var url = copyBtn.getAttribute("data-url") || window.location.href;
+      function done(ok) {
+        if (shareStatus) shareStatus.textContent = ok ? "Link kopiert." : "Link konnte nicht kopiert werden.";
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () { done(true); }).catch(function () { done(false); });
+      } else {
+        done(false);
+      }
+    });
+  }
+
   var stand = document.getElementById("quote-stand");
   if (stand) {
     fetch(stand.getAttribute("data-src"), { cache: "no-store" })
