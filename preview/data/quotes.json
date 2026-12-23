@@ -1,103 +1,103 @@
 {
-  "updated": "2026-12-23T19:20:20Z",
+  "updated": "2026-12-23T19:21:56Z",
   "source": "yahoo",
   "delayed": true,
   "quotes": [
     {
       "symbol": "AAPL",
       "name": "AAPL",
-      "price": 342.78,
-      "change_pct": 4.96,
+      "price": 342.735,
+      "change_pct": 4.95,
       "group": "mag7"
     },
     {
       "symbol": "MSFT",
       "name": "MSFT",
-      "price": 458.675,
+      "price": 458.71,
       "change_pct": 8.62,
       "group": "mag7"
     },
     {
       "symbol": "NVDA",
       "name": "NVDA",
-      "price": 138.66,
-      "change_pct": 12.48,
+      "price": 138.655,
+      "change_pct": 12.47,
       "group": "mag7"
     },
     {
       "symbol": "GOOGL",
       "name": "GOOGL",
-      "price": 288.715,
-      "change_pct": 8.54,
+      "price": 288.63,
+      "change_pct": 8.51,
       "group": "mag7"
     },
     {
       "symbol": "AMZN",
       "name": "AMZN",
-      "price": 272.05,
-      "change_pct": 8.69,
+      "price": 272.07,
+      "change_pct": 8.7,
       "group": "mag7"
     },
     {
       "symbol": "META",
       "name": "META",
-      "price": 730.385,
-      "change_pct": 7.74,
+      "price": 730.315,
+      "change_pct": 7.73,
       "group": "mag7"
     },
     {
       "symbol": "TSLA",
       "name": "TSLA",
-      "price": 393.19,
+      "price": 393.2,
       "change_pct": 8.15,
       "group": "mag7"
     },
     {
       "symbol": "AMD",
       "name": "AMD",
-      "price": 478.1,
-      "change_pct": 5.2,
+      "price": 477.71,
+      "change_pct": 5.12,
       "group": "tech"
     },
     {
       "symbol": "AVGO",
       "name": "AVGO",
-      "price": 395.88,
-      "change_pct": 9.76,
+      "price": 395.83,
+      "change_pct": 9.75,
       "group": "tech"
     },
     {
       "symbol": "NFLX",
       "name": "NFLX",
-      "price": 64.45,
-      "change_pct": 8.14,
+      "price": 64.44,
+      "change_pct": 8.12,
       "group": "tech"
     },
     {
       "symbol": "PLTR",
       "name": "PLTR",
-      "price": 207.57,
-      "change_pct": 13.45,
+      "price": 207.53,
+      "change_pct": 13.43,
       "group": "tech"
     },
     {
       "symbol": "SPX",
       "name": "S&P 500",
-      "price": 7357.22,
+      "price": 7356.68,
       "change_pct": 5.49,
       "group": "index"
     },
     {
       "symbol": "NDX",
       "name": "Nasdaq 100",
-      "price": 27745.818,
-      "change_pct": 5.69,
+      "price": 27743.152,
+      "change_pct": 5.68,
       "group": "index"
     },
     {
       "symbol": "DJI",
       "name": "Dow",
-      "price": 50013.97,
+      "price": 50013.23,
       "change_pct": 4.38,
       "group": "index"
     },
@@ -111,8 +111,8 @@
     {
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 46976.77,
-      "change_pct": -0.15,
+      "price": 46921.58,
+      "change_pct": -0.27,
       "group": "crypto"
     }
   ]
