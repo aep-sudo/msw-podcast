@@ -1,0 +1,6832 @@
+{
+  "slug": "236-christian-w-roehl-fast-pleite-mit-hebel-und-trotzdem-letf-fuer-den-sohn",
+  "title": "#236 | Christian W. Röhl: Fast pleite mit Hebel und trotzdem LETF für den Sohn",
+  "language": "de",
+  "model": "small",
+  "compute_type": "int8",
+  "vad": true,
+  "audio_seconds": 4567.0,
+  "transcribe_seconds": 803.5,
+  "segments": [
+    {
+      "start": 1.07,
+      "end": 28.53,
+      "text": "Ja, herzlich willkommen zum Mauerstraßen-Wetten-Podcast. Heute wieder mit einem großen externen Gast."
+    },
+    {
+      "start": 28.53,
+      "end": 30.81,
+      "text": "Wir haben Christian bei uns. Christian, wie geht's dir?"
+    },
+    {
+      "start": 30.81,
+      "end": 35.41,
+      "text": "Du, mir geht's super. Bisschen schade, dass der Herbst hier in Berlin nicht ganz so golden ist,"
+    },
+    {
+      "start": 35.41,
+      "end": 39.61,
+      "text": "wie ich das erwartet hätte. Trüber Himmel. Aber im Herzen habe ich natürlich die Sonne."
+    },
+    {
+      "start": 39.61,
+      "end": 43.53,
+      "text": "Sehr gut, das hören wir doch sehr gerne. Und wir haben auch die Sonne bei uns,"
+    },
+    {
+      "start": 43.53,
+      "end": 47.61,
+      "text": "wenn du bei uns wieder mal als Gast unterwegs bist. Wir freuen uns sehr. Die Community"
+    },
+    {
+      "start": 47.61,
+      "end": 52.97,
+      "text": "hat sich enorm gefreut, dass du dir wieder die Zeit für uns nimmst. Und ja,"
+    },
+    {
+      "start": 52.97,
+      "end": 57.33,
+      "text": "ich habe einfach Bock auf eine Podcast-Karte mit dir. Ja, er hat mich auch total gefreut."
+    },
+    {
+      "start": 57.33,
+      "end": 63.09,
+      "text": "Ich habe ja vor, glaube ich, drei Jahren mal das Vergnügen gehabt mit euch. Da wart ihr noch"
+    },
+    {
+      "start": 63.09,
+      "end": 67.37,
+      "text": "ohne Video unterwegs. Das war ganz praktisch, weil ich war damals gerade auf Mallorca und bin"
+    },
+    {
+      "start": 67.37,
+      "end": 72.01,
+      "text": "während des Podcasts hin und her gelaufen, um halbwegs stabiles Netz zu bekommen. Aber es"
+    },
+    {
+      "start": 72.01,
+      "end": 78.49,
+      "text": "ist trotzdem großartig gewesen und wirklich höchsten Respekt vor eurer Community. Die"
+    },
+    {
+      "start": 78.49,
+      "end": 83.85,
+      "text": "Qualität eurer Community ist ja der wesentliche Grund, warum ich mich nicht auf Reddit tummle,"
+    },
+    {
+      "start": 83.85,
+      "end": 89.05,
+      "text": "sondern nur stiller Mitleser bin, aber nicht selber irgendwie poste. Weil ich habe irgendwie"
+    },
+    {
+      "start": 89.05,
+      "end": 93.89,
+      "text": "Angst, dass das, wenn ich da einmal einsteige in dieses wohlgemerkt sehr positiv formuliert,"
+    },
+    {
+      "start": 93.89,
+      "end": 101.13,
+      "text": "Rabbit Hole, dass ich dann ein noch schmaleres Zeitbudget für andere Dinge habe. Weil das"
+    },
+    {
+      "start": 101.13,
+      "end": 105.41,
+      "text": "sind Diskussionen, die machen so viel Spaß. Ich mache dieses leicht nördige, ich mag"
+    },
+    {
+      "start": 105.41,
+      "end": 111.37,
+      "text": "euren Umgangston. Aber ich weiß auch, wie man als Nörd dann doch relativ schnell in so"
+    },
+    {
+      "start": 111.37,
+      "end": 116.01,
+      "text": "was hineingezogen werden kann und schwuppt die Wumpfchen dann zwei Stunden weg. Ja,"
+    },
+    {
+      "start": 116.01,
+      "end": 119.21,
+      "text": "und dann steht mein Sohn da und fragt vor allem, was du zu essen kriegst."
+    },
+    {
+      "start": 119.21,
+      "end": 127.29,
+      "text": "Sehr gut, sehr gut. Also großes Kompliment. Danke dir. Tolle Community, auch wenn"
+    },
+    {
+      "start": 127.41,
+      "end": 133.05,
+      "text": "ich nur lese. Sehr cool, danke dir. Da hast du jetzt schon alle Herzen schon gewonnen, die"
+    },
+    {
+      "start": 133.05,
+      "end": 137.73,
+      "text": "du jetzt bisher noch nicht gewonnen hast. Das heißt, cool. Wir gehen direkt in das"
+    },
+    {
+      "start": 137.73,
+      "end": 140.69,
+      "text": "Eingemacht. Es kamen echt viele Fragen an. Wir mussten ein bisschen aussortieren. Nehmt"
+    },
+    {
+      "start": 140.69,
+      "end": 144.73,
+      "text": "uns das bitte nicht übel, dass wir aussortieren müssen. Aber wir können auch, Christian,"
+    },
+    {
+      "start": 144.73,
+      "end": 147.33,
+      "text": "nicht alle Fragen einfach stellen. Und das würden wir hier acht Stunden auch"
+    },
+    {
+      "start": 147.33,
+      "end": 152.49,
+      "text": "nehmen. Und ja, das wäre einfach zu viel. Die erste Frage, wie bist du eigentlich"
+    },
+    {
+      "start": 152.53,
+      "end": 157.89,
+      "text": "in die Finanzbranche eingestiegen? Scherzhaft, du warst denn meistens eher als"
+    },
+    {
+      "start": 157.89,
+      "end": 163.17,
+      "text": "Bodybuilder bekannt? Ja, also das habe ich irgendwie nicht verstanden, wie so das mit"
+    },
+    {
+      "start": 163.17,
+      "end": 166.93,
+      "text": "dem Bodybuilder passiert. Also man kann mir vieles nachsagen. Ich habe auch in"
+    },
+    {
+      "start": 166.93,
+      "end": 169.97,
+      "text": "meinem Leben eine ganze Menge Dinge gemacht. Aber Bodybuilding oder"
+    },
+    {
+      "start": 169.97,
+      "end": 175.17,
+      "text": "übermäßiger Sport war bis vor zwei, drei Jahren nie dabei. Also Kraftsport mag"
+    },
+    {
+      "start": 175.17,
+      "end": 179.57,
+      "text": "ich bis heute nicht. Und Ausdauersport, ja, habe ich mit angefangen, habe ich"
+    },
+    {
+      "start": 179.65,
+      "end": 183.65,
+      "text": "inzwischen Bock drauf. Bodybuilding kann ich mir nicht erklären. Also wahrscheinlich liegt es"
+    },
+    {
+      "start": 183.65,
+      "end": 188.45,
+      "text": "daran, dass der eine oder andere Finanz-Youtuber, früher Fitness-Youtuber war."
+    },
+    {
+      "start": 188.45,
+      "end": 193.77,
+      "text": "Ansonsten die einzige Verwechslung, die ich kenne, die mir immer wieder passiert, ist,"
+    },
+    {
+      "start": 193.77,
+      "end": 197.33,
+      "text": "dass mir Leute sagen, Mensch, ich kenne sie von Instagram. Und ich sage, ja, das kann"
+    },
+    {
+      "start": 197.33,
+      "end": 201.69,
+      "text": "durchaus sein. Ja, sie machen ja so spannende Immobilien-Videos. Und dann weiß ich,"
+    },
+    {
+      "start": 201.69,
+      "end": 207.49,
+      "text": "okay, jetzt ist wieder eine Verwechslung da mit dem Geralt Hörhahn, dem Investment-Punk."
+    },
+    {
+      "start": 207.49,
+      "end": 210.73,
+      "text": "Und wenn man mir dann auch noch sagt, Mensch, also jetzt aber so in"
+    },
+    {
+      "start": 210.73,
+      "end": 215.65,
+      "text": "Naturach finde ich aber, ihre Haare liegen viel besser als in den Videos, dann weiß ich,"
+    },
+    {
+      "start": 215.65,
+      "end": 222.49,
+      "text": "okay, es geht um den Geralt. Ich glaube einfach, das ist einfach so ein Gag bei uns"
+    },
+    {
+      "start": 222.49,
+      "end": 227.89,
+      "text": "wahrscheinlich, der darauf anspielt, dass du schwere Taschen, also schwere Aktienpakete"
+    },
+    {
+      "start": 227.89,
+      "end": 231.93,
+      "text": "tragen musst und deswegen Bodybuilder bist. Ich könnte es daraus herleiten."
+    },
+    {
+      "start": 231.93,
+      "end": 234.97,
+      "text": "Okay. Ich weiß es, ich weiß es aber auch nicht. Ich weiß auch nicht, was"
+    },
+    {
+      "start": 235.29,
+      "end": 239.69,
+      "text": "ich dabei einfallen hat lassen. Es gibt Schlimmeres. Es gibt Schlimmeres,"
+    },
+    {
+      "start": 239.69,
+      "end": 246.49,
+      "text": "ansonsten, wie wir nicht zur Börse gekommen, durch meinen Opa vor mittlerweile, jetzt muss ich"
+    },
+    {
+      "start": 246.49,
+      "end": 253.73,
+      "text": "rechnen, 35 Jahren, Silvester 1990 auf 1991, da haben wir das erste Mal ein Gespräch geführt"
+    },
+    {
+      "start": 253.73,
+      "end": 259.25,
+      "text": "über Anleihen. Damals gab es 9% von der Bundesrepublik Deutschland für 10 Jahre,"
+    },
+    {
+      "start": 259.25,
+      "end": 263.81,
+      "text": "das war die sogenannte Silvester Anleih. Das war auch dann mein erstes Wertpapier,"
+    },
+    {
+      "start": 263.81,
+      "end": 268.97,
+      "text": "aber ich bin dann relativ schnell ebenfalls motiviert durch den Opa-Welhelm auf die Aktienseite"
+    },
+    {
+      "start": 268.97,
+      "end": 276.53,
+      "text": "gegangen und habe das Glück gehabt, schon in relativ jungen Jahren relativ viele Fehler"
+    },
+    {
+      "start": 276.53,
+      "end": 281.13,
+      "text": "machen zu dürfen, die bei mir zu der Einsicht geführt haben, dass ich mich zwar manchmal"
+    },
+    {
+      "start": 281.13,
+      "end": 286.57,
+      "text": "durchaus fühlen konnte, wie der junge Golden Gecko oder der zweite Warren Buffle,"
+    },
+    {
+      "start": 286.57,
+      "end": 292.81,
+      "text": "dass ich es aber nicht bin. Also ich habe wirklich gerade in den 90er Jahren die Demut"
+    },
+    {
+      "start": 292.81,
+      "end": 299.65,
+      "text": "mit dem Knüppel von Mr. Market eingeprügelt bekommen. Oh je, oh je, okay, das heißt,"
+    },
+    {
+      "start": 299.65,
+      "end": 306.97,
+      "text": "es ging schon früh in die falsche Richtung, sage ich mal. Manche Sachen sind natürlich auch"
+    },
+    {
+      "start": 306.97,
+      "end": 314.57,
+      "text": "gut gelaufen, ja, aber es ist schon so, das bestätigt ja dann auch Kannemann mit seiner"
+    },
+    {
+      "start": 314.57,
+      "end": 320.25,
+      "text": "Forschung, dass wir uns natürlich an Verlusterfahrungen deutlich mehr erinnern, dass wir sie"
+    },
+    {
+      "start": 320.25,
+      "end": 325.41,
+      "text": "deutlich stärker wahrnehmen, dass sie uns deutlich stärker prägen und das würde ich"
+    },
+    {
+      "start": 325.41,
+      "end": 331.49,
+      "text": "in meinem Fall auch nicht als negativ sehen, sondern ganz im Gegenteil, es sind Fehler,"
+    },
+    {
+      "start": 331.49,
+      "end": 336.05,
+      "text": "aus denen ich gelernt habe. Ich würde natürlich niemals so vermessen sein zu sagen, ich mache"
+    },
+    {
+      "start": 336.05,
+      "end": 342.53,
+      "text": "keine Fehler mehr. Nein, Gottes Willen, ich mache jeden Tag Fehler, aber ich habe"
+    },
+    {
+      "start": 342.53,
+      "end": 348.33,
+      "text": "es ganz gut hingekriegt, zumindest nicht dieselben schwerwiegenden Fehler zweimal zu machen."
+    },
+    {
+      "start": 348.33,
+      "end": 355.85,
+      "text": "Das ist gut, das ist gut. Wie wird man Chief Economist bei Scalable Capital? Was macht man"
+    },
+    {
+      "start": 355.85,
+      "end": 359.77,
+      "text": "in der Rolle konkret? Naja, also als Chief Economist, Chef Volkswirt,"
+    },
+    {
+      "start": 359.77,
+      "end": 364.49,
+      "text": "muss man natürlich Volkswirtschaft studiert haben, man muss sich entsprechend hochgedient"
+    },
+    {
+      "start": 364.49,
+      "end": 374.89,
+      "text": "haben in den Abteilungen von Banken als, wie ich letztens gelernt habe vom Podcastgast,"
+    },
+    {
+      "start": 375.49,
+      "end": 384.61,
+      "text": "der sagte Makro-Effchen, da muss man das Makro-Effchen gewesen sein. Also da muss man"
+    },
+    {
+      "start": 384.61,
+      "end": 388.05,
+      "text": "durch eine lange Schule gehen und irgendwann kommt man dann ganz oben an und ist Chief Economist."
+    },
+    {
+      "start": 388.05,
+      "end": 393.45,
+      "text": "Das war bei mir allerdings alles eben nicht so. Ich habe nicht Volkswirtschaft studiert,"
+    },
+    {
+      "start": 393.45,
+      "end": 398.89,
+      "text": "ich habe mal ein paar Semester Bezirbswirtschaft studiert, das war allerdings dann auch relativ"
+    },
+    {
+      "start": 398.89,
+      "end": 403.25,
+      "text": "schnell vorbei, nachdem ich mich in den 90ern dann entschlossen habe, doch eine unternehmerische"
+    },
+    {
+      "start": 403.25,
+      "end": 407.77,
+      "text": "Chance war zu nehmen, habe dann relativ viel unternehmerisch gearbeitet, war zwischenzeitlich"
+    },
+    {
+      "start": 407.77,
+      "end": 412.97,
+      "text": "auch mal Prokurist eines Börsenmarklers in Frankfurt, in den wilden Zeiten am neuen Markt,"
+    },
+    {
+      "start": 412.97,
+      "end": 418.93,
+      "text": "habe ein Unternehmen dann verkauft, danach lange Zeit gar nichts gemacht, außer mir die Welt"
+    },
+    {
+      "start": 418.93,
+      "end": 423.33,
+      "text": "angesehen, das war auch schön. Danach gedacht Mensch, jetzt hast du doch so viele Erfahrungen,"
+    },
+    {
+      "start": 423.33,
+      "end": 426.33,
+      "text": "vielleicht willst du die nicht mal irgendwie teilen, dann ein Buch geschrieben und"
+    },
+    {
+      "start": 426.33,
+      "end": 430.69,
+      "text": "dann bin ich irgendwie in dieses Social Media Rabbit Hole reingerutscht, also angefangen"
+    },
+    {
+      "start": 430.81,
+      "end": 435.89,
+      "text": "mit Instagram, Twitter, vor allem auch YouTube, gemeinsam mit dem Tobias Kramann YouTube Kanal,"
+    },
+    {
+      "start": 435.89,
+      "end": 444.13,
+      "text": "Echgel TV gegründet, bei dem dann Scalable relativ bald sponsor war und irgendwann wuchs"
+    },
+    {
+      "start": 444.13,
+      "end": 450.05,
+      "text": "auch in mir so ein bisschen die Einsicht, ja eigentlich hast du dieses Finfluencer Spiel"
+    },
+    {
+      "start": 450.05,
+      "end": 454.41,
+      "text": "mit deinen eigenen Möglichkeiten komplett durchgespielt, gibts nicht noch was anderes"
+    },
+    {
+      "start": 454.41,
+      "end": 458.41,
+      "text": "oder willst du komplett aufhören und dann kam halt die Anfrage von Eric Pozzowei,"
+    },
+    {
+      "start": 458.49,
+      "end": 462.93,
+      "text": "den ich sehr, sehr lange kenne, noch aus seiner Frühundtätigkeit bei Goldman Sachs,"
+    },
+    {
+      "start": 462.93,
+      "end": 468.41,
+      "text": "ob ich nicht Bock habe, die Chief Economist Rolle bei Scalable mal ein bisschen anders zu"
+    },
+    {
+      "start": 468.41,
+      "end": 475.01,
+      "text": "interpretieren, also nicht klassisch wie die Cheffolkswürde von Privatbanken diese Prognosen"
+    },
+    {
+      "start": 475.01,
+      "end": 481.49,
+      "text": "zu machen, zu Zinsen, Währungen, Rohstoffpreisen, was ja dann vor allem für das Firmkundengeschäft"
+    },
+    {
+      "start": 481.49,
+      "end": 487.01,
+      "text": "bei vielen Banken sehr wichtig ist, sondern generell diese Einordnung für Kundinnen und"
+    },
+    {
+      "start": 487.01,
+      "end": 492.69,
+      "text": "Kunden, aber auch alle, die es noch nicht sind, zu machen, Wechselwirkungen zwischen Bause,"
+    },
+    {
+      "start": 492.69,
+      "end": 501.17,
+      "text": "Wirtschaft, Politik, Geostrategie, Technologie einzuorten, zu erklären, in Anlagestrategien zu"
+    },
+    {
+      "start": 501.17,
+      "end": 506.93,
+      "text": "übersetzen und ja, ich hatte wirklich, nachdem ich eigentlich mein ganzes Berufsleben immer"
+    },
+    {
+      "start": 506.93,
+      "end": 513.33,
+      "text": "mich irgendwie wie ein Einzelkämpfer gefühlt hatte, mal Bock teil eines großen starken Teams zu sein."
+    },
+    {
+      "start": 514.17,
+      "end": 521.25,
+      "text": "Cool, cool, da hört sich auf jeden Fall spannend an. Nach über 25 Jahren an den Märkten ähnelt"
+    },
+    {
+      "start": 521.25,
+      "end": 525.85,
+      "text": "dein Debruch mittlerweile eher einer Briefmarkensammlung oder gibt es regelmäßig ein Frühjahresputz"
+    },
+    {
+      "start": 525.85,
+      "end": 533.45,
+      "text": "bei dir? Naja, also die Briefmarkensammlung passt eigentlich ganz gut, weil eine Briefmarkensammlung"
+    },
+    {
+      "start": 533.45,
+      "end": 538.93,
+      "text": "kann zwar umfangreich sein, aber sie ist trotzdem strukturiert und das ist eben das,"
+    },
+    {
+      "start": 538.97,
+      "end": 542.97,
+      "text": "was ich für mich auch in Anspruch nehme. Ansonsten ist ja eigentlich, dass wenn man sagt,"
+    },
+    {
+      "start": 542.97,
+      "end": 548.41,
+      "text": "okay, ich sehe Börse als Jäger und Sammler, dann wird das Depot sukzessive zu einem Bauchladen"
+    },
+    {
+      "start": 548.41,
+      "end": 554.09,
+      "text": "und Bauchladen, das wissen wir, das ist die Vorstufe zum Schrotthaufen. Außer man sagt dann"
+    },
+    {
+      "start": 554.09,
+      "end": 559.57,
+      "text": "wirklich so wie der großartige Uwe Jennert, der Börsenhändler auf Twitter, der dann wirklich"
+    },
+    {
+      "start": 559.57,
+      "end": 565.41,
+      "text": "eine einzige Aktie je Gattung sammelt und damit dann auf die Hauptversammlung geht,"
+    },
+    {
+      "start": 565.41,
+      "end": 570.01,
+      "text": "aber wenn man einfach immer irgendwas kauft und hier und da und alles für was man sich begeistert,"
+    },
+    {
+      "start": 570.01,
+      "end": 577.09,
+      "text": "das wird nichts. Also ja, ich habe relativ viele Aktien, paar Dutzend dazu, ETFs, aber ich habe"
+    },
+    {
+      "start": 577.09,
+      "end": 585.89,
+      "text": "das schon entsprechend strukturiert und kehre auch regelmäßig aus und insbesondere so in"
+    },
+    {
+      "start": 585.89,
+      "end": 590.41,
+      "text": "den letzten drei, vier Jahren muss ich sagen, dass mein Depot von der Anzahl der Position"
+    },
+    {
+      "start": 590.41,
+      "end": 596.61,
+      "text": "eher geschrumpft ist, weil ich, wenn ich Position rausgenommen habe, das im Wesentlichen"
+    },
+    {
+      "start": 596.61,
+      "end": 603.37,
+      "text": "ersetzt habe durch ETFs. Was nicht zuletzt damit zu tun hat, dass ich zu einem immer"
+    },
+    {
+      "start": 603.37,
+      "end": 610.65,
+      "text": "wichtigeren Teil der Börse, nämlich zu allem, was mit Technologie und dann insbesondere KI"
+    },
+    {
+      "start": 610.65,
+      "end": 618.05,
+      "text": "zusammenhängt, mich äußerst Schwertour eine Conviction zu einzelnen Unternehmen aufzubauen"
+    },
+    {
+      "start": 618.05,
+      "end": 623.57,
+      "text": "und sie auch bewertungsmäßig zu fassen, sodass ich da überhaupt nicht auswählen möchte,"
+    },
+    {
+      "start": 623.57,
+      "end": 629.85,
+      "text": "sondern mir beispielsweise wie beim Thema Chips schon 2019 als der erste Chip ETF auf den"
+    },
+    {
+      "start": 629.85,
+      "end": 636.61,
+      "text": "Markt gekommen ist gedacht habe, genau so ein Produkt brauchen Dödel wie mich. Ich habe keine"
+    },
+    {
+      "start": 636.61,
+      "end": 644.13,
+      "text": "Ahnung von Nvidia, AMD, Micron, Intel oder was sonst damals an Chip Aktien gerade on vogue war,"
+    },
+    {
+      "start": 644.61,
+      "end": 650.57,
+      "text": "aber ich war mir relativ sicher, dass Digitalisierung nicht endet, dass sie weiter geführt wird und"
+    },
+    {
+      "start": 650.57,
+      "end": 655.65,
+      "text": "dass wir für Digitalisierung Chips brauchen. Folglich, wenn ich nicht wissen und entscheiden will,"
+    },
+    {
+      "start": 655.65,
+      "end": 660.81,
+      "text": "welche Chips das sind, naja, dann kann ich eben den ETF kaufen, es sind alle drin, dass sich dieser"
+    },
+    {
+      "start": 660.81,
+      "end": 667.53,
+      "text": "ETF dann so großartig entwickelt hat, halt nicht zuletzt auch durch diesen Nvidia Klumpen,"
+    },
+    {
+      "start": 667.53,
+      "end": 673.53,
+      "text": "der ja im Rahmen dieses Anstiegs durch den Cap innerhalb des ETFs mehrfach dann ein bisschen"
+    },
+    {
+      "start": 673.53,
+      "end": 677.73,
+      "text": "beschnitten wurde. Das habe ich natürlich nicht geahnt, aber das ist halt so ein Ding,"
+    },
+    {
+      "start": 677.73,
+      "end": 682.81,
+      "text": "wo ich dann auch nur dann auf der Verkäuferseite war, weil irgendwie wurde mir das dann zu groß,"
+    },
+    {
+      "start": 682.81,
+      "end": 690.29,
+      "text": "aber ich kann zu diesen Themen keine isolierte Conviction aufbauen. Das fällt mir bei einer"
+    },
+    {
+      "start": 690.29,
+      "end": 696.45,
+      "text": "Coca Cola deutlich leichter. Kannst du ein bisschen ins Detail gehen,"
+    },
+    {
+      "start": 696.45,
+      "end": 700.05,
+      "text": "wie viele Titel, von wie vielen Titeln sprechen wir hier und wie ist ungefähr bei dir die"
+    },
+    {
+      "start": 700.09,
+      "end": 707.45,
+      "text": "Mischung zwischen Einzelaktien und ETFs? Wir sprechen über ungefähr 70 Titel und die"
+    },
+    {
+      "start": 707.45,
+      "end": 717.05,
+      "text": "Mischung von Einzelaktien und ETFs nähert sich so etwa tatsächlich doch 50-50. 50-50. Auch bedingt"
+    },
+    {
+      "start": 717.05,
+      "end": 723.33,
+      "text": "natürlich durch Performance Effekte. Also ich habe ja den Grundstein meines Aktienportfolios"
+    },
+    {
+      "start": 723.33,
+      "end": 731.49,
+      "text": "gelegt nach meinem Unternehmensverkauf. Das war 2007, 2008. Da habe ich vor allem wirklich"
+    },
+    {
+      "start": 731.49,
+      "end": 739.41,
+      "text": "defensive Werte gekauft, also die klassischen Konsumgüter, Pharmawerte, breitgestreut,"
+    },
+    {
+      "start": 739.41,
+      "end": 746.21,
+      "text": "Industriewerte wie Nezimens. Das waren natürlich die ersten Jahre großartig. Technologie war"
+    },
+    {
+      "start": 746.21,
+      "end": 752.25,
+      "text": "ich natürlich skeptisch, weil wir sind am Ende gefangen bei unserer eigenen Erfahrung und"
+    },
+    {
+      "start": 752.25,
+      "end": 758.61,
+      "text": "wenn man den neuen Markt und dann auch den Absturz danach mitgemacht hat, dann steckt einem das in"
+    },
+    {
+      "start": 758.61,
+      "end": 764.77,
+      "text": "den Knochen. Das heißt also ich brauchte wirklich ein bisschen Zeit um Fuß zu fassen und Vertrauen"
+    },
+    {
+      "start": 764.77,
+      "end": 773.09,
+      "text": "zu fassen zum Technologiethema. Ich habe dann 2015 recht massiv in Plattformaktien investiert,"
+    },
+    {
+      "start": 773.09,
+      "end": 778.89,
+      "text": "weil das habe ich noch verstanden. Apple habe ich ja schon schlimmerweise seit 2008"
+    },
+    {
+      "start": 779.01,
+      "end": 784.21,
+      "text": "genutzt, aber nie die Aktie gehabt. Da habe ich gedacht 2015, das muss jetzt mal ändern. Kurze Zeit"
+    },
+    {
+      "start": 784.21,
+      "end": 789.25,
+      "text": "später kam dann ein US-Investor namens Warren Buffett auf die Idee das auch zu tun. Dann dachte"
+    },
+    {
+      "start": 789.25,
+      "end": 792.93,
+      "text": "ich, wenn so viel Amazon Pakete hier zu Hause ankommen, ist die Aktie vielleicht auch nicht"
+    },
+    {
+      "start": 792.93,
+      "end": 797.81,
+      "text": "schlecht. Google nutze ich ebenfalls und Microsoft sowieso seit vielen Jahren, dann habe ich"
+    },
+    {
+      "start": 797.81,
+      "end": 804.05,
+      "text": "diesen Schwung gekauft und dann ein Grunde laufen lassen. Und dadurch, das war dann"
+    },
+    {
+      "start": 804.09,
+      "end": 809.93,
+      "text": "auch das letzte große Technologienvestment bei allen anderen Sachen habe ich dann im"
+    },
+    {
+      "start": 809.93,
+      "end": 814.45,
+      "text": "Zweifelsfall ETFs genommen. Da muss man halt auch ganz klar sagen von der Performance her."
+    },
+    {
+      "start": 814.45,
+      "end": 822.05,
+      "text": "Es sind natürlich dann die Technologiewerte und dann ETFs, die ja dann vielfach technologielastig"
+    },
+    {
+      "start": 822.05,
+      "end": 828.93,
+      "text": "sind entsprechend besser gelaufen. Insofern gerade noch rechtzeitig gekommen, wenn wir"
+    },
+    {
+      "start": 829.53,
+      "end": 835.05,
+      "text": "bei Konsumwerten natürlich auch Enttäuschungen sehen. Nestles, so ein Beispiel, eine Aktie,"
+    },
+    {
+      "start": 835.05,
+      "end": 841.65,
+      "text": "die ich sehr lange schon hatte und mit der ich mich sehr lange sehr wohl gefühlt habe, aber die"
+    },
+    {
+      "start": 841.65,
+      "end": 847.13,
+      "text": "läuft halt jetzt auch analog zur operativen Performance des Unternehmens durch eine richtig"
+    },
+    {
+      "start": 847.13,
+      "end": 854.01,
+      "text": "schwierige Phase. Die Dividendenperspektive da ist weiterhin intakt, aber die müssen was"
+    },
+    {
+      "start": 854.01,
+      "end": 862.01,
+      "text": "tun. Okay. Was war denn in deiner ganzen Investorenzeit? Und wir haben ja schon gehört,"
+    },
+    {
+      "start": 862.01,
+      "end": 866.85,
+      "text": "das war jetzt nicht wenig. Dein schlechtestes Investment und was hast du daraus gelernt?"
+    },
+    {
+      "start": 866.85,
+      "end": 872.41,
+      "text": "Na ja, also mein schlechtestes Investment war sicherlich das, was mich fast in die"
+    },
+    {
+      "start": 872.41,
+      "end": 880.21,
+      "text": "Privatinsolvenz geführt hatte. Ich war 1998 mit Hebel, also auf Kredit,"
+    },
+    {
+      "start": 880.21,
+      "end": 887.73,
+      "text": "Long in einer einzigen Aktie. Weil ich war so fasziniert, ich war damals gerade mit 22"
+    },
+    {
+      "start": 887.73,
+      "end": 892.93,
+      "text": "beim Börsenmarkler Klingelko, Dr. Demel, ja, war sowieso eigentlich besoffen von mir selbst,"
+    },
+    {
+      "start": 892.93,
+      "end": 897.81,
+      "text": "dass ich das geschafft hatte. Ich dachte, hey, ich bin einfach der größte. Lernen dann auch"
+    },
+    {
+      "start": 897.81,
+      "end": 905.73,
+      "text": "noch den CEO von dieser Firma kennen, die Maschinen für die Herstellung von DVDs produzierte. Und"
+    },
+    {
+      "start": 905.73,
+      "end": 913.37,
+      "text": "DVDs, das war damals Ende der 90er Jahre so eine Verheißung. Ein ganzer Film auf einer Silberscheibe,"
+    },
+    {
+      "start": 913.37,
+      "end": 918.93,
+      "text": "großartig, nicht mehr hier in Videoverlei und sowas mit diesen komischen Bändern. Und so,"
+    },
+    {
+      "start": 918.93,
+      "end": 924.53,
+      "text": "ich dachte, wow, geil, dann darf ich auch noch den CEO treffen. Ja, ich bin so ganz nah dran an"
+    },
+    {
+      "start": 924.53,
+      "end": 930.13,
+      "text": "der großen, an der Hochfinanz. Irgendwie so ein bisschen so wie Anakot Stihl,"
+    },
+    {
+      "start": 930.13,
+      "end": 936.69,
+      "text": "Lieblos Huffe Eisenbach. Ich war das diese Szene. Und jedenfalls ich völlig besoffen von mir und"
+    },
+    {
+      "start": 936.69,
+      "end": 940.93,
+      "text": "habe dann so viel hatte ich natürlich nicht, aber alles, weil sie hatte, habe ich dann reingebollert"
+    },
+    {
+      "start": 940.93,
+      "end": 947.41,
+      "text": "in diese Singulus Technologies. Die wurde dann halt 98 auch schon ihrem Namen gerecht, ja,"
+    },
+    {
+      "start": 947.41,
+      "end": 952.61,
+      "text": "sie sank nämlich. Ja, und ich dachte, irgendwann wird aus der Singulus aber wieder eine Steigulus,"
+    },
+    {
+      "start": 952.61,
+      "end": 958.53,
+      "text": "ich hatte noch kein Geld. Ja, und dann habe ich halt ein Wertpapierkredit, ging damals schon"
+    },
+    {
+      "start": 958.53,
+      "end": 963.45,
+      "text": "relativ einfach, hatte ja ein gutes Einkommen, dann sowieso Gesamtsituation, alles fine, bonität,"
+    },
+    {
+      "start": 963.45,
+      "end": 969.37,
+      "text": "haben die mir das kreditiert, die Aktien. Ja, und dann nochmal gib ihm und dann kam halt in Folge der"
+    },
+    {
+      "start": 969.37,
+      "end": 974.85,
+      "text": "Asien- und Russland-Krise dieser Crash von Longtime Capital Management, dieses Hedgefans, der von"
+    },
+    {
+      "start": 974.85,
+      "end": 979.93,
+      "text": "Nobelpreisträgern mit gegründet worden war und der das Finanzsystem also wirklich fast an"
+    },
+    {
+      "start": 979.93,
+      "end": 988.45,
+      "text": "den Abgrund geführt hätte. Und da wurde es wirklich so eng, dass das so eine Frage von 2-3%"
+    },
+    {
+      "start": 988.45,
+      "end": 995.73,
+      "text": "war, die die Aktien noch hätte fallen dürfen, bis ich zwanzig liquidiert worden wäre. Und also es war"
+    },
+    {
+      "start": 995.73,
+      "end": 1000.93,
+      "text": "dann wirklich eine sehr glückliche Fügung, dass dann die Notenbanken und Geschäftsbanken in"
+    },
+    {
+      "start": 1000.93,
+      "end": 1006.13,
+      "text": "so einer konzertierten Aktion eingriffen, weil letztendlich auch schon Vorbild für das,"
+    },
+    {
+      "start": 1006.13,
+      "end": 1012.05,
+      "text": "was dann im Nachgang zu Lehman pleite passierte und die Märkte stabilisierten und dann drehten die"
+    },
+    {
+      "start": 1012.05,
+      "end": 1017.89,
+      "text": "Aktienmärkte wie von Geisterhand nach oben, also ähnlich schnell wie nach dem Corona Crash und am"
+    },
+    {
+      "start": 1017.89,
+      "end": 1022.89,
+      "text": "Ende des Jahres hing ich wieder absolut in der Wand drin. Ja, das heißt ich hatte per Saldo"
+    },
+    {
+      "start": 1022.89,
+      "end": 1029.41,
+      "text": "kein Geld verloren, ich hatte nur wirklich graue Haare bekommen, schlecht geschlafen und"
+    },
+    {
+      "start": 1029.41,
+      "end": 1033.57,
+      "text": "habe mir dann wirklich gesagt, nachdem ich diesen Kredit dann zurückgeführt hatte,"
+    },
+    {
+      "start": 1033.57,
+      "end": 1040.53,
+      "text": "nie, nie, nie wieder kaufst du Aktien auf Kredit und nie, nie wieder gehst du lang nur in einer einzigen"
+    },
+    {
+      "start": 1040.53,
+      "end": 1046.49,
+      "text": "Aktie. Das war also für mich nicht der größte Verlust, sondern das war die prägenste, die"
+    },
+    {
+      "start": 1046.49,
+      "end": 1051.41,
+      "text": "einschneidendste Erfahrung. Wow, aber da gehört dir auch was dazu, ich mein man muss ja erfähren,"
+    },
+    {
+      "start": 1051.41,
+      "end": 1057.77,
+      "text": "weil ich sagen, du hast starke Hände bewiesen und ja nicht verkauft. Ja, ich hätte jetzt dann,"
+    },
+    {
+      "start": 1057.77,
+      "end": 1061.41,
+      "text": "also da war ich dann schon so, dass ich natürlich daran gedacht habe, ja, wenn das,"
+    },
+    {
+      "start": 1061.53,
+      "end": 1066.89,
+      "text": "wenn das nichts ist, ich bin 22, ich werde es schon mal nochmal irgendwie schaffen,"
+    },
+    {
+      "start": 1066.89,
+      "end": 1072.97,
+      "text": "da war irgendwie so ein Grundvertrauen, was ich heute in diesem Punkt sicherlich nicht mehr hatte."
+    },
+    {
+      "start": 1072.97,
+      "end": 1079.21,
+      "text": "Ich weiß auch gar nicht, also wenn ich da zurückdenke, ob ich da so viel gedacht habe oder nicht"
+    },
+    {
+      "start": 1079.21,
+      "end": 1084.37,
+      "text": "einfach als Autopilot auf Autopilot funktioniert habe. Ich finde das ja heute krass auch bei"
+    },
+    {
+      "start": 1084.37,
+      "end": 1089.05,
+      "text": "euch im Forum, wenn ich das manchmal lese oder wenn ich auch das von jungen Leuten auf Instagram"
+    },
+    {
+      "start": 1089.09,
+      "end": 1094.29,
+      "text": "mitbekomme, wie reflektiert die alles sind und über wie viele Themen, die sich Gedanken macht."
+    },
+    {
+      "start": 1094.29,
+      "end": 1099.41,
+      "text": "Ich kann das für mich selber nicht in Anspruch nehmen, dass ich das mit 2022, 25 so großartig"
+    },
+    {
+      "start": 1099.41,
+      "end": 1105.57,
+      "text": "getan hätte, sondern ich war wirklich schon sehr getrieben von von Day to Day Chancen wahrnehmen"
+    },
+    {
+      "start": 1105.57,
+      "end": 1113.25,
+      "text": "und irgendwie einem Glauben daran, dritter Artikel des Kölschen Grundgesetzes, es hätte"
+    },
+    {
+      "start": 1113.25,
+      "end": 1121.81,
+      "text": "noch immer Jotje Jange. Das ist für mich immer noch Grundüberzeugung, also vom gesamten Mindset"
+    },
+    {
+      "start": 1121.81,
+      "end": 1126.57,
+      "text": "auch an der Börse, also vor allem die ersten drei Artikel, es ist wie es ist, es kürt,"
+    },
+    {
+      "start": 1126.57,
+      "end": 1131.25,
+      "text": "wir kürt und es hätte noch immer Jotje Jange. Wobei ich dieses, es hätte noch immer Jotje"
+    },
+    {
+      "start": 1131.25,
+      "end": 1138.89,
+      "text": "Jange früher sicherlich sehr naiv interpretiert habe, das heute differenzierter sehe, aber da"
+    },
+    {
+      "start": 1139.89,
+      "end": 1143.77,
+      "text": "ist, ich würde das nicht mehr immer so sehen, egal welchen Unsinn ich mache, am Ende gibt es eine"
+    },
+    {
+      "start": 1143.77,
+      "end": 1149.01,
+      "text": "schützende Hand, die mich schon aufwängt. Das habe ich vielleicht damals geglaubt oder auch war so"
+    },
+    {
+      "start": 1149.01,
+      "end": 1155.13,
+      "text": "besoffen von mir selbst. Heute ist es eher so, dass ich einfach eine Grundüberzeugung habe,"
+    },
+    {
+      "start": 1155.13,
+      "end": 1162.89,
+      "text": "dass am Ende unser Wirtschaftssystem mehr Gutes als Schlechtes produziert und das"
+    },
+    {
+      "start": 1162.89,
+      "end": 1171.45,
+      "text": "Geschichte am Ende nach vielen, vielen schlimmen, brutalen Wirrungen doch wieder gut ausgeht. Und"
+    },
+    {
+      "start": 1171.45,
+      "end": 1178.89,
+      "text": "das ist da etwas, was mich grundsätzlich zuversichtlich sein lässt und deswegen bin ich"
+    },
+    {
+      "start": 1178.89,
+      "end": 1186.09,
+      "text": "Bayer und Holt Investor. Wobei ich auch sagen muss, nicht zuletzt auch wegen des Einflusses"
+    },
+    {
+      "start": 1186.09,
+      "end": 1194.05,
+      "text": "von Technologie, in dem Maße, in dem meine Überzeugung von der asset-Klasse-Aktion in den"
+    },
+    {
+      "start": 1194.05,
+      "end": 1202.37,
+      "text": "letzten 10, 15 Jahre zugenommen hat, hat meine Überzeugung von einzelnen Aktien oder meine"
+    },
+    {
+      "start": 1202.37,
+      "end": 1208.89,
+      "text": "Fähigkeit, Überzeugung von einzelnen Aktien zu entwickeln abgenommen. Und dieser schlaue"
+    },
+    {
+      "start": 1208.89,
+      "end": 1214.65,
+      "text": "Satz kommt jetzt auch nicht von mir, sondern der kommt von Nick Manjuli, einem US-Finanz-Blogger der"
+    },
+    {
+      "start": 1214.73,
+      "end": 1221.45,
+      "text": "Chief Data Officer bei Ritholz-Werzen Management ist. Of Dollars and Data ist ein Blog. Kann ich"
+    },
+    {
+      "start": 1221.45,
+      "end": 1226.97,
+      "text": "übrigens sehr empfehlen für alle, die Number-Crunching lieben und das sind bei euch ja einige dabei."
+    },
+    {
+      "start": 1226.97,
+      "end": 1233.53,
+      "text": "Das stimmt. Wobei ihr kennt das sicher. Und also da kann ich mich sehr, sehr gut wiederfinden,"
+    },
+    {
+      "start": 1233.53,
+      "end": 1241.21,
+      "text": "weil mir eben viele Unternehmen, die marktbewegend sind, in den Einzelheiten zu komplex"
+    },
+    {
+      "start": 1241.29,
+      "end": 1248.25,
+      "text": "geworden sind bzw. das muss ich auch ganz offen sagen, sich in Themenfeldern tummeln, die mich"
+    },
+    {
+      "start": 1248.25,
+      "end": 1254.97,
+      "text": "schlichtweg nicht interessieren. Nvidia ist das beste Beispiel. Natürlich finde ich Technologie und"
+    },
+    {
+      "start": 1254.97,
+      "end": 1261.65,
+      "text": "alles das, was man mit Technologie machen kann, wie Technologie unser Leben erleichtert und unsere"
+    },
+    {
+      "start": 1261.65,
+      "end": 1269.85,
+      "text": "Gesellschaft disruptiert. Wirklich großartig. Aber Interesse für Chips, für Wafers, wie"
+    },
+    {
+      "start": 1269.85,
+      "end": 1277.93,
+      "text": "dünn die sind, was da eigentlich die Innovationsleistung ist, habe ich nie gehabt. Deswegen habe ich aber"
+    },
+    {
+      "start": 1277.93,
+      "end": 1285.01,
+      "text": "auch eine große Bewunderung für viele frühe Investoren von Nvidia, weil ich habe nämlich"
+    },
+    {
+      "start": 1285.01,
+      "end": 1290.85,
+      "text": "wirklich festgestellt, dass es eine ganze Menge Leute, auch so in meinem persönlichen Umfeld"
+    },
+    {
+      "start": 1290.85,
+      "end": 1297.93,
+      "text": "gab, die schon immer so Gamer waren und sich ihre eigenen PCs zusammengeschraubt haben, die"
+    },
+    {
+      "start": 1297.93,
+      "end": 1303.97,
+      "text": "Nvidia-Komponenten immer sehr geschätzt haben und dann ja zeitweise irgendwann in den Zehnerjahren"
+    },
+    {
+      "start": 1303.97,
+      "end": 1308.85,
+      "text": "dann auch mal gesagt haben, oh, die sind an der Börse, das ist ja cool, ich kaufe mal ein paar."
+    },
+    {
+      "start": 1308.85,
+      "end": 1314.09,
+      "text": "Das ist so eine geile Firma mit so geilen Produkten und das waren dann vielleicht nur irgendwie"
+    },
+    {
+      "start": 1314.09,
+      "end": 1319.25,
+      "text": "500 Euro oder 1000 Euro, die die da investiert haben, was ja auch vor zehn Jahren mit"
+    },
+    {
+      "start": 1319.25,
+      "end": 1325.13,
+      "text": "Mindestprovision noch anders war als heute in der era der digitalen Wesfen-Plattform. Ja und die"
+    },
+    {
+      "start": 1325.13,
+      "end": 1330.65,
+      "text": "das dann aber einfach gehalten haben vielfach oder nur relativ wenig dann verkauft haben erst sehr"
+    },
+    {
+      "start": 1330.65,
+      "end": 1337.17,
+      "text": "spät. Da muss ich sagen, finde ich absolut cool, dass aus so einer Conviction auch aus dieser"
+    },
+    {
+      "start": 1337.17,
+      "end": 1343.01,
+      "text": "Kompetenz dann wirklich beträchtliche Vermögenswerte entstanden sind. Finde ich auch cool, dass"
+    },
+    {
+      "start": 1343.01,
+      "end": 1346.61,
+      "text": "sie dann vielfach bei dieser Conviction einfach gesagt haben, naja gut, ich habe ja am Anfang"
+    },
+    {
+      "start": 1346.61,
+      "end": 1352.25,
+      "text": "nur ganz wenig reingelegt und naja, jetzt können wir meinen Urlaub davon wegnehmen, dann bleibt"
+    },
+    {
+      "start": 1352.25,
+      "end": 1356.97,
+      "text": "immer noch genügend, das auch durchzuhalten, finde ich krass, aber muss ich ganz offen sagen,"
+    },
+    {
+      "start": 1356.97,
+      "end": 1362.21,
+      "text": "wäre nicht mein Ding, einfach man als Kompetenz und man als Interesse. Spannend,"
+    },
+    {
+      "start": 1362.21,
+      "end": 1368.41,
+      "text": "spannend. Sehe ich, sehe ich genauso, ich finde es ist einfach so kompliziert geworden auch"
+    },
+    {
+      "start": 1368.41,
+      "end": 1372.41,
+      "text": "aktuell in Einzelaktien zu investieren, weil man einfach so viel Wissen auch mitbringen"
+    },
+    {
+      "start": 1372.41,
+      "end": 1377.53,
+      "text": "muss und da hat man natürlich andere Produkte, die halt mehr Vorteile bieten, aber es hat"
+    },
+    {
+      "start": 1377.53,
+      "end": 1383.37,
+      "text": "trotzdem für die Nerds ist es halt natürlich gefunden, gefundenes Fressen einfach. Ja und ich weiß"
+    },
+    {
+      "start": 1383.37,
+      "end": 1388.13,
+      "text": "auch nicht, ob es so viel schwieriger geworden ist, vieles ist auch einfacher geworden. Also wenn"
+    },
+    {
+      "start": 1388.13,
+      "end": 1395.09,
+      "text": "du beispielsweise denkst, Autoindustrie ist jetzt wirklich ziemlich abgesagt, die deutschen"
+    },
+    {
+      "start": 1395.09,
+      "end": 1400.93,
+      "text": "Autowerte Mercedes, BMW, Volkswagen, vielleicht implizit dann auch noch Porsche, kann man noch"
+    },
+    {
+      "start": 1400.93,
+      "end": 1405.93,
+      "text": "separat nehmen und dann sagst du naja, also irgendwie könnte ich mir aber schon vorstellen,"
+    },
+    {
+      "start": 1405.93,
+      "end": 1411.69,
+      "text": "also zumindest zwei, vielleicht auch drei, am Ende vielleicht sogar alle vier, schaffen das nach"
+    },
+    {
+      "start": 1411.69,
+      "end": 1417.77,
+      "text": "einer langen, langen Durststrecke irgendwie neu sich zu positionieren, sich neu zu erfinden"
+    },
+    {
+      "start": 1417.77,
+      "end": 1424.21,
+      "text": "und am Ende doch auch im nächsten Auto Zeitalter wieder ordentliche Gewinne zu schreiben. Dann"
+    },
+    {
+      "start": 1424.33,
+      "end": 1432.13,
+      "text": "kannst du diese Erwartung heute relativ simpel auch tatsächlich ausdrücken an der Börse. Du"
+    },
+    {
+      "start": 1432.13,
+      "end": 1439.05,
+      "text": "kannst nämlich ein Sparplan machen auf diese Aktien, auf vier Aktien auch mit ganz kleinem"
+    },
+    {
+      "start": 1439.05,
+      "end": 1443.25,
+      "text": "Kapital. Vielleicht sagst du Mensch, ich möchte das einfach nur mal nebenbei testen, machst du"
+    },
+    {
+      "start": 1443.25,
+      "end": 1449.13,
+      "text": "halt ein Sparplan irgendwie auch für 50 Euro, 12 Euro, 50 in jene der vier Auto-Aktien und"
+    },
+    {
+      "start": 1449.13,
+      "end": 1453.69,
+      "text": "lässt das Monat nicht laufen, das ist etwas das Kotze vor zehn Jahren nicht. Also solche"
+    },
+    {
+      "start": 1453.69,
+      "end": 1459.69,
+      "text": "Baskets, die selber zusammenstellen und dann kontinuierlich besparen, da wärst du früher"
+    },
+    {
+      "start": 1459.69,
+      "end": 1464.89,
+      "text": "aufgefressen worden von den Mindestprovisionen und das ist halt etwas, wo dann auch wirklich"
+    },
+    {
+      "start": 1464.89,
+      "end": 1469.41,
+      "text": "Investmentplattformen wie wir bei Scalable Capital einen ganz entscheidenden Vorteil gebracht haben,"
+    },
+    {
+      "start": 1469.41,
+      "end": 1475.69,
+      "text": "gerade wenn du eine Conviction zu einem engen Thema hast, ein Thema das so eng ist, was"
+    },
+    {
+      "start": 1476.01,
+      "end": 1483.33,
+      "text": "dass man nicht ein ETF drauf begeben kann und du wirklich diesen langfristigen Horizont hast"
+    },
+    {
+      "start": 1483.33,
+      "end": 1488.65,
+      "text": "und sagst, naja, das kann eine sehr lange Talsole geben, vielleicht ist die schon in einem Jahr"
+    },
+    {
+      "start": 1488.65,
+      "end": 1493.33,
+      "text": "vorbei, weil die Märkte so viel eingepreist haben und wir wissen, die Börse ist immer früher dran,"
+    },
+    {
+      "start": 1493.33,
+      "end": 1498.69,
+      "text": "vielleicht dauert das aber auch noch drei, vier Jahre, bevor es hinten mal weitergeht und ich"
+    },
+    {
+      "start": 1498.69,
+      "end": 1501.93,
+      "text": "will mich auch nicht auf eine Aktie festlegen. Das finde ich schon sehr gut, ich"
+    },
+    {
+      "start": 1501.93,
+      "end": 1506.09,
+      "text": "persönlich hab mich übrigens auf eine Aktie festgelegt, ich hab die Geschichte bei Aktien,"
+    },
+    {
+      "start": 1506.09,
+      "end": 1511.93,
+      "text": "bei Leben mit Aktien interessiert. Ich hab ja kein Auto, obwohl ich ein absoluter Autofreak bin,"
+    },
+    {
+      "start": 1511.93,
+      "end": 1517.69,
+      "text": "aber Auto macht für mich in Berlin Mitte einfach überhaupt keinen Sinn. Ja, es ist einfach"
+    },
+    {
+      "start": 1517.69,
+      "end": 1521.45,
+      "text": "Schwachsinn, weil du bist die ganze Zeit damit beschäftigt, das Auto aus der Garage zu"
+    },
+    {
+      "start": 1521.45,
+      "end": 1526.57,
+      "text": "fahren oder reinzufahren, suchst hier im Parkplatz, ist alles Quatsch, also geht mit dem"
+    },
+    {
+      "start": 1526.57,
+      "end": 1530.09,
+      "text": "Fahrrad viel einfacher und ist auch viel gesünder. Aber ich hab natürlich schon eine"
+    },
+    {
+      "start": 1530.09,
+      "end": 1534.77,
+      "text": "Leidenschaft für Autos und hab mir gedacht, wenn ich schon kein Porsche brauche, weil ich"
+    },
+    {
+      "start": 1534.77,
+      "end": 1538.45,
+      "text": "ihn einfach nicht einsetzen kann, kann ich ja mal versuchen auf den Porsche zu sparen"
+    },
+    {
+      "start": 1538.45,
+      "end": 1542.49,
+      "text": "und das, was mich so ein Porsche riesengosten würde, das hau ich jetzt wegen mit dem"
+    },
+    {
+      "start": 1542.49,
+      "end": 1549.61,
+      "text": "Sparplan eben in die Porsche Aktie. Das ist genau eben mein Szenario für die Porsche"
+    },
+    {
+      "start": 1549.61,
+      "end": 1554.53,
+      "text": "Aktie, ist das, was ich eben geschildert habe. Ich glaube, die müssen durch eine"
+    },
+    {
+      "start": 1554.85,
+      "end": 1560.57,
+      "text": "wirklich extrem schmerzhafte Heutung gehen, die müssen sich neu erfinden, sie müssen"
+    },
+    {
+      "start": 1560.57,
+      "end": 1565.37,
+      "text": "aufhören, ihre Kunden zu bevormunden, sie müssen den Durchschnittspreis je Fahrzeug"
+    },
+    {
+      "start": 1565.37,
+      "end": 1570.97,
+      "text": "deutlich steigern, das haben sie jetzt auch schon in Ansätzen begonnen und sie haben"
+    },
+    {
+      "start": 1570.97,
+      "end": 1575.81,
+      "text": "sie auch ganz schlafs Strategie rausgebracht, sie müssen von den Volumenprodukten"
+    },
+    {
+      "start": 1575.81,
+      "end": 1580.65,
+      "text": "runterkommen, sie müssen als Marke wieder begehrlich wählen, das ist nichts für"
+    },
+    {
+      "start": 1580.65,
+      "end": 1585.69,
+      "text": "Skalierung, sondern Skalierung nur beim Preis und da kann ich mir schon vorstellen, dass"
+    },
+    {
+      "start": 1585.69,
+      "end": 1593.29,
+      "text": "sie vielleicht 20, 28, 29, 30 wieder auf Margen kommen im zweistelligen Bereich und"
+    },
+    {
+      "start": 1593.29,
+      "end": 1598.57,
+      "text": "da müsste die Aktie woanders stehen und wie das so schön beim Sparplan ist, am"
+    },
+    {
+      "start": 1598.57,
+      "end": 1604.49,
+      "text": "Ende kackt die Ente, also alles schön günstig Aktien einsammeln und so was"
+    },
+    {
+      "start": 1604.49,
+      "end": 1609.33,
+      "text": "macht alles keinen Spaß, hinten raus muss das Ding steigen, sonst ist es"
+    },
+    {
+      "start": 1609.33,
+      "end": 1612.85,
+      "text": "nicht vergeben und das ist so eine Spekulation, auf die ich mich mal eingelassen"
+    },
+    {
+      "start": 1612.85,
+      "end": 1617.01,
+      "text": "habe, wobei ich natürlich hinzufüge, das ist einfach jetzt eine persönliche"
+    },
+    {
+      "start": 1617.01,
+      "end": 1622.45,
+      "text": "Anekdote, das ist keine Empfehlung und auch keine Aufforderung zum Kaufen und"
+    },
+    {
+      "start": 1622.45,
+      "end": 1625.85,
+      "text": "Verkauf von Wertpapieren und das ist mir in irgendeiner Form gleich zu tun."
+    },
+    {
+      "start": 1627.37,
+      "end": 1630.29,
+      "text": "Sehr gut. Du hast die nächsten Fragen schon selber beantwortet, das ist"
+    },
+    {
+      "start": 1630.29,
+      "end": 1633.45,
+      "text": "der absolute Wahnsinn mit dir im Podcast, deswegen kommen wir gleich"
+    },
+    {
+      "start": 1633.45,
+      "end": 1637.89,
+      "text": "zur nächsten Rubrik und zwar Hebel, L ETFs und Risiko, das ist bei uns"
+    },
+    {
+      "start": 1637.93,
+      "end": 1641.53,
+      "text": "natürlich ein sehr beliebtes Thema, wir haben gerade schon gehört, bei dir war"
+    },
+    {
+      "start": 1641.53,
+      "end": 1651.81,
+      "text": "es auch mal ein Thema, du hast gesagt, seitdem lässt du die Finger von Margen,"
+    },
+    {
+      "start": 1652.41,
+      "end": 1657.93,
+      "text": "wie sieht es denn allgemein aus? Bist du dem treu geblieben oder hast du"
+    },
+    {
+      "start": 1657.93,
+      "end": 1661.73,
+      "text": "doch noch einmal ein paar Mal gezockt und mit Hebel investiert und was"
+    },
+    {
+      "start": 1661.73,
+      "end": 1665.61,
+      "text": "würdest du deinem 18-jährigen Sohn dazu raten? Ist das etwas, was"
+    },
+    {
+      "start": 1665.61,
+      "end": 1669.57,
+      "text": "man jungen Jahren machen kann? Also ich glaube, ich habe tatsächlich"
+    },
+    {
+      "start": 1669.57,
+      "end": 1675.97,
+      "text": "dann so 2006 habe ich noch mal ein bisschen was in so Discount-Optionsscheinen"
+    },
+    {
+      "start": 1675.97,
+      "end": 1683.33,
+      "text": "und auch in Produkten auf Währungen und auf Öl gemacht, danach habe ich aber"
+    },
+    {
+      "start": 1683.33,
+      "end": 1688.93,
+      "text": "auch, habe ich aber auch das gelassen. Ja, weil also zum Thema Hebel,"
+    },
+    {
+      "start": 1690.01,
+      "end": 1694.57,
+      "text": "ein ganz interessanter Gedanke, ich hatte vor ein paar Monaten in meinem"
+    },
+    {
+      "start": 1694.57,
+      "end": 1700.33,
+      "text": "Podcast Asset Class, die Susan Levermann zu Gast, die wahrscheinlich viele"
+    },
+    {
+      "start": 1700.33,
+      "end": 1705.21,
+      "text": "kennen werden durch ihren Levermann Score, mit dem man Aktien bewerten kann."
+    },
+    {
+      "start": 1705.21,
+      "end": 1710.01,
+      "text": "Wir haben aber auch so uns sehr breit unterhalten und Susan ist ja ein"
+    },
+    {
+      "start": 1710.01,
+      "end": 1714.77,
+      "text": "extrem reflektierter Mensch und sie sagte dann also, Hebeln, das tue ich"
+    },
+    {
+      "start": 1714.77,
+      "end": 1719.25,
+      "text": "nicht, weil wenn ich Hebel, heißt es ja, ich bin mir selbst nicht"
+    },
+    {
+      "start": 1719.25,
+      "end": 1724.21,
+      "text": "genug, das, was ich habe, reicht nicht und das ist ein schlechtes Signal an"
+    },
+    {
+      "start": 1724.21,
+      "end": 1728.77,
+      "text": "die eigene Seele. Das fand ich einen unglaublich spannenden Gedanken, nicht"
+    },
+    {
+      "start": 1728.77,
+      "end": 1732.77,
+      "text": "dass ich den teilen würde und auch auf jeden Fall will ich jetzt nicht sagen,"
+    },
+    {
+      "start": 1732.77,
+      "end": 1737.21,
+      "text": "jemand, der Hebelt hat ein Problem mit der Seele, ganz und gar nicht, aber es"
+    },
+    {
+      "start": 1737.21,
+      "end": 1741.41,
+      "text": "ist etwas, wo ich dann für mich auch wiederfinden konnte, ja, das passt"
+    },
+    {
+      "start": 1741.41,
+      "end": 1747.69,
+      "text": "eigentlich. Ich bin damit, was ich am Markt einsetzen kann und will, zu"
+    },
+    {
+      "start": 1747.69,
+      "end": 1751.89,
+      "text": "Frieden. Ich muss das nicht hebeln. Gleichwohl kann ich natürlich"
+    },
+    {
+      "start": 1751.93,
+      "end": 1758.57,
+      "text": "verstehen, wenn man den Hebel ansetzt, weil es einfach auf der rationalen"
+    },
+    {
+      "start": 1758.57,
+      "end": 1763.93,
+      "text": "Ebene genügend Argumente auch dafür gibt. Ich meine, wir reden bei"
+    },
+    {
+      "start": 1763.93,
+      "end": 1769.49,
+      "text": "Aktienmärkten über einen positiven Erwartungswert, der irgendwie im"
+    },
+    {
+      "start": 1769.49,
+      "end": 1774.05,
+      "text": "langfristigen Durchschnitt bei 7 bis 8 Prozent liegt und wir haben im"
+    },
+    {
+      "start": 1774.05,
+      "end": 1782.21,
+      "text": "Eurobereich Zinsen von kurzfristig irgendwie 2,5 bis 3 Prozent. Und wenn ich"
+    },
+    {
+      "start": 1782.21,
+      "end": 1786.01,
+      "text": "sage, okay, da kann ich mir doch das Geld günstig leihen und kann es in"
+    },
+    {
+      "start": 1786.01,
+      "end": 1791.05,
+      "text": "Aktien investieren, ist das zunächst mal ein ökonomisches Rational. Das muss"
+    },
+    {
+      "start": 1791.05,
+      "end": 1796.73,
+      "text": "ich akzeptieren. Ich bin nur gegenüber diesem ökonomischen Rational auch"
+    },
+    {
+      "start": 1796.73,
+      "end": 1802.05,
+      "text": "aufgrund meiner Erfahrung von 98 emotional nicht empfänglich, das selber"
+    },
+    {
+      "start": 1802.05,
+      "end": 1805.97,
+      "text": "umzusetzen. Ich kann es aber verstehen bei jedem, der es macht. Und ich habe"
+    },
+    {
+      "start": 1805.97,
+      "end": 1811.53,
+      "text": "auch auf einer rein rationalen Ebene ein starkes Verständnis für diese"
+    },
+    {
+      "start": 1811.53,
+      "end": 1816.53,
+      "text": "Lifecycle-Erwägung, die wir ja vor allen Dingen in der US-Forschung sehen,"
+    },
+    {
+      "start": 1816.53,
+      "end": 1823.05,
+      "text": "dass man sagt, am Anfang der Vermögensbildung lohnt es sich, den"
+    },
+    {
+      "start": 1823.05,
+      "end": 1829.45,
+      "text": "Turbo einzulegen und das, was man hat, als Sparate eben zu hebeln."
+    },
+    {
+      "start": 1829.65,
+      "end": 1835.89,
+      "text": "Finde ich alles schlüssig, kann ich mich nur selber nicht wiederfinden. Aber wenn"
+    },
+    {
+      "start": 1835.89,
+      "end": 1842.41,
+      "text": "mein Sohn auf die Idee käme, das irgendwie systematisch zu machen, würde ich"
+    },
+    {
+      "start": 1842.41,
+      "end": 1848.65,
+      "text": "ihn dabei immer unterstützen dann und wäre auch gerne dabei sein Sparingspartner."
+    },
+    {
+      "start": 1848.73,
+      "end": 1851.77,
+      "text": "Muss ja auch nicht zum 18. sein. Vielleicht hat er auch schon vorher immer"
+    },
+    {
+      "start": 1851.77,
+      "end": 1856.77,
+      "text": "irgendwie ein bisschen Lust darauf. Da ist ja erst 9, fängt jetzt so an, dass"
+    },
+    {
+      "start": 1856.81,
+      "end": 1860.53,
+      "text": "er sich auch für Aktien interessiert. Kaufe ich mir auch zum Geburtstag immer"
+    },
+    {
+      "start": 1860.53,
+      "end": 1866.81,
+      "text": "Aktien zusätzlich zusammen zu der ETF-Depot. Aber ich habe ihn auch so ein bisschen"
+    },
+    {
+      "start": 1866.81,
+      "end": 1872.37,
+      "text": "jetzt genatscht, weil als der Scalable zweimal All Country World Leverage ETF"
+    },
+    {
+      "start": 1872.37,
+      "end": 1876.77,
+      "text": "rauskam, habe ich meinem Sohn natürlich sofort ein bisschen was davon"
+    },
+    {
+      "start": 1876.77,
+      "end": 1880.81,
+      "text": "gekauft und habe auch, weil mich einfach ja das auch interessiert, da nicht immer"
+    },
+    {
+      "start": 1880.81,
+      "end": 1883.37,
+      "text": "nur drüber zu reden, sondern dass selber zu machen, habe ich einen"
+    },
+    {
+      "start": 1883.41,
+      "end": 1888.93,
+      "text": "Sparplan in dem Produkt für ihn eingesetzt und ja hoffe, dass er mir in"
+    },
+    {
+      "start": 1888.93,
+      "end": 1890.65,
+      "text": "neun Jahren dann dafür dankt."
+    },
+    {
+      "start": 1892.01,
+      "end": 1895.73,
+      "text": "Das wird er bestimmt machen. Wie kritisch schließt du die"
+    },
+    {
+      "start": 1895.73,
+      "end": 1900.73,
+      "text": "Vaterpengigkeit bei LATF langfristig wirklich? Ein User hat geschrieben,"
+    },
+    {
+      "start": 1900.73,
+      "end": 1905.01,
+      "text": "ist der große Feind nicht man selbst, weil man das meistens emotional"
+    },
+    {
+      "start": 1905.01,
+      "end": 1905.85,
+      "text": "nicht aushält?"
+    },
+    {
+      "start": 1906.25,
+      "end": 1911.41,
+      "text": "Ja, ist aber doch immer so, oder? Wir sind doch bei der Geldanlage."
+    },
+    {
+      "start": 1911.49,
+      "end": 1917.97,
+      "text": "Sind wir doch allgemein unser allergrößter Feind selbst, weil wir sehen"
+    },
+    {
+      "start": 1917.97,
+      "end": 1924.29,
+      "text": "also, solange wir im großen Teil der investierbaren Welt ein freies"
+    },
+    {
+      "start": 1924.29,
+      "end": 1930.05,
+      "text": "Wirtschaftssystem haben und solange es uns gelingt, Fortschritt zu"
+    },
+    {
+      "start": 1930.05,
+      "end": 1935.33,
+      "text": "kontrollieren, so dass die KI uns am Ende nicht auslöscht, um dieses"
+    },
+    {
+      "start": 1935.37,
+      "end": 1942.37,
+      "text": "Szenario von Anthropic anzusprechen, solange werden wir neben"
+    },
+    {
+      "start": 1942.37,
+      "end": 1946.33,
+      "text": "technologischem Fortschritt eben auch wirtschaftliche Wertschöpfung"
+    },
+    {
+      "start": 1946.33,
+      "end": 1950.05,
+      "text": "sehen und es warten noch ganz, ganz viele Menschen weltweit darauf,"
+    },
+    {
+      "start": 1950.37,
+      "end": 1953.57,
+      "text": "an unser Wohlstandsniveau angeschlossen zu werden."
+    },
+    {
+      "start": 1954.09,
+      "end": 1959.49,
+      "text": "Und deswegen bin ich langfristig weiter optimistisch für die"
+    },
+    {
+      "start": 1959.49,
+      "end": 1960.49,
+      "text": "Aktienmärkte."
+    },
+    {
+      "start": 1961.33,
+      "end": 1964.37,
+      "text": "Das wird mit Schwankungen einhergehen, schon die Schwankungen"
+    },
+    {
+      "start": 1964.37,
+      "end": 1967.53,
+      "text": "auszuhalten, ist brutal schwierig."
+    },
+    {
+      "start": 1968.05,
+      "end": 1972.53,
+      "text": "Und wenn du dann diese Schwankungen noch mit dem Faktor 2"
+    },
+    {
+      "start": 1972.93,
+      "end": 1978.57,
+      "text": "gehebelt hast auf Tagesbasis, was ja dann in einer BAS wie 2002"
+    },
+    {
+      "start": 1978.57,
+      "end": 1983.69,
+      "text": "oder wie 2008 jeden Tag richtig brutal nochmal reinhaut,"
+    },
+    {
+      "start": 1984.21,
+      "end": 1987.01,
+      "text": "na ja, dann musst du halt noch mehr aushalten können."
+    },
+    {
+      "start": 1987.01,
+      "end": 1990.01,
+      "text": "Also na klar, die Fahrtabhängigkeit ist zum nächsten"
+    },
+    {
+      "start": 1990.01,
+      "end": 1995.09,
+      "text": "mathematisches Thema, aber das wirklich auszuhalten ist die"
+    },
+    {
+      "start": 1995.09,
+      "end": 1997.29,
+      "text": "allergrößte Herausforderung."
+    },
+    {
+      "start": 1997.29,
+      "end": 2001.25,
+      "text": "Und wenn du dir auch einfach mal mal so Charts anschaust,"
+    },
+    {
+      "start": 2001.25,
+      "end": 2006.45,
+      "text": "von Leveraged, ETFs, wie sie sich dann verhalten haben in"
+    },
+    {
+      "start": 2006.45,
+      "end": 2015.29,
+      "text": "der Krise 2000 bis 2003 oder dann 2008, 2009, auch in der"
+    },
+    {
+      "start": 2015.29,
+      "end": 2023.17,
+      "text": "Erholungsphase, wenn du feststellst, also 2012 war jetzt ein normaler"
+    },
+    {
+      "start": 2023.17,
+      "end": 2029.65,
+      "text": "ETF Investor im Ingemessen am Index, wie der Pari mit 2000 oder"
+    },
+    {
+      "start": 2029.65,
+      "end": 2034.17,
+      "text": "Ende 2000 mit Leveraged Index, warst du aber irgendwie 40"
+    },
+    {
+      "start": 2034.17,
+      "end": 2038.25,
+      "text": "Prozent immer noch hinten, dann weißt du, was du hier auf"
+    },
+    {
+      "start": 2038.25,
+      "end": 2041.29,
+      "text": "der Nervenseite mitbringen musst und was für Diamondhands"
+    },
+    {
+      "start": 2041.29,
+      "end": 2041.93,
+      "text": "du brauchst."
+    },
+    {
+      "start": 2042.77,
+      "end": 2045.85,
+      "text": "Wichtig, das ist wichtig auf jeden Fall."
+    },
+    {
+      "start": 2045.85,
+      "end": 2050.45,
+      "text": "Oder wenn du, das kann man nicht auch sagen, wenn du einfach"
+    },
+    {
+      "start": 2050.45,
+      "end": 2053.29,
+      "text": "jetzt schon sagst, na ja, also ob ich diese Diamondhands dann"
+    },
+    {
+      "start": 2053.29,
+      "end": 2056.13,
+      "text": "habe, das weiß ich nicht und so wirklich spüren."
+    },
+    {
+      "start": 2056.13,
+      "end": 2058.65,
+      "text": "Ich meine, wie fühlt sich das an, wenn du einen großen Teil"
+    },
+    {
+      "start": 2058.65,
+      "end": 2063.01,
+      "text": "deines Vermögens dann da drin hast und das ist plötzlich mal 80"
+    },
+    {
+      "start": 2063.01,
+      "end": 2066.57,
+      "text": "Prozent weniger wert, als es vorher war, sagst du dann"
+    },
+    {
+      "start": 2066.57,
+      "end": 2069.65,
+      "text": "wirklich noch langfristig ist alles gut oder sagst du dann"
+    },
+    {
+      "start": 2069.69,
+      "end": 2072.65,
+      "text": "nicht auch heißer, also ich zieh das jetzt raus und pack"
+    },
+    {
+      "start": 2072.65,
+      "end": 2075.85,
+      "text": "das Geld aufs Cash und vielleicht gar nicht erst auch schon"
+    },
+    {
+      "start": 2075.85,
+      "end": 2079.73,
+      "text": "bei Minus 80, die Frage stellt sich für viele auch schon bei"
+    },
+    {
+      "start": 2079.73,
+      "end": 2083.81,
+      "text": "Minus 30, Minus 50, es sind alles solche theoretischen Themen."
+    },
+    {
+      "start": 2083.81,
+      "end": 2086.45,
+      "text": "Wenn du das jetzt schon absehen kannst, gibt es natürlich"
+    },
+    {
+      "start": 2086.45,
+      "end": 2090.61,
+      "text": "dann Möglichkeiten, also ich finde, gerade Leveraged, wenn"
+    },
+    {
+      "start": 2090.61,
+      "end": 2094.85,
+      "text": "man langfristigen Anlagehorizont hat, ist was für"
+    },
+    {
+      "start": 2094.85,
+      "end": 2097.53,
+      "text": "ein Sparplan, weil du zumindest da eine gewisse"
+    },
+    {
+      "start": 2097.53,
+      "end": 2102.09,
+      "text": "Glättung vornehmen kannst, wobei beim Sparplan, das ist"
+    },
+    {
+      "start": 2102.09,
+      "end": 2105.77,
+      "text": "auch so ein Ding, da wird meiner Ansicht nach auch viel zu wenig"
+    },
+    {
+      "start": 2105.77,
+      "end": 2108.05,
+      "text": "darüber diskutiert. Man sagt immer, ja, mit dem"
+    },
+    {
+      "start": 2108.05,
+      "end": 2111.33,
+      "text": "Sparplan kannst du Schwankungen glätten. Das stimmt."
+    },
+    {
+      "start": 2111.33,
+      "end": 2113.77,
+      "text": "Es ist aber vor allen Dingen dann der Fall, wenn ich am"
+    },
+    {
+      "start": 2113.77,
+      "end": 2117.17,
+      "text": "Anfang des Sparplans bin, ja, weil da die einzelne"
+    },
+    {
+      "start": 2117.17,
+      "end": 2120.81,
+      "text": "Sparrate noch relativ hohen Impact auf das Gesamtvermögen"
+    },
+    {
+      "start": 2120.81,
+      "end": 2123.97,
+      "text": "hat. Wenn ich schon seit zehn Jahren spare und da noch mal"
+    },
+    {
+      "start": 2123.97,
+      "end": 2126.41,
+      "text": "100 Euro drauf mache, also glätt ich gar nichts mehr,"
+    },
+    {
+      "start": 2126.45,
+      "end": 2128.73,
+      "text": "das merke ich ja kaum noch. Das kommt dann nur über die"
+    },
+    {
+      "start": 2128.73,
+      "end": 2133.13,
+      "text": "Zeit. Insofern Sparplan ist aber trotzdem ein Thema und dann"
+    },
+    {
+      "start": 2133.13,
+      "end": 2137.21,
+      "text": "natürlich irgendeine Art von Risikomanagement. Und"
+    },
+    {
+      "start": 2137.21,
+      "end": 2139.77,
+      "text": "beim bei euch ist ja auch dieses Thema 200-Tage-Linie"
+    },
+    {
+      "start": 2139.77,
+      "end": 2147.21,
+      "text": "genau viel diskutiert, wobei da am Ende auch immer erst"
+    },
+    {
+      "start": 2147.21,
+      "end": 2150.57,
+      "text": "tatsächlich der Markt zeigt, ob es funktioniert oder nicht."
+    },
+    {
+      "start": 2150.57,
+      "end": 2153.13,
+      "text": "Ja, ja, du hast mir die nächste Frage direkt vor"
+    },
+    {
+      "start": 2153.13,
+      "end": 2155.09,
+      "text": "weggenommen. Zwar geht es um die SMR-Stategie und"
+    },
+    {
+      "start": 2155.13,
+      "end": 2161.49,
+      "text": "wo warst du davon helst bei LETFs? Also ich mein, ich weiß gar"
+    },
+    {
+      "start": 2161.49,
+      "end": 2165.93,
+      "text": "nicht, ob das so unbedingt an Leveraged ETFs hängt oder"
+    },
+    {
+      "start": 2165.93,
+      "end": 2171.33,
+      "text": "nicht. Ich habe ja einen sehr, sehr guten Freund, der von"
+    },
+    {
+      "start": 2171.33,
+      "end": 2174.01,
+      "text": "dieser Strategie extrem überzeugt ist, der Tobias Kramer,"
+    },
+    {
+      "start": 2174.01,
+      "end": 2179.33,
+      "text": "Haus von Echgl TV und Paten Enkel, Paten Onkel,"
+    },
+    {
+      "start": 2179.33,
+      "end": 2184.13,
+      "text": "mein Sohn ist. Der setzt das hier wirklich um, nicht"
+    },
+    {
+      "start": 2184.13,
+      "end": 2187.17,
+      "text": "dass er dann rausgeht, aber unterhalb der 200-Tage-Linie"
+    },
+    {
+      "start": 2187.17,
+      "end": 2192.01,
+      "text": "etabliert er einen Hedge. Das ist natürlich etwas, was in den"
+    },
+    {
+      "start": 2192.01,
+      "end": 2195.89,
+      "text": "letzten Jahren man so nicht notwendig war, weil wenn wir"
+    },
+    {
+      "start": 2195.89,
+      "end": 2200.65,
+      "text": "dann die 200-Tage-Linie durchschritten hatten, dann war"
+    },
+    {
+      "start": 2200.65,
+      "end": 2204.05,
+      "text": "in aller Regel der Tiefpunkt des Marktes nicht mehr weit"
+    },
+    {
+      "start": 2204.05,
+      "end": 2206.57,
+      "text": "entfernt und man musste den Hedge dann relativ"
+    },
+    {
+      "start": 2206.57,
+      "end": 2209.37,
+      "text": "dynamisch auflösen, sonst wäre man erst mal bis hin"
+    },
+    {
+      "start": 2209.45,
+      "end": 2214.41,
+      "text": "hintertreffen geraten. Es ist auch schwierig, die 200-Tage-Linie,"
+    },
+    {
+      "start": 2214.41,
+      "end": 2216.97,
+      "text": "also ich habe es mir für eine ganze Reihe von Anderleis mal"
+    },
+    {
+      "start": 2216.97,
+      "end": 2222.01,
+      "text": "angeschaut, wirklich für die letzten 15 Jahre eine Berechtigung"
+    },
+    {
+      "start": 2222.01,
+      "end": 2225.17,
+      "text": "zu finden, wenn du den Zahntraum auf die letzten 30 Jahre"
+    },
+    {
+      "start": 2225.17,
+      "end": 2229.57,
+      "text": "siehst, wo wir dann eben mit einem solchen Mechanismus die"
+    },
+    {
+      "start": 2229.57,
+      "end": 2234.25,
+      "text": "Krisen 2000 bis 2003 und 2007 bis 2009 sehr, sehr gut"
+    },
+    {
+      "start": 2234.25,
+      "end": 2236.81,
+      "text": "umschifft haben, sieht das anders aus. Also es hängt sehr,"
+    },
+    {
+      "start": 2236.85,
+      "end": 2240.61,
+      "text": "sehr viel von den Märkten ab. Was meine Grundsympathie für die"
+    },
+    {
+      "start": 2240.61,
+      "end": 2245.73,
+      "text": "200-Tage-Linie einfach ist, die Systematisierung des Handelns."
+    },
+    {
+      "start": 2245.73,
+      "end": 2250.61,
+      "text": "Also wir haben ansonsten häufig, auch so in Foren,"
+    },
+    {
+      "start": 2250.61,
+      "end": 2254.57,
+      "text": "dieses Risikomanagement aus dem Bauch, so dachte man,"
+    },
+    {
+      "start": 2254.57,
+      "end": 2258.17,
+      "text": "ich glaube jetzt müsste es aber runtergehen. Jetzt"
+    },
+    {
+      "start": 2258.17,
+      "end": 2261.57,
+      "text": "verkaufe ich mal oder jetzt ist der Tiefpunkt erreicht."
+    },
+    {
+      "start": 2261.57,
+      "end": 2265.25,
+      "text": "Das kann alles sein, kann aber auch nicht sein. Mit der"
+    },
+    {
+      "start": 2265.29,
+      "end": 2268.13,
+      "text": "200-Tage-Linie wissen wir es auch nicht. Die ist ja kein"
+    },
+    {
+      "start": 2268.13,
+      "end": 2272.25,
+      "text": "prognostisches Instrument, aber sie hilft einfach dabei,"
+    },
+    {
+      "start": 2272.25,
+      "end": 2277.53,
+      "text": "Handeln zu systematisieren und zu disziplinieren. Und deswegen"
+    },
+    {
+      "start": 2277.53,
+      "end": 2280.37,
+      "text": "finde ich es schon mal auf jeden Fall rein persönlich"
+    },
+    {
+      "start": 2280.37,
+      "end": 2283.01,
+      "text": "besser, als es irgendwie aus dem Bauch zu machen."
+    },
+    {
+      "start": 2283.01,
+      "end": 2287.81,
+      "text": "Mhm, mhm, mhm, mhm. Du hast Tobias Krammer angesprochen."
+    },
+    {
+      "start": 2287.81,
+      "end": 2290.41,
+      "text": "Ich will dir kurz Werbung in einer Regie machen."
+    },
+    {
+      "start": 2290.41,
+      "end": 2293.01,
+      "text": "Vor zwei Wochen war er auch bei uns im Podcast unterwegs."
+    },
+    {
+      "start": 2293.09,
+      "end": 2296.61,
+      "text": "Hört euch die Folge auf jeden Fall an. Da lernt ihr auch sehr,"
+    },
+    {
+      "start": 2296.61,
+      "end": 2299.13,
+      "text": "sehr viel, natürlich so viel wie mit Christian jetzt auch."
+    },
+    {
+      "start": 2299.13,
+      "end": 2301.77,
+      "text": "Aber das nehme ich jetzt einfach mal als Stahlvorlage."
+    },
+    {
+      "start": 2301.77,
+      "end": 2304.41,
+      "text": "Ja, er hat wahrscheinlich über der Derivate gesprochen, oder?"
+    },
+    {
+      "start": 2304.41,
+      "end": 2311.77,
+      "text": "Natürlich, natürlich. Das ist ein spannendes Thema,"
+    },
+    {
+      "start": 2311.77,
+      "end": 2317.49,
+      "text": "wo wir natürlich auch einerseits beim Thema Leverage sind,"
+    },
+    {
+      "start": 2317.49,
+      "end": 2319.93,
+      "text": "weil es gibt ja genügend Derivate, die den Leverage"
+    },
+    {
+      "start": 2319.93,
+      "end": 2322.29,
+      "text": "ermöglichen, aber gleichzeitig eben auch, wo man"
+    },
+    {
+      "start": 2322.29,
+      "end": 2326.49,
+      "text": "zeigen kann, dass für sich genommen hochspekulative"
+    },
+    {
+      "start": 2326.49,
+      "end": 2332.25,
+      "text": "Finanzinstrumente wie Optionen eingesetzt im richtigen Kontext,"
+    },
+    {
+      "start": 2332.25,
+      "end": 2335.45,
+      "text": "beispielsweise in der Covered Call Writing Strategie,"
+    },
+    {
+      "start": 2335.45,
+      "end": 2339.13,
+      "text": "die denn wirklich sinnvoll ist, durchaus ein Risiko"
+    },
+    {
+      "start": 2339.13,
+      "end": 2341.29,
+      "text": "dämpfenden Effekt haben kann."
+    },
+    {
+      "start": 2341.29,
+      "end": 2348.53,
+      "text": "Mhm, mhm, ja. Wie ist deine Meinung zum Heiligen Amumbo"
+    },
+    {
+      "start": 2348.53,
+      "end": 2352.17,
+      "text": "und zum variablen Hebeln beim Scalumbo?"
+    },
+    {
+      "start": 2352.17,
+      "end": 2356.29,
+      "text": "Ich sage Bescheid, wenn du mit den Begrifflichkeiten da ein bisschen..."
+    },
+    {
+      "start": 2356.29,
+      "end": 2363.69,
+      "text": "Also, ich meine, ich lese Reddit und ich lebe ja nicht hinter Mod."
+    },
+    {
+      "start": 2363.69,
+      "end": 2368.25,
+      "text": "Ich muss sagen, ich finde es auch ein wirklich cooles Feature"
+    },
+    {
+      "start": 2368.25,
+      "end": 2372.09,
+      "text": "und einen sehr subtilen Gag von unseren Programmierern,"
+    },
+    {
+      "start": 2372.09,
+      "end": 2375.57,
+      "text": "dass man in der Scalable Order Maske oder in der Suchmaske,"
+    },
+    {
+      "start": 2375.65,
+      "end": 2378.93,
+      "text": "wenn man's Scalumbo eingibt, hat's tatsächlich auch"
+    },
+    {
+      "start": 2378.93,
+      "end": 2383.49,
+      "text": "den zweifach daily-gelerverageden ACRIPT erfindet."
+    },
+    {
+      "start": 2384.33,
+      "end": 2385.49,
+      "text": "Das ist richtig cool."
+    },
+    {
+      "start": 2385.49,
+      "end": 2388.01,
+      "text": "Das ist auch in gewisser Hinsicht eine Verbeugung"
+    },
+    {
+      "start": 2388.01,
+      "end": 2390.57,
+      "text": "vor eurer Plattform, aber Community."
+    },
+    {
+      "start": 2390.57,
+      "end": 2394.93,
+      "text": "Also, die Begrifflichkeiten sind mir wohl vertraut."
+    },
+    {
+      "start": 2394.93,
+      "end": 2398.89,
+      "text": "Und also, ich bitte habe der Verständnis,"
+    },
+    {
+      "start": 2398.89,
+      "end": 2404.25,
+      "text": "ich finde es doof, wenn man Produkte von Marktbegleitern"
+    },
+    {
+      "start": 2404.37,
+      "end": 2409.93,
+      "text": "dann gegen das eigene Vergleich ist, insbesondere,"
+    },
+    {
+      "start": 2409.93,
+      "end": 2413.17,
+      "text": "weil es ja nun doch Unterschiede gibt."
+    },
+    {
+      "start": 2413.17,
+      "end": 2414.17,
+      "text": "Ja."
+    },
+    {
+      "start": 2414.17,
+      "end": 2417.21,
+      "text": "Der wesentliche Unterschied ist einfach das anderelei."
+    },
+    {
+      "start": 2417.21,
+      "end": 2423.81,
+      "text": "Ja, Amombo ist USA, dann haben wir ja,"
+    },
+    {
+      "start": 2423.81,
+      "end": 2426.45,
+      "text": "der glaub ich, den Glo-Mumbo, wie er ihn getauft hat."
+    },
+    {
+      "start": 2426.45,
+      "end": 2432.05,
+      "text": "MSCI World und wir haben den MSCI Country World,"
+    },
+    {
+      "start": 2432.05,
+      "end": 2433.53,
+      "text": "also die ganze Welt."
+    },
+    {
+      "start": 2433.53,
+      "end": 2435.65,
+      "text": "Und da muss ich natürlich sagen,"
+    },
+    {
+      "start": 2435.65,
+      "end": 2439.49,
+      "text": "ich habe grundsätzlich sehr viel Sympathie für den S&P 500"
+    },
+    {
+      "start": 2439.49,
+      "end": 2442.61,
+      "text": "als Portfolio Baustein, um die USA abzudecken."
+    },
+    {
+      "start": 2442.61,
+      "end": 2444.17,
+      "text": "Es ist ein absolut geiler Index."
+    },
+    {
+      "start": 2444.17,
+      "end": 2445.85,
+      "text": "Also über den könnte ich jetzt eine Stunde reden,"
+    },
+    {
+      "start": 2445.85,
+      "end": 2447.69,
+      "text": "weil ich liebe auch das Regelwerk."
+    },
+    {
+      "start": 2447.69,
+      "end": 2451.93,
+      "text": "Und also bis ins Detail, das ist wirklich schön."
+    },
+    {
+      "start": 2451.93,
+      "end": 2453.89,
+      "text": "Und auch, wenn man so Versuchungen"
+    },
+    {
+      "start": 2453.89,
+      "end": 2456.81,
+      "text": "wieder strebt, Zeitgeisten hinterherzulaufen,"
+    },
+    {
+      "start": 2456.81,
+      "end": 2459.37,
+      "text": "Stichwort Spacics und so, ich finde das alles krass."
+    },
+    {
+      "start": 2459.37,
+      "end": 2462.21,
+      "text": "Aber es ist halt eben nur USA"
+    },
+    {
+      "start": 2462.25,
+      "end": 2465.37,
+      "text": "und damit auch nur ein Baustein für den Weltaktienmarkt."
+    },
+    {
+      "start": 2465.37,
+      "end": 2467.53,
+      "text": "Und es gibt noch was anderes, MSCI World."
+    },
+    {
+      "start": 2467.53,
+      "end": 2472.69,
+      "text": "Naja, der ist natürlich heute inzwischen so eine Art USA Extended,"
+    },
+    {
+      "start": 2472.69,
+      "end": 2476.05,
+      "text": "also USA plus irgendwie so ein bisschen Gerümpel,"
+    },
+    {
+      "start": 2476.05,
+      "end": 2477.45,
+      "text": "was noch in der Welt ist."
+    },
+    {
+      "start": 2477.45,
+      "end": 2481.37,
+      "text": "Und beim ACW haben wir halt wirklich die ganze Welt."
+    },
+    {
+      "start": 2481.37,
+      "end": 2484.97,
+      "text": "Und das sollte man nicht so auf die leichte Schulter nehmen,"
+    },
+    {
+      "start": 2484.97,
+      "end": 2487.69,
+      "text": "nachdem man sagt, das ist Marketing, blablabla."
+    },
+    {
+      "start": 2487.69,
+      "end": 2490.81,
+      "text": "Die haben halt irgendwie diese putzeligen Schwellenländer"
+    },
+    {
+      "start": 2490.89,
+      "end": 2491.89,
+      "text": "mit dazu gepackt."
+    },
+    {
+      "start": 2491.89,
+      "end": 2494.09,
+      "text": "Und die haben doch am Ende auch je nach Definition"
+    },
+    {
+      "start": 2494.09,
+      "end": 2496.93,
+      "text": "nur zwölf bis fünfzehn Prozent von diesem ACW."
+    },
+    {
+      "start": 2496.93,
+      "end": 2499.81,
+      "text": "Ja, aber wir haben doch gerade dieses Jahr gelernt,"
+    },
+    {
+      "start": 2499.81,
+      "end": 2503.29,
+      "text": "dass diese Einteilung der Welt in Schwellenländer"
+    },
+    {
+      "start": 2503.29,
+      "end": 2506.05,
+      "text": "und Industrieländer eigentlich völlig überholt ist"
+    },
+    {
+      "start": 2506.05,
+      "end": 2507.97,
+      "text": "von der Realität der Börse."
+    },
+    {
+      "start": 2507.97,
+      "end": 2512.29,
+      "text": "Denn drei Unternehmen aus so genannten Schwellenländern,"
+    },
+    {
+      "start": 2512.29,
+      "end": 2515.17,
+      "text": "zumindest aus der Perspektive von MSCI,"
+    },
+    {
+      "start": 2515.17,
+      "end": 2518.85,
+      "text": "sind Protagonisten im globalen KI-Boom,"
+    },
+    {
+      "start": 2518.85,
+      "end": 2522.21,
+      "text": "ohne eine TSMC, ohne eine Samsung Electronics"
+    },
+    {
+      "start": 2522.21,
+      "end": 2524.09,
+      "text": "und ohne eine SK Heinex,"
+    },
+    {
+      "start": 2524.09,
+      "end": 2526.61,
+      "text": "würde dieser Investitionsboom in dieser Form"
+    },
+    {
+      "start": 2526.61,
+      "end": 2527.85,
+      "text": "gar nicht funktionieren,"
+    },
+    {
+      "start": 2527.85,
+      "end": 2529.65,
+      "text": "wenn man die Power gar nicht auf die Straße"
+    },
+    {
+      "start": 2529.65,
+      "end": 2532.57,
+      "text": "beziehungsweise in das Rechenzentrum kriegen würde."
+    },
+    {
+      "start": 2532.57,
+      "end": 2534.53,
+      "text": "Ja, und das zeigt doch,"
+    },
+    {
+      "start": 2534.53,
+      "end": 2538.17,
+      "text": "dass diese Unterscheidung nach Industrieländern"
+    },
+    {
+      "start": 2538.17,
+      "end": 2540.45,
+      "text": "und Schwellenländern, die überdies Jahr"
+    },
+    {
+      "start": 2540.45,
+      "end": 2543.73,
+      "text": "unter den Indexanbietern auch nicht einheitlich ist,"
+    },
+    {
+      "start": 2543.73,
+      "end": 2544.85,
+      "text": "völlig überholt ist."
+    },
+    {
+      "start": 2544.85,
+      "end": 2548.01,
+      "text": "MSCI sagt, Südkorea ist ein Schwellenland,"
+    },
+    {
+      "start": 2548.01,
+      "end": 2552.33,
+      "text": "weil da irgendwie die Währung nicht frei konvertierbar ist,"
+    },
+    {
+      "start": 2552.33,
+      "end": 2554.45,
+      "text": "der Zugang zum Kapitalmarkt eingeschränkt ist"
+    },
+    {
+      "start": 2554.45,
+      "end": 2559.09,
+      "text": "und das sowieso mit diesen Chebolts nicht so ganz transparent ist,"
+    },
+    {
+      "start": 2559.09,
+      "end": 2561.65,
+      "text": "Fuzzi sagt, na ja, das ist schon hochentwickeltes Land"
+    },
+    {
+      "start": 2561.65,
+      "end": 2563.45,
+      "text": "und gehört deswegen zu den Industrieländern."
+    },
+    {
+      "start": 2563.45,
+      "end": 2565.25,
+      "text": "Aber ganz offen, wenn ich sage,"
+    },
+    {
+      "start": 2565.25,
+      "end": 2568.57,
+      "text": "ich möchte global Aktienmärkte investieren,"
+    },
+    {
+      "start": 2568.57,
+      "end": 2570.41,
+      "text": "ist mir persönlich doch egal,"
+    },
+    {
+      "start": 2570.41,
+      "end": 2573.25,
+      "text": "was jetzt ein Indexanbieter dazu sagt,"
+    },
+    {
+      "start": 2573.25,
+      "end": 2574.77,
+      "text": "wo der das klassifiziert,"
+    },
+    {
+      "start": 2574.77,
+      "end": 2576.57,
+      "text": "sondern ich will die ganze Welt,"
+    },
+    {
+      "start": 2576.57,
+      "end": 2578.81,
+      "text": "für mich ist das Moto One World One Index"
+    },
+    {
+      "start": 2578.81,
+      "end": 2581.37,
+      "text": "und deswegen sind wir im All Country World,"
+    },
+    {
+      "start": 2581.37,
+      "end": 2584.25,
+      "text": "glaube ich, sehr, sehr gut aufgehoben."
+    },
+    {
+      "start": 2584.25,
+      "end": 2587.53,
+      "text": "Denn die Erfahrung dieses Jahres aller Spätestens"
+    },
+    {
+      "start": 2587.53,
+      "end": 2591.25,
+      "text": "ist eben, es gibt in jedem Land der Welt"
+    },
+    {
+      "start": 2591.25,
+      "end": 2593.41,
+      "text": "und der Umständen, Unternehmen,"
+    },
+    {
+      "start": 2593.41,
+      "end": 2597.57,
+      "text": "die das Potenzial haben, global relevant zu sein,"
+    },
+    {
+      "start": 2597.57,
+      "end": 2598.65,
+      "text": "für globale Trends."
+    },
+    {
+      "start": 2598.65,
+      "end": 2601.21,
+      "text": "Das haben wir bei TSMC und SK Heidigs jetzt gesehen."
+    },
+    {
+      "start": 2601.21,
+      "end": 2604.41,
+      "text": "Das kann aber auch durchaus in anderen Branchen passieren,"
+    },
+    {
+      "start": 2604.41,
+      "end": 2609.93,
+      "text": "wenn wir beispielsweise mal an Mining oder an Rohstoffe denken."
+    },
+    {
+      "start": 2609.93,
+      "end": 2614.45,
+      "text": "Also Brasilien ist ja momentan sowieso durch die Wahl"
+    },
+    {
+      "start": 2614.45,
+      "end": 2618.77,
+      "text": "und die extremen Ausschläge da sehr stark auf der Agenda,"
+    },
+    {
+      "start": 2618.77,
+      "end": 2622.01,
+      "text": "gibt übrigens in den USA auch einen dreifach gehebelten Brasil ETF."
+    },
+    {
+      "start": 2622.01,
+      "end": 2623.89,
+      "text": "Der hat am Montag da nicht so viel Freude gemacht."
+    },
+    {
+      "start": 2623.89,
+      "end": 2626.97,
+      "text": "Das habe ich mitgekriegt, ja."
+    },
+    {
+      "start": 2626.97,
+      "end": 2630.25,
+      "text": "Wenn man jetzt auch was Fahrtabhängigkeit ist,"
+    },
+    {
+      "start": 2630.25,
+      "end": 2632.41,
+      "text": "aber wer sagt uns denn nicht,"
+    },
+    {
+      "start": 2632.41,
+      "end": 2635.53,
+      "text": "dass in fünf Jahren vielleicht nicht in einer anders"
+    },
+    {
+      "start": 2635.53,
+      "end": 2637.85,
+      "text": "geopolitisch aufgestellten Welt Brasilien"
+    },
+    {
+      "start": 2637.85,
+      "end": 2639.17,
+      "text": "mit seinem Rohstoff-Reichtum,"
+    },
+    {
+      "start": 2639.17,
+      "end": 2643.89,
+      "text": "seinen Müll-Reichtum nicht plötzlich 10%"
+    },
+    {
+      "start": 2643.89,
+      "end": 2646.13,
+      "text": "vom Schwellenländer-Index hat,"
+    },
+    {
+      "start": 2646.13,
+      "end": 2651.09,
+      "text": "wovon dann alleine der Anteil von Petrobras 4% ist."
+    },
+    {
+      "start": 2651.09,
+      "end": 2654.13,
+      "text": "We simply don't know und mit so einem Index,"
+    },
+    {
+      "start": 2654.13,
+      "end": 2657.17,
+      "text": "der nicht vorher diese Ausschliesseritis macht,"
+    },
+    {
+      "start": 2657.17,
+      "end": 2659.65,
+      "text": "sondern der einfach die ganze Welt hat,"
+    },
+    {
+      "start": 2659.65,
+      "end": 2662.21,
+      "text": "ist das, glaube ich, sehr, sehr gut abgedeckt."
+    },
+    {
+      "start": 2662.21,
+      "end": 2666.69,
+      "text": "Insofern bin ich bei den Vergleichen"
+    },
+    {
+      "start": 2666.69,
+      "end": 2669.53,
+      "text": "erst mal sehr, sehr zurückhaltend."
+    },
+    {
+      "start": 2669.53,
+      "end": 2674.57,
+      "text": "Ich glaube, solche Dinge wie Tracking Error und so was zu vergleichen,"
+    },
+    {
+      "start": 2674.57,
+      "end": 2678.69,
+      "text": "ist aufgrund der wirklich kurzen Datenhistorie"
+    },
+    {
+      "start": 2678.69,
+      "end": 2680.69,
+      "text": "erst mal schwierig."
+    },
+    {
+      "start": 2680.69,
+      "end": 2683.29,
+      "text": "Wir könnten sicherlich sagen, wir haben bisher,"
+    },
+    {
+      "start": 2683.29,
+      "end": 2687.05,
+      "text": "seit es Kalumbo gibt,"
+    },
+    {
+      "start": 2687.05,
+      "end": 2690.41,
+      "text": "ein sehr gutes Tracking gezeigt,"
+    },
+    {
+      "start": 2690.41,
+      "end": 2693.73,
+      "text": "auch was diese tägliche Entwicklung angeht"
+    },
+    {
+      "start": 2693.73,
+      "end": 2697.05,
+      "text": "und was natürlich auch noch mal eine Besonderheit ist"
+    },
+    {
+      "start": 2697.05,
+      "end": 2700.53,
+      "text": "in der Abgrenzung jetzt nicht so sehr auf Produktebene,"
+    },
+    {
+      "start": 2700.53,
+      "end": 2704.21,
+      "text": "sondern schon auf Index-Ebene ist halt die Währung,"
+    },
+    {
+      "start": 2704.21,
+      "end": 2708.13,
+      "text": "dass wir eben beim Kalumbo in Euro finanzieren."
+    },
+    {
+      "start": 2708.13,
+      "end": 2712.81,
+      "text": "Das ist ja spannend, spannend."
+    },
+    {
+      "start": 2712.81,
+      "end": 2716.25,
+      "text": "Die nächste Rubrik heißt Scalable Capital."
+    },
+    {
+      "start": 2716.25,
+      "end": 2719.53,
+      "text": "Wir haben schon mal am Anfang festgestellt,"
+    },
+    {
+      "start": 2719.57,
+      "end": 2722.25,
+      "text": "dass du bist Chief Economist bei Scalable Capital."
+    },
+    {
+      "start": 2722.25,
+      "end": 2724.25,
+      "text": "Jemand wollte noch mal genauer wissen,"
+    },
+    {
+      "start": 2724.25,
+      "end": 2727.21,
+      "text": "wie sieht denn genau dein Alltag aus als Chief Economist."
+    },
+    {
+      "start": 2727.21,
+      "end": 2728.85,
+      "text": "Du hast schon mal gesagt, die Rolle ist anders,"
+    },
+    {
+      "start": 2728.85,
+      "end": 2731.01,
+      "text": "als man es sich vielleicht an der Privatbahn kennt."
+    },
+    {
+      "start": 2731.01,
+      "end": 2735.49,
+      "text": "Ja, also mein Alter heute sah so aus,"
+    },
+    {
+      "start": 2735.49,
+      "end": 2742.29,
+      "text": "dass ich um irgendwie 5.30 Uhr wach war,"
+    },
+    {
+      "start": 2742.29,
+      "end": 2746.73,
+      "text": "dann erst meine übliche Morgenlektüre gemacht habe,"
+    },
+    {
+      "start": 2746.73,
+      "end": 2750.97,
+      "text": "also F.T. und Wall Street Journal dann festgestellt habe,"
+    },
+    {
+      "start": 2750.97,
+      "end": 2755.25,
+      "text": "dass mir ein Journalist in der Nacht eine WhatsApp-Nachricht geschickt hat,"
+    },
+    {
+      "start": 2755.25,
+      "end": 2761.01,
+      "text": "wo er um Einordnungen zum bevorstehenden Börsengang von Anthropic barnt,"
+    },
+    {
+      "start": 2761.01,
+      "end": 2763.01,
+      "text": "wo ich dann gedacht habe, ach du Kacke,"
+    },
+    {
+      "start": 2763.01,
+      "end": 2765.49,
+      "text": "da habe ich eigentlich gar keine Kapazitäten für,"
+    },
+    {
+      "start": 2765.49,
+      "end": 2769.73,
+      "text": "aber dann habe ich mich eben um 7 Uhr an den Schreiblicht gesetzt"
+    },
+    {
+      "start": 2769.73,
+      "end": 2772.01,
+      "text": "und dachte, na ja, wenn ich jetzt schon was schreibe,"
+    },
+    {
+      "start": 2772.01,
+      "end": 2773.73,
+      "text": "dann wird es halt ein bisschen umfangreicher,"
+    },
+    {
+      "start": 2773.73,
+      "end": 2776.13,
+      "text": "weil man wird das vielleicht auch anderweitig verwenden können,"
+    },
+    {
+      "start": 2776.13,
+      "end": 2778.41,
+      "text": "dann waren es Schwups, die Wups, vier Seiten,"
+    },
+    {
+      "start": 2778.41,
+      "end": 2781.25,
+      "text": "dann war es 10.15 Uhr und dann dachte ich,"
+    },
+    {
+      "start": 2781.25,
+      "end": 2784.65,
+      "text": "okay, jetzt müsste ich ermähle ich das Nachtgewand mal ablegen,"
+    },
+    {
+      "start": 2784.65,
+      "end": 2786.53,
+      "text": "ich bin nämlich heute tatsächlich im Homeoffice,"
+    },
+    {
+      "start": 2786.53,
+      "end": 2788.13,
+      "text": "dann müsste ich das Nachtgewand ablegen"
+    },
+    {
+      "start": 2788.13,
+      "end": 2791.53,
+      "text": "und mich in einen vorzeigbaren Menschen verwandeln,"
+    },
+    {
+      "start": 2791.53,
+      "end": 2794.41,
+      "text": "eher gleich in den Mauerstraßen-Podcast, ja."
+    },
+    {
+      "start": 2794.41,
+      "end": 2797.73,
+      "text": "Das war der bisherige Tag,"
+    },
+    {
+      "start": 2797.73,
+      "end": 2800.85,
+      "text": "ansonsten, also ich pendle, wie gesagt,"
+    },
+    {
+      "start": 2800.85,
+      "end": 2804.33,
+      "text": "als im Homeoffice, wo ich vor allem dann so Dinge mache,"
+    },
+    {
+      "start": 2805.05,
+      "end": 2808.77,
+      "text": "wenn ich mich wirklich extrem konzentrieren muss,"
+    },
+    {
+      "start": 2808.77,
+      "end": 2811.29,
+      "text": "für mich allein, wenn ich den riesigen Monitor brauche,"
+    },
+    {
+      "start": 2811.29,
+      "end": 2814.49,
+      "text": "mein Monitor zu Hause ist deutlich größer als im Homeoffice"
+    },
+    {
+      "start": 2814.49,
+      "end": 2816.69,
+      "text": "oder eben bei uns im Homeoffice,"
+    },
+    {
+      "start": 2816.69,
+      "end": 2822.53,
+      "text": "wenn ich halt die Interaktion mit dem Team brauche,"
+    },
+    {
+      "start": 2822.53,
+      "end": 2825.97,
+      "text": "wenn ich natürlich Aufzeichnung mache"
+    },
+    {
+      "start": 2825.97,
+      "end": 2828.09,
+      "text": "für den Podcast, für unser Video"
+    },
+    {
+      "start": 2828.09,
+      "end": 2830.81,
+      "text": "und ansonsten bin ich relativ viel unterwegs."
+    },
+    {
+      "start": 2830.81,
+      "end": 2834.21,
+      "text": "Ja, was mir viel Spaß macht Menschen,"
+    },
+    {
+      "start": 2834.41,
+      "end": 2837.13,
+      "text": "quer durch Deutschland, teilweise auch Österreich,"
+    },
+    {
+      "start": 2837.13,
+      "end": 2840.53,
+      "text": "zu begeistern für selbstbestimmte Geldanlage,"
+    },
+    {
+      "start": 2840.53,
+      "end": 2844.17,
+      "text": "auf Messen zu gehen, auf Events zu gehen, Vorträge."
+    },
+    {
+      "start": 2844.17,
+      "end": 2847.21,
+      "text": "Ich bin viel an Universitäten unterwegs."
+    },
+    {
+      "start": 2847.21,
+      "end": 2848.65,
+      "text": "Ja, dann ist es so."
+    },
+    {
+      "start": 2848.65,
+      "end": 2852.09,
+      "text": "Mhm, spannend, spannend, hört sich auf jeden Fall spannend an."
+    },
+    {
+      "start": 2852.09,
+      "end": 2855.69,
+      "text": "Die nächsten Fragen sind auch bisschen so in Richtung Produkte,"
+    },
+    {
+      "start": 2855.69,
+      "end": 2858.93,
+      "text": "was bei Scalable geplant ist, was so kommt und so weiter."
+    },
+    {
+      "start": 2860.53,
+      "end": 2862.57,
+      "text": "Ich würde das skippen, um ehrlich zu sein, Christian,"
+    },
+    {
+      "start": 2862.61,
+      "end": 2865.69,
+      "text": "weil ich will über Marko mitgesprechen, irgendwie."
+    },
+    {
+      "start": 2865.69,
+      "end": 2868.61,
+      "text": "Also, das ist ja immer so,"
+    },
+    {
+      "start": 2868.61,
+      "end": 2873.81,
+      "text": "das ist ja immer ein bisschen schwierig zu sagen, was kommt."
+    },
+    {
+      "start": 2873.81,
+      "end": 2877.93,
+      "text": "Weil wir haben ja eine ganz klare Devise,"
+    },
+    {
+      "start": 2877.93,
+      "end": 2880.93,
+      "text": "wir kündigen nicht an, sondern wir machen."
+    },
+    {
+      "start": 2880.93,
+      "end": 2884.45,
+      "text": "Ja, und wenn wir dann was gemacht haben,"
+    },
+    {
+      "start": 2884.45,
+      "end": 2886.57,
+      "text": "dann reden wir auch sehr gerne darüber."
+    },
+    {
+      "start": 2886.57,
+      "end": 2891.33,
+      "text": "Und das ist meiner Ansicht nach die bessere Sache,"
+    },
+    {
+      "start": 2891.33,
+      "end": 2893.93,
+      "text": "als wenn du sagst, ja, also wir bringen jetzt das und das,"
+    },
+    {
+      "start": 2893.93,
+      "end": 2896.37,
+      "text": "und das kommt bis Ende Oktober."
+    },
+    {
+      "start": 2896.37,
+      "end": 2900.61,
+      "text": "Und dann stellst du fest, was ja häufig dann in so einem Produktlauf ist,"
+    },
+    {
+      "start": 2900.61,
+      "end": 2903.25,
+      "text": "okay, das Ding ist zu 99 Prozent fertig."
+    },
+    {
+      "start": 2903.25,
+      "end": 2907.49,
+      "text": "Aber an der Stelle haken wir es und diesen Haken wollen wir nicht zumuten."
+    },
+    {
+      "start": 2907.49,
+      "end": 2910.25,
+      "text": "Jetzt musst du mal um drei Tage verschieben oder um eine Woche."
+    },
+    {
+      "start": 2910.25,
+      "end": 2913.09,
+      "text": "Und dann hast du irgendwo wieder so eine Ankündigung draußen"
+    },
+    {
+      "start": 2913.09,
+      "end": 2915.53,
+      "text": "und dann denk ich mir immer, nee, das ist doch total vernünftig,"
+    },
+    {
+      "start": 2915.53,
+      "end": 2916.65,
+      "text": "wie wir das machen."
+    },
+    {
+      "start": 2916.65,
+      "end": 2919.93,
+      "text": "Ich habe das selber auch für mich sehr mühsam gelernt."
+    },
+    {
+      "start": 2919.97,
+      "end": 2924.49,
+      "text": "Ich habe früher so vor 20 Jahren auch immer gerne angekündigt,"
+    },
+    {
+      "start": 2924.49,
+      "end": 2926.49,
+      "text": "was ich alles machen werde."
+    },
+    {
+      "start": 2926.49,
+      "end": 2928.53,
+      "text": "Aber ich dachte, na ja, wenn ich es einmal angekündigt habe,"
+    },
+    {
+      "start": 2928.53,
+      "end": 2929.93,
+      "text": "dann setze ich mich unter Druck."
+    },
+    {
+      "start": 2929.93,
+      "end": 2931.81,
+      "text": "Aber das ist dann kein Posit, und dann wird es auch was."
+    },
+    {
+      "start": 2931.81,
+      "end": 2934.45,
+      "text": "Aber das ist kein positiver, kein gestalterischer Druck."
+    },
+    {
+      "start": 2934.45,
+      "end": 2939.45,
+      "text": "Insofern, ich glaube, wir haben spannende Initiativen,"
+    },
+    {
+      "start": 2939.45,
+      "end": 2942.33,
+      "text": "an denen wir sitzen, also in meinem Produktmess,"
+    },
+    {
+      "start": 2942.33,
+      "end": 2945.41,
+      "text": "ich habe mal gesehen, das ist den Scalable ETF."
+    },
+    {
+      "start": 2945.41,
+      "end": 2947.57,
+      "text": "Also nicht den Zweifach, sondern den einfach,"
+    },
+    {
+      "start": 2947.57,
+      "end": 2951.17,
+      "text": "der jetzt nicht nur als ausschütter, als Tesorierenden gibt,"
+    },
+    {
+      "start": 2951.17,
+      "end": 2954.65,
+      "text": "sondern neuerdings auch als ausschütternden ETF."
+    },
+    {
+      "start": 2954.65,
+      "end": 2959.01,
+      "text": "Wir sind natürlich dran an so Themen,"
+    },
+    {
+      "start": 2959.01,
+      "end": 2962.05,
+      "text": "die auch aus der Community gekommen sind,"
+    },
+    {
+      "start": 2962.05,
+      "end": 2966.57,
+      "text": "wie zum Beispiel so etwas wie, sagen wir mal, das Zweit-"
+    },
+    {
+      "start": 2966.57,
+      "end": 2969.41,
+      "text": "oder Drittdepot, damit man dann sowas machen kann,"
+    },
+    {
+      "start": 2969.41,
+      "end": 2974.69,
+      "text": "wie Mental Accounting, Abgrenzung von Strategien"
+    },
+    {
+      "start": 2974.69,
+      "end": 2979.61,
+      "text": "oder auch dieses FIFO-Thema elegant umgehen."
+    },
+    {
+      "start": 2979.61,
+      "end": 2985.73,
+      "text": "Ja, das ist sicherlich etwas, was gerade auch für engagierte Anleger"
+    },
+    {
+      "start": 2985.73,
+      "end": 2987.01,
+      "text": "sehr, sehr wichtig ist."
+    },
+    {
+      "start": 2987.01,
+      "end": 2990.05,
+      "text": "Und da haben wir, da wird einiges kommen,"
+    },
+    {
+      "start": 2990.05,
+      "end": 2992.97,
+      "text": "aber ich möchte mich da nicht auf ein Timeline festlegen."
+    },
+    {
+      "start": 2992.97,
+      "end": 2995.29,
+      "text": "Ja, finde ich auch gut so ehrlicherweise."
+    },
+    {
+      "start": 2995.29,
+      "end": 3000.41,
+      "text": "Von daher, lass uns über Marko-Märkte und Ausblick sprechen."
+    },
+    {
+      "start": 3000.41,
+      "end": 3003.73,
+      "text": "Passt auch, glaube ich, ganz gut."
+    },
+    {
+      "start": 3003.73,
+      "end": 3007.97,
+      "text": "Wie siehst du die Auswirkungen der aktuell steigenden US-Staatschulden"
+    },
+    {
+      "start": 3007.97,
+      "end": 3012.53,
+      "text": "langfristig auf dem Aktienmarkt und vor allem auf den US-Dollar?"
+    },
+    {
+      "start": 3012.53,
+      "end": 3016.33,
+      "text": "Naja, also auf den US-Dollar sehen wir ja momentan"
+    },
+    {
+      "start": 3016.33,
+      "end": 3020.21,
+      "text": "diese wirklich merkwürdig zweigeteilte Entwicklung"
+    },
+    {
+      "start": 3020.21,
+      "end": 3023.01,
+      "text": "zwischen dem, was alle Ökonomen sagen"
+    },
+    {
+      "start": 3023.01,
+      "end": 3025.57,
+      "text": "und dem, was an den Märkten passiert."
+    },
+    {
+      "start": 3025.57,
+      "end": 3027.65,
+      "text": "Also die Ökonomen sagen ja,"
+    },
+    {
+      "start": 3027.65,
+      "end": 3031.81,
+      "text": "insbesondere seit dem Amtsantritt von Trump,"
+    },
+    {
+      "start": 3031.89,
+      "end": 3035.21,
+      "text": "der Dollar kann eigentlich nur schwächer werden."
+    },
+    {
+      "start": 3035.21,
+      "end": 3039.17,
+      "text": "Er verliert sukzessive seinen Status als Reservewährung"
+    },
+    {
+      "start": 3039.17,
+      "end": 3041.89,
+      "text": "und wir sollten uns darauf gefasst machen,"
+    },
+    {
+      "start": 3041.89,
+      "end": 3048.25,
+      "text": "dass wir vielleicht Richtung 1.20.1.30 gehen zum Euro US-Dollar."
+    },
+    {
+      "start": 3048.25,
+      "end": 3052.57,
+      "text": "Die Realität sieht so aus, dass wir jetzt bei 1.11. sind."
+    },
+    {
+      "start": 3052.57,
+      "end": 3055.73,
+      "text": "Das ist doch ganz interessant mal wieder,"
+    },
+    {
+      "start": 3055.73,
+      "end": 3058.45,
+      "text": "was mich übrigens auch wieder die Debut lehrt."
+    },
+    {
+      "start": 3058.45,
+      "end": 3061.17,
+      "text": "Vorsichtig ist daran mit den Prognosen."
+    },
+    {
+      "start": 3061.17,
+      "end": 3065.81,
+      "text": "Ich habe auch dieses Narrativ, ehrlich gesagt, nicht verstanden."
+    },
+    {
+      "start": 3065.81,
+      "end": 3069.41,
+      "text": "Natürlich, dass der Dollar als Leitwährung"
+    },
+    {
+      "start": 3069.41,
+      "end": 3071.85,
+      "text": "immer irgendwie ein bisschen weniger wird."
+    },
+    {
+      "start": 3071.85,
+      "end": 3076.09,
+      "text": "Das kann man seit es den Euro gibt, im Grunde auch schon sehen."
+    },
+    {
+      "start": 3076.09,
+      "end": 3080.65,
+      "text": "Aber wenn wir sagen, dieser Status erodiert wirklich,"
+    },
+    {
+      "start": 3080.65,
+      "end": 3082.01,
+      "text": "dann müssen wir uns ja fragen,"
+    },
+    {
+      "start": 3082.01,
+      "end": 3085.33,
+      "text": "ja, gegen welche andere Währung soll das Ganze denn passieren?"
+    },
+    {
+      "start": 3085.33,
+      "end": 3087.05,
+      "text": "Und da kommen wir eigentlich,"
+    },
+    {
+      "start": 3087.05,
+      "end": 3089.53,
+      "text": "also wenn wir nicht gegen das britische Fund"
+    },
+    {
+      "start": 3089.53,
+      "end": 3091.17,
+      "text": "oder gegen den japanischen Yen passieren,"
+    },
+    {
+      "start": 3091.17,
+      "end": 3093.53,
+      "text": "du hast eigentlich nur zwei Wettbewerber zum Dollar."
+    },
+    {
+      "start": 3093.53,
+      "end": 3098.69,
+      "text": "Du hast einerseits den chinesischen Yuan, wo die Frage ist,"
+    },
+    {
+      "start": 3098.69,
+      "end": 3102.93,
+      "text": "kann eine Währung, die einfach nicht frei konvertierbar ist,"
+    },
+    {
+      "start": 3102.93,
+      "end": 3106.53,
+      "text": "eine globale Reservewährung sein?"
+    },
+    {
+      "start": 3106.53,
+      "end": 3108.81,
+      "text": "Da würde ich sagen, nein, kommen einige,"
+    },
+    {
+      "start": 3108.81,
+      "end": 3112.73,
+      "text": "ja, aber das kann durchaus die entscheidende Reserve"
+    },
+    {
+      "start": 3112.73,
+      "end": 3115.01,
+      "text": "und Leitwährung sein für die Bricks."
+    },
+    {
+      "start": 3115.01,
+      "end": 3119.61,
+      "text": "Also den sogenannten globalen Süden, nicht geografisch,"
+    },
+    {
+      "start": 3119.61,
+      "end": 3120.89,
+      "text": "sondern alle diejenigen,"
+    },
+    {
+      "start": 3120.89,
+      "end": 3124.89,
+      "text": "die sich von der sogenannten westlichen Welt abgehängt fühlen."
+    },
+    {
+      "start": 3124.89,
+      "end": 3127.21,
+      "text": "Da muss ich nur auch immer sagen,"
+    },
+    {
+      "start": 3127.21,
+      "end": 3130.93,
+      "text": "wenn ich diese Bricks-Konferenzen verfolge,"
+    },
+    {
+      "start": 3130.93,
+      "end": 3133.77,
+      "text": "da war ja jetzt wieder eine, bestelle ich fest,"
+    },
+    {
+      "start": 3133.77,
+      "end": 3136.17,
+      "text": "das ist irgendwie so eine Zweckemeinschaft,"
+    },
+    {
+      "start": 3136.17,
+      "end": 3140.17,
+      "text": "so ein Interessensverbund, das ist so ein Projekt gezogen."
+    },
+    {
+      "start": 3140.17,
+      "end": 3143.37,
+      "text": "Die sind schon sehr, sehr heterogen"
+    },
+    {
+      "start": 3143.45,
+      "end": 3145.65,
+      "text": "und ich glaube nicht, dass es da aus einem wirklichen"
+    },
+    {
+      "start": 3145.65,
+      "end": 3148.29,
+      "text": "solchen Währungsraum geben lassen kann."
+    },
+    {
+      "start": 3148.29,
+      "end": 3151.85,
+      "text": "Das andere wäre dann halt der Euro, aber naja,"
+    },
+    {
+      "start": 3151.85,
+      "end": 3156.81,
+      "text": "also der Euro ist halt auch gerade jetzt durch die Situation"
+    },
+    {
+      "start": 3156.81,
+      "end": 3160.13,
+      "text": "auch in Frankreich sowieso nicht unbedingt"
+    },
+    {
+      "start": 3160.13,
+      "end": 3162.85,
+      "text": "ein Hort der Stabilität, wenn wir da die Situation haben,"
+    },
+    {
+      "start": 3162.85,
+      "end": 3164.85,
+      "text": "dass da eine ECB vielleicht früher oder später"
+    },
+    {
+      "start": 3164.85,
+      "end": 3168.37,
+      "text": "doch wieder einspringen muss und retten muss,"
+    },
+    {
+      "start": 3168.37,
+      "end": 3171.25,
+      "text": "dann ist das nicht unbedingt etwas, wo ich sage,"
+    },
+    {
+      "start": 3171.25,
+      "end": 3174.85,
+      "text": "das ist für den Status als Reservewährung total vorteilhaft."
+    },
+    {
+      "start": 3174.85,
+      "end": 3181.17,
+      "text": "Außerdem fehlt einfach der globale Euro-Bondmarkt."
+    },
+    {
+      "start": 3181.17,
+      "end": 3186.37,
+      "text": "Der US-Staatsanleihen haben einfach durch ihre Marktgröße,"
+    },
+    {
+      "start": 3186.37,
+      "end": 3188.37,
+      "text": "Marktbreite, Markttiefe,"
+    },
+    {
+      "start": 3188.37,
+      "end": 3192.49,
+      "text": "ein ganz anderes Gewicht als die Euro-Anleihen,"
+    },
+    {
+      "start": 3192.49,
+      "end": 3194.57,
+      "text": "die eben dann doch von einzelnen Staaten kommen."
+    },
+    {
+      "start": 3194.57,
+      "end": 3197.77,
+      "text": "Und wenn man also ein Gewicht auf Augenhöhe schaffen wollte,"
+    },
+    {
+      "start": 3197.77,
+      "end": 3199.77,
+      "text": "dann muss man über Euro-Bonds reden,"
+    },
+    {
+      "start": 3199.77,
+      "end": 3204.01,
+      "text": "was wir aus guten Gründen immer wieder verschoben haben."
+    },
+    {
+      "start": 3204.01,
+      "end": 3207.01,
+      "text": "Aber wer das eine nicht will,"
+    },
+    {
+      "start": 3207.01,
+      "end": 3208.61,
+      "text": "der darf auch nicht das andere fordern,"
+    },
+    {
+      "start": 3208.61,
+      "end": 3211.01,
+      "text": "dass wir hier einen ebenbürtigen Kapitalmarkt haben."
+    },
+    {
+      "start": 3211.01,
+      "end": 3215.89,
+      "text": "Und insofern, ich sehe die Dramatik beim US-Dollar nicht."
+    },
+    {
+      "start": 3215.89,
+      "end": 3219.61,
+      "text": "Er gehört für mich ins Währungs-Portfolio dazu."
+    },
+    {
+      "start": 3219.61,
+      "end": 3222.85,
+      "text": "Ich würde keine US-Dollar-Anleihen ungehetsch kaufen,"
+    },
+    {
+      "start": 3222.85,
+      "end": 3225.77,
+      "text": "weil ich meine, dass ich durch US-Aktien ausreichend"
+    },
+    {
+      "start": 3225.77,
+      "end": 3227.77,
+      "text": "zwerens Exposure da habe."
+    },
+    {
+      "start": 3227.77,
+      "end": 3229.77,
+      "text": "Aber das ist ein anderes Thema."
+    },
+    {
+      "start": 3229.77,
+      "end": 3233.77,
+      "text": "Und zur Verschuldung,"
+    },
+    {
+      "start": 3233.77,
+      "end": 3236.77,
+      "text": "das wird natürlich immer gravierender,"
+    },
+    {
+      "start": 3236.77,
+      "end": 3238.77,
+      "text": "aber nicht nur in den USA,"
+    },
+    {
+      "start": 3238.77,
+      "end": 3240.77,
+      "text": "sondern in allen Industrieländern,"
+    },
+    {
+      "start": 3240.77,
+      "end": 3242.77,
+      "text": "haben wir zu hohe Verschuldungsraten."
+    },
+    {
+      "start": 3242.77,
+      "end": 3244.77,
+      "text": "Wir haben jetzt von den Märkten"
+    },
+    {
+      "start": 3244.77,
+      "end": 3249.77,
+      "text": "erstmals wirklich einen breiten Dämpfer bekommen"
+    },
+    {
+      "start": 3249.77,
+      "end": 3251.77,
+      "text": "durch den Renditeanstieg,"
+    },
+    {
+      "start": 3251.77,
+      "end": 3254.77,
+      "text": "was eine ganz klare Aufforderung dafür ist,"
+    },
+    {
+      "start": 3254.77,
+      "end": 3256.77,
+      "text": "Haushalte zu konsolidieren."
+    },
+    {
+      "start": 3256.77,
+      "end": 3258.77,
+      "text": "Gleichzeitig sehen wir aber auch,"
+    },
+    {
+      "start": 3258.77,
+      "end": 3261.77,
+      "text": "dass die globalen Investoren,"
+    },
+    {
+      "start": 3261.77,
+      "end": 3264.77,
+      "text": "also diese sogenannten Bond-Wächter,"
+    },
+    {
+      "start": 3264.77,
+      "end": 3267.77,
+      "text": "da auch nicht restlos konsequent sind."
+    },
+    {
+      "start": 3267.77,
+      "end": 3270.77,
+      "text": "Denn als wir in den letzten zwei Wochen"
+    },
+    {
+      "start": 3270.77,
+      "end": 3273.77,
+      "text": "so ein bisschen ruckeln hatten bei Technologieaktien,"
+    },
+    {
+      "start": 3273.77,
+      "end": 3275.77,
+      "text": "manche Medien haben ja schon"
+    },
+    {
+      "start": 3275.77,
+      "end": 3278.77,
+      "text": "von einem Ausverkauf bei Technologieaktien gesprochen,"
+    },
+    {
+      "start": 3278.77,
+      "end": 3279.77,
+      "text": "da mussten wir sehen,"
+    },
+    {
+      "start": 3279.77,
+      "end": 3281.77,
+      "text": "plötzlich waren Staatsanleihen,"
+    },
+    {
+      "start": 3281.77,
+      "end": 3283.77,
+      "text": "vor allem US-Staatsanleihen, aber auch Deutsche,"
+    },
+    {
+      "start": 3283.77,
+      "end": 3285.77,
+      "text": "die wieder als sichere Hafen begehrt,"
+    },
+    {
+      "start": 3285.77,
+      "end": 3287.77,
+      "text": "wenn es hart auf hart kommt an den Aktienmärkten,"
+    },
+    {
+      "start": 3287.77,
+      "end": 3290.77,
+      "text": "da sind die Renditen nämlich wieder zurückgegangen."
+    },
+    {
+      "start": 3290.77,
+      "end": 3292.77,
+      "text": "Insofern, ja, die Warnungen sind da,"
+    },
+    {
+      "start": 3292.77,
+      "end": 3295.77,
+      "text": "die Warnungen werden sicherlich auch zunehmend"
+    },
+    {
+      "start": 3295.77,
+      "end": 3298.77,
+      "text": "in Form, dass Investoren höhere Rendite"
+    },
+    {
+      "start": 3298.77,
+      "end": 3300.77,
+      "text": "einfordern werden,"
+    },
+    {
+      "start": 3300.77,
+      "end": 3302.77,
+      "text": "damit auch höhere Risikoprämien."
+    },
+    {
+      "start": 3302.77,
+      "end": 3303.77,
+      "text": "Aber ich sehe nicht,"
+    },
+    {
+      "start": 3303.77,
+      "end": 3305.77,
+      "text": "dass wir jetzt kurzfristig hier"
+    },
+    {
+      "start": 3305.77,
+      "end": 3307.77,
+      "text": "eine Eskalation der globalen"
+    },
+    {
+      "start": 3307.77,
+      "end": 3309.77,
+      "text": "Schuldenkrise vor uns haben."
+    },
+    {
+      "start": 3309.77,
+      "end": 3312.77,
+      "text": "Gleichwohl steigende Zinsen werden,"
+    },
+    {
+      "start": 3312.77,
+      "end": 3314.77,
+      "text": "werden dafür sorgen,"
+    },
+    {
+      "start": 3314.77,
+      "end": 3316.77,
+      "text": "dass manche Unternehmen"
+    },
+    {
+      "start": 3316.77,
+      "end": 3318.77,
+      "text": "umdenken müssen,"
+    },
+    {
+      "start": 3318.77,
+      "end": 3320.77,
+      "text": "sich auch von ihrem Finanzgebaren"
+    },
+    {
+      "start": 3320.77,
+      "end": 3322.77,
+      "text": "neu positionieren müssen"
+    },
+    {
+      "start": 3322.77,
+      "end": 3325.77,
+      "text": "und haben natürlich auch erhebliche"
+    },
+    {
+      "start": 3325.77,
+      "end": 3327.77,
+      "text": "Rückkopplungseffekte"
+    },
+    {
+      "start": 3327.77,
+      "end": 3329.77,
+      "text": "auf die privaten Verbraucher."
+    },
+    {
+      "start": 3329.77,
+      "end": 3332.77,
+      "text": "Insbesondere, was so Kreditkarten"
+    },
+    {
+      "start": 3332.77,
+      "end": 3334.77,
+      "text": "Zinsen und Bauzinsen angeht."
+    },
+    {
+      "start": 3337.77,
+      "end": 3338.77,
+      "text": "Thema KI,"
+    },
+    {
+      "start": 3338.77,
+      "end": 3340.77,
+      "text": "wir haben schon ein bisschen dazu gesprochen,"
+    },
+    {
+      "start": 3340.77,
+      "end": 3342.77,
+      "text": "wie sieht es deiner Meinung nach aus?"
+    },
+    {
+      "start": 3342.77,
+      "end": 3344.77,
+      "text": "Wird das eher krisenhaft enden"
+    },
+    {
+      "start": 3344.77,
+      "end": 3346.77,
+      "text": "oder einfach abflachen, der Hype?"
+    },
+    {
+      "start": 3348.77,
+      "end": 3351.77,
+      "text": "Ein solcher Investitionsboom,"
+    },
+    {
+      "start": 3351.77,
+      "end": 3353.77,
+      "text": "der wird nicht einfach"
+    },
+    {
+      "start": 3353.77,
+      "end": 3355.77,
+      "text": "so geordnet abflachen,"
+    },
+    {
+      "start": 3355.77,
+      "end": 3358.77,
+      "text": "sondern das"
+    },
+    {
+      "start": 3358.77,
+      "end": 3360.77,
+      "text": "kann schon erheblich ruckeln."
+    },
+    {
+      "start": 3360.77,
+      "end": 3362.77,
+      "text": "Wer dort das erste Mal in der Geschichte,"
+    },
+    {
+      "start": 3362.77,
+      "end": 3364.77,
+      "text": "dass so ein Investitionsboom"
+    },
+    {
+      "start": 3364.77,
+      "end": 3367.77,
+      "text": "wirklich ohne großartige Zuckungen"
+    },
+    {
+      "start": 3367.77,
+      "end": 3369.77,
+      "text": "von links unten nach rechts oben"
+    },
+    {
+      "start": 3369.77,
+      "end": 3371.77,
+      "text": "einfach so durchläuft,"
+    },
+    {
+      "start": 3371.77,
+      "end": 3373.77,
+      "text": "mit einer exponentiellen Steigerung,"
+    },
+    {
+      "start": 3373.77,
+      "end": 3375.77,
+      "text": "wie wir sie nie gesehen haben."
+    },
+    {
+      "start": 3375.77,
+      "end": 3377.77,
+      "text": "Also nicht beim Eisenbahnbau,"
+    },
+    {
+      "start": 3377.77,
+      "end": 3379.77,
+      "text": "nicht bei der Elektrifizierung,"
+    },
+    {
+      "start": 3379.77,
+      "end": 3381.77,
+      "text": "nicht bei der Industrialisierung,"
+    },
+    {
+      "start": 3381.77,
+      "end": 3383.77,
+      "text": "nicht beim Ausbau des Internets."
+    },
+    {
+      "start": 3383.77,
+      "end": 3385.77,
+      "text": "Und jetzt bei KI ist einfach klar,"
+    },
+    {
+      "start": 3385.77,
+      "end": 3387.77,
+      "text": "weil man sagt, das ist das letzte Mal,"
+    },
+    {
+      "start": 3387.77,
+      "end": 3389.77,
+      "text": "das wird jetzt so einfach gerade durchlaufen."
+    },
+    {
+      "start": 3389.77,
+      "end": 3391.77,
+      "text": "Also glaube ich nicht."
+    },
+    {
+      "start": 3391.77,
+      "end": 3393.77,
+      "text": "Und wir müssen uns immer darauf gefasst machen,"
+    },
+    {
+      "start": 3393.77,
+      "end": 3395.77,
+      "text": "dass diese ganzen Narrative"
+    },
+    {
+      "start": 3395.77,
+      "end": 3397.77,
+      "text": "einfach mal auf den Prüfstand kommt."
+    },
+    {
+      "start": 3397.77,
+      "end": 3399.77,
+      "text": "Das gehört ja zur Wahrheit,"
+    },
+    {
+      "start": 3399.77,
+      "end": 3401.77,
+      "text": "seit 30.11.2022,"
+    },
+    {
+      "start": 3401.77,
+      "end": 3403.77,
+      "text": "seit ChatGPT"
+    },
+    {
+      "start": 3403.77,
+      "end": 3405.77,
+      "text": "lanciert wurde,"
+    },
+    {
+      "start": 3405.77,
+      "end": 3407.77,
+      "text": "seit das KI-Narrativ die Börsen regiert,"
+    },
+    {
+      "start": 3407.77,
+      "end": 3409.77,
+      "text": "haben wir"
+    },
+    {
+      "start": 3409.77,
+      "end": 3411.77,
+      "text": "keinen ernsthaften Check"
+    },
+    {
+      "start": 3411.77,
+      "end": 3413.77,
+      "text": "des Narratives gehabt,"
+    },
+    {
+      "start": 3413.77,
+      "end": 3415.77,
+      "text": "der Gestalt, dass man einfach mal sagt,"
+    },
+    {
+      "start": 3415.77,
+      "end": 3417.77,
+      "text": "jetzt gehen auch mal die Bewertungen,"
+    },
+    {
+      "start": 3417.77,
+      "end": 3419.77,
+      "text": "die Börsenwerte"
+    },
+    {
+      "start": 3419.77,
+      "end": 3421.77,
+      "text": "entsprechend runter."
+    },
+    {
+      "start": 3421.77,
+      "end": 3423.77,
+      "text": "20-30% Korrektur, haben wir nicht gesehen."
+    },
+    {
+      "start": 3423.77,
+      "end": 3425.77,
+      "text": "Wir haben solche Korrekturen gehabt,"
+    },
+    {
+      "start": 3425.77,
+      "end": 3427.77,
+      "text": "durch Trump und seine Zölle."
+    },
+    {
+      "start": 3427.77,
+      "end": 3429.77,
+      "text": "Dann haben wir irgendwie Ruckeln gehabt"
+    },
+    {
+      "start": 3429.77,
+      "end": 3431.77,
+      "text": "im Zuge des Iran Krieges,"
+    },
+    {
+      "start": 3431.77,
+      "end": 3433.77,
+      "text": "aber wir haben doch jetzt nicht wirklich"
+    },
+    {
+      "start": 3433.77,
+      "end": 3435.77,
+      "text": "mal einfach diese Korrektur,"
+    },
+    {
+      "start": 3435.77,
+      "end": 3437.77,
+      "text": "dieses Innerhalten gehabt."
+    },
+    {
+      "start": 3437.77,
+      "end": 3439.77,
+      "text": "Und das kann jederzeit kommen,"
+    },
+    {
+      "start": 3439.77,
+      "end": 3441.77,
+      "text": "aber darauf zu spekulieren,"
+    },
+    {
+      "start": 3441.77,
+      "end": 3443.77,
+      "text": "wo das auf der Zeitachse ist,"
+    },
+    {
+      "start": 3443.77,
+      "end": 3445.77,
+      "text": "da wäre ich sehr, sehr vorsichtig."
+    },
+    {
+      "start": 3445.77,
+      "end": 3447.77,
+      "text": "Worauf man meiner Ansicht nach"
+    },
+    {
+      "start": 3447.77,
+      "end": 3449.77,
+      "text": "sehr genau schauen sollte,"
+    },
+    {
+      "start": 3449.77,
+      "end": 3451.77,
+      "text": "das ist einerseits natürlich"
+    },
+    {
+      "start": 3451.77,
+      "end": 3453.77,
+      "text": "der Kapitalhunger."
+    },
+    {
+      "start": 3453.77,
+      "end": 3455.77,
+      "text": "Irgendwo muss dieses Geld,"
+    },
+    {
+      "start": 3455.77,
+      "end": 3457.77,
+      "text": "was die Hyperscaler"
+    },
+    {
+      "start": 3457.77,
+      "end": 3459.77,
+      "text": "und die LLM-Entwickler"
+    },
+    {
+      "start": 3459.77,
+      "end": 3461.77,
+      "text": "einsammeln wollen,"
+    },
+    {
+      "start": 3461.77,
+      "end": 3463.77,
+      "text": "irgendwo muss das herkommen"
+    },
+    {
+      "start": 3463.77,
+      "end": 3465.77,
+      "text": "und"
+    },
+    {
+      "start": 3465.77,
+      "end": 3467.77,
+      "text": "also alleine"
+    },
+    {
+      "start": 3467.77,
+      "end": 3469.77,
+      "text": "Meta 95 Milliarden"
+    },
+    {
+      "start": 3469.77,
+      "end": 3471.77,
+      "text": "und dagegen dann auch noch"
+    },
+    {
+      "start": 3471.77,
+      "end": 3473.77,
+      "text": "Anthropic mit vielleicht mehr"
+    },
+    {
+      "start": 3473.77,
+      "end": 3475.77,
+      "text": "als 100 Milliarden,"
+    },
+    {
+      "start": 3475.77,
+      "end": 3477.77,
+      "text": "das alles relativ kurzfristig,"
+    },
+    {
+      "start": 3477.77,
+      "end": 3479.77,
+      "text": "das muss man erstmal stemmen,"
+    },
+    {
+      "start": 3479.77,
+      "end": 3481.77,
+      "text": "kann in der Begeisterung durchaus gehen,"
+    },
+    {
+      "start": 3481.77,
+      "end": 3483.77,
+      "text": "das sind eben nicht die einzigen"
+    },
+    {
+      "start": 3483.77,
+      "end": 3485.77,
+      "text": "und man sollte auch in den USA"
+    },
+    {
+      "start": 3485.77,
+      "end": 3487.77,
+      "text": "auf das Thema Regulierung schauen."
+    },
+    {
+      "start": 3487.77,
+      "end": 3489.77,
+      "text": "Das schreibt mir ein bisschen"
+    },
+    {
+      "start": 3489.77,
+      "end": 3491.77,
+      "text": "unterrepräsentiert"
+    },
+    {
+      "start": 3491.77,
+      "end": 3493.77,
+      "text": "in der Diskussion"
+    },
+    {
+      "start": 3493.77,
+      "end": 3495.77,
+      "text": "auch hier in Deutschland."
+    },
+    {
+      "start": 3495.77,
+      "end": 3497.77,
+      "text": "Wir sehen in den USA ein erhebliches Skepsis"
+    },
+    {
+      "start": 3497.77,
+      "end": 3499.77,
+      "text": "in weiten Teilen der Bevölkerung"
+    },
+    {
+      "start": 3499.77,
+      "end": 3501.77,
+      "text": "gegenüber KI,"
+    },
+    {
+      "start": 3501.77,
+      "end": 3503.77,
+      "text": "insbesondere gegenüber reichen Zentren."
+    },
+    {
+      "start": 3503.77,
+      "end": 3505.77,
+      "text": "Das ist natürlich immer so,"
+    },
+    {
+      "start": 3505.77,
+      "end": 3507.77,
+      "text": "wenn da so ein Koloss gebaut wird,"
+    },
+    {
+      "start": 3507.77,
+      "end": 3509.77,
+      "text": "finden das Leute nie toll."
+    },
+    {
+      "start": 3509.77,
+      "end": 3511.77,
+      "text": "Wir wollen mal backyard,"
+    },
+    {
+      "start": 3511.77,
+      "end": 3513.77,
+      "text": "überall aber nicht hier,"
+    },
+    {
+      "start": 3513.77,
+      "end": 3515.77,
+      "text": "aber wir sehen auch in den Umfragen,"
+    },
+    {
+      "start": 3515.77,
+      "end": 3517.77,
+      "text": "dass die Skepsis über diese lokalen Themen"
+    },
+    {
+      "start": 3517.77,
+      "end": 3519.77,
+      "text": "hinausgeht."
+    },
+    {
+      "start": 3519.77,
+      "end": 3521.77,
+      "text": "Das ist natürlich etwas,"
+    },
+    {
+      "start": 3521.77,
+      "end": 3523.77,
+      "text": "dass politische Parteien spielen können"
+    },
+    {
+      "start": 3523.77,
+      "end": 3525.77,
+      "text": "und insbesondere die Demokraten spielen können"
+    },
+    {
+      "start": 3525.77,
+      "end": 3527.77,
+      "text": "und wenn wir einen"
+    },
+    {
+      "start": 3527.77,
+      "end": 3529.77,
+      "text": "Wechsel"
+    },
+    {
+      "start": 3529.77,
+      "end": 3531.77,
+      "text": "der Mehrheit im Kongress"
+    },
+    {
+      "start": 3531.77,
+      "end": 3533.77,
+      "text": "sehen, bei den Zwischenwahlen"
+    },
+    {
+      "start": 3533.77,
+      "end": 3535.77,
+      "text": "könnte aus der Richtung deutlich"
+    },
+    {
+      "start": 3535.77,
+      "end": 3537.77,
+      "text": "mehr Gegenwind kommen."
+    },
+    {
+      "start": 3537.77,
+      "end": 3539.77,
+      "text": "Insbesondere, weil natürlich auch schon"
+    },
+    {
+      "start": 3539.77,
+      "end": 3541.77,
+      "text": "die großen Hyperscaler"
+    },
+    {
+      "start": 3541.77,
+      "end": 3543.77,
+      "text": "über"
+    },
+    {
+      "start": 3543.77,
+      "end": 3545.77,
+      "text": "Mittel aus dem operativen Geschäft verfügen,"
+    },
+    {
+      "start": 3545.77,
+      "end": 3547.77,
+      "text": "dass sie da"
+    },
+    {
+      "start": 3547.77,
+      "end": 3549.77,
+      "text": "noch sehr, sehr lange"
+    },
+    {
+      "start": 3549.77,
+      "end": 3551.77,
+      "text": "sehr hohe Investitionen"
+    },
+    {
+      "start": 3551.77,
+      "end": 3553.77,
+      "text": "tätigen können, aber es kann"
+    },
+    {
+      "start": 3553.77,
+      "end": 3555.77,
+      "text": "die Wahrnehmung dieses Booms"
+    },
+    {
+      "start": 3555.77,
+      "end": 3557.77,
+      "text": "und der Geschwindigkeit"
+    },
+    {
+      "start": 3557.77,
+      "end": 3559.77,
+      "text": "deutlich verändern."
+    },
+    {
+      "start": 3559.77,
+      "end": 3561.77,
+      "text": "Das ändert nichts daran"
+    },
+    {
+      "start": 3561.77,
+      "end": 3563.77,
+      "text": "in meinen Augen des KI,"
+    },
+    {
+      "start": 3563.77,
+      "end": 3565.77,
+      "text": "dass übergelagerte Motiv ist"
+    },
+    {
+      "start": 3565.77,
+      "end": 3567.77,
+      "text": "und dass ein Unternehmen,"
+    },
+    {
+      "start": 3567.77,
+      "end": 3569.77,
+      "text": "was kein KI-Unternehmen ist,"
+    },
+    {
+      "start": 3569.77,
+      "end": 3571.77,
+      "text": "wahrscheinlich in 10 Jahren,"
+    },
+    {
+      "start": 3571.77,
+      "end": 3573.77,
+      "text": "keine Chance mehr hat,"
+    },
+    {
+      "start": 3573.77,
+      "end": 3575.77,
+      "text": "in einem MSTIO Country World Index zu sein."
+    },
+    {
+      "start": 3575.77,
+      "end": 3577.77,
+      "text": "Wow."
+    },
+    {
+      "start": 3577.77,
+      "end": 3579.77,
+      "text": "Wow."
+    },
+    {
+      "start": 3579.77,
+      "end": 3581.77,
+      "text": "Wie hat sich dein Blick"
+    },
+    {
+      "start": 3581.77,
+      "end": 3583.77,
+      "text": "auf die Welt seit dem letzten Gespräch verändert?"
+    },
+    {
+      "start": 3583.77,
+      "end": 3585.77,
+      "text": "Trump ist wieder Präsident,"
+    },
+    {
+      "start": 3585.77,
+      "end": 3587.77,
+      "text": "wir haben wieder höhere Zinsen,"
+    },
+    {
+      "start": 3587.77,
+      "end": 3589.77,
+      "text": "geopolitisches Risiko, Schulden in Europa."
+    },
+    {
+      "start": 3589.77,
+      "end": 3591.77,
+      "text": "Ich weiß,"
+    },
+    {
+      "start": 3591.77,
+      "end": 3593.77,
+      "text": "das letzte Gespräch war 2023,"
+    },
+    {
+      "start": 3593.77,
+      "end": 3595.77,
+      "text": "genau."
+    },
+    {
+      "start": 3595.77,
+      "end": 3597.77,
+      "text": "Da war die Zeitenwende"
+    },
+    {
+      "start": 3597.77,
+      "end": 3599.77,
+      "text": "schon weit fortgeschritten."
+    },
+    {
+      "start": 3599.77,
+      "end": 3601.77,
+      "text": "Da hatten wir da,"
+    },
+    {
+      "start": 3601.77,
+      "end": 3603.77,
+      "text": "also ich,"
+    },
+    {
+      "start": 3603.77,
+      "end": 3605.77,
+      "text": "mir neigt ja immer so im Rückblick"
+    },
+    {
+      "start": 3605.77,
+      "end": 3607.77,
+      "text": "dazu, Dinge zu verklären"
+    },
+    {
+      "start": 3607.77,
+      "end": 3609.77,
+      "text": "und zu sagen,"
+    },
+    {
+      "start": 3609.77,
+      "end": 3611.77,
+      "text": "ja, also die Zeitenwende kamen"
+    },
+    {
+      "start": 3611.77,
+      "end": 3613.77,
+      "text": "dann irgendwie mit Corona"
+    },
+    {
+      "start": 3613.77,
+      "end": 3615.77,
+      "text": "und als wir gehofft haben, Corona"
+    },
+    {
+      "start": 3615.77,
+      "end": 3617.77,
+      "text": "ist vorbei und alles wird wieder normal,"
+    },
+    {
+      "start": 3617.77,
+      "end": 3619.77,
+      "text": "kam dann der Ukraine-Krieg"
+    },
+    {
+      "start": 3619.77,
+      "end": 3621.77,
+      "text": "und die Energiekrise"
+    },
+    {
+      "start": 3621.77,
+      "end": 3623.77,
+      "text": "und die steigenden Zinsen"
+    },
+    {
+      "start": 3623.77,
+      "end": 3625.77,
+      "text": "und dann geht es seitdem eigentlich"
+    },
+    {
+      "start": 3625.77,
+      "end": 3627.77,
+      "text": "Schlag auf Schlag,"
+    },
+    {
+      "start": 3627.77,
+      "end": 3629.77,
+      "text": "aber also so einfach war es ja nicht."
+    },
+    {
+      "start": 3629.77,
+      "end": 3631.77,
+      "text": "Wir hatten in den Nullerjahren"
+    },
+    {
+      "start": 3631.77,
+      "end": 3633.77,
+      "text": "zwei erhebliche Disruption"
+    },
+    {
+      "start": 3633.77,
+      "end": 3635.77,
+      "text": "und wir hatten in den Zehnerjahren"
+    },
+    {
+      "start": 3635.77,
+      "end": 3637.77,
+      "text": "eine Euro-Schulden-Krise,"
+    },
+    {
+      "start": 3637.77,
+      "end": 3639.77,
+      "text": "die uns erheblich herausgefordert hat."
+    },
+    {
+      "start": 3639.77,
+      "end": 3641.77,
+      "text": "Wir hatten damals schon"
+    },
+    {
+      "start": 3641.77,
+      "end": 3643.77,
+      "text": "Trump 1, wir hatten hier in Europa"
+    },
+    {
+      "start": 3643.77,
+      "end": 3645.77,
+      "text": "die Migrationskrise."
+    },
+    {
+      "start": 3645.77,
+      "end": 3647.77,
+      "text": "Also ist alles nicht so"
+    },
+    {
+      "start": 3647.77,
+      "end": 3649.77,
+      "text": "so atokgekommen,"
+    },
+    {
+      "start": 3649.77,
+      "end": 3651.77,
+      "text": "wie man das gedacht hat."
+    },
+    {
+      "start": 3651.77,
+      "end": 3653.77,
+      "text": "Wir waren vielleicht auch"
+    },
+    {
+      "start": 3653.77,
+      "end": 3655.77,
+      "text": "gerade mit Blick auf China"
+    },
+    {
+      "start": 3655.77,
+      "end": 3657.77,
+      "text": "ein bisschen blind"
+    },
+    {
+      "start": 3657.77,
+      "end": 3659.77,
+      "text": "das Potenzial zu sehen."
+    },
+    {
+      "start": 3659.77,
+      "end": 3661.77,
+      "text": "Die Bedrohung, die von dort ausgeht,"
+    },
+    {
+      "start": 3661.77,
+      "end": 3663.77,
+      "text": "gerade für uns in Deutschland"
+    },
+    {
+      "start": 3663.77,
+      "end": 3665.77,
+      "text": "diesen, wir haben es lange"
+    },
+    {
+      "start": 3665.77,
+      "end": 3667.77,
+      "text": "auch im Glanz"
+    },
+    {
+      "start": 3667.77,
+      "end": 3669.77,
+      "text": "der deutschen Wirtschaft besonnen,"
+    },
+    {
+      "start": 3669.77,
+      "end": 3671.77,
+      "text": "die ja noch in China"
+    },
+    {
+      "start": 3671.77,
+      "end": 3673.77,
+      "text": "sehr erheblich profitiert hat."
+    },
+    {
+      "start": 3673.77,
+      "end": 3675.77,
+      "text": "Also dass wir nicht gesehen haben,"
+    },
+    {
+      "start": 3675.77,
+      "end": 3677.77,
+      "text": "naja, die haben aber doch"
+    },
+    {
+      "start": 3677.77,
+      "end": 3679.77,
+      "text": "diese strategischen Initiativen"
+    },
+    {
+      "start": 3679.77,
+      "end": 3681.77,
+      "text": "auch im Technologiebereich"
+    },
+    {
+      "start": 3681.77,
+      "end": 3683.77,
+      "text": "wirklich führend zu werden,"
+    },
+    {
+      "start": 3683.77,
+      "end": 3685.77,
+      "text": "auch im High-Tech-Maschinenbau"
+    },
+    {
+      "start": 3685.77,
+      "end": 3687.77,
+      "text": "und das feuert gerade zurück,"
+    },
+    {
+      "start": 3687.77,
+      "end": 3689.77,
+      "text": "Elektromobilität auch."
+    },
+    {
+      "start": 3689.77,
+      "end": 3691.77,
+      "text": "Kann man viel auf Regulierung schimpfen"
+    },
+    {
+      "start": 3691.77,
+      "end": 3693.77,
+      "text": "aber auch sehr viel Arroganz"
+    },
+    {
+      "start": 3693.77,
+      "end": 3695.77,
+      "text": "von Managern dabei,"
+    },
+    {
+      "start": 3695.77,
+      "end": 3697.77,
+      "text": "die das eben nicht gesehen haben."
+    },
+    {
+      "start": 3697.77,
+      "end": 3699.77,
+      "text": "Insofern, also mein Weltbild"
+    },
+    {
+      "start": 3699.77,
+      "end": 3701.77,
+      "text": "hat sich nicht geändert."
+    },
+    {
+      "start": 3701.77,
+      "end": 3703.77,
+      "text": "Ich"
+    },
+    {
+      "start": 3703.77,
+      "end": 3705.77,
+      "text": "sehe diese Disruption,"
+    },
+    {
+      "start": 3705.77,
+      "end": 3707.77,
+      "text": "ich sehe die Zeitenwende,"
+    },
+    {
+      "start": 3707.77,
+      "end": 3709.77,
+      "text": "ich sehe insgesamt die geostrategische"
+    },
+    {
+      "start": 3709.77,
+      "end": 3711.77,
+      "text": "Entwicklung als äußerst schwierig."
+    },
+    {
+      "start": 3711.77,
+      "end": 3713.77,
+      "text": "Es läuft alles darauf zu,"
+    },
+    {
+      "start": 3713.77,
+      "end": 3715.77,
+      "text": "dass wir dieses epische"
+    },
+    {
+      "start": 3715.77,
+      "end": 3717.77,
+      "text": "Regen zwischen den USA"
+    },
+    {
+      "start": 3717.77,
+      "end": 3719.77,
+      "text": "und China um die"
+    },
+    {
+      "start": 3719.77,
+      "end": 3721.77,
+      "text": "wirtschaftliche technologische,"
+    },
+    {
+      "start": 3721.77,
+      "end": 3723.77,
+      "text": "militärische und damit am Ende"
+    },
+    {
+      "start": 3723.77,
+      "end": 3725.77,
+      "text": "natürlich politische"
+    },
+    {
+      "start": 3725.77,
+      "end": 3727.77,
+      "text": "Vormatstellung in der Welt haben."
+    },
+    {
+      "start": 3727.77,
+      "end": 3729.77,
+      "text": "Dass das ein Leitmotiv ist,"
+    },
+    {
+      "start": 3729.77,
+      "end": 3731.77,
+      "text": "dass auf sehr, sehr vielen"
+    },
+    {
+      "start": 3731.77,
+      "end": 3733.77,
+      "text": "Ländern stattfindet."
+    },
+    {
+      "start": 3733.77,
+      "end": 3735.77,
+      "text": "KI ist eins davon."
+    },
+    {
+      "start": 3735.77,
+      "end": 3737.77,
+      "text": "Rohstoffe sind ein anderes davon."
+    },
+    {
+      "start": 3739.77,
+      "end": 3741.77,
+      "text": "Die Ausdehnung"
+    },
+    {
+      "start": 3741.77,
+      "end": 3743.77,
+      "text": "in anderen Bereichen der Welt,"
+    },
+    {
+      "start": 3743.77,
+      "end": 3745.77,
+      "text": "beispielsweise in Lateinamerika"
+    },
+    {
+      "start": 3745.77,
+      "end": 3747.77,
+      "text": "während drittes Spielfeld"
+    },
+    {
+      "start": 3747.77,
+      "end": 3749.77,
+      "text": "und dass wir ansonsten"
+    },
+    {
+      "start": 3749.77,
+      "end": 3751.77,
+      "text": "bei den Mittelmächten aufpassen"
+    },
+    {
+      "start": 3751.77,
+      "end": 3753.77,
+      "text": "müssen, dass man dazwischen"
+    },
+    {
+      "start": 3753.77,
+      "end": 3755.77,
+      "text": "nicht zerrieben wird"
+    },
+    {
+      "start": 3755.77,
+      "end": 3757.77,
+      "text": "und da auch entsprechend"
+    },
+    {
+      "start": 3757.77,
+      "end": 3759.77,
+      "text": "Position finden muss."
+    },
+    {
+      "start": 3759.77,
+      "end": 3761.77,
+      "text": "Sicherheitspolitischen Themen"
+    },
+    {
+      "start": 3761.77,
+      "end": 3763.77,
+      "text": "garnieren und so, wird das"
+    },
+    {
+      "start": 3763.77,
+      "end": 3765.77,
+      "text": "alles ziemlich düster."
+    },
+    {
+      "start": 3765.77,
+      "end": 3767.77,
+      "text": "Aber ich will auch mal"
+    },
+    {
+      "start": 3767.77,
+      "end": 3769.77,
+      "text": "daran erinnern, dass das ja nichts Neues ist."
+    },
+    {
+      "start": 3769.77,
+      "end": 3771.77,
+      "text": "Also zumindest nichts Neues"
+    },
+    {
+      "start": 3771.77,
+      "end": 3773.77,
+      "text": "ist, wenn man"
+    },
+    {
+      "start": 3773.77,
+      "end": 3775.77,
+      "text": "in den 70er Jahren geboren wurde."
+    },
+    {
+      "start": 3775.77,
+      "end": 3777.77,
+      "text": "Was ja bei mir der Fall ist."
+    },
+    {
+      "start": 3777.77,
+      "end": 3779.77,
+      "text": "Ich bin ja dieses Jahr 50 geworden"
+    },
+    {
+      "start": 3779.77,
+      "end": 3781.77,
+      "text": "und die ersten 14"
+    },
+    {
+      "start": 3781.77,
+      "end": 3783.77,
+      "text": "Jahre meines Lebens bin ich"
+    },
+    {
+      "start": 3783.77,
+      "end": 3785.77,
+      "text": "aufgewachsen in Zeiten des Kalten Krieges."
+    },
+    {
+      "start": 3785.77,
+      "end": 3787.77,
+      "text": "Die Nachrichten, die ich"
+    },
+    {
+      "start": 3787.77,
+      "end": 3789.77,
+      "text": "aus meiner Kindheit erinnere,"
+    },
+    {
+      "start": 3789.77,
+      "end": 3791.77,
+      "text": "waren irgendwelche"
+    },
+    {
+      "start": 3791.77,
+      "end": 3793.77,
+      "text": "Nachrüstungsthemen"
+    },
+    {
+      "start": 3793.77,
+      "end": 3795.77,
+      "text": "unter Bundeskanzler Schmidt."
+    },
+    {
+      "start": 3795.77,
+      "end": 3797.77,
+      "text": "Das ist mir"
+    },
+    {
+      "start": 3797.77,
+      "end": 3799.77,
+      "text": "in Erinnerung Friedensdemonstrationen"
+    },
+    {
+      "start": 3799.77,
+      "end": 3801.77,
+      "text": "und"
+    },
+    {
+      "start": 3801.77,
+      "end": 3803.77,
+      "text": "Stellvertreterkriege."
+    },
+    {
+      "start": 3803.77,
+      "end": 3805.77,
+      "text": "Wie beispielsweise in Afghanistan."
+    },
+    {
+      "start": 3805.77,
+      "end": 3807.77,
+      "text": "Und"
+    },
+    {
+      "start": 3807.77,
+      "end": 3809.77,
+      "text": "dazu auch Aussagen"
+    },
+    {
+      "start": 3809.77,
+      "end": 3811.77,
+      "text": "vom damaligen US-Präsident"
+    },
+    {
+      "start": 3811.77,
+      "end": 3813.77,
+      "text": "Ronald Reagan,"
+    },
+    {
+      "start": 3813.77,
+      "end": 3815.77,
+      "text": "dass"
+    },
+    {
+      "start": 3815.77,
+      "end": 3817.77,
+      "text": "man so im Kreml sitzt."
+    },
+    {
+      "start": 3817.77,
+      "end": 3819.77,
+      "text": "Das ist einfach nur"
+    },
+    {
+      "start": 3819.77,
+      "end": 3821.77,
+      "text": "eine Rückkehr in die Geschichte."
+    },
+    {
+      "start": 3821.77,
+      "end": 3823.77,
+      "text": "Und wenn man das schon mal"
+    },
+    {
+      "start": 3823.77,
+      "end": 3825.77,
+      "text": "erlebt hat, ist man vielleicht"
+    },
+    {
+      "start": 3825.77,
+      "end": 3827.77,
+      "text": "etwas gelassener, was das angeht."
+    },
+    {
+      "start": 3827.77,
+      "end": 3829.77,
+      "text": "Darüber hinaus"
+    },
+    {
+      "start": 3829.77,
+      "end": 3831.77,
+      "text": "wollen wir auch nicht vergessen,"
+    },
+    {
+      "start": 3831.77,
+      "end": 3833.77,
+      "text": "dass dieser kalte Krieg"
+    },
+    {
+      "start": 3833.77,
+      "end": 3835.77,
+      "text": "ja auch"
+    },
+    {
+      "start": 3835.77,
+      "end": 3837.77,
+      "text": "Fortschritt extrem"
+    },
+    {
+      "start": 3837.77,
+      "end": 3839.77,
+      "text": "gepusht hat."
+    },
+    {
+      "start": 3839.77,
+      "end": 3841.77,
+      "text": "Wenn wir alleine an diesen Wettlauf"
+    },
+    {
+      "start": 3841.77,
+      "end": 3843.77,
+      "text": "um die erste Mondlandung"
+    },
+    {
+      "start": 3843.77,
+      "end": 3845.77,
+      "text": "mit den ersten Menschen"
+    },
+    {
+      "start": 3845.77,
+      "end": 3847.77,
+      "text": "auf dem Mond denken,"
+    },
+    {
+      "start": 3847.77,
+      "end": 3849.77,
+      "text": "das hat ja"
+    },
+    {
+      "start": 3849.77,
+      "end": 3851.77,
+      "text": "Reserven mobilisiert."
+    },
+    {
+      "start": 3851.77,
+      "end": 3853.77,
+      "text": "Das hat technologische"
+    },
+    {
+      "start": 3853.77,
+      "end": 3855.77,
+      "text": "Sprunginnovationen"
+    },
+    {
+      "start": 3855.77,
+      "end": 3857.77,
+      "text": "hervorgerufen,"
+    },
+    {
+      "start": 3857.77,
+      "end": 3859.77,
+      "text": "die dann ja auch auf den"
+    },
+    {
+      "start": 3859.77,
+      "end": 3861.77,
+      "text": "zivilen Sektor ausgestrahlt sind."
+    },
+    {
+      "start": 3861.77,
+      "end": 3863.77,
+      "text": "Und in dem Sinne"
+    },
+    {
+      "start": 3863.77,
+      "end": 3865.77,
+      "text": "bin ich halt auch nach wie vor"
+    },
+    {
+      "start": 3865.77,
+      "end": 3867.77,
+      "text": "optimistisch, was"
+    },
+    {
+      "start": 3867.77,
+      "end": 3869.77,
+      "text": "Forschung, Entwicklung, Innovation"
+    },
+    {
+      "start": 3869.77,
+      "end": 3871.77,
+      "text": "und Technologie angeht,"
+    },
+    {
+      "start": 3871.77,
+      "end": 3873.77,
+      "text": "in China erst recht eine Mobilisierung"
+    },
+    {
+      "start": 3873.77,
+      "end": 3875.77,
+      "text": "ermöglicht, die am Ende"
+    },
+    {
+      "start": 3875.77,
+      "end": 3877.77,
+      "text": "wenn wir es richtig machen,"
+    },
+    {
+      "start": 3877.77,
+      "end": 3879.77,
+      "text": "wenn wir auch es schaffen,"
+    },
+    {
+      "start": 3879.77,
+      "end": 3881.77,
+      "text": "globale Leitplanken zu finden,"
+    },
+    {
+      "start": 3881.77,
+      "end": 3883.77,
+      "text": "gerade in der KI"
+    },
+    {
+      "start": 3883.77,
+      "end": 3885.77,
+      "text": "in die richtige Richtung gehen"
+    },
+    {
+      "start": 3885.77,
+      "end": 3887.77,
+      "text": "und Wohlstand schaffen."
+    },
+    {
+      "start": 3887.77,
+      "end": 3889.77,
+      "text": "Also insofern bin ich vielleicht geostrategisch"
+    },
+    {
+      "start": 3889.77,
+      "end": 3891.77,
+      "text": "eher etwas düster,"
+    },
+    {
+      "start": 3891.77,
+      "end": 3893.77,
+      "text": "aber auf der wirtschaftlichen"
+    },
+    {
+      "start": 3893.77,
+      "end": 3895.77,
+      "text": "Seite doch sehr zuversichtlich."
+    },
+    {
+      "start": 3897.77,
+      "end": 3899.77,
+      "text": "Wie siehst du da vor allem Deutschland,"
+    },
+    {
+      "start": 3899.77,
+      "end": 3901.77,
+      "text": "also eine Frage war, wie du"
+    },
+    {
+      "start": 3901.77,
+      "end": 3903.77,
+      "text": "die Chancen für deutsche Qualitäts-"
+    },
+    {
+      "start": 3903.77,
+      "end": 3905.77,
+      "text": "und Dividendentitel im aktuellen Umfeld siehst?"
+    },
+    {
+      "start": 3905.77,
+      "end": 3907.77,
+      "text": "Ja, da ist"
+    },
+    {
+      "start": 3907.77,
+      "end": 3909.77,
+      "text": "natürlich so ein Ding, also so viele gibt es ja"
+    },
+    {
+      "start": 3909.77,
+      "end": 3911.77,
+      "text": "ja auch nicht, muss man sagen."
+    },
+    {
+      "start": 3911.77,
+      "end": 3913.77,
+      "text": "Also wenn wir"
+    },
+    {
+      "start": 3913.77,
+      "end": 3915.77,
+      "text": "da mal den"
+    },
+    {
+      "start": 3915.77,
+      "end": 3917.77,
+      "text": "Finanzbereich ausklammern,"
+    },
+    {
+      "start": 3917.77,
+      "end": 3919.77,
+      "text": "wo wir ja"
+    },
+    {
+      "start": 3919.77,
+      "end": 3921.77,
+      "text": "im Versicherungssektor wirklich"
+    },
+    {
+      "start": 3921.77,
+      "end": 3923.77,
+      "text": "Weltmarktführer sind,"
+    },
+    {
+      "start": 3923.77,
+      "end": 3925.77,
+      "text": "mit München zurück, Hallo Verrück"
+    },
+    {
+      "start": 3925.77,
+      "end": 3927.77,
+      "text": "und Allianz,"
+    },
+    {
+      "start": 3927.77,
+      "end": 3929.77,
+      "text": "ja wo sind sie denn dann die deutschen"
+    },
+    {
+      "start": 3929.77,
+      "end": 3931.77,
+      "text": "die deutschen Weltmarktführer?"
+    },
+    {
+      "start": 3931.77,
+      "end": 3933.77,
+      "text": "Natürlich"
+    },
+    {
+      "start": 3933.77,
+      "end": 3935.77,
+      "text": "das sind dann diese Nischen Weltmarktführer"
+    },
+    {
+      "start": 3935.77,
+      "end": 3937.77,
+      "text": "die sogenannten Hidden Champions,"
+    },
+    {
+      "start": 3937.77,
+      "end": 3939.77,
+      "text": "die so Hidden auch gar nicht mehr sind,"
+    },
+    {
+      "start": 3939.77,
+      "end": 3941.77,
+      "text": "die müssen halt"
+    },
+    {
+      "start": 3941.77,
+      "end": 3943.77,
+      "text": "ihre Position gegen China"
+    },
+    {
+      "start": 3943.77,
+      "end": 3945.77,
+      "text": "irgendwie halten, müssen da"
+    },
+    {
+      "start": 3945.77,
+      "end": 3947.77,
+      "text": "auch Kosten optimieren, wenn sie auf den"
+    },
+    {
+      "start": 3947.77,
+      "end": 3949.77,
+      "text": "Weltmärkten, insbesondere da,"
+    },
+    {
+      "start": 3949.77,
+      "end": 3951.77,
+      "text": "wo Wachstum ist, aktiv sein wollen,"
+    },
+    {
+      "start": 3951.77,
+      "end": 3953.77,
+      "text": "kommen sie nicht darum herum,"
+    },
+    {
+      "start": 3953.77,
+      "end": 3955.77,
+      "text": "auch in die USA zu gehen, ob uns das gefällt"
+    },
+    {
+      "start": 3955.77,
+      "end": 3957.77,
+      "text": "oder nicht, es sind einfach dann"
+    },
+    {
+      "start": 3957.77,
+      "end": 3959.77,
+      "text": "unternehmerische Entscheidungen."
+    },
+    {
+      "start": 3959.77,
+      "end": 3961.77,
+      "text": "Sehen wir ja jetzt auch schon in der Autoindustrie"
+    },
+    {
+      "start": 3961.77,
+      "end": 3963.77,
+      "text": "bei Audi"
+    },
+    {
+      "start": 3963.77,
+      "end": 3965.77,
+      "text": "mit der Diskussion gerade um dieses"
+    },
+    {
+      "start": 3965.77,
+      "end": 3967.77,
+      "text": "Werk und ansonsten"
+    },
+    {
+      "start": 3967.77,
+      "end": 3969.77,
+      "text": "haben wir sicherlich Unternehmen"
+    },
+    {
+      "start": 3969.77,
+      "end": 3971.77,
+      "text": "wie Siemens oder Siemens Energy"
+    },
+    {
+      "start": 3971.77,
+      "end": 3973.77,
+      "text": "die einfach"
+    },
+    {
+      "start": 3973.77,
+      "end": 3975.77,
+      "text": "dafür stehen, dass Europa"
+    },
+    {
+      "start": 3975.77,
+      "end": 3977.77,
+      "text": "wird da gar nicht nur so auf Deutschland schauen"
+    },
+    {
+      "start": 3977.77,
+      "end": 3979.77,
+      "text": "schon eine sehr starke"
+    },
+    {
+      "start": 3979.77,
+      "end": 3981.77,
+      "text": "industrielle Basis hat."
+    },
+    {
+      "start": 3981.77,
+      "end": 3983.77,
+      "text": "Das vergessen wir häufig"
+    },
+    {
+      "start": 3983.77,
+      "end": 3985.77,
+      "text": "ja auch dieser ganze K.I. Boom"
+    },
+    {
+      "start": 3985.77,
+      "end": 3987.77,
+      "text": "ohne Europa wird ja nicht stattfinden"
+    },
+    {
+      "start": 3987.77,
+      "end": 3989.77,
+      "text": "ohne die Maschinen von ASLM"
+    },
+    {
+      "start": 3989.77,
+      "end": 3991.77,
+      "text": "ohne die"
+    },
+    {
+      "start": 3991.77,
+      "end": 3993.77,
+      "text": "Technologie, die Optoelektronik"
+    },
+    {
+      "start": 3993.77,
+      "end": 3995.77,
+      "text": "von Calzais"
+    },
+    {
+      "start": 3995.77,
+      "end": 3997.77,
+      "text": "von Trump"
+    },
+    {
+      "start": 3997.77,
+      "end": 3999.77,
+      "text": "würden in Taiwan leere Hallen stehen"
+    },
+    {
+      "start": 3999.77,
+      "end": 4001.77,
+      "text": "muss man ganz einfach so sagen"
+    },
+    {
+      "start": 4001.77,
+      "end": 4003.77,
+      "text": "und da können wir schon auch"
+    },
+    {
+      "start": 4003.77,
+      "end": 4005.77,
+      "text": "ein bisschen selbstbewusster sein"
+    },
+    {
+      "start": 4005.77,
+      "end": 4007.77,
+      "text": "hier in Europa, wenn wir dann auch"
+    },
+    {
+      "start": 4007.77,
+      "end": 4009.77,
+      "text": "schauen also Siemens ist einer der"
+    },
+    {
+      "start": 4009.77,
+      "end": 4011.77,
+      "text": "wesentlichen K.I. Profiteure"
+    },
+    {
+      "start": 4011.77,
+      "end": 4013.77,
+      "text": "das es echt geschafft hat sich immer wieder"
+    },
+    {
+      "start": 4013.77,
+      "end": 4015.77,
+      "text": "zu heuten, mein Gott die Bahn vor 25"
+    },
+    {
+      "start": 4015.77,
+      "end": 4017.77,
+      "text": "Jahren bei den Telefonhersteller"
+    },
+    {
+      "start": 4017.77,
+      "end": 4019.77,
+      "text": "jetzt sind sie mit Smart Infrastructure"
+    },
+    {
+      "start": 4019.77,
+      "end": 4021.77,
+      "text": "und"
+    },
+    {
+      "start": 4021.77,
+      "end": 4023.77,
+      "text": "der digitalen Fabrik"
+    },
+    {
+      "start": 4023.77,
+      "end": 4025.77,
+      "text": "Vorreiter was diese Schnittstelle"
+    },
+    {
+      "start": 4025.77,
+      "end": 4027.77,
+      "text": "angeht zwischen Software"
+    },
+    {
+      "start": 4027.77,
+      "end": 4029.77,
+      "text": "und K.I. und physischer"
+    },
+    {
+      "start": 4029.77,
+      "end": 4031.77,
+      "text": "Welt was ein absoluter Zukunftstrend"
+    },
+    {
+      "start": 4031.77,
+      "end": 4033.77,
+      "text": "ist genauso dann"
+    },
+    {
+      "start": 4033.77,
+      "end": 4035.77,
+      "text": "Elektrifizierung, Schneider-Elektrik"
+    },
+    {
+      "start": 4035.77,
+      "end": 4037.77,
+      "text": "und ABB, wenn du aus Italien"
+    },
+    {
+      "start": 4037.77,
+      "end": 4039.77,
+      "text": "eine Prüsenmian dazu nimmst"
+    },
+    {
+      "start": 4039.77,
+      "end": 4041.77,
+      "text": "wir haben Hersteller ja auch ganz"
+    },
+    {
+      "start": 4041.77,
+      "end": 4043.77,
+      "text": "wichtiger Zulieferer für diesen Boom"
+    },
+    {
+      "start": 4043.77,
+      "end": 4045.77,
+      "text": "also wir haben eine"
+    },
+    {
+      "start": 4045.77,
+      "end": 4047.77,
+      "text": "sehr sehr starke industrielle Basis"
+    },
+    {
+      "start": 4047.77,
+      "end": 4049.77,
+      "text": "die übrigens auch global diversifizierte"
+    },
+    {
+      "start": 4049.77,
+      "end": 4051.77,
+      "text": "Ertragströme hat"
+    },
+    {
+      "start": 4051.77,
+      "end": 4053.77,
+      "text": "die nicht nur am K.I. Boom hängt"
+    },
+    {
+      "start": 4053.77,
+      "end": 4055.77,
+      "text": "die nicht nur an"
+    },
+    {
+      "start": 4055.77,
+      "end": 4057.77,
+      "text": "USA hängt die auch in Europa aktiv ist"
+    },
+    {
+      "start": 4057.77,
+      "end": 4059.77,
+      "text": "die aber auch in Asien"
+    },
+    {
+      "start": 4059.77,
+      "end": 4061.77,
+      "text": "interessanten Footprint hat"
+    },
+    {
+      "start": 4061.77,
+      "end": 4063.77,
+      "text": "wir sollten nur aufhören"
+    },
+    {
+      "start": 4063.77,
+      "end": 4065.77,
+      "text": "diese Industrie hier bewusst zu verzwergen"
+    },
+    {
+      "start": 4065.77,
+      "end": 4067.77,
+      "text": "und immer weiter zu gängeln"
+    },
+    {
+      "start": 4067.77,
+      "end": 4069.77,
+      "text": "mit Bürokratie"
+    },
+    {
+      "start": 4069.77,
+      "end": 4071.77,
+      "text": "mit Regulierung"
+    },
+    {
+      "start": 4071.77,
+      "end": 4073.77,
+      "text": "mit Reportingspflichten die am Ende"
+    },
+    {
+      "start": 4073.77,
+      "end": 4075.77,
+      "text": "niemand nutzen außer dass sie"
+    },
+    {
+      "start": 4075.77,
+      "end": 4077.77,
+      "text": "wieder Prozesse komplexer machen"
+    },
+    {
+      "start": 4077.77,
+      "end": 4079.77,
+      "text": "dann hat Europa"
+    },
+    {
+      "start": 4079.77,
+      "end": 4081.77,
+      "text": "sicherlich eine Chance"
+    },
+    {
+      "start": 4081.77,
+      "end": 4083.77,
+      "text": "eben nicht zerrieben zu werden"
+    },
+    {
+      "start": 4083.77,
+      "end": 4085.77,
+      "text": "gerade wenn es uns gelingt"
+    },
+    {
+      "start": 4085.77,
+      "end": 4087.77,
+      "text": "Bündnisse zu schließen mit anderer"
+    },
+    {
+      "start": 4087.77,
+      "end": 4089.77,
+      "text": "Mittelmächten wie beispielsweise"
+    },
+    {
+      "start": 4089.77,
+      "end": 4091.77,
+      "text": "wo man ja zumindest auf einem"
+    },
+    {
+      "start": 4091.77,
+      "end": 4093.77,
+      "text": "ganz guten Weg sind mit Kanada"
+    },
+    {
+      "start": 4093.77,
+      "end": 4095.77,
+      "text": "Spannend, Spannend"
+    },
+    {
+      "start": 4095.77,
+      "end": 4097.77,
+      "text": "das ist doch mein schöner Ausblick"
+    },
+    {
+      "start": 4097.77,
+      "end": 4099.77,
+      "text": "sehr gut"
+    },
+    {
+      "start": 4099.77,
+      "end": 4101.77,
+      "text": "wir kommen zu..."
+    },
+    {
+      "start": 4101.77,
+      "end": 4103.77,
+      "text": "Ich weiß nicht ob es ein schöner Ausblick ist"
+    },
+    {
+      "start": 4103.77,
+      "end": 4105.77,
+      "text": "weil das heißt natürlich"
+    },
+    {
+      "start": 4105.77,
+      "end": 4107.77,
+      "text": "wir müssen aufhören diese Industrie"
+    },
+    {
+      "start": 4107.77,
+      "end": 4109.77,
+      "text": "hier zu verzwergen und zu vertragen"
+    },
+    {
+      "start": 4109.77,
+      "end": 4111.77,
+      "text": "auch dass wir die Frage"
+    },
+    {
+      "start": 4111.77,
+      "end": 4113.77,
+      "text": "der Energiepolitik lösen"
+    },
+    {
+      "start": 4113.77,
+      "end": 4115.77,
+      "text": "es kann nicht sein dass wir in Deutschland"
+    },
+    {
+      "start": 4115.77,
+      "end": 4117.77,
+      "text": "eine Energiepolitik haben"
+    },
+    {
+      "start": 4117.77,
+      "end": 4119.77,
+      "text": "die nach dem Motto funktioniert"
+    },
+    {
+      "start": 4119.77,
+      "end": 4121.77,
+      "text": "wir wollen Strom"
+    },
+    {
+      "start": 4121.77,
+      "end": 4123.77,
+      "text": "wir wollen nichts woher auch herkommt"
+    },
+    {
+      "start": 4123.77,
+      "end": 4125.77,
+      "text": "wir wollen ja gar nichts"
+    },
+    {
+      "start": 4125.77,
+      "end": 4127.77,
+      "text": "wir wollen keine Windkraft"
+    },
+    {
+      "start": 4127.77,
+      "end": 4129.77,
+      "text": "weil es die Landschaft verschandelt"
+    },
+    {
+      "start": 4129.77,
+      "end": 4131.77,
+      "text": "wir wollen keine Solaranlagen"
+    },
+    {
+      "start": 4131.77,
+      "end": 4133.77,
+      "text": "weil es auf den Dach"
+    },
+    {
+      "start": 4133.77,
+      "end": 4135.77,
+      "text": "auch scheiße aussieht"
+    },
+    {
+      "start": 4135.77,
+      "end": 4137.77,
+      "text": "Braunkohle, Steinkohle"
+    },
+    {
+      "start": 4137.77,
+      "end": 4139.77,
+      "text": "wollen wir sowieso nicht verpestet"
+    },
+    {
+      "start": 4139.77,
+      "end": 4141.77,
+      "text": "die Luftatomkraft ist uns zu riskant"
+    },
+    {
+      "start": 4141.77,
+      "end": 4143.77,
+      "text": "was bleibt denn dann am Ende"
+    },
+    {
+      "start": 4143.77,
+      "end": 4145.77,
+      "text": "Gas kriegen wir nicht"
+    },
+    {
+      "start": 4145.77,
+      "end": 4147.77,
+      "text": "irgendwo muss man sagen"
+    },
+    {
+      "start": 4147.77,
+      "end": 4149.77,
+      "text": "wir können jetzt nicht erwarten"
+    },
+    {
+      "start": 4149.77,
+      "end": 4151.77,
+      "text": "wenn man aus der Ecke springt und sagt"
+    },
+    {
+      "start": 4151.77,
+      "end": 4153.77,
+      "text": "ich habe die Fusionsenergie jetzt erfunden"
+    },
+    {
+      "start": 4153.77,
+      "end": 4155.77,
+      "text": "und übermorgen geht es ja ins Netz"
+    },
+    {
+      "start": 4155.77,
+      "end": 4157.77,
+      "text": "da müssen wir irgendwie sagen"
+    },
+    {
+      "start": 4157.77,
+      "end": 4159.77,
+      "text": "was wollen wir in anderen Teilen der Welt"
+    },
+    {
+      "start": 4159.77,
+      "end": 4161.77,
+      "text": "sagt man hey wir brauchen"
+    },
+    {
+      "start": 4161.77,
+      "end": 4163.77,
+      "text": "gerade für KI alles was"
+    },
+    {
+      "start": 4163.77,
+      "end": 4165.77,
+      "text": "irgendwie machbar ist"
+    },
+    {
+      "start": 4165.77,
+      "end": 4167.77,
+      "text": "dann Energie vor allem an CO2"
+    },
+    {
+      "start": 4167.77,
+      "end": 4169.77,
+      "text": "freier Energie"
+    },
+    {
+      "start": 4169.77,
+      "end": 4171.77,
+      "text": "und da müssen wir auf alle Ressourcen"
+    },
+    {
+      "start": 4171.77,
+      "end": 4173.77,
+      "text": "setzen"
+    },
+    {
+      "start": 4173.77,
+      "end": 4175.77,
+      "text": "und ja dann sieht es vielleicht auch mal"
+    },
+    {
+      "start": 4175.77,
+      "end": 4177.77,
+      "text": "irgendwo in der Landschaft"
+    },
+    {
+      "start": 4177.77,
+      "end": 4179.77,
+      "text": "die Frage steht oder ein Hochspannungsmaster"
+    },
+    {
+      "start": 4179.77,
+      "end": 4181.77,
+      "text": "aber die Alternative dazu ist es"
+    },
+    {
+      "start": 4181.77,
+      "end": 4183.77,
+      "text": "wer hier im Dunkeln sitzen"
+    },
+    {
+      "start": 4183.77,
+      "end": 4185.77,
+      "text": "und dass Politik das Menschen nicht auch mal einfach sagt"
+    },
+    {
+      "start": 4185.77,
+      "end": 4187.77,
+      "text": "das macht mich schon wütend"
+    },
+    {
+      "start": 4196.04,
+      "end": 4198.04,
+      "text": "Christian, was hältst du eigentlich"
+    },
+    {
+      "start": 4198.04,
+      "end": 4200.04,
+      "text": "von uns auf der Mauerstraße"
+    },
+    {
+      "start": 4200.04,
+      "end": 4202.04,
+      "text": "ja ich habe das ja am Anfang schon gesagt"
+    },
+    {
+      "start": 4202.04,
+      "end": 4204.04,
+      "text": "ich finde das eine"
+    },
+    {
+      "start": 4204.04,
+      "end": 4206.04,
+      "text": "wirklich krass gute"
+    },
+    {
+      "start": 4206.04,
+      "end": 4208.04,
+      "text": "Community"
+    },
+    {
+      "start": 4208.04,
+      "end": 4210.04,
+      "text": "weil es ist"
+    },
+    {
+      "start": 4210.04,
+      "end": 4212.04,
+      "text": "ein ganz anderes Teil"
+    },
+    {
+      "start": 4212.04,
+      "end": 4214.04,
+      "text": "als in anderen Communities"
+    },
+    {
+      "start": 4214.04,
+      "end": 4216.04,
+      "text": "also ich bin ja seit über 10 Jahren"
+    },
+    {
+      "start": 4216.04,
+      "end": 4218.04,
+      "text": "sehr aktiv auf Twitter"
+    },
+    {
+      "start": 4218.04,
+      "end": 4220.04,
+      "text": "was auch daran liegt, dass Twitter halt eine politische"
+    },
+    {
+      "start": 4220.04,
+      "end": 4222.04,
+      "text": "Community ist"
+    },
+    {
+      "start": 4222.04,
+      "end": 4224.04,
+      "text": "und ich schon finanzen hin und daher"
+    },
+    {
+      "start": 4224.04,
+      "end": 4226.04,
+      "text": "sehr politisch interessiert"
+    },
+    {
+      "start": 4226.04,
+      "end": 4228.04,
+      "text": "bin"
+    },
+    {
+      "start": 4228.04,
+      "end": 4230.04,
+      "text": "auch wenn ich vielleicht meine Meinung nicht immer"
+    },
+    {
+      "start": 4230.04,
+      "end": 4232.04,
+      "text": "zu allen Themen publiziere"
+    },
+    {
+      "start": 4232.04,
+      "end": 4234.04,
+      "text": "weil es Privatsache ist"
+    },
+    {
+      "start": 4234.04,
+      "end": 4236.04,
+      "text": "aber zu wirtschaftspolitischen Themen halt schon"
+    },
+    {
+      "start": 4236.04,
+      "end": 4238.04,
+      "text": "einen tollen Austausch"
+    },
+    {
+      "start": 4238.04,
+      "end": 4240.04,
+      "text": "auf Twitter der allerdings auch"
+    },
+    {
+      "start": 4240.04,
+      "end": 4242.04,
+      "text": "so ein bisschen"
+    },
+    {
+      "start": 4242.04,
+      "end": 4244.04,
+      "text": "bisweilen polarisiert"
+    },
+    {
+      "start": 4244.04,
+      "end": 4246.04,
+      "text": "auf so einer"
+    },
+    {
+      "start": 4246.04,
+      "end": 4248.04,
+      "text": "stagnierenden Ebene"
+    },
+    {
+      "start": 4248.04,
+      "end": 4250.04,
+      "text": "dass man redet sich da immer wieder"
+    },
+    {
+      "start": 4250.04,
+      "end": 4252.04,
+      "text": "im Kreis so ETF"
+    },
+    {
+      "start": 4252.04,
+      "end": 4254.04,
+      "text": "und Dividenden, Jünger"
+    },
+    {
+      "start": 4254.04,
+      "end": 4256.04,
+      "text": "und den Gegenteil"
+    },
+    {
+      "start": 4256.04,
+      "end": 4258.04,
+      "text": "und so was, das kann auch ein bisschen ermüden"
+    },
+    {
+      "start": 4258.04,
+      "end": 4260.04,
+      "text": "bei Instagram ist es"
+    },
+    {
+      "start": 4260.04,
+      "end": 4262.04,
+      "text": "gut, ich habe tolle Leute bei Instagram kennengelernt"
+    },
+    {
+      "start": 4262.04,
+      "end": 4264.04,
+      "text": "aber es ist natürlich insgesamt ein bisschen oberflächlicher"
+    },
+    {
+      "start": 4264.04,
+      "end": 4266.04,
+      "text": "was ich bei euch cool finde"
+    },
+    {
+      "start": 4266.04,
+      "end": 4268.04,
+      "text": "ist dieser Mix aus einerseits"
+    },
+    {
+      "start": 4268.04,
+      "end": 4270.04,
+      "text": "extrem hochwertigen"
+    },
+    {
+      "start": 4270.04,
+      "end": 4272.04,
+      "text": "Content, ich meine"
+    },
+    {
+      "start": 4272.04,
+      "end": 4274.04,
+      "text": "da posten ja Nutzer wirklich dann so"
+    },
+    {
+      "start": 4274.04,
+      "end": 4276.04,
+      "text": "Backtests irgendwie"
+    },
+    {
+      "start": 4276.04,
+      "end": 4278.04,
+      "text": "früher hätte man gesagt mit Excel"
+    },
+    {
+      "start": 4278.04,
+      "end": 4280.04,
+      "text": "heute macht man sowas glaube ich mit Codex"
+    },
+    {
+      "start": 4280.04,
+      "end": 4282.04,
+      "text": "und solche Programme, Python"
+    },
+    {
+      "start": 4282.04,
+      "end": 4284.04,
+      "text": "Scripts"
+    },
+    {
+      "start": 4284.04,
+      "end": 4286.04,
+      "text": "ich habe auch gesehen, geilen wie"
+    },
+    {
+      "start": 4286.04,
+      "end": 4288.04,
+      "text": "auch aus eurer Community"
+    },
+    {
+      "start": 4288.04,
+      "end": 4290.04,
+      "text": "bei uns dieses Agentec Investing Feature"
+    },
+    {
+      "start": 4290.04,
+      "end": 4292.04,
+      "text": "angenommen wird"
+    },
+    {
+      "start": 4292.04,
+      "end": 4294.04,
+      "text": "weil wir kriegen das ja dann auch immer zurückgespielt"
+    },
+    {
+      "start": 4294.04,
+      "end": 4296.04,
+      "text": "durch die Leo"
+    },
+    {
+      "start": 4296.04,
+      "end": 4298.04,
+      "text": "so nach dem Motto ja guck mal was da wieder einer"
+    },
+    {
+      "start": 4298.04,
+      "end": 4300.04,
+      "text": "gepostet hat, das hat er mit"
+    },
+    {
+      "start": 4300.04,
+      "end": 4302.04,
+      "text": "mit unserem KI-Agenten gemacht"
+    },
+    {
+      "start": 4302.04,
+      "end": 4304.04,
+      "text": "das ist großartig und das finde ich toll"
+    },
+    {
+      "start": 4304.04,
+      "end": 4306.04,
+      "text": "dieses Nerdige, dieses Fakten"
+    },
+    {
+      "start": 4306.04,
+      "end": 4308.04,
+      "text": "basierte"
+    },
+    {
+      "start": 4308.04,
+      "end": 4310.04,
+      "text": "auch diese Lust auf letztendlich"
+    },
+    {
+      "start": 4310.04,
+      "end": 4312.04,
+      "text": "Primärforschung und nicht nur immer das"
+    },
+    {
+      "start": 4312.04,
+      "end": 4314.04,
+      "text": "Wiedercoin von alten World Buffet-Zitaten"
+    },
+    {
+      "start": 4314.04,
+      "end": 4316.04,
+      "text": "wie in anderen sozialen Medien"
+    },
+    {
+      "start": 4316.04,
+      "end": 4318.04,
+      "text": "weil die kennen mir irgendwann auch wenn sie wichtig sind"
+    },
+    {
+      "start": 4318.04,
+      "end": 4320.04,
+      "text": "aber ihr produziert Content"
+    },
+    {
+      "start": 4320.04,
+      "end": 4322.04,
+      "text": "und das Ganze mit einem Ton"
+    },
+    {
+      "start": 4322.04,
+      "end": 4324.04,
+      "text": "der muss ich sagen"
+    },
+    {
+      "start": 4324.04,
+      "end": 4326.04,
+      "text": "dass ja manchmal so ein bisschen rau ist"
+    },
+    {
+      "start": 4326.04,
+      "end": 4328.04,
+      "text": "ja so ein bisschen schnodderig"
+    },
+    {
+      "start": 4328.04,
+      "end": 4330.04,
+      "text": "aber und das ist"
+    },
+    {
+      "start": 4330.04,
+      "end": 4332.04,
+      "text": "das Schöne nie beleidigend"
+    },
+    {
+      "start": 4332.04,
+      "end": 4334.04,
+      "text": "ja also"
+    },
+    {
+      "start": 4334.04,
+      "end": 4336.04,
+      "text": "bei euch würde keiner schreiben"
+    },
+    {
+      "start": 4336.04,
+      "end": 4338.04,
+      "text": "du bist jetzt ein Arschloch, aber vielleicht"
+    },
+    {
+      "start": 4338.04,
+      "end": 4340.04,
+      "text": "eher mal das verstehe ich nicht"
+    },
+    {
+      "start": 4340.04,
+      "end": 4342.04,
+      "text": "du Schildkröten so"
+    },
+    {
+      "start": 4342.04,
+      "end": 4344.04,
+      "text": "zu sagen"
+    },
+    {
+      "start": 4346.04,
+      "end": 4348.04,
+      "text": "sehr cool"
+    },
+    {
+      "start": 4348.04,
+      "end": 4350.04,
+      "text": "ja Christian"
+    },
+    {
+      "start": 4350.04,
+      "end": 4352.04,
+      "text": "vielen Dank, dass du die Zeit genommen hast"
+    },
+    {
+      "start": 4352.04,
+      "end": 4354.04,
+      "text": "vielen Dank, dass du da warst"
+    },
+    {
+      "start": 4354.04,
+      "end": 4356.04,
+      "text": "es hat unglaublich viel Spaß gemacht"
+    },
+    {
+      "start": 4356.04,
+      "end": 4358.04,
+      "text": "hast du noch irgendwelche letzten Bord, die du sagen willst"
+    },
+    {
+      "start": 4358.04,
+      "end": 4360.04,
+      "text": "irgendetwas noch"
+    },
+    {
+      "start": 4360.04,
+      "end": 4362.04,
+      "text": "ich kann nur sagen"
+    },
+    {
+      "start": 4362.04,
+      "end": 4364.04,
+      "text": "bleibt so wie ihr seid"
+    },
+    {
+      "start": 4364.04,
+      "end": 4366.04,
+      "text": "macht weiter"
+    },
+    {
+      "start": 4366.04,
+      "end": 4368.04,
+      "text": "der Steve Jobs"
+    },
+    {
+      "start": 4368.04,
+      "end": 4370.04,
+      "text": "sagt immer stay hungry"
+    },
+    {
+      "start": 4370.04,
+      "end": 4372.04,
+      "text": "stay foolish"
+    },
+    {
+      "start": 4372.04,
+      "end": 4374.04,
+      "text": "ich würde sagen stay nerdy"
+    },
+    {
+      "start": 4374.04,
+      "end": 4376.04,
+      "text": "stay foolish"
+    },
+    {
+      "start": 4376.04,
+      "end": 4378.04,
+      "text": "ist gut zu eurer Community"
+    },
+    {
+      "start": 4378.04,
+      "end": 4380.04,
+      "text": "das sind tolle Impulse"
+    },
+    {
+      "start": 4380.04,
+      "end": 4382.04,
+      "text": "wir gucken ja wirklich durch die"
+    },
+    {
+      "start": 4382.04,
+      "end": 4384.04,
+      "text": "Kollegin Leonie"
+    },
+    {
+      "start": 4384.04,
+      "end": 4386.04,
+      "text": "die Leo from Scalable"
+    },
+    {
+      "start": 4386.04,
+      "end": 4388.04,
+      "text": "sie guckt ja wirklich ganz intensiv drauf"
+    },
+    {
+      "start": 4388.04,
+      "end": 4390.04,
+      "text": "und geht auch in den Austausch"
+    },
+    {
+      "start": 4390.04,
+      "end": 4392.04,
+      "text": "und nutzt es auch"
+    },
+    {
+      "start": 4392.04,
+      "end": 4394.04,
+      "text": "und ich kann euch wirklich auch sagen"
+    },
+    {
+      "start": 4394.04,
+      "end": 4396.04,
+      "text": "gerade wenn das nicht nur einer sagt"
+    },
+    {
+      "start": 4396.04,
+      "end": 4398.04,
+      "text": "sondern wenn dann mehrere Leute sagen"
+    },
+    {
+      "start": 4398.04,
+      "end": 4400.04,
+      "text": "das Feature, das bräuchten wir"
+    },
+    {
+      "start": 4400.04,
+      "end": 4402.04,
+      "text": "das geht natürlich bei uns mit ein"
+    },
+    {
+      "start": 4402.04,
+      "end": 4404.04,
+      "text": "und"
+    },
+    {
+      "start": 4404.04,
+      "end": 4406.04,
+      "text": "ihr seht an sowas wie Agentic AI"
+    },
+    {
+      "start": 4406.04,
+      "end": 4408.04,
+      "text": "dass wir jetzt nicht nur sagen"
+    },
+    {
+      "start": 4408.04,
+      "end": 4410.04,
+      "text": "wir wollen, dass"
+    },
+    {
+      "start": 4410.04,
+      "end": 4412.04,
+      "text": "jeder jetzt den"
+    },
+    {
+      "start": 4412.04,
+      "end": 4414.04,
+      "text": "möglichst effizienten Zugang"
+    },
+    {
+      "start": 4414.04,
+      "end": 4416.04,
+      "text": "hat zu einem kostenlosen Altersvorsorge"
+    },
+    {
+      "start": 4416.04,
+      "end": 4418.04,
+      "text": "Depot und kostenlosen Produkten"
+    },
+    {
+      "start": 4418.04,
+      "end": 4420.04,
+      "text": "also für die breite Masse"
+    },
+    {
+      "start": 4420.04,
+      "end": 4422.04,
+      "text": "sondern wir haben genauso gut"
+    },
+    {
+      "start": 4422.04,
+      "end": 4424.04,
+      "text": "das ganz klare Commitment"
+    },
+    {
+      "start": 4424.04,
+      "end": 4426.04,
+      "text": "dazu State of the Art"
+    },
+    {
+      "start": 4426.04,
+      "end": 4428.04,
+      "text": "zu sein, bei denen die sowas einsetzen"
+    },
+    {
+      "start": 4428.04,
+      "end": 4430.04,
+      "text": "und da seid ihr halt mit ganz vorne"
+    },
+    {
+      "start": 4430.04,
+      "end": 4432.04,
+      "text": "und wir freuen uns extrem"
+    },
+    {
+      "start": 4432.04,
+      "end": 4434.04,
+      "text": "auch über dieses Feedback"
+    },
+    {
+      "start": 4434.04,
+      "end": 4436.04,
+      "text": "gerade zu Agentic Investing"
+    },
+    {
+      "start": 4436.04,
+      "end": 4438.04,
+      "text": "und wer das noch nicht nutzt"
+    },
+    {
+      "start": 4438.04,
+      "end": 4440.04,
+      "text": "ich finde es ja geil, dass sogar ich das"
+    },
+    {
+      "start": 4440.04,
+      "end": 4442.04,
+      "text": "hingekriegt habe"
+    },
+    {
+      "start": 4442.04,
+      "end": 4444.04,
+      "text": "das nutzt natürlich nur mit so ganz"
+    },
+    {
+      "start": 4444.04,
+      "end": 4446.04,
+      "text": "einfachen Promps und sowas"
+    },
+    {
+      "start": 4446.04,
+      "end": 4448.04,
+      "text": "nicht hier mit Programmierungen wie bei euch"
+    },
+    {
+      "start": 4448.04,
+      "end": 4450.04,
+      "text": "aber das ist eine große Sache"
+    },
+    {
+      "start": 4450.04,
+      "end": 4452.04,
+      "text": "und macht so weiter"
+    },
+    {
+      "start": 4452.04,
+      "end": 4454.04,
+      "text": "weil das ist ein sehr lebendiger"
+    },
+    {
+      "start": 4454.04,
+      "end": 4456.04,
+      "text": "Teil der deutschen Anlegerkultur"
+    },
+    {
+      "start": 4456.04,
+      "end": 4458.04,
+      "text": "und ich würde mir natürlich wünschen"
+    },
+    {
+      "start": 4458.04,
+      "end": 4460.04,
+      "text": "auch, dass dieser Teil noch größer wird"
+    },
+    {
+      "start": 4460.04,
+      "end": 4462.04,
+      "text": "ich mich auch"
+    },
+    {
+      "start": 4462.04,
+      "end": 4464.04,
+      "text": "ja, ihr arbeitet ja fleißig dran"
+    },
+    {
+      "start": 4464.04,
+      "end": 4466.04,
+      "text": "das stimmt, das stimmt"
+    },
+    {
+      "start": 4466.04,
+      "end": 4468.04,
+      "text": "super, vielen herzlichen Dank"
+    },
+    {
+      "start": 4468.04,
+      "end": 4470.04,
+      "text": "dann euch danke fürs Zuschauen"
+    },
+    {
+      "start": 4470.04,
+      "end": 4472.04,
+      "text": "muss man ja mittlerweile sagen, das hat ein Monat"
+    },
+    {
+      "start": 4472.04,
+      "end": 4474.04,
+      "text": "fürs Zuschauen und auch fürs Zuhören"
+    },
+    {
+      "start": 4474.04,
+      "end": 4476.04,
+      "text": "ja, das ist auch ganz neu"
+    },
+    {
+      "start": 4476.04,
+      "end": 4478.04,
+      "text": "habe ich gelacht, an Gemini wuchst du das"
+    },
+    {
+      "start": 4478.04,
+      "end": 4480.04,
+      "text": "noch nicht, ich habe extra Freud gefragt"
+    },
+    {
+      "start": 4480.04,
+      "end": 4482.04,
+      "text": "weil ich vom Setting her das wissen wollte"
+    },
+    {
+      "start": 4482.04,
+      "end": 4484.04,
+      "text": "machen die das mit Video oder machen die das"
+    },
+    {
+      "start": 4484.04,
+      "end": 4486.04,
+      "text": "immer noch so wie früher"
+    },
+    {
+      "start": 4486.04,
+      "end": 4488.04,
+      "text": "ohne Bild"
+    },
+    {
+      "start": 4488.04,
+      "end": 4490.04,
+      "text": "dann sagte er, nee, nee, das ist nur mit"
+    },
+    {
+      "start": 4490.04,
+      "end": 4492.04,
+      "text": "mit Ton"
+    },
+    {
+      "start": 4492.04,
+      "end": 4494.04,
+      "text": "ja, aber so ist das eben mit der KI"
+    },
+    {
+      "start": 4494.04,
+      "end": 4496.04,
+      "text": "die KI weiß auch noch nicht das"
+    },
+    {
+      "start": 4496.04,
+      "end": 4498.04,
+      "text": "also das wusste Gemini heute Morgen auch noch nicht"
+    },
+    {
+      "start": 4498.04,
+      "end": 4500.04,
+      "text": "die dreimal Freefloat-Regel"
+    },
+    {
+      "start": 4500.04,
+      "end": 4502.04,
+      "text": "im Nasdaq 100, obwohl ich sie ja eigentlich"
+    },
+    {
+      "start": 4502.04,
+      "end": 4504.04,
+      "text": "schon oft genug gesagt habe, aber okay"
+    },
+    {
+      "start": 4504.04,
+      "end": 4506.04,
+      "text": "jetzt hat man halt die doppelnde Herausforderung"
+    },
+    {
+      "start": 4506.04,
+      "end": 4508.04,
+      "text": "bei euch und man muss jetzt nicht nur"
+    },
+    {
+      "start": 4508.04,
+      "end": 4510.04,
+      "text": "sich wirklich darauf konzentrieren"
+    },
+    {
+      "start": 4510.04,
+      "end": 4512.04,
+      "text": "was schlaues zu sagen"
+    },
+    {
+      "start": 4512.04,
+      "end": 4514.04,
+      "text": "weil, wenn man es nicht tut"
+    },
+    {
+      "start": 4514.04,
+      "end": 4516.04,
+      "text": "kommt ja sofort entsprechend was zurück"
+    },
+    {
+      "start": 4516.04,
+      "end": 4518.04,
+      "text": "zu Recht, das finde ich auch gut"
+    },
+    {
+      "start": 4518.04,
+      "end": 4520.04,
+      "text": "dass es nicht so ein"
+    },
+    {
+      "start": 4520.04,
+      "end": 4522.04,
+      "text": "Kohlschul-Podcast ist"
+    },
+    {
+      "start": 4522.04,
+      "end": 4524.04,
+      "text": "man muss da aber auch noch versuchen"
+    },
+    {
+      "start": 4524.04,
+      "end": 4526.04,
+      "text": "nicht komplett desolat auszusehen"
+    },
+    {
+      "start": 4530.04,
+      "end": 4532.04,
+      "text": "genau so ist das, super"
+    },
+    {
+      "start": 4532.04,
+      "end": 4534.04,
+      "text": "vielen Dank, eh neviger Liebe, euer Montsella"
+    },
+    {
+      "start": 4548.7,
+      "end": 4550.7,
+      "text": "alles wird gut, ist es bestimmt"
+    },
+    {
+      "start": 4550.7,
+      "end": 4552.7,
+      "text": "wird es so simpel"
+    },
+    {
+      "start": 4552.7,
+      "end": 4554.7,
+      "text": "lang auf Deck, die Formel stehen"
+    },
+    {
+      "start": 4554.7,
+      "end": 4556.7,
+      "text": "grün bei Schließung"
+    },
+    {
+      "start": 4556.7,
+      "end": 4558.7,
+      "text": "mein Credo Angst, du Zweifel"
+    },
+    {
+      "start": 4558.7,
+      "end": 4560.7,
+      "text": "verwebt"
+    },
+    {
+      "start": 4560.7,
+      "end": 4562.7,
+      "text": "Schatz, Tanz und Tat"
+    },
+    {
+      "start": 4562.7,
+      "end": 4564.7,
+      "text": "Kurse fliegen im Winde immens"
+    },
+    {
+      "start": 4564.7,
+      "end": 4566.7,
+      "text": "vergiss die Bedenken"
+    }
+  ]
+}
