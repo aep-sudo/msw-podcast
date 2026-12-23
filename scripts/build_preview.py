@@ -32,9 +32,42 @@ PREVIEW = ROOT / "preview"
 SITE = "https://aep-sudo.github.io/msw-podcast"
 
 # Hart codierte Apple-Podcasts-Bewertung, Stand der Vorgabe.
-APPLE_RATING = "4,6"
-APPLE_RATING_COUNT = 83
 CONTACT = "alexander.pletter@gmail.com"
+SPOTIFY_SHOW = "https://open.spotify.com/show/4F53gWxLNexCYxnEAkcfZe"
+
+
+def load_spotify() -> dict:
+    path = PREVIEW / "data" / "spotify.json"
+    if not path.is_file():
+        return {
+            "spotify_rating": None,
+            "spotify_rating_count": None,
+            "spotify_followers": None,
+        }
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {
+            "spotify_rating": None,
+            "spotify_rating_count": None,
+            "spotify_followers": None,
+        }
+
+
+def spotify_stats_html() -> str:
+    data = load_spotify()
+    bits = []
+    rating = data.get("spotify_rating")
+    count = data.get("spotify_rating_count")
+    followers = data.get("spotify_followers")
+    if isinstance(rating, (int, float)):
+        label = f"{rating:.1f}".replace(".", ",") + "★"
+        bits.append(f'<div class="stat"><div class="label">Spotify</div><div class="value">{html.escape(label)}</div></div>')
+    if isinstance(count, int):
+        bits.append(f'<div class="stat"><div class="label">Spotify Bewertungen</div><div class="value" data-count="{count}">0</div></div>')
+    if isinstance(followers, int):
+        bits.append(f'<div class="stat"><div class="label">Spotify Follower</div><div class="value" data-count="{followers}">0</div></div>')
+    return "".join(bits)
 
 PLATFORMS = [
     ("Spotify", "https://open.spotify.com/show/4F53gWxLNexCYxnEAkcfZe"),
@@ -48,6 +81,8 @@ PLATFORMS = [
     ("Podcast Addict", "https://podcastaddict.com/podcast/mauerstrassenwetten-podcast/7450861"),
     ("iHeartRadio", "https://www.iheart.com/podcast/269-mauerstrassenwetten-podcas-352809888/"),
     ("Podcast Index", "https://podcastindex.org/podcast/8164726"),
+    ("Podchaser", "https://www.podchaser.com/podcasts/mauerstrassenwetten-podcast-1953654"),
+    ("Podverse", "https://podverse.fm/podcast/--kSoJqFe1g"),
     ("RSS", FEED_URL),
 ]
 
@@ -116,15 +151,14 @@ def topbar(prefix: str, search_prefix: str) -> str:
     return f"""<header class="topbar">
   <a class="brand" href="{prefix}index.html">
     <img src="{prefix}../assets/logo.jpg" alt="MSW Logo" width="36" height="36">
-    <strong>MSW <span>TERMINAL · VORSCHAU</span></strong>
+    <strong>MSW <span>PODCAST</span></strong>
   </a>
   <div class="clockbox">
-    <span class="clock" id="live-clock">--:--:-- FFM</span>
-    <span class="market closed" id="market-status">XETRA …</span>
+    <span class="clock" id="live-clock">--:--:-- ET</span>
+    <span class="market closed" id="market-status">NYSE …</span>
   </div>
   <div class="search">
-    <label class="preview-flag" for="global-search">Suche</label>
-    <input id="global-search" type="search" placeholder="Folge suchen" autocomplete="off" data-src="{search_prefix}episodes.json" data-index="{prefix}episoden/index.html">
+    <input id="global-search" type="search" placeholder="Folge suchen" aria-label="Folge suchen" autocomplete="off" data-src="{search_prefix}episodes.json" data-index="{prefix}episoden/index.html">
     <div class="search-results" id="search-results" role="listbox"></div>
   </div>
 </header>
@@ -143,15 +177,25 @@ def footer(prefix: str) -> str:
 """
 
 
-def ticker(episodes: list[dict], prefix: str) -> str:
-    items = []
-    for episode in episodes[:18]:
-        label = html.escape(episode["title"])
-        items.append(
-            f'<a class="quote" href="{prefix}episoden/{html.escape(episode["slug"], quote=True)}/index.html"><b>▲ {html.escape(episode["label"] or "MSW")}</b> {label} +∞%</a>'
+def ticker(prefix: str) -> str:
+    return (
+        f'<div class="ticker" aria-label="US-Kurse">'
+        f'<div class="ticker-track" id="quote-ticker"><span class="quote">Kurse werden geladen</span></div>'
+        f'<p class="quote-stand" id="quote-stand" data-src="{prefix}data/quotes.json">Stand: … · verzögert</p>'
+        f"</div>"
+    )
+
+
+def platform_row(compact: bool = False) -> str:
+    cls = "listen compact" if compact else "listen"
+    links = []
+    for name, url in PLATFORMS:
+        links.append(
+            f'<a href="{html.escape(url, quote=True)}" target="_blank" rel="noopener noreferrer">'
+            f'<span class="mark" aria-hidden="true">{html.escape(name[:1])}</span>'
+            f"<span>{html.escape(name)}</span></a>"
         )
-    track = "".join(items)
-    return f'<div class="ticker" aria-hidden="true"><div class="ticker-track">{track}{track}</div></div>'
+    return f'<div class="{cls}">{"".join(links)}</div>'
 
 
 def year_chart(episodes: list[dict]) -> str:
@@ -181,7 +225,7 @@ def write(path: Path, content: str) -> None:
 
 def render_home(episodes: list[dict]) -> str:
     latest = episodes[0]
-    grid = episodes[1:7]
+    grid = episodes[1:4]
     total_seconds = sum(duration_seconds(ep["duration"]) for ep in episodes)
     hours = total_seconds / 3600
     avg_min = (total_seconds / max(1, len(episodes))) / 60
@@ -200,32 +244,11 @@ def render_home(episodes: list[dict]) -> str:
 </a>"""
         )
 
-    ressort_blocks = []
-    for slug, name, _keys in RESSORTS:
-        members = [ep for ep in episodes if slug in ep["ressorts"]]
-        lis = "".join(
-            f'<li><a href="episoden/{html.escape(ep["slug"], quote=True)}/index.html">{html.escape(ep["title"])}</a></li>'
-            for ep in members[:4]
-        )
-        ressort_blocks.append(
-            f"""<article class="ressort">
-  <div class="count">{len(members)} FOLGEN</div>
-  <h3><a href="ressorts/{slug}/index.html">{html.escape(name)}</a></h3>
-  <ol>{lis}</ol>
-</article>"""
-        )
-
-    listen = "".join(
-        f'<a href="{html.escape(url, quote=True)}" target="_blank" rel="noopener noreferrer">{html.escape(name)}</a>'
-        for name, url in PLATFORMS
-    )
-
     return (
         head("MSW Terminal · Vorschau", "Vorschau der mauerstrassenwetten Podcast Terminal-Startseite.", "")
         + topbar("", "")
-        + ticker(episodes, "")
+        + ticker("")
         + f"""<main class="wrap">
-  <p class="preview-flag">PREVIEW · NOINDEX</p>
   <section class="lead">
     <div>
       <p class="kicker">Neueste Folge</p>
@@ -243,36 +266,31 @@ def render_home(episodes: list[dict]) -> str:
     </div>
   </section>
 
-  <hr class="rule">
-  <div class="section-head"><h2>Weitere Folgen</h2><a href="episoden/index.html">Alle Episoden</a></div>
-  <div class="news-grid">{''.join(cards)}</div>
+  <section class="listen-block">
+    <div class="section-head"><h2>Hören auf</h2></div>
+    {platform_row()}
+  </section>
 
-  <hr class="rule">
-  <div class="section-head"><h2>MSW Terminal</h2></div>
-  <section class="terminal">
+  <section class="terminal" id="us-markets">
+    <div>
+      <p class="kicker">US-Märkte</p>
+      <div class="index-row" id="index-row"></div>
+      <table class="mag7" id="mag7-table">
+        <thead><tr><th>Symbol</th><th>Kurs</th><th>Δ</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
     <div class="stats">
       <div class="stat"><div class="label">Folgen</div><div class="value" data-count="{len(episodes)}">0</div></div>
       <div class="stat"><div class="label">Stunden</div><div class="value" data-count="{hours:.1f}" data-decimals="1">0</div></div>
       <div class="stat"><div class="label">Ø Länge</div><div class="value" data-count="{avg_min:.0f}" data-suffix=" Min">0</div></div>
-      <div class="stat"><div class="label">Wochen on air</div><div class="value" data-count="{weeks}">0</div></div>
-      <div class="stat"><div class="label">Apple Bewertung</div><div class="value">{APPLE_RATING}★</div></div>
-      <div class="stat"><div class="label">Apple Stimmen</div><div class="value" data-count="{APPLE_RATING_COUNT}">0</div></div>
-    </div>
-    <div>
-      <p class="kicker">Folgen pro Jahr</p>
-      {year_chart(episodes)}
+      {spotify_stats_html()}
     </div>
   </section>
 
-  <hr class="rule">
-  <div class="section-head"><h2>Ressorts</h2></div>
-  <div class="ressort-grid">{''.join(ressort_blocks)}</div>
+  <div class="section-head"><h2>Weitere Folgen</h2><a href="episoden/index.html">Alle Episoden</a></div>
+  <div class="news-grid">{''.join(cards)}</div>
 
-  <hr class="rule">
-  <div class="section-head"><h2>Hören auf</h2></div>
-  <div class="listen">{listen}</div>
-
-  <hr class="rule">
   <section class="music">
     <div>
       <p class="kicker">MSW Musik</p>
@@ -404,6 +422,10 @@ def render_episode(episode: dict, episodes: list[dict]) -> str:
   </div>
   <div class="player-card" style="margin-top:14px">
     <audio controls preload="none" src="{html.escape(episode['audio'], quote=True)}">Audio nicht verfügbar.</audio>
+  </div>
+  <div class="listen-block compact-block">
+    <p class="kicker">Hören auf</p>
+    {platform_row(True)}
   </div>
   <hr class="rule">
   <p class="kicker">Shownotes</p>

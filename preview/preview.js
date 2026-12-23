@@ -1,23 +1,23 @@
 (function () {
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  function frankfurtNow() {
-    return new Date(new Date().toLocaleString("en-US", { timeZone: "Europe/Berlin" }));
+  function newYorkNow() {
+    return new Date(new Date().toLocaleString("en-US", { timeZone: "America/New_York" }));
   }
 
   function tickClock() {
     var clock = document.getElementById("live-clock");
     var market = document.getElementById("market-status");
     if (!clock || !market) return;
-    var now = frankfurtNow();
+    var now = newYorkNow();
     var hh = String(now.getHours()).padStart(2, "0");
     var mm = String(now.getMinutes()).padStart(2, "0");
     var ss = String(now.getSeconds()).padStart(2, "0");
-    clock.textContent = hh + ":" + mm + ":" + ss + " FFM";
+    clock.textContent = hh + ":" + mm + ":" + ss + " ET";
     var day = now.getDay();
     var mins = now.getHours() * 60 + now.getMinutes();
-    var open = day >= 1 && day <= 5 && mins >= 9 * 60 && mins < 17 * 60 + 30;
-    market.textContent = open ? "XETRA OFFEN" : "XETRA GESCHLOSSEN";
+    var open = day >= 1 && day <= 5 && mins >= 9 * 60 + 30 && mins < 16 * 60;
+    market.textContent = open ? "NYSE OPEN" : "NYSE CLOSED";
     market.className = "market " + (open ? "open" : "closed");
   }
   tickClock();
@@ -112,5 +112,60 @@
         rows.forEach(function (row) { table.tBodies[0].appendChild(row); });
       });
     });
+  }
+
+  function fmtPrice(value) {
+    return Number(value).toLocaleString("de-DE", { maximumFractionDigits: 2 });
+  }
+  function fmtPct(value) {
+    if (value === null || value === undefined) return "–";
+    var n = Number(value);
+    var sign = n > 0 ? "+" : "";
+    return sign + n.toLocaleString("de-DE", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + "%";
+  }
+  function dirClass(value) {
+    return Number(value) < 0 ? "down" : "up";
+  }
+  function arrow(value) {
+    return Number(value) < 0 ? "▼" : "▲";
+  }
+
+  var stand = document.getElementById("quote-stand");
+  if (stand) {
+    fetch(stand.getAttribute("data-src"), { cache: "no-store" })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        var quotes = data.quotes || [];
+        var track = document.getElementById("quote-ticker");
+        if (track && quotes.length) {
+          var html = quotes.map(function (q) {
+            var cls = dirClass(q.change_pct);
+            return '<span class="quote"><b>' + q.symbol + "</b> " + fmtPrice(q.price) + ' <span class="' + cls + '">' + arrow(q.change_pct) + " " + fmtPct(q.change_pct) + "</span></span>";
+          }).join("");
+          track.innerHTML = html + html;
+        }
+        var when = data.updated ? new Date(data.updated) : null;
+        if (when && !isNaN(when.getTime())) {
+          var label = when.toLocaleTimeString("de-DE", { timeZone: "America/New_York", hour: "2-digit", minute: "2-digit" });
+          stand.textContent = "Stand: " + label + " ET · verzögert";
+        }
+        var indexRow = document.getElementById("index-row");
+        if (indexRow) {
+          indexRow.innerHTML = quotes.filter(function (q) { return q.group === "index" || q.group === "crypto"; }).map(function (q) {
+            var cls = dirClass(q.change_pct);
+            return '<div class="idx"><div class="sym">' + (q.name || q.symbol) + '</div><div class="px">' + fmtPrice(q.price) + '</div><div class="' + cls + '">' + arrow(q.change_pct) + " " + fmtPct(q.change_pct) + "</div></div>";
+          }).join("");
+        }
+        var mag = document.querySelector("#mag7-table tbody");
+        if (mag) {
+          mag.innerHTML = quotes.filter(function (q) { return q.group === "mag7"; }).map(function (q) {
+            var cls = dirClass(q.change_pct);
+            return "<tr><td>" + q.symbol + "</td><td>" + fmtPrice(q.price) + '</td><td class="' + cls + '">' + fmtPct(q.change_pct) + "</td></tr>";
+          }).join("");
+        }
+      })
+      .catch(function () {
+        stand.textContent = "Stand: Kurse nicht verfügbar · verzögert";
+      });
   }
 })();
