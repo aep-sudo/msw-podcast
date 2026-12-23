@@ -478,6 +478,14 @@ html.js .reveal.in, html.js .hero { opacity: 1; transform: none; }
   font-variant-numeric: tabular-nums;
 }
 .recap-banner:hover { border-color: var(--accent); transform: translateY(-2px); }
+.recap-video { display: grid; justify-items: center; gap: 14px; }
+.recap-video video {
+  width: min(100%, 360px);
+  aspect-ratio: 9 / 16;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: #07060a;
+}
 .recap-note { margin: 12px 0 0; color: var(--faint); font-size: 14px; }
 .pick-grid, .quote-grid, .guest-grid { display: grid; gap: var(--space-3); }
 .pick-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
