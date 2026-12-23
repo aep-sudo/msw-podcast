@@ -292,6 +292,19 @@ def write(path: Path, content: str) -> None:
     path.write_text(content, encoding="utf-8", newline="\n")
 
 
+def recap_banner(episodes: list[dict]) -> str:
+    from build_best_of_2026 import GUESTS, YEAR, duration_seconds as _duration
+    from build_episodes import BERLIN
+
+    year_eps = [ep for ep in episodes if ep["published"].astimezone(BERLIN).year == YEAR]
+    hours = round(sum(_duration(ep["duration"]) for ep in year_eps) / 3600)
+    return f"""<a class="recap-banner reveal" href="best-of-2026/index.html">
+    <span class="kicker">Jahresrückblick</span>
+    <strong>Jahresrückblick {YEAR}</strong>
+    <span>{len(year_eps)} Folgen, {hours} Stunden, {len(GUESTS)} Gäste →</span>
+  </a>"""
+
+
 def render_home(episodes: list[dict], show_image: str, cover_src: str) -> str:
     latest = episodes[0]
     grid = episodes[1:4]
@@ -343,6 +356,8 @@ def render_home(episodes: list[dict], show_image: str, cover_src: str) -> str:
       <img src="{html.escape(cover_src, quote=True)}" alt="Cover der aktuellen Folge" width="640" height="640" fetchpriority="high">
     </figure>
   </section>
+
+  {recap_banner(episodes)}
 
   <section class="section reveal" id="hoeren">
     <div class="section-head"><h2>Hören auf</h2></div>
@@ -418,7 +433,7 @@ def render_index(episodes: list[dict]) -> str:
         + f"""<main class="wrap" id="inhalt">
   <p class="kicker">Daten</p>
   <h1>Alle Episoden</h1>
-  <p class="meta">{len(episodes)} Folgen · Spaltenkopf klicken zum Sortieren</p>
+  <p class="meta">{len(episodes)} Folgen · Spaltenkopf klicken zum Sortieren · <a href="../best-of-2026/index.html">Jahresrückblick 2026</a></p>
   <div class="filters">
     <input id="table-filter" type="search" placeholder="Filtern nach Titel, Nummer, Datum">
     <select id="table-ressort"><option value="">Alle Ressorts</option>{options}</select>
@@ -544,7 +559,7 @@ def render_episode(episode: dict, episodes: list[dict]) -> str:
 
 def render_sitemap(episodes: list[dict]) -> str:
     latest = iso_date(episodes[0]["published"]) if episodes else ""
-    urls = [(f"{SITE}/", latest), (f"{SITE}/episoden/", latest)]
+    urls = [(f"{SITE}/", latest), (f"{SITE}/episoden/", latest), (f"{SITE}/best-of-2026/", latest)]
     for slug, _name, _keys in RESSORTS:
         urls.append((f"{SITE}/ressorts/{slug}/", latest))
     for episode in episodes:
@@ -589,6 +604,9 @@ def main() -> int:
     for slug, name, _keys in RESSORTS:
         write(ROOT / "ressorts" / slug / "index.html", render_ressort(slug, name, episodes))
     write(ROOT / "sitemap.xml", render_sitemap(episodes))
+    from build_best_of_2026 import write_recap
+
+    write_recap(episodes)
     write(
         ROOT / "robots.txt",
         "User-agent: *\nAllow: /\nSitemap: https://aep-sudo.github.io/msw-podcast/sitemap.xml\n",

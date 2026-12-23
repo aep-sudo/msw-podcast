@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Erzeugt die noindex-Vorschau /best-of-2026/ aus Feed, Episodendaten und Transkripten."""
+"""Erzeugt den Jahresrückblick /best-of-2026/ aus Feed, Episodendaten und Transkripten."""
 
 from __future__ import annotations
 
@@ -175,7 +175,6 @@ def head() -> str:
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)}</title>
 <meta name="description" content="{desc}">
-<meta name="robots" content="noindex,nofollow">
 <link rel="canonical" href="{PAGE}">
 <meta name="theme-color" content="#07060a">
 <meta property="og:type" content="website">
@@ -438,6 +437,17 @@ def add_transcript_anchors() -> None:
         path.write_text(render_episode(episode, episodes), encoding="utf-8", newline="\n")
 
 
+def write_recap(episodes: list[dict]) -> None:
+    chosen = year_episodes(episodes)
+    for episode in chosen:
+        if "ressorts" not in episode:
+            episode["ressorts"] = assign_ressorts(episode)
+    if not chosen:
+        raise SystemExit("Keine Folgen für 2026.")
+    render_og(ROOT / "media" / "cover.jpg")
+    write(ROOT / "best-of-2026" / "index.html", render(chosen))
+
+
 def main() -> int:
     _show, episodes = load_episodes(fetch_feed())
     chosen = year_episodes(episodes)
@@ -446,8 +456,7 @@ def main() -> int:
     if not chosen:
         print("Keine Folgen für 2026.", file=sys.stderr)
         return 1
-    render_og(ROOT / "media" / "cover.jpg")
-    write(ROOT / "best-of-2026" / "index.html", render(chosen))
+    write_recap(episodes)
     add_transcript_anchors()
     total_seconds = sum(duration_seconds(ep["duration"]) for ep in chosen)
     longest = max(chosen, key=lambda ep: duration_seconds(ep["duration"]))

@@ -449,6 +449,35 @@ html.js .reveal.in, html.js .hero { opacity: 1; transform: none; }
   h1 { font-size: 2.5rem; }
   .wrap { padding-top: 32px; }
 }
+.recap-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 18px;
+  margin-top: var(--space-5, 40px);
+  padding: 18px 22px;
+  border: 1px solid rgba(255, 63, 209, 0.45);
+  border-radius: var(--radius);
+  background:
+    linear-gradient(90deg, rgba(255, 63, 209, 0.18), rgba(139, 124, 255, 0.08) 55%, transparent),
+    var(--bg-elev);
+  color: var(--text);
+  box-shadow: 0 0 0 1px rgba(255, 63, 209, 0.08), 0 18px 40px rgba(0, 0, 0, 0.28);
+}
+.recap-banner .kicker { margin: 0; }
+.recap-banner strong {
+  font-family: var(--display);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 400;
+}
+.recap-banner span:last-child {
+  color: #ffd0f3;
+  font-family: var(--mono);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.recap-banner:hover { border-color: var(--accent); transform: translateY(-2px); }
 .recap-note { margin: 12px 0 0; color: var(--faint); font-size: 14px; }
 .pick-grid, .quote-grid, .guest-grid { display: grid; gap: var(--space-3); }
 .pick-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -490,6 +519,7 @@ html.js .reveal.in, html.js .hero { opacity: 1; transform: none; }
 }
 @media (max-width: 640px) {
   .pick-grid, .quote-grid, .guest-grid, .stat-grid.recap-stats { grid-template-columns: 1fr; }
+  .recap-banner { align-items: flex-start; flex-direction: column; padding: 16px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
