@@ -1,0 +1,8477 @@
+{
+  "slug": "198-wirtschaftswoche-im-ama-ueber-deutschen-wirtschaftsjournalismus",
+  "title": "#198 | WIRTSCHAFTSWOCHE im AMA über DEUTSCHEN WIRTSCHAFTSJOURNALISMUS",
+  "language": "de",
+  "model": "small",
+  "compute_type": "int8",
+  "vad": true,
+  "audio_seconds": 3771.4,
+  "transcribe_seconds": 1042.4,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.6,
+      "text": "Ich fand das mal so lustig. Ich habe vor ein paar Jahren aus Jux und Tollerei so ein Offline-Deport aufgemacht."
+    },
+    {
+      "start": 4.6,
+      "end": 11.2,
+      "text": "Also wo man wirklich zu seinem Bankberater, zu einer Bankberaterin hingeht und an welche so ein Fragebogen ausfüllen muss vor Ort."
+    },
+    {
+      "start": 11.2,
+      "end": 15.8,
+      "text": "Und da so seine Anlageerfahrungen schreiben muss. Und da ging es halt natürlich um Derivate, klar."
+    },
+    {
+      "start": 15.8,
+      "end": 19.2,
+      "text": "Aber da ging es auch um Kryptowährungen. Die waren schon fortgeschritten, die Bank."
+    },
+    {
+      "start": 19.2,
+      "end": 21.4,
+      "text": "Und dann ging es aber auch um Hebelprodukte."
+    },
+    {
+      "start": 21.4,
+      "end": 24.2,
+      "text": "Und was ich mich dann gefragt habe, und das habe ich auch die Frage gestellt,"
+    },
+    {
+      "start": 24.2,
+      "end": 28.2,
+      "text": "weil ich damals sehr viel Hebelprodukte auf Kryptowährungen gehandelt habe."
+    },
+    {
+      "start": 28.4,
+      "end": 32.8,
+      "text": "Weil es Kryptowährungen waren irgendwann einfach zu lang, weil ich dann wollte ich noch einen kleinen Hebel mit reinnehmen."
+    },
+    {
+      "start": 32.8,
+      "end": 35.8,
+      "text": "Und habe ich die Beraterin gefragt, wo soll ich denn das ankreuzen?"
+    },
+    {
+      "start": 35.8,
+      "end": 38.4,
+      "text": "Da hat sie mich angeguckt, als ob ich von einem anderen Stern wäre."
+    },
+    {
+      "start": 38.4,
+      "end": 43.8,
+      "text": "Und hat sie gemeint so, Puh, okay, kreuz einfach überall maximale Erfahrungen an."
+    },
+    {
+      "start": 45.0,
+      "end": 50.6,
+      "text": "Ich glaube, das war das Zeichen für dich, dass du in einer physischen Bankfiliale vielleicht doch falsch warst."
+    },
+    {
+      "start": 64.53,
+      "end": 68.13,
+      "text": "Ja, herzlich willkommen zum Mauerstraßenwetten-Podcast."
+    },
+    {
+      "start": 68.13,
+      "end": 74.73,
+      "text": "Heute mit externen Gästen und zwar haben wir von der Wirtschaftswoche den guten Philipp und die gute Maia da."
+    },
+    {
+      "start": 74.73,
+      "end": 75.73,
+      "text": "Hallo, wie geht es euch?"
+    },
+    {
+      "start": 75.73,
+      "end": 77.93,
+      "text": "Ja, uns geht es bestens, würde ich sagen."
+    },
+    {
+      "start": 77.93,
+      "end": 81.93,
+      "text": "Wir haben gerade den Produktionstag hinter uns, also Akkordtag bei der Vivo."
+    },
+    {
+      "start": 81.93,
+      "end": 82.93,
+      "text": "Alles gut."
+    },
+    {
+      "start": 82.93,
+      "end": 85.53,
+      "text": "Und die Sonne ist in Düsseldorf sogar rausgekommen."
+    },
+    {
+      "start": 85.53,
+      "end": 88.93,
+      "text": "Oh, das ist ja cool. Hier in Frankfurt leider nicht, muss ich zugeben."
+    },
+    {
+      "start": 88.93,
+      "end": 90.53,
+      "text": "Heute hat es geregnet tatsächlich."
+    },
+    {
+      "start": 90.53,
+      "end": 95.33,
+      "text": "Ja, ja, hier auch. Aber jetzt scheint die Sonne pünktlich für unsere kleine Aufnahme."
+    },
+    {
+      "start": 95.33,
+      "end": 99.93,
+      "text": "Ja, das ist doch ein perfektes Timing, das ist doch mal ein gutes Omen."
+    },
+    {
+      "start": 99.93,
+      "end": 104.53,
+      "text": "Und bevor wir loslegen, ich will mich nur kurz absichern."
+    },
+    {
+      "start": 104.53,
+      "end": 107.13,
+      "text": "Die Fragen, die ich euch stellen werde, sind aus der Community."
+    },
+    {
+      "start": 107.13,
+      "end": 109.53,
+      "text": "Das heißt, wir haben 100 Prozent Community-Fragen für euch."
+    },
+    {
+      "start": 109.53,
+      "end": 111.93,
+      "text": "Ich habe mir selber nichts ausdenken müssen."
+    },
+    {
+      "start": 111.93,
+      "end": 115.13,
+      "text": "Glücklicherweise, ja, sondern die Community wollte einfach die Fragen wissen."
+    },
+    {
+      "start": 115.13,
+      "end": 116.33,
+      "text": "Es ist ein bisschen gemischt."
+    },
+    {
+      "start": 116.33,
+      "end": 119.73,
+      "text": "Wir haben normalerweise vorher immer so zuerst sachliche Fragen"
+    },
+    {
+      "start": 119.73,
+      "end": 121.93,
+      "text": "und am Ende so kleine Schnellfragen."
+    },
+    {
+      "start": 122.13,
+      "end": 124.53,
+      "text": "Bei euch habe ich mir gedacht, ihr seid ja Profis."
+    },
+    {
+      "start": 124.53,
+      "end": 127.13,
+      "text": "Ich mische das einfach zusammen, mein Topf."
+    },
+    {
+      "start": 127.13,
+      "end": 129.33,
+      "text": "Und wir gucken einfach, was passiert."
+    },
+    {
+      "start": 129.33,
+      "end": 132.53,
+      "text": "Also, zwischen seriös und unseriös schwanken wir ein bisschen."
+    },
+    {
+      "start": 132.53,
+      "end": 135.13,
+      "text": "Ja, tatsächlich, tatsächlich, ja."
+    },
+    {
+      "start": 135.13,
+      "end": 137.73,
+      "text": "Ich sage es euch ganz ehrlich, ich war so faul."
+    },
+    {
+      "start": 137.73,
+      "end": 139.53,
+      "text": "Ich habe einfach, was ich gemacht habe,"
+    },
+    {
+      "start": 139.53,
+      "end": 141.13,
+      "text": "ich habe einfach die höchsten Beiträge."
+    },
+    {
+      "start": 141.13,
+      "end": 144.13,
+      "text": "Es kamen so ungefähr um die 50 Fragen rein."
+    },
+    {
+      "start": 144.13,
+      "end": 146.13,
+      "text": "Ich habe einfach die höchsten,"
+    },
+    {
+      "start": 146.13,
+      "end": 148.53,
+      "text": "meist gewoteten Beiträge danach sortiert"
+    },
+    {
+      "start": 148.53,
+      "end": 151.13,
+      "text": "und dann von oben nach unten bin ich die Liste einfach durchgegangen."
+    },
+    {
+      "start": 151.13,
+      "end": 154.93,
+      "text": "Also, kein Qualitätsjournalismus von meiner Seite aus hier."
+    },
+    {
+      "start": 154.93,
+      "end": 156.73,
+      "text": "Aber gut, dafür seid ihr."
+    },
+    {
+      "start": 156.73,
+      "end": 158.53,
+      "text": "Dafür haben wir euch hier im Format"
+    },
+    {
+      "start": 158.53,
+      "end": 162.33,
+      "text": "und mal gucken, was so die User und Userinnen von euch wissen wollten."
+    },
+    {
+      "start": 163.33,
+      "end": 165.53,
+      "text": "Genau, ich fange einfach mal mit der ersten Frage an."
+    },
+    {
+      "start": 165.53,
+      "end": 166.93,
+      "text": "Ihr könnt entweder beide antworten,"
+    },
+    {
+      "start": 166.93,
+      "end": 168.73,
+      "text": "oder wie ihr wollt, von der reinen Folge her."
+    },
+    {
+      "start": 168.73,
+      "end": 171.53,
+      "text": "Macht das unter euch aus."
+    },
+    {
+      "start": 171.53,
+      "end": 173.93,
+      "text": "Die erste Frage, die meist gewotete,"
+    },
+    {
+      "start": 173.93,
+      "end": 176.73,
+      "text": "meist hochgewotete Frage war,"
+    },
+    {
+      "start": 176.73,
+      "end": 179.33,
+      "text": "warum der CDU in der öffentlichen Wahrnehmung"
+    },
+    {
+      "start": 179.33,
+      "end": 182.13,
+      "text": "Wirtschaftskompetenz zugeschrieben wird,"
+    },
+    {
+      "start": 182.13,
+      "end": 185.33,
+      "text": "wenn diese in den letzten Jahren nicht wirklich bewiesen wurde."
+    },
+    {
+      "start": 185.33,
+      "end": 190.93,
+      "text": "Ja, ich weiß nicht, wie theoretisch ich jetzt direkt am Anfang werden kann oder soll."
+    },
+    {
+      "start": 190.93,
+      "end": 195.73,
+      "text": "Aber ich glaube, da ist wirklich so von der Perspektive,"
+    },
+    {
+      "start": 195.73,
+      "end": 197.53,
+      "text": "wie Politik wahrgenommen wird."
+    },
+    {
+      "start": 197.53,
+      "end": 200.73,
+      "text": "Da gibt es einfach so wie so ein Gesetz,"
+    },
+    {
+      "start": 200.73,
+      "end": 204.33,
+      "text": "dass ein politisches Image einfach absurd langlebig ist."
+    },
+    {
+      "start": 204.33,
+      "end": 208.73,
+      "text": "Also, man kann ja jetzt sagen wir mal über Gerhard Schröder"
+    },
+    {
+      "start": 208.73,
+      "end": 210.73,
+      "text": "vieles sagen, was schlecht war,"
+    },
+    {
+      "start": 210.73,
+      "end": 212.93,
+      "text": "aber trotzdem kommt ja immer wieder so dieses,"
+    },
+    {
+      "start": 212.93,
+      "end": 216.13,
+      "text": "die Hartz-Reform haben aber die Wirtschaft beflügelt"
+    },
+    {
+      "start": 216.13,
+      "end": 218.73,
+      "text": "und das wird einfach immer mit seinem Namen verbunden sein,"
+    },
+    {
+      "start": 218.73,
+      "end": 222.33,
+      "text": "egal wie viel Gärtgas danach kam."
+    },
+    {
+      "start": 222.33,
+      "end": 225.53,
+      "text": "Und das ist bei der CDU einfach auch so."
+    },
+    {
+      "start": 225.53,
+      "end": 230.33,
+      "text": "Sie war immer für die konservativen Bürgerinnen und Bürger"
+    },
+    {
+      "start": 230.33,
+      "end": 232.53,
+      "text": "die Partei, die dafür gesorgt hat,"
+    },
+    {
+      "start": 232.53,
+      "end": 234.93,
+      "text": "dass wir an der Schwarzen Null festhalten,"
+    },
+    {
+      "start": 234.93,
+      "end": 237.93,
+      "text": "dass wir keine überflüssigen Schulden machen"
+    },
+    {
+      "start": 237.93,
+      "end": 240.73,
+      "text": "und das alles in meinem Namen der wirtschaftlichen Vernunft"
+    },
+    {
+      "start": 240.73,
+      "end": 245.93,
+      "text": "und diese zugeknöpften Taschen hat sie einfach immer als sehr weitsichtig inszeniert"
+    },
+    {
+      "start": 245.93,
+      "end": 248.93,
+      "text": "und von diesem Rufzerzi bis heute,"
+    },
+    {
+      "start": 248.93,
+      "end": 252.93,
+      "text": "die Frage ist, ob zugeknöpfte Taschen sonderlich weitsichtig sind."
+    },
+    {
+      "start": 252.93,
+      "end": 257.93,
+      "text": "Ich würde das mal bezweifeln, aber der Ruf, der bleibt."
+    },
+    {
+      "start": 257.93,
+      "end": 260.93,
+      "text": "Das Gleiche hat man ja im Prinzip bei der SPD in die andere Richtung."
+    },
+    {
+      "start": 260.93,
+      "end": 262.93,
+      "text": "Also, die sind seit jeher arbeitbar sein"
+    },
+    {
+      "start": 262.93,
+      "end": 265.13,
+      "text": "und egal, was realpolitisch gemacht wird,"
+    },
+    {
+      "start": 265.13,
+      "end": 268.13,
+      "text": "dieses Narrativ gibt es weiter."
+    },
+    {
+      "start": 268.13,
+      "end": 270.13,
+      "text": "Gerade im Ruhrgebiet, zum Beispiel, wo ich herkomme,"
+    },
+    {
+      "start": 270.13,
+      "end": 273.13,
+      "text": "ist klar, wer irgendwie normalen Ausbildungsberuf hat"
+    },
+    {
+      "start": 273.13,
+      "end": 276.13,
+      "text": "oder allgemein in der Arbeit der Schicht ist, der wählt die SPD"
+    },
+    {
+      "start": 276.13,
+      "end": 278.13,
+      "text": "und merkt hinterher trotzdem rum,"
+    },
+    {
+      "start": 278.13,
+      "end": 281.13,
+      "text": "dass die SPD nicht genug für die Arbeit der Schicht tun würde."
+    },
+    {
+      "start": 281.13,
+      "end": 283.13,
+      "text": "Ob es jetzt so ist oder nicht, ist eine andere Sache,"
+    },
+    {
+      "start": 283.13,
+      "end": 285.13,
+      "text": "aber da geht es ja eher um Narrativfragen letztlich."
+    },
+    {
+      "start": 285.13,
+      "end": 287.13,
+      "text": "Ja, und man muss ja auch sagen,"
+    },
+    {
+      "start": 287.13,
+      "end": 291.13,
+      "text": "also, welche Partei hat denn große Wirtschaftskompetenz?"
+    },
+    {
+      "start": 291.13,
+      "end": 295.13,
+      "text": "Ja, einfach oft kein populistisch-tragfähiges Thema."
+    },
+    {
+      "start": 295.13,
+      "end": 299.13,
+      "text": "Und dann versuchst du halt irgendwie Wahlgeschenke hier und da zu machen"
+    },
+    {
+      "start": 299.13,
+      "end": 300.13,
+      "text": "und das macht jede Partei"
+    },
+    {
+      "start": 300.13,
+      "end": 302.13,
+      "text": "und am Ende ist ehrlicherweise keine Partei,"
+    },
+    {
+      "start": 302.13,
+      "end": 304.13,
+      "text": "eine von der ich jetzt sagen würde,"
+    },
+    {
+      "start": 304.13,
+      "end": 306.13,
+      "text": "dass sie das große Grenze richtig im Blick hat"
+    },
+    {
+      "start": 306.13,
+      "end": 309.13,
+      "text": "und irgendwie eine geile Politik für heute, morgen"
+    },
+    {
+      "start": 309.13,
+      "end": 310.13,
+      "text": "und übermorgen macht."
+    },
+    {
+      "start": 310.13,
+      "end": 313.13,
+      "text": "Die Frage ist ja auch Kompetenz und Performance."
+    },
+    {
+      "start": 313.13,
+      "end": 315.13,
+      "text": "Und jetzt zwei unterschiedliche Sachen irgendwie."
+    },
+    {
+      "start": 315.13,
+      "end": 318.13,
+      "text": "Also, wahrscheinlich gibt es sehr, sehr viele kompetente Leute,"
+    },
+    {
+      "start": 318.13,
+      "end": 320.13,
+      "text": "wie du ja gerade schon gesagt hast,"
+    },
+    {
+      "start": 320.13,
+      "end": 321.13,
+      "text": "das ist ja immer der Gedanke,"
+    },
+    {
+      "start": 321.13,
+      "end": 323.13,
+      "text": "werde ich bei der nächsten Wahl immer noch hier sein."
+    },
+    {
+      "start": 323.13,
+      "end": 326.13,
+      "text": "Und das hat sich aber viele Jahre auch so ein bisschen herauskristallisiert."
+    },
+    {
+      "start": 326.13,
+      "end": 328.13,
+      "text": "Und ich glaube, momentan findet da so ein bisschen"
+    },
+    {
+      "start": 328.13,
+      "end": 329.13,
+      "text": "eine Umdenken auch statt,"
+    },
+    {
+      "start": 329.13,
+      "end": 332.13,
+      "text": "dass man den Bürgern mehr zumuten möchte,"
+    },
+    {
+      "start": 332.13,
+      "end": 335.13,
+      "text": "was dann vieler als ökonomisch vernünftig dann auch deklarieren zum Teil."
+    },
+    {
+      "start": 335.13,
+      "end": 337.13,
+      "text": "Ja, und dann kommt Markus Söder."
+    },
+    {
+      "start": 337.13,
+      "end": 340.13,
+      "text": "Und dann kommt Markus Söder keine Mitversicherung von Familienmitgliedern."
+    },
+    {
+      "start": 340.13,
+      "end": 341.13,
+      "text": "Ja."
+    },
+    {
+      "start": 342.13,
+      "end": 344.13,
+      "text": "Ich glaube, es ist auch ein bisschen das Problem,"
+    },
+    {
+      "start": 344.13,
+      "end": 347.13,
+      "text": "dass wenn man wirklich wirtschaftliche Kompetenzen hat,"
+    },
+    {
+      "start": 347.13,
+      "end": 349.13,
+      "text": "dann ist, glaube ich, die Wahrscheinlichkeit auch nicht so hoch,"
+    },
+    {
+      "start": 349.13,
+      "end": 351.13,
+      "text": "dass man dann auch wirklich in die Politik gehen möchte."
+    },
+    {
+      "start": 351.13,
+      "end": 352.13,
+      "text": "Wahrscheinlich."
+    },
+    {
+      "start": 352.13,
+      "end": 354.13,
+      "text": "Aber es ist vielleicht ein anderes Thema jetzt,"
+    },
+    {
+      "start": 354.13,
+      "end": 355.13,
+      "text": "dass ich aufschneide hier."
+    },
+    {
+      "start": 355.13,
+      "end": 356.13,
+      "text": "Ja, man muss es schon wollen."
+    },
+    {
+      "start": 356.13,
+      "end": 359.13,
+      "text": "Man muss schon Bock haben, sich da täglich"
+    },
+    {
+      "start": 359.13,
+      "end": 361.13,
+      "text": "mit dem Ganzen auseinanderzusetzen"
+    },
+    {
+      "start": 361.13,
+      "end": 363.13,
+      "text": "und sich dem ausezusetzen."
+    },
+    {
+      "start": 363.13,
+      "end": 364.13,
+      "text": "Ja, auf jeden Fall."
+    },
+    {
+      "start": 364.13,
+      "end": 365.13,
+      "text": "Auf jeden Fall."
+    },
+    {
+      "start": 365.13,
+      "end": 368.13,
+      "text": "Na gut, dann hätten wir das schon mal geklärt, auf jeden Fall."
+    },
+    {
+      "start": 368.13,
+      "end": 370.13,
+      "text": "Die nächste Frage ist ein bisschen..."
+    },
+    {
+      "start": 370.13,
+      "end": 372.13,
+      "text": "Ich hoffe, ihr kennt das, Mimi."
+    },
+    {
+      "start": 372.13,
+      "end": 373.13,
+      "text": "Ich hoffe es so sehr,"
+    },
+    {
+      "start": 373.13,
+      "end": 375.13,
+      "text": "weil wenn nicht, mache ich mich ja richtig peinlich gerade."
+    },
+    {
+      "start": 375.13,
+      "end": 376.13,
+      "text": "Oder wir."
+    },
+    {
+      "start": 376.13,
+      "end": 381.13,
+      "text": "Und zwar, ist die Warterstory noch intakt?"
+    },
+    {
+      "start": 381.13,
+      "end": 383.13,
+      "text": "Okay, jetzt müssen wir, glaube ich, das Mimi erst mal erklären,"
+    },
+    {
+      "start": 383.13,
+      "end": 384.13,
+      "text": "oder kennst du das mal?"
+    },
+    {
+      "start": 384.13,
+      "end": 385.13,
+      "text": "Nein."
+    },
+    {
+      "start": 385.13,
+      "end": 386.13,
+      "text": "Ja?"
+    },
+    {
+      "start": 386.13,
+      "end": 387.13,
+      "text": "Müsst du es erklären?"
+    },
+    {
+      "start": 387.13,
+      "end": 388.13,
+      "text": "Offenbar."
+    },
+    {
+      "start": 388.13,
+      "end": 389.13,
+      "text": "Wir sind ungebildet."
+    },
+    {
+      "start": 389.13,
+      "end": 390.13,
+      "text": "Okay, okay."
+    },
+    {
+      "start": 390.13,
+      "end": 391.13,
+      "text": "Also, es war mal..."
+    },
+    {
+      "start": 391.13,
+      "end": 395.13,
+      "text": "Die Warterstory ist bei uns in ewiges Mime schon super alt her."
+    },
+    {
+      "start": 395.13,
+      "end": 398.13,
+      "text": "Da hat damals der Aktionär berichtet,"
+    },
+    {
+      "start": 398.13,
+      "end": 400.13,
+      "text": "dass die Warterstory intakt ist"
+    },
+    {
+      "start": 400.13,
+      "end": 402.13,
+      "text": "und dass man Warta jetzt nachkaufen sollte"
+    },
+    {
+      "start": 402.13,
+      "end": 405.13,
+      "text": "und hat sehr, sehr stark dafür plädiert,"
+    },
+    {
+      "start": 405.13,
+      "end": 407.13,
+      "text": "jetzt in Warta einzusteigen,"
+    },
+    {
+      "start": 407.13,
+      "end": 409.13,
+      "text": "weil der neue Partner wird bald bekannt gegeben."
+    },
+    {
+      "start": 409.13,
+      "end": 411.13,
+      "text": "Warta wird es nicht mehr lange zweistellig geben."
+    },
+    {
+      "start": 411.13,
+      "end": 414.13,
+      "text": "Ja, das ist eingetreten mit dem nicht mehr lange zweistellig."
+    },
+    {
+      "start": 414.13,
+      "end": 416.13,
+      "text": "Und das war halt dann natürlich gefundenes Fressen"
+    },
+    {
+      "start": 416.13,
+      "end": 418.13,
+      "text": "für die Mauerstraße, weil..."
+    },
+    {
+      "start": 418.13,
+      "end": 421.13,
+      "text": "Ja, da haben wir uns halt einfach bestärkt gefühlt,"
+    },
+    {
+      "start": 421.13,
+      "end": 424.13,
+      "text": "dass wir nicht die einzigen am Markt sind, die verlieren."
+    },
+    {
+      "start": 424.13,
+      "end": 427.13,
+      "text": "Ja, aber so meine Antwort auf die Warterstory,"
+    },
+    {
+      "start": 427.13,
+      "end": 431.13,
+      "text": "ob sie intakt ist, unabhängig vom Mime,"
+    },
+    {
+      "start": 431.13,
+      "end": 433.13,
+      "text": "kommt drauf an, was für ein Historiemann hat."
+    },
+    {
+      "start": 433.13,
+      "end": 435.13,
+      "text": "Also die Story, dass unser Rechtssystem"
+    },
+    {
+      "start": 435.13,
+      "end": 440.13,
+      "text": "jetzt nicht so viel darauf setzt, wie es kleinaktionären geht."
+    },
+    {
+      "start": 440.13,
+      "end": 444.13,
+      "text": "Die Story ist auf jeden Fall durch die Warterstory intakt."
+    },
+    {
+      "start": 444.13,
+      "end": 446.13,
+      "text": "Okay, okay."
+    },
+    {
+      "start": 446.13,
+      "end": 450.13,
+      "text": "Aber das heißt, ihr seht keine Nachkaufkurse."
+    },
+    {
+      "start": 452.13,
+      "end": 455.13,
+      "text": "Wir geben keine Kaufempfehlung ab,"
+    },
+    {
+      "start": 455.13,
+      "end": 457.13,
+      "text": "aber da wäre ich, glaube ich,"
+    },
+    {
+      "start": 457.13,
+      "end": 460.13,
+      "text": "dann doch gut gewissens so weit zu sagen,"
+    },
+    {
+      "start": 460.13,
+      "end": 463.13,
+      "text": "nee, die Warterstory ist nicht intakt."
+    },
+    {
+      "start": 463.13,
+      "end": 465.13,
+      "text": "Au!"
+    },
+    {
+      "start": 465.13,
+      "end": 467.13,
+      "text": "Sehr gut, sehr gut."
+    },
+    {
+      "start": 467.13,
+      "end": 469.13,
+      "text": "Ich fand schade, dass niemand das zu Wirecard gefragt hat."
+    },
+    {
+      "start": 469.13,
+      "end": 471.13,
+      "text": "Vielleicht kommt da ja auch einer Turn around."
+    },
+    {
+      "start": 471.13,
+      "end": 474.13,
+      "text": "Stimmt, die kann man hier immer noch handeln in Hamburg, glaube ich."
+    },
+    {
+      "start": 474.13,
+      "end": 476.13,
+      "text": "Ja, ja, genau."
+    },
+    {
+      "start": 476.13,
+      "end": 478.13,
+      "text": "Im Freiverkehr, wo man sie noch handeln kann."
+    },
+    {
+      "start": 478.13,
+      "end": 480.13,
+      "text": "Wo es auch immer mal wieder so wilde Kurssprünge gibt."
+    },
+    {
+      "start": 480.13,
+      "end": 482.13,
+      "text": "Ja, klar."
+    },
+    {
+      "start": 482.13,
+      "end": 485.13,
+      "text": "Ich meine, bei der Eliquidität, die da irgendwie vorherrscht,"
+    },
+    {
+      "start": 485.13,
+      "end": 487.13,
+      "text": "da muss da nur einer irgendwie mal groß einkaufen oder so,"
+    },
+    {
+      "start": 487.13,
+      "end": 490.13,
+      "text": "und dann macht das Ding gleich so ein krasses Sprung."
+    },
+    {
+      "start": 490.13,
+      "end": 492.13,
+      "text": "Von daher ist es wahrscheinlich so,"
+    },
+    {
+      "start": 492.13,
+      "end": 495.13,
+      "text": "wenn man gambeln möchte, gar nicht mal so verkehrt,"
+    },
+    {
+      "start": 495.13,
+      "end": 498.13,
+      "text": "aber halt natürlich, ja, die Story ist auch nicht mehr intakt."
+    },
+    {
+      "start": 498.13,
+      "end": 502.13,
+      "text": "Ohne natürlich, ich gebe natürlich auch keine Kaufempfehlungen ab."
+    },
+    {
+      "start": 502.13,
+      "end": 504.13,
+      "text": "Ja, genau."
+    },
+    {
+      "start": 504.13,
+      "end": 506.13,
+      "text": "Am Ende heißt es hier noch,"
+    },
+    {
+      "start": 506.13,
+      "end": 509.13,
+      "text": "Warta und Wirecard wird beworben im Podcast."
+    },
+    {
+      "start": 509.13,
+      "end": 511.13,
+      "text": "Nein, das ist auf gar keinen Fall."
+    },
+    {
+      "start": 511.13,
+      "end": 513.13,
+      "text": "Nächste Frage."
+    },
+    {
+      "start": 513.13,
+      "end": 515.13,
+      "text": "Wie geht er damit um,"
+    },
+    {
+      "start": 515.13,
+      "end": 517.13,
+      "text": "dass jüngere Menschen heutzutage"
+    },
+    {
+      "start": 517.13,
+      "end": 520.13,
+      "text": "weniger echten journalistischen Content konsumieren"
+    },
+    {
+      "start": 520.13,
+      "end": 523.13,
+      "text": "und mehr Tipps für ihre Anlage aus sozialen Medien beziehen?"
+    },
+    {
+      "start": 523.13,
+      "end": 525.13,
+      "text": "Zusatzfrage."
+    },
+    {
+      "start": 525.13,
+      "end": 528.13,
+      "text": "Denkt ihr, dass Hintergrundinformation und Zusammenhänge"
+    },
+    {
+      "start": 528.13,
+      "end": 531.13,
+      "text": "überhaupt noch gewünscht, geschweige denn bezahlt werden?"
+    },
+    {
+      "start": 531.13,
+      "end": 534.13,
+      "text": "Also ich glaube, als klassisches Medium"
+    },
+    {
+      "start": 534.13,
+      "end": 537.13,
+      "text": "muss man da wirklich einfach erstmal ohne irgendeine Form"
+    },
+    {
+      "start": 537.13,
+      "end": 539.13,
+      "text": "von Arroganz rangehen,"
+    },
+    {
+      "start": 539.13,
+      "end": 542.13,
+      "text": "weil Social Media schnell ist und unterhaltsam"
+    },
+    {
+      "start": 542.13,
+      "end": 545.13,
+      "text": "und einem sofort das Gefühl gibt, dass man Bescheid weiß"
+    },
+    {
+      "start": 545.13,
+      "end": 548.13,
+      "text": "und dass man dann auch gut handeln kann."
+    },
+    {
+      "start": 548.13,
+      "end": 552.13,
+      "text": "Aber es ist halt einfach auch sehr, sehr einfach"
+    },
+    {
+      "start": 552.13,
+      "end": 556.13,
+      "text": "auf Social Media ziemlich kompetent zu wirken"
+    },
+    {
+      "start": 556.13,
+      "end": 559.13,
+      "text": "und dabei total ein Bullshit zu vermitteln."
+    },
+    {
+      "start": 559.13,
+      "end": 561.13,
+      "text": "Und unser Job ist es deshalb einfach nicht,"
+    },
+    {
+      "start": 561.13,
+      "end": 563.13,
+      "text": "dasselbe Spiel mitzuspielen,"
+    },
+    {
+      "start": 563.13,
+      "end": 567.13,
+      "text": "sondern konsequent vertrauenswürdige Analyse zu liefern,"
+    },
+    {
+      "start": 567.13,
+      "end": 571.13,
+      "text": "weil das ist das, was die Wirtschaftswoche leisten muss,"
+    },
+    {
+      "start": 571.13,
+      "end": 576.13,
+      "text": "um weiterhin Abonnenten zufrieden zu machen und zu finden"
+    },
+    {
+      "start": 576.13,
+      "end": 579.13,
+      "text": "und sie auch dazu zu bringen, Geld für uns zu zahlen."
+    },
+    {
+      "start": 579.13,
+      "end": 581.13,
+      "text": "Und wir sehen ja, dass die Leute das schon noch wollen,"
+    },
+    {
+      "start": 581.13,
+      "end": 583.13,
+      "text": "sonst gelb sie ja uns nicht mehr."
+    },
+    {
+      "start": 583.13,
+      "end": 587.13,
+      "text": "Und ja, ich glaube wirklich, man kann sehr viel von Social Media lernen,"
+    },
+    {
+      "start": 587.13,
+      "end": 591.13,
+      "text": "aber es ist nicht das selbe Game."
+    },
+    {
+      "start": 591.13,
+      "end": 593.13,
+      "text": "Ich glaube, wo wir uns ein bisschen so ein Schuh anziehen müssen"
+    },
+    {
+      "start": 593.13,
+      "end": 595.13,
+      "text": "als klassische Medien, das gilt nicht nur für die Wirtschaftswoche,"
+    },
+    {
+      "start": 595.13,
+      "end": 597.13,
+      "text": "sondern ja letztlich für alle anderen auch,"
+    },
+    {
+      "start": 597.13,
+      "end": 600.13,
+      "text": "dass man über lange, lange Zeit diese ganzen New Player"
+    },
+    {
+      "start": 600.13,
+      "end": 602.13,
+      "text": "am Markt so ein bisschen belächelt hat"
+    },
+    {
+      "start": 602.13,
+      "end": 605.13,
+      "text": "oder zumindest nicht ernst genommen hat als wirkliche Konkurrenz."
+    },
+    {
+      "start": 605.13,
+      "end": 608.13,
+      "text": "Und wenn man jetzt mal anschaut, was eine Finanzfluss macht,"
+    },
+    {
+      "start": 608.13,
+      "end": 611.13,
+      "text": "die ja echt eine riesengroße Community mittlerweile haben"
+    },
+    {
+      "start": 611.13,
+      "end": 615.13,
+      "text": "und auch versuchen, ja, ins rein klassische journalistische Geschehen einzudringen,"
+    },
+    {
+      "start": 615.13,
+      "end": 617.13,
+      "text": "da sieht man schon gut, das hat diese Gefahr,"
+    },
+    {
+      "start": 617.13,
+      "end": 619.13,
+      "text": "man vielleicht ein bisschen unterschätzt in den letzten Jahren."
+    },
+    {
+      "start": 619.13,
+      "end": 621.13,
+      "text": "Aber natürlich versuchen wir da auch,"
+    },
+    {
+      "start": 621.13,
+      "end": 624.13,
+      "text": "in dem Feld mehr mitzuspielen letztlich."
+    },
+    {
+      "start": 624.13,
+      "end": 626.13,
+      "text": "Also wir sind ja auch bei Instagram aktiv."
+    },
+    {
+      "start": 626.13,
+      "end": 629.13,
+      "text": "Wir sind bei Reddit ja auch neuerdings ein bisschen aktiver."
+    },
+    {
+      "start": 629.13,
+      "end": 634.13,
+      "text": "Wir haben Podcasts, also du kommst an Social Media einfach nicht drum herum."
+    },
+    {
+      "start": 634.13,
+      "end": 638.13,
+      "text": "Die Frage ist, inwiefern lässt sich das dort natürlich monetarisieren"
+    },
+    {
+      "start": 638.13,
+      "end": 640.13,
+      "text": "für uns als Medien."
+    },
+    {
+      "start": 640.13,
+      "end": 644.13,
+      "text": "Aber auf jeden Fall ist es halt unabdingbar, um Sichtbarkeit zu schaffen."
+    },
+    {
+      "start": 644.13,
+      "end": 648.13,
+      "text": "Also den Gedanken, dass jetzt Generationen von jungen Leuten"
+    },
+    {
+      "start": 648.13,
+      "end": 651.13,
+      "text": "irgendwo durch einen Zeitschiffenladen laufen,"
+    },
+    {
+      "start": 651.13,
+      "end": 653.13,
+      "text": "die Wirtschaftswoche sehen und sagen, hey,"
+    },
+    {
+      "start": 653.13,
+      "end": 655.13,
+      "text": "hier habe ich jetzt mein journalistisches Zuhause gefunden,"
+    },
+    {
+      "start": 655.13,
+      "end": 657.13,
+      "text": "weiß ich nicht, ob das so noch geschieht,"
+    },
+    {
+      "start": 657.13,
+      "end": 659.13,
+      "text": "sondern über Social Media letztlich."
+    },
+    {
+      "start": 659.13,
+      "end": 662.13,
+      "text": "Ja, ich glaube, ihr habt die Frage viel zu ernst genommen."
+    },
+    {
+      "start": 662.13,
+      "end": 665.13,
+      "text": "Ich glaube mit der Frage, nein, Ernst, also die Antworten sind super,"
+    },
+    {
+      "start": 665.13,
+      "end": 667.13,
+      "text": "die sind richtig gut."
+    },
+    {
+      "start": 667.13,
+      "end": 670.13,
+      "text": "Ich stimme euch zu 100 Prozent zu, aber ich glaube,"
+    },
+    {
+      "start": 670.13,
+      "end": 673.13,
+      "text": "was hier gemeint war, waren eher diese kommen in die Gruppe"
+    },
+    {
+      "start": 673.13,
+      "end": 675.13,
+      "text": "Wertschnellreichformat."
+    },
+    {
+      "start": 675.13,
+      "end": 679.13,
+      "text": "Also ihr seid jetzt nicht in Dubai und macht da irgendwelche Selfie-Videos"
+    },
+    {
+      "start": 679.13,
+      "end": 681.13,
+      "text": "und sagt, hey, kommt in die Wirtschaftswoche,"
+    },
+    {
+      "start": 681.13,
+      "end": 684.13,
+      "text": "WhatsApp-Gruppe, da kriegt ihr die heißesten Tipps und so weiter."
+    },
+    {
+      "start": 684.13,
+      "end": 686.13,
+      "text": "Weil ich glaube, das ist eher das Problem."
+    },
+    {
+      "start": 686.13,
+      "end": 689.13,
+      "text": "Also was ein Finanzfluss macht, das stimme ich euch auch voll und ganz zu."
+    },
+    {
+      "start": 689.13,
+      "end": 691.13,
+      "text": "Das ist schon richtig gut."
+    },
+    {
+      "start": 691.13,
+      "end": 693.13,
+      "text": "Das ist schon richtig guter Content."
+    },
+    {
+      "start": 693.13,
+      "end": 695.13,
+      "text": "Und ich glaube, das ist auch Content,"
+    },
+    {
+      "start": 695.13,
+      "end": 699.13,
+      "text": "der auch viele junge Menschen vor allem an den Kapitarmarkt"
+    },
+    {
+      "start": 699.13,
+      "end": 703.13,
+      "text": "erst gebracht hat, würde ich behaupten, weil es halt einfach ist."
+    },
+    {
+      "start": 703.13,
+      "end": 706.13,
+      "text": "Weil hier, du hast hier einen ETF, du hast vielleicht zwei ETFs,"
+    },
+    {
+      "start": 706.13,
+      "end": 708.13,
+      "text": "die bespaßt du halt ein bisschen."
+    },
+    {
+      "start": 708.13,
+      "end": 710.13,
+      "text": "Und für die meisten Leute, die keinen Bock haben,"
+    },
+    {
+      "start": 710.13,
+      "end": 713.13,
+      "text": "sich damit zu informieren, ist das eine gute Strategie"
+    },
+    {
+      "start": 713.13,
+      "end": 715.13,
+      "text": "wie lange es nicht, da kann man nichts sagen."
+    },
+    {
+      "start": 715.13,
+      "end": 717.13,
+      "text": "Aber ich glaube, ja, sorry."
+    },
+    {
+      "start": 717.13,
+      "end": 721.13,
+      "text": "Ich glaube aber auch, also ich würde trotzdem sagen,"
+    },
+    {
+      "start": 721.13,
+      "end": 725.13,
+      "text": "wir haben es einfach, also wir kommen nicht weit,"
+    },
+    {
+      "start": 725.13,
+      "end": 728.13,
+      "text": "wenn wir auch auf diese kommen in die Gruppe"
+    },
+    {
+      "start": 728.13,
+      "end": 731.13,
+      "text": "und hier verdienst du den schnellen Euro von irgendwelchen Dudes"
+    },
+    {
+      "start": 731.13,
+      "end": 735.13,
+      "text": "in Dubai, wenn wir die einfach so abtun arrogant."
+    },
+    {
+      "start": 735.13,
+      "end": 738.13,
+      "text": "Weil das ist einfach, das sind relevante Player."
+    },
+    {
+      "start": 738.13,
+      "end": 741.13,
+      "text": "Also die ziehen uns ja auch, also die treten ja auch"
+    },
+    {
+      "start": 741.13,
+      "end": 744.13,
+      "text": "uns in Konkurrenz, warum, die Frage ist ja total berechtigt."
+    },
+    {
+      "start": 744.13,
+      "end": 747.13,
+      "text": "Warum gebe ich Geld aus für die Wirtschaftswoche"
+    },
+    {
+      "start": 747.13,
+      "end": 750.13,
+      "text": "um mir dann dort irgendwie Content reinzuziehen,"
+    },
+    {
+      "start": 750.13,
+      "end": 753.13,
+      "text": "über den ewig in drei Tage gebrühtet wurde,"
+    },
+    {
+      "start": 753.13,
+      "end": 757.13,
+      "text": "überspitzt formuliert, wenn ich dir halt viel geilere,"
+    },
+    {
+      "start": 757.13,
+      "end": 761.13,
+      "text": "viel rendite, trächtigere Tipps von Menschen"
+    },
+    {
+      "start": 761.13,
+      "end": 765.13,
+      "text": "auf Social Media bekomme, für die ich kein Cent ausgeben muss."
+    },
+    {
+      "start": 765.13,
+      "end": 768.13,
+      "text": "Und wir können nicht sagen, ist egal was die machen,"
+    },
+    {
+      "start": 768.13,
+      "end": 771.13,
+      "text": "es ist nämlich nicht egal, weil es sind unsere Konkurrenten."
+    },
+    {
+      "start": 771.13,
+      "end": 774.13,
+      "text": "Und natürlich ist es jetzt nicht die Antwort, dass wir jetzt sagen,"
+    },
+    {
+      "start": 774.13,
+      "end": 778.13,
+      "text": "guck mal hier macht das, dann kriegst du irgendwie 150% Rendite"
+    },
+    {
+      "start": 778.13,
+      "end": 781.13,
+      "text": "innerhalb von drei Wochen, wir haben die geileren Tipps,"
+    },
+    {
+      "start": 781.13,
+      "end": 784.13,
+      "text": "aber wir müssen uns trotzdem damit auseinandersetzen"
+    },
+    {
+      "start": 784.13,
+      "end": 787.13,
+      "text": "und trotzdem gucken, was können wir dem irgendwie entgegensetzen,"
+    },
+    {
+      "start": 787.13,
+      "end": 790.13,
+      "text": "damit die Leute dann doch eher bei uns landen"
+    },
+    {
+      "start": 790.13,
+      "end": 792.13,
+      "text": "und dann vielleicht auch seriöseren Anlagetipps folgen,"
+    },
+    {
+      "start": 792.13,
+      "end": 793.13,
+      "text": "als jetzt denen."
+    },
+    {
+      "start": 793.13,
+      "end": 796.13,
+      "text": "Und ein Weg ist zum Beispiel, dass wir so eine"
+    },
+    {
+      "start": 796.13,
+      "end": 799.13,
+      "text": "Lose Reihe haben, wo wir uns Influencer angucken"
+    },
+    {
+      "start": 799.13,
+      "end": 801.13,
+      "text": "und immer wieder darüber schreiben"
+    },
+    {
+      "start": 801.13,
+      "end": 804.13,
+      "text": "und auch nicht nur Verrisse schreiben,"
+    },
+    {
+      "start": 804.13,
+      "end": 808.13,
+      "text": "sondern halt Einschätzen, Einschätzung geben,"
+    },
+    {
+      "start": 808.13,
+      "end": 812.13,
+      "text": "welche Angebote, die es da auf Social Media gibt,"
+    },
+    {
+      "start": 812.13,
+      "end": 814.13,
+      "text": "irgendwie doch spannend sind"
+    },
+    {
+      "start": 814.13,
+      "end": 817.13,
+      "text": "und welche halt einfach wirklich kompletter Schrott."
+    },
+    {
+      "start": 817.13,
+      "end": 823.13,
+      "text": "Und wir existieren ja nicht im luftleeren Raum."
+    },
+    {
+      "start": 823.13,
+      "end": 826.13,
+      "text": "Ja, okay, stark."
+    },
+    {
+      "start": 826.13,
+      "end": 830.13,
+      "text": "Okay, mal Hand aufs Herz"
+    },
+    {
+      "start": 830.13,
+      "end": 832.13,
+      "text": "und ohne dass die Compliance Abteilung zuhört."
+    },
+    {
+      "start": 832.13,
+      "end": 835.13,
+      "text": "Handelt ihr die eigens recherchierten Stories"
+    },
+    {
+      "start": 835.13,
+      "end": 837.13,
+      "text": "vor Veröffentlichung in dem Magazin"
+    },
+    {
+      "start": 837.13,
+      "end": 839.13,
+      "text": "und wie viel Alpha generiert ihr da?"
+    },
+    {
+      "start": 839.13,
+      "end": 842.13,
+      "text": "Ich glaube, es kann man kurz mit Nein beantworten."
+    },
+    {
+      "start": 842.13,
+      "end": 846.13,
+      "text": "Also einfach weil es schon mal quasi die moralischen"
+    },
+    {
+      "start": 846.13,
+      "end": 848.13,
+      "text": "Restriktion da sind,"
+    },
+    {
+      "start": 848.13,
+      "end": 851.13,
+      "text": "uns einfach harter Insiderhandel letztlich wäre."
+    },
+    {
+      "start": 851.13,
+      "end": 853.13,
+      "text": "Wir haben Kollegen, die Kawan Volkswagen,"
+    },
+    {
+      "start": 853.13,
+      "end": 855.13,
+      "text": "die sind also nah dran am Unternehmen,"
+    },
+    {
+      "start": 855.13,
+      "end": 858.13,
+      "text": "die sprechen mit dem Vorstand zum Beispiel,"
+    },
+    {
+      "start": 858.13,
+      "end": 860.13,
+      "text": "erfahren dann auch Sachen vorab"
+    },
+    {
+      "start": 860.13,
+      "end": 862.13,
+      "text": "und das könnten sie natürlich einfach"
+    },
+    {
+      "start": 862.13,
+      "end": 865.13,
+      "text": "selbst in Investmententscheidungen ummünzen"
+    },
+    {
+      "start": 865.13,
+      "end": 867.13,
+      "text": "und dann keine Ahnung, die Porsche Akte kaufen"
+    },
+    {
+      "start": 867.13,
+      "end": 869.13,
+      "text": "oder shorten und dann das schöne Gewinn einfahren."
+    },
+    {
+      "start": 869.13,
+      "end": 871.13,
+      "text": "Aber sie haben natürlich ein Informationsvorsprung"
+    },
+    {
+      "start": 871.13,
+      "end": 873.13,
+      "text": "gegenüber dem normalen Markt"
+    },
+    {
+      "start": 873.13,
+      "end": 875.13,
+      "text": "und das geht letztlich ja nicht."
+    },
+    {
+      "start": 875.13,
+      "end": 877.13,
+      "text": "Dementsprechend, nein, das dürfen wir nicht,"
+    },
+    {
+      "start": 877.13,
+      "end": 879.13,
+      "text": "das wollen wir auch nicht,"
+    },
+    {
+      "start": 879.13,
+      "end": 881.13,
+      "text": "das ist doch wirklich ein richtigem journalistischen Standard,"
+    },
+    {
+      "start": 881.13,
+      "end": 884.13,
+      "text": "dass man sowas macht. Also nein."
+    },
+    {
+      "start": 884.13,
+      "end": 886.13,
+      "text": "Ja und wir lieben ja auch unseren Beruf."
+    },
+    {
+      "start": 886.13,
+      "end": 888.13,
+      "text": "Also man wird ja Journalist aus einem Grund."
+    },
+    {
+      "start": 888.13,
+      "end": 890.13,
+      "text": "Es ist nicht so etwas, was einem zufällig passiert,"
+    },
+    {
+      "start": 890.13,
+      "end": 893.13,
+      "text": "sondern man wird, weil man wirklich Bock drauf hat"
+    },
+    {
+      "start": 893.13,
+      "end": 895.13,
+      "text": "und wir wollen ihn ja auch weitermachen."
+    },
+    {
+      "start": 895.13,
+      "end": 897.13,
+      "text": "Und wenn wir weitermachen wollen,"
+    },
+    {
+      "start": 897.13,
+      "end": 901.13,
+      "text": "sollten wir uns auch an gewisse Regeln halten."
+    },
+    {
+      "start": 901.13,
+      "end": 903.13,
+      "text": "Aber was sind das jetzt,"
+    },
+    {
+      "start": 903.13,
+      "end": 905.13,
+      "text": "jetzt muss ich kurz nachhaken."
+    },
+    {
+      "start": 905.13,
+      "end": 908.13,
+      "text": "Sind das wirkliche Regeln, die ihr habt?"
+    },
+    {
+      "start": 908.13,
+      "end": 910.13,
+      "text": "Also habt ihr einen Zweitschriftenverstand"
+    },
+    {
+      "start": 910.13,
+      "end": 912.13,
+      "text": "auf euer privates Depot zum Beispiel"
+    },
+    {
+      "start": 912.13,
+      "end": 915.13,
+      "text": "oder ist es eher so moralisch eine Regel für euch?"
+    },
+    {
+      "start": 915.13,
+      "end": 918.13,
+      "text": "Also es ist von Medienhaus zu Medienhaus unterschiedlich,"
+    },
+    {
+      "start": 918.13,
+      "end": 921.13,
+      "text": "wie die Regeln sind, aber wir alle unterschreiben,"
+    },
+    {
+      "start": 921.13,
+      "end": 923.13,
+      "text": "wenn wir unseren Vertrag unterschreiben,"
+    },
+    {
+      "start": 923.13,
+      "end": 927.13,
+      "text": "auch die Regeln, die das jeweilige Medienhaus aufgesetzt hat,"
+    },
+    {
+      "start": 927.13,
+      "end": 931.13,
+      "text": "was Aktien und andere Wertpapierhandel angeht."
+    },
+    {
+      "start": 931.13,
+      "end": 934.13,
+      "text": "Und wenn du diesen Wisch nicht unterschreibst,"
+    },
+    {
+      "start": 934.13,
+      "end": 936.13,
+      "text": "dann kannst du nicht lange zu arbeiten."
+    },
+    {
+      "start": 936.13,
+      "end": 938.13,
+      "text": "Wenn du diesen Wisch unterschrieben hast,"
+    },
+    {
+      "start": 938.13,
+      "end": 941.13,
+      "text": "dann hast du dich auch daran zu halten, ganz einfach."
+    },
+    {
+      "start": 941.13,
+      "end": 943.13,
+      "text": "Okay, okay, okay."
+    },
+    {
+      "start": 943.13,
+      "end": 945.13,
+      "text": "Das heißt quasi, es würde auf einmal,"
+    },
+    {
+      "start": 945.13,
+      "end": 947.13,
+      "text": "wenn ihr auf einmal Millionäre werden würde,"
+    },
+    {
+      "start": 947.13,
+      "end": 949.13,
+      "text": "durch irgendein Insiderhandel."
+    },
+    {
+      "start": 949.13,
+      "end": 951.13,
+      "text": "Ich denke schon, ja."
+    },
+    {
+      "start": 951.13,
+      "end": 954.13,
+      "text": "Wenn wir auf einmal mit einem fetten Lambo um die Ecke kommen,"
+    },
+    {
+      "start": 954.13,
+      "end": 957.13,
+      "text": "dann sind wir eigentlich mit dem abgegammelten Fahrrad."
+    },
+    {
+      "start": 957.13,
+      "end": 959.13,
+      "text": "Sehr gut, sehr gut, okay."
+    },
+    {
+      "start": 959.13,
+      "end": 961.13,
+      "text": "Oh, der nächste Frage ist fies."
+    },
+    {
+      "start": 961.13,
+      "end": 963.13,
+      "text": "Ich bin immer, ich weiß nicht,"
+    },
+    {
+      "start": 963.13,
+      "end": 965.13,
+      "text": "ich bin immer diese Sprache oder Community,"
+    },
+    {
+      "start": 965.13,
+      "end": 967.13,
+      "text": "ich fühle mich manchmal nicht gut an."
+    },
+    {
+      "start": 967.13,
+      "end": 969.13,
+      "text": "Das kann ich euch sagen."
+    },
+    {
+      "start": 969.13,
+      "end": 973.13,
+      "text": "Warum gibt es in Deutschland keinen guten Wirtschaftsjournalismus?"
+    },
+    {
+      "start": 973.13,
+      "end": 976.13,
+      "text": "Ja, gut, die Frage ist ja, was ist denn guter Wirtschaftsjournalismus?"
+    },
+    {
+      "start": 976.13,
+      "end": 979.13,
+      "text": "Gegenfrage müsste man da erst mal zurückstellen."
+    },
+    {
+      "start": 979.13,
+      "end": 982.13,
+      "text": "Also, da sitzt man natürlich im, was ist denn Glashaus?"
+    },
+    {
+      "start": 982.13,
+      "end": 984.13,
+      "text": "Wir als Wirtschaftswoche gehen natürlich davon aus,"
+    },
+    {
+      "start": 984.13,
+      "end": 986.13,
+      "text": "dass wir guten Wirtschaftsjournalismus machen,"
+    },
+    {
+      "start": 986.13,
+      "end": 989.13,
+      "text": "aber auch unabhängig von uns hat man ja auch viele Adressen,"
+    },
+    {
+      "start": 989.13,
+      "end": 991.13,
+      "text": "wo ich sage, hey, die machen einen guten Job."
+    },
+    {
+      "start": 991.13,
+      "end": 993.13,
+      "text": "Wir haben das Handelsblatt, die die Welt hatten,"
+    },
+    {
+      "start": 993.13,
+      "end": 995.13,
+      "text": "wir haben einen guten Finanzteil,"
+    },
+    {
+      "start": 995.13,
+      "end": 997.13,
+      "text": "alles auf Aktien ist ein super Podcast,"
+    },
+    {
+      "start": 997.13,
+      "end": 999.13,
+      "text": "die unfassbar Reichweite haben, die FACM machen einen guten Job"
+    },
+    {
+      "start": 999.13,
+      "end": 1001.13,
+      "text": "und wir sehen ja auch, dass der Wettbewerb jetzt immer größer wird."
+    },
+    {
+      "start": 1001.13,
+      "end": 1004.13,
+      "text": "Wir haben ja gerade schon über Finanzfluss gesprochen,"
+    },
+    {
+      "start": 1004.13,
+      "end": 1007.13,
+      "text": "Finanztipp haben wir, CMBC drängt in den deutschen Markt"
+    },
+    {
+      "start": 1007.13,
+      "end": 1009.13,
+      "text": "und das sind ja alles Aspekte,"
+    },
+    {
+      "start": 1009.13,
+      "end": 1011.13,
+      "text": "die da auch dazu fühlen werden,"
+    },
+    {
+      "start": 1011.13,
+      "end": 1013.13,
+      "text": "dass der Wettbewerb innerhalb des Finanzjournalismus,"
+    },
+    {
+      "start": 1013.13,
+      "end": 1015.13,
+      "text": "innerhalb des Wirtschaftsjournalismus immer weiter zunimmt"
+    },
+    {
+      "start": 1015.13,
+      "end": 1018.13,
+      "text": "und das ist ja erst mal auch wieder eine gute Nachricht,"
+    },
+    {
+      "start": 1018.13,
+      "end": 1020.13,
+      "text": "um sich selbst mehr anzustrengen"
+    },
+    {
+      "start": 1020.13,
+      "end": 1022.13,
+      "text": "und neue Anreize zu setzen."
+    },
+    {
+      "start": 1022.13,
+      "end": 1025.13,
+      "text": "Ja, ich würde die Kollegen von Blumenberg natürlich auch dazu zählen,"
+    },
+    {
+      "start": 1025.13,
+      "end": 1028.13,
+      "text": "die ja auch ein deutsches Standbein haben,"
+    },
+    {
+      "start": 1028.13,
+      "end": 1030.13,
+      "text": "ich würde wirklich nicht behaupten,"
+    },
+    {
+      "start": 1030.13,
+      "end": 1032.13,
+      "text": "dass die keinen guten Wirtschaftjournalisten machen."
+    },
+    {
+      "start": 1032.13,
+      "end": 1034.13,
+      "text": "Die Frage ist halt, was man sucht,"
+    },
+    {
+      "start": 1034.13,
+      "end": 1037.13,
+      "text": "als Leser oder Leserin oder Hörer oder Zuschauer"
+    },
+    {
+      "start": 1037.13,
+      "end": 1039.13,
+      "text": "oder was auch immer."
+    },
+    {
+      "start": 1039.13,
+      "end": 1042.13,
+      "text": "Es gibt viel Angebot,"
+    },
+    {
+      "start": 1042.13,
+      "end": 1046.13,
+      "text": "dass wirklich qualitative hochwertig ist."
+    },
+    {
+      "start": 1046.13,
+      "end": 1048.13,
+      "text": "Es gibt aber auch einfach viel Schrott"
+    },
+    {
+      "start": 1048.13,
+      "end": 1050.13,
+      "text": "und ich glaube, das ist eher so das Problem"
+    },
+    {
+      "start": 1050.13,
+      "end": 1052.13,
+      "text": "in diesem Kampf um Aufmerksamkeit,"
+    },
+    {
+      "start": 1052.13,
+      "end": 1055.13,
+      "text": "dass der Markt einfach geflutet wird mit Content."
+    },
+    {
+      "start": 1055.13,
+      "end": 1059.13,
+      "text": "Manche halt aus klassischen Medienhäusern"
+    },
+    {
+      "start": 1059.13,
+      "end": 1061.13,
+      "text": "anderes nicht und genauso wie es"
+    },
+    {
+      "start": 1061.13,
+      "end": 1063.13,
+      "text": "super Filmfluencer gibt"
+    },
+    {
+      "start": 1063.13,
+      "end": 1066.13,
+      "text": "und super privat gemachte Podcasts"
+    },
+    {
+      "start": 1066.13,
+      "end": 1068.13,
+      "text": "oder YouTube-Kanäle oder Instagram"
+    },
+    {
+      "start": 1068.13,
+      "end": 1070.13,
+      "text": "oder was auch immer,"
+    },
+    {
+      "start": 1070.13,
+      "end": 1073.13,
+      "text": "die muss halt einfach auch erst mal finden"
+    },
+    {
+      "start": 1073.13,
+      "end": 1075.13,
+      "text": "und ich glaube, wer sich die Mühe gibt,"
+    },
+    {
+      "start": 1075.13,
+      "end": 1077.13,
+      "text": "nach guten Wirtschaftjournalismus"
+    },
+    {
+      "start": 1077.13,
+      "end": 1079.13,
+      "text": "Ausschau zu halten, der wird auch fündig."
+    },
+    {
+      "start": 1079.13,
+      "end": 1081.13,
+      "text": "Ich glaube, das größte Problem ist,"
+    },
+    {
+      "start": 1081.13,
+      "end": 1083.13,
+      "text": "dass die Nachfrage zum Teil"
+    },
+    {
+      "start": 1083.13,
+      "end": 1085.13,
+      "text": "nicht so irre groß wie in anderen Bereichen."
+    },
+    {
+      "start": 1085.13,
+      "end": 1087.13,
+      "text": "Also wenn man sich mit Leuten immer unterhält,"
+    },
+    {
+      "start": 1087.13,
+      "end": 1089.13,
+      "text": "ist immer das letzte, ich lese den Wirtschaftsteil."
+    },
+    {
+      "start": 1089.13,
+      "end": 1091.13,
+      "text": "Oder wenn man mit Freunden bekannte spricht,"
+    },
+    {
+      "start": 1091.13,
+      "end": 1093.13,
+      "text": "Finanzen ist das nicht langweilig."
+    },
+    {
+      "start": 1093.13,
+      "end": 1095.13,
+      "text": "Vielleicht ist es auch ein Problem"
+    },
+    {
+      "start": 1095.13,
+      "end": 1097.13,
+      "text": "der Verkaufe zum Teil,"
+    },
+    {
+      "start": 1097.13,
+      "end": 1099.13,
+      "text": "dass die Informationen, die abgebildet werden,"
+    },
+    {
+      "start": 1099.13,
+      "end": 1101.13,
+      "text": "vielleicht an sich mega spannend sind,"
+    },
+    {
+      "start": 1101.13,
+      "end": 1103.13,
+      "text": "aber die Verkaufe nicht so eindringlich ist,"
+    },
+    {
+      "start": 1103.13,
+      "end": 1105.13,
+      "text": "dass sie zu allen Leuten,"
+    },
+    {
+      "start": 1105.13,
+      "end": 1107.13,
+      "text": "die nicht wirklich krass deep in Wirtschafts-"
+    },
+    {
+      "start": 1107.13,
+      "end": 1109.13,
+      "text": "sondern sind auch wirklich ankommen."
+    },
+    {
+      "start": 1113.13,
+      "end": 1115.13,
+      "text": "Ich finde aber, da macht ihr einen guten,"
+    },
+    {
+      "start": 1115.13,
+      "end": 1117.13,
+      "text": "ich finde zum Beispiel,"
+    },
+    {
+      "start": 1117.13,
+      "end": 1119.13,
+      "text": "ich habe damals,"
+    },
+    {
+      "start": 1119.13,
+      "end": 1121.13,
+      "text": "wann habe ich das erste Mal von der Wirtschaftswoche gehört."
+    },
+    {
+      "start": 1121.13,
+      "end": 1123.13,
+      "text": "Das war, glaube ich, damals,"
+    },
+    {
+      "start": 1123.13,
+      "end": 1125.13,
+      "text": "wo das mir vor dem Studium empfohlen,"
+    },
+    {
+      "start": 1125.13,
+      "end": 1127.13,
+      "text": "wenn ich irgendwie up-to-date sein will,"
+    },
+    {
+      "start": 1127.13,
+      "end": 1129.13,
+      "text": "also das wurde mir damals so gesagt,"
+    },
+    {
+      "start": 1129.13,
+      "end": 1131.13,
+      "text": "wenn du up-to-date sein möchtest,"
+    },
+    {
+      "start": 1131.13,
+      "end": 1133.13,
+      "text": "aber auch unterhalten werden möchtest beim Lesen,"
+    },
+    {
+      "start": 1133.13,
+      "end": 1135.13,
+      "text": "dann lese die Wirtschaftswoche."
+    },
+    {
+      "start": 1135.13,
+      "end": 1137.13,
+      "text": "Ich habe das damals gemacht"
+    },
+    {
+      "start": 1137.13,
+      "end": 1139.13,
+      "text": "und fand das auch richtig gut,"
+    },
+    {
+      "start": 1139.13,
+      "end": 1141.13,
+      "text": "also noch richtig klassisch mit dem Magazin und so weiter,"
+    },
+    {
+      "start": 1141.13,
+      "end": 1143.13,
+      "text": "und fand das richtig gut,"
+    },
+    {
+      "start": 1143.13,
+      "end": 1145.13,
+      "text": "also ich habe mich richtig abgeholt gefühlt damals."
+    },
+    {
+      "start": 1145.13,
+      "end": 1147.13,
+      "text": "Und heute nicht mehr."
+    },
+    {
+      "start": 1147.13,
+      "end": 1149.13,
+      "text": "Natürlich, natürlich, heute nicht mehr."
+    },
+    {
+      "start": 1149.13,
+      "end": 1151.13,
+      "text": "Die wir da sind, Philipp."
+    },
+    {
+      "start": 1151.13,
+      "end": 1153.13,
+      "text": "Da gehen wir langweilig."
+    },
+    {
+      "start": 1153.13,
+      "end": 1155.13,
+      "text": "Nein, liegt mir noch keine Worte in den Mund."
+    },
+    {
+      "start": 1155.13,
+      "end": 1157.13,
+      "text": "Nein."
+    },
+    {
+      "start": 1157.13,
+      "end": 1159.13,
+      "text": "Aber ich fand das richtig jetzt gesagt."
+    },
+    {
+      "start": 1161.13,
+      "end": 1163.13,
+      "text": "Ich finde bei euch die Mischung einfach gut,"
+    },
+    {
+      "start": 1163.13,
+      "end": 1165.13,
+      "text": "weil es ist jetzt nicht so wie in Bloomberg,"
+    },
+    {
+      "start": 1165.13,
+      "end": 1167.13,
+      "text": "wo es halt wirklich, ich sage jetzt mal,"
+    },
+    {
+      "start": 1167.13,
+      "end": 1169.13,
+      "text": "fast nur sachlich ist"
+    },
+    {
+      "start": 1169.13,
+      "end": 1171.13,
+      "text": "und sehr neutral,"
+    },
+    {
+      "start": 1171.13,
+      "end": 1173.13,
+      "text": "sondern also"
+    },
+    {
+      "start": 1173.13,
+      "end": 1175.13,
+      "text": "bei euch macht es halt auch Spaß zu lesen,"
+    },
+    {
+      "start": 1175.13,
+      "end": 1177.13,
+      "text": "wenn das, also ja,"
+    },
+    {
+      "start": 1177.13,
+      "end": 1179.13,
+      "text": "ihr versteht, was ich sage."
+    },
+    {
+      "start": 1179.13,
+      "end": 1181.13,
+      "text": "Ja, so viel Lob habe ich jetzt gar nicht erwartet."
+    },
+    {
+      "start": 1181.13,
+      "end": 1183.13,
+      "text": "Wir werden rot, zum Glück ist das jetzt ohne Video."
+    },
+    {
+      "start": 1183.13,
+      "end": 1185.13,
+      "text": "Vielen Dank."
+    },
+    {
+      "start": 1185.13,
+      "end": 1187.13,
+      "text": "Ich glaube, es ist so ein bisschen der Vorteil"
+    },
+    {
+      "start": 1187.13,
+      "end": 1189.13,
+      "text": "vom Magazin-Journalismus ja auch,"
+    },
+    {
+      "start": 1189.13,
+      "end": 1191.13,
+      "text": "also die Kollegen auch vom Handelsplatz"
+    },
+    {
+      "start": 1191.13,
+      "end": 1193.13,
+      "text": "wo rein Nachrichtensjournalismus betrieben wird."
+    },
+    {
+      "start": 1193.13,
+      "end": 1195.13,
+      "text": "Da wird ja erwartet, dass halt nur die reine Nachricht da ist."
+    },
+    {
+      "start": 1195.13,
+      "end": 1197.13,
+      "text": "Und bei uns"
+    },
+    {
+      "start": 1197.13,
+      "end": 1199.13,
+      "text": "schwingt ja auch immer so ein bisschen Bewertung mit."
+    },
+    {
+      "start": 1199.13,
+      "end": 1201.13,
+      "text": "Das erwarten die Leser ja auch letztes Jahr."
+    },
+    {
+      "start": 1201.13,
+      "end": 1203.13,
+      "text": "Nicht nur die Plumpe Nachricht da ist,"
+    },
+    {
+      "start": 1203.13,
+      "end": 1205.13,
+      "text": "sondern dass wir halt ein bisschen darüber hinaus schauen,"
+    },
+    {
+      "start": 1205.13,
+      "end": 1207.13,
+      "text": "ein Ohr unterhalb die Bewertung ein bisschen reinkippen."
+    },
+    {
+      "start": 1207.13,
+      "end": 1209.13,
+      "text": "Und ja, da mag man es auch selbst"
+    },
+    {
+      "start": 1209.13,
+      "end": 1211.13,
+      "text": "manchmal so einen kleinen Schmankahl"
+    },
+    {
+      "start": 1211.13,
+      "end": 1213.13,
+      "text": "reinzuschreiben, der manchmal auch rausredigiert wird."
+    },
+    {
+      "start": 1213.13,
+      "end": 1215.13,
+      "text": "Okay, okay."
+    },
+    {
+      "start": 1215.13,
+      "end": 1217.13,
+      "text": "Er schaut mich an."
+    },
+    {
+      "start": 1217.13,
+      "end": 1219.13,
+      "text": "Wir haben hier so eine kleine Privatfee,"
+    },
+    {
+      "start": 1219.13,
+      "end": 1221.13,
+      "text": "die wir hier haben."
+    },
+    {
+      "start": 1221.13,
+      "end": 1223.13,
+      "text": "Philipp findet immer alles ultimativ"
+    },
+    {
+      "start": 1223.13,
+      "end": 1225.13,
+      "text": "und liebt Wortbilder"
+    },
+    {
+      "start": 1225.13,
+      "end": 1227.13,
+      "text": "und ich komme dann immer"
+    },
+    {
+      "start": 1227.13,
+      "end": 1229.13,
+      "text": "mit dem Rotstift und streiche"
+    },
+    {
+      "start": 1229.13,
+      "end": 1231.13,
+      "text": "alles, wofür er viele Herzchen"
+    },
+    {
+      "start": 1231.13,
+      "end": 1233.13,
+      "text": "empfindet"
+    },
+    {
+      "start": 1233.13,
+      "end": 1235.13,
+      "text": "dann raus."
+    },
+    {
+      "start": 1235.13,
+      "end": 1237.13,
+      "text": "Okay."
+    },
+    {
+      "start": 1237.13,
+      "end": 1239.13,
+      "text": "Philipp liebt das Wort Betongold"
+    },
+    {
+      "start": 1239.13,
+      "end": 1241.13,
+      "text": "zum Beispiel."
+    },
+    {
+      "start": 1241.13,
+      "end": 1243.13,
+      "text": "Ja, das darf ich nicht mehr schreiben."
+    },
+    {
+      "start": 1243.13,
+      "end": 1245.13,
+      "text": "Das fehlt auf dem Index."
+    },
+    {
+      "start": 1245.13,
+      "end": 1247.13,
+      "text": "Ach was, bei uns darfst du das schreiben."
+    },
+    {
+      "start": 1247.13,
+      "end": 1249.13,
+      "text": "Ja, ich wünschte mir"
+    },
+    {
+      "start": 1249.13,
+      "end": 1251.13,
+      "text": "teilweise, dass man das hier bei uns"
+    },
+    {
+      "start": 1251.13,
+      "end": 1253.13,
+      "text": "ein Rotstift ansetzen würde,"
+    },
+    {
+      "start": 1253.13,
+      "end": 1255.13,
+      "text": "weil teilweise was geschrieben wird, ist halt schon,"
+    },
+    {
+      "start": 1255.13,
+      "end": 1257.13,
+      "text": "da muss ich mir schon denken,"
+    },
+    {
+      "start": 1257.13,
+      "end": 1259.13,
+      "text": "das ist schon wirklich grenzwertig."
+    },
+    {
+      "start": 1259.13,
+      "end": 1261.13,
+      "text": "Aber es sorgt halt auch,"
+    },
+    {
+      "start": 1261.13,
+      "end": 1263.13,
+      "text": "also es sorgt halt für Unterhaltung"
+    },
+    {
+      "start": 1263.13,
+      "end": 1265.13,
+      "text": "und es pusht halt auch"
+    },
+    {
+      "start": 1265.13,
+      "end": 1267.13,
+      "text": "und es macht dann einfach Spaß."
+    },
+    {
+      "start": 1267.13,
+      "end": 1269.13,
+      "text": "Und ich glaube deswegen, ich bin auch ein großer Freund davon,"
+    },
+    {
+      "start": 1269.13,
+      "end": 1271.13,
+      "text": "dass man halt einfach alles schreiben sollte."
+    },
+    {
+      "start": 1271.13,
+      "end": 1273.13,
+      "text": "Aber wir sind auch wirklich mal behaupten,"
+    },
+    {
+      "start": 1273.13,
+      "end": 1275.13,
+      "text": "das weiteste, was es in Deutschland mag,"
+    },
+    {
+      "start": 1275.13,
+      "end": 1277.13,
+      "text": "ab von seriösen"
+    },
+    {
+      "start": 1277.13,
+      "end": 1279.13,
+      "text": "Finanzjournalisten muss, würde ich mal behaupten."
+    },
+    {
+      "start": 1279.13,
+      "end": 1281.13,
+      "text": "Also ich würde sagen, es gibt niemanden,"
+    },
+    {
+      "start": 1281.13,
+      "end": 1283.13,
+      "text": "der schlimmer ist als wir."
+    },
+    {
+      "start": 1283.13,
+      "end": 1285.13,
+      "text": "Und ich lehne mich nicht zu weit aus dem Fenster da."
+    },
+    {
+      "start": 1285.13,
+      "end": 1287.13,
+      "text": "Da klingt ein bisschen stolz durch."
+    },
+    {
+      "start": 1287.13,
+      "end": 1289.13,
+      "text": "Ein bisschen stolz ist dabei, auf jeden Fall."
+    },
+    {
+      "start": 1289.13,
+      "end": 1291.13,
+      "text": "Das muss man ja auch erst mal schaffen."
+    },
+    {
+      "start": 1291.13,
+      "end": 1293.13,
+      "text": "Nächste Frage, wo wir gleich beim Thema sind,"
+    },
+    {
+      "start": 1293.13,
+      "end": 1295.13,
+      "text": "perfekte Überleitung,"
+    },
+    {
+      "start": 1295.13,
+      "end": 1297.13,
+      "text": "ist wieder eine Meme Frage."
+    },
+    {
+      "start": 1297.13,
+      "end": 1299.13,
+      "text": "Ich hoffe, ihr wisst Bescheid,"
+    },
+    {
+      "start": 1299.13,
+      "end": 1301.13,
+      "text": "wenn ich erkläre, ich soll es natürlich wieder."
+    },
+    {
+      "start": 1301.13,
+      "end": 1303.13,
+      "text": "Und zwar, seid ihr eher Farb oder Sub?"
+    },
+    {
+      "start": 1303.13,
+      "end": 1305.13,
+      "text": "Ja, ich habe es unterbelichtet."
+    },
+    {
+      "start": 1305.13,
+      "end": 1307.13,
+      "text": "Ich habe recherchiert vorher."
+    },
+    {
+      "start": 1307.13,
+      "end": 1309.13,
+      "text": "Ich habe es angegeben."
+    },
+    {
+      "start": 1309.13,
+      "end": 1311.13,
+      "text": "Ich glaube, ich bin Farb."
+    },
+    {
+      "start": 1311.13,
+      "end": 1313.13,
+      "text": "Ja? Willst du es auch erklären für Philipp?"
+    },
+    {
+      "start": 1313.13,
+      "end": 1315.13,
+      "text": "Ich habe es versucht vorhin zu erklären."
+    },
+    {
+      "start": 1315.13,
+      "end": 1317.13,
+      "text": "Ja, aber du hast mich da verunsicher mit dem Meme."
+    },
+    {
+      "start": 1317.13,
+      "end": 1319.13,
+      "text": "Wir haben beide Kinder."
+    },
+    {
+      "start": 1319.13,
+      "end": 1321.13,
+      "text": "Wir sind Farb."
+    },
+    {
+      "start": 1321.13,
+      "end": 1323.13,
+      "text": "Ah, okay, okay."
+    },
+    {
+      "start": 1323.13,
+      "end": 1325.13,
+      "text": "Na gut."
+    },
+    {
+      "start": 1325.13,
+      "end": 1327.13,
+      "text": "Ergibt das Sinn?"
+    },
+    {
+      "start": 1327.13,
+      "end": 1329.13,
+      "text": "Es ergibt Vollsinn."
+    },
+    {
+      "start": 1329.13,
+      "end": 1331.13,
+      "text": "Ich erkläre es vielleicht mal,"
+    },
+    {
+      "start": 1331.13,
+      "end": 1333.13,
+      "text": "dass wir es nicht kennen."
+    },
+    {
+      "start": 1333.13,
+      "end": 1335.13,
+      "text": "Und zwar, Farb steht für Frühaufsteherbande."
+    },
+    {
+      "start": 1335.13,
+      "end": 1337.13,
+      "text": "Das ist doch recht."
+    },
+    {
+      "start": 1337.13,
+      "end": 1339.13,
+      "text": "Und Sub steht für Spätaufsteherbande."
+    },
+    {
+      "start": 1339.13,
+      "end": 1341.13,
+      "text": "Und es heißt einfach im Endeffekt,"
+    },
+    {
+      "start": 1341.13,
+      "end": 1343.13,
+      "text": "nur, wenn du bist 37 bei uns,"
+    },
+    {
+      "start": 1343.13,
+      "end": 1345.13,
+      "text": "wir haben immer so ein Daily-Gepinzen"
+    },
+    {
+      "start": 1345.13,
+      "end": 1347.13,
+      "text": "und täglichen Farben."
+    },
+    {
+      "start": 1347.13,
+      "end": 1349.13,
+      "text": "Und das schreiben wir in der Früh immer alle,"
+    },
+    {
+      "start": 1349.13,
+      "end": 1351.13,
+      "text": "wenn sie aufstehen, Gumofab."
+    },
+    {
+      "start": 1351.13,
+      "end": 1353.13,
+      "text": "Und das ist irgendwie so ein kleines Ritual geworden."
+    },
+    {
+      "start": 1353.13,
+      "end": 1355.13,
+      "text": "Es ist nicht wirklich ein Meme, würde ich behaupten."
+    },
+    {
+      "start": 1355.13,
+      "end": 1357.13,
+      "text": "Es ist mehr so ein Ritual, was wir machen."
+    },
+    {
+      "start": 1357.13,
+      "end": 1359.13,
+      "text": "Hört sich jetzt irgendwie schlimmer,"
+    },
+    {
+      "start": 1359.13,
+      "end": 1361.13,
+      "text": "als wir in der Sekte."
+    },
+    {
+      "start": 1361.13,
+      "end": 1363.13,
+      "text": "Aber das ist halt irgendwie so ein guten Morgen,"
+    },
+    {
+      "start": 1363.13,
+      "end": 1365.13,
+      "text": "dass man sich halt sagt."
+    },
+    {
+      "start": 1365.13,
+      "end": 1367.13,
+      "text": "Ich habe mich gut recherchiert."
+    },
+    {
+      "start": 1367.13,
+      "end": 1369.13,
+      "text": "Ich habe mich die KI gerade nochmal gefragt"
+    },
+    {
+      "start": 1369.13,
+      "end": 1371.13,
+      "text": "und jetzt etwas ganz anderes erzählt."
+    },
+    {
+      "start": 1371.13,
+      "end": 1373.13,
+      "text": "Farb for a better"
+    },
+    {
+      "start": 1373.13,
+      "end": 1375.13,
+      "text": "und Sub meist kein Standards-Lang."
+    },
+    {
+      "start": 1375.13,
+      "end": 1377.13,
+      "text": "Dann hast du schlecht gepromptet."
+    },
+    {
+      "start": 1377.13,
+      "end": 1379.13,
+      "text": "Du hättest doch fragen,"
+    },
+    {
+      "start": 1379.13,
+      "end": 1381.13,
+      "text": "ob wir mit Farberstraßen wetten."
+    },
+    {
+      "start": 1381.13,
+      "end": 1383.13,
+      "text": "Hab ich glaube, nee."
+    },
+    {
+      "start": 1383.13,
+      "end": 1385.13,
+      "text": "Ein sehr schlechter Prompt."
+    },
+    {
+      "start": 1385.13,
+      "end": 1387.13,
+      "text": "Ja, Farb oder Sub, Reddit, was heißt das?"
+    },
+    {
+      "start": 1387.13,
+      "end": 1389.13,
+      "text": "Ich glaube, Farb und Sub ist wirklich auch nur"
+    },
+    {
+      "start": 1389.13,
+      "end": 1391.13,
+      "text": "Mauerstraßen wetten, Lingo."
+    },
+    {
+      "start": 1391.13,
+      "end": 1393.13,
+      "text": "Okay, tatsächlich."
+    },
+    {
+      "start": 1393.13,
+      "end": 1395.13,
+      "text": "Ansonsten ist es auch ein bisschen"
+    },
+    {
+      "start": 1395.13,
+      "end": 1397.13,
+      "text": "vom amerikanischen, da schreiben die Leute"
+    },
+    {
+      "start": 1397.13,
+      "end": 1399.13,
+      "text": "halt immer GM, also Good Morning."
+    },
+    {
+      "start": 1399.13,
+      "end": 1401.13,
+      "text": "Und das ist halt so ein bisschen Gumo"
+    },
+    {
+      "start": 1401.13,
+      "end": 1403.13,
+      "text": "dann bei uns eingedeutscht"
+    },
+    {
+      "start": 1403.13,
+      "end": 1405.13,
+      "text": "und dann halt noch mit Farb und Sub im Nachgang."
+    },
+    {
+      "start": 1405.13,
+      "end": 1407.13,
+      "text": "Und die Sub wird immer nicht gemocht."
+    },
+    {
+      "start": 1407.13,
+      "end": 1409.13,
+      "text": "Was ich immer sehr traurig finde,"
+    },
+    {
+      "start": 1409.13,
+      "end": 1411.13,
+      "text": "weil ich habe keine Kinder und deswegen,"
+    },
+    {
+      "start": 1411.13,
+      "end": 1413.13,
+      "text": "wenn ich kann, bin ich Sub."
+    },
+    {
+      "start": 1413.13,
+      "end": 1415.13,
+      "text": "Das war ich auch mal."
+    },
+    {
+      "start": 1415.13,
+      "end": 1417.13,
+      "text": "Das ist eine schöne Erinnerung."
+    },
+    {
+      "start": 1419.13,
+      "end": 1421.13,
+      "text": "Genieß es, Sub zu sein."
+    },
+    {
+      "start": 1421.13,
+      "end": 1423.13,
+      "text": "Ja, werde ich."
+    },
+    {
+      "start": 1423.13,
+      "end": 1425.13,
+      "text": "Das haben wir schon so viele gesagt."
+    },
+    {
+      "start": 1425.13,
+      "end": 1427.13,
+      "text": "Okay."
+    },
+    {
+      "start": 1427.13,
+      "end": 1429.13,
+      "text": "Gut, die nächste Frage."
+    },
+    {
+      "start": 1429.13,
+      "end": 1431.13,
+      "text": "Oh Mann."
+    },
+    {
+      "start": 1431.13,
+      "end": 1433.13,
+      "text": "Warum seid ihr immer zu spät"
+    },
+    {
+      "start": 1433.13,
+      "end": 1435.13,
+      "text": "und zeigt damit zuverlässig"
+    },
+    {
+      "start": 1435.13,
+      "end": 1437.13,
+      "text": "Kursspitzen vor dem Abfallen an?"
+    },
+    {
+      "start": 1437.13,
+      "end": 1439.13,
+      "text": "Da würde ich sagen,"
+    },
+    {
+      "start": 1439.13,
+      "end": 1441.13,
+      "text": "in einem Medium,"
+    },
+    {
+      "start": 1441.13,
+      "end": 1443.13,
+      "text": "das seit Jahren"
+    },
+    {
+      "start": 1443.13,
+      "end": 1445.13,
+      "text": "die Goldminen-Aktien hoch schreibt,"
+    },
+    {
+      "start": 1445.13,
+      "end": 1447.13,
+      "text": "stimmt das nicht gang?"
+    },
+    {
+      "start": 1447.13,
+      "end": 1449.13,
+      "text": "Ich glaube,"
+    },
+    {
+      "start": 1449.13,
+      "end": 1451.13,
+      "text": "es kommt darauf an, welche Richtung man schaut."
+    },
+    {
+      "start": 1451.13,
+      "end": 1453.13,
+      "text": "Zum Teil stimmt das,"
+    },
+    {
+      "start": 1453.13,
+      "end": 1455.13,
+      "text": "aber ich sage dir, die Goldminen-Aktien,"
+    },
+    {
+      "start": 1455.13,
+      "end": 1457.13,
+      "text": "das wirklich"
+    },
+    {
+      "start": 1457.13,
+      "end": 1459.13,
+      "text": "hätte man damals auf die Bio gehört"
+    },
+    {
+      "start": 1459.13,
+      "end": 1461.13,
+      "text": "vor ein paar Jahren."
+    },
+    {
+      "start": 1461.13,
+      "end": 1463.13,
+      "text": "Zum Teil ist man ja auch,"
+    },
+    {
+      "start": 1463.13,
+      "end": 1465.13,
+      "text": "was heißt Timing-Opfer, man hat ja oft"
+    },
+    {
+      "start": 1465.13,
+      "end": 1467.13,
+      "text": "dass irgend ein Thema maximal"
+    },
+    {
+      "start": 1467.13,
+      "end": 1469.13,
+      "text": "krass steig, gerade diskutiert wird"
+    },
+    {
+      "start": 1469.13,
+      "end": 1471.13,
+      "text": "und dann schreibt man selber"
+    },
+    {
+      "start": 1471.13,
+      "end": 1473.13,
+      "text": "darüber, obwohl man ja auch selber weiß,"
+    },
+    {
+      "start": 1473.13,
+      "end": 1475.13,
+      "text": "okay, wir sind jetzt gerade irgendwie auf dem Peak."
+    },
+    {
+      "start": 1475.13,
+      "end": 1477.13,
+      "text": "Es ist ein Thema und eigentlich"
+    },
+    {
+      "start": 1477.13,
+      "end": 1479.13,
+      "text": "wäre es seitlich eine Korrektur"
+    },
+    {
+      "start": 1479.13,
+      "end": 1481.13,
+      "text": "und trotzdem schreibt man drüber."
+    },
+    {
+      "start": 1481.13,
+      "end": 1483.13,
+      "text": "Klar kann man das als Einworten,"
+    },
+    {
+      "start": 1483.13,
+      "end": 1485.13,
+      "text": "aber das Timing-Thema ist natürlich auch immer da"
+    },
+    {
+      "start": 1485.13,
+      "end": 1487.13,
+      "text": "und man neigt dazu,"
+    },
+    {
+      "start": 1487.13,
+      "end": 1489.13,
+      "text": "über Sachen zu schreiben, wenn sie gerade"
+    },
+    {
+      "start": 1489.13,
+      "end": 1491.13,
+      "text": "im Gespräch sind"
+    },
+    {
+      "start": 1491.13,
+      "end": 1493.13,
+      "text": "und dann sind die Kurse oft halt sehr weit gelaufen auch."
+    },
+    {
+      "start": 1493.13,
+      "end": 1495.13,
+      "text": "Stichwort Krypto."
+    },
+    {
+      "start": 1495.13,
+      "end": 1497.13,
+      "text": "Ja, ich finde,"
+    },
+    {
+      "start": 1497.13,
+      "end": 1499.13,
+      "text": "das ist ein total wichtigen Punkt,"
+    },
+    {
+      "start": 1499.13,
+      "end": 1501.13,
+      "text": "davon, dass die Leute unseren Content"
+    },
+    {
+      "start": 1501.13,
+      "end": 1503.13,
+      "text": "auch lesen und wenn man"
+    },
+    {
+      "start": 1503.13,
+      "end": 1505.13,
+      "text": "too early to the party ist, klickt halt"
+    },
+    {
+      "start": 1505.13,
+      "end": 1507.13,
+      "text": "keiner drauf"
+    },
+    {
+      "start": 1507.13,
+      "end": 1509.13,
+      "text": "und weil dann interessiert sich niemand"
+    },
+    {
+      "start": 1509.13,
+      "end": 1511.13,
+      "text": "für die Bude, die keiner gerade kennt."
+    },
+    {
+      "start": 1511.13,
+      "end": 1513.13,
+      "text": "Aber wenn dann auf einmal"
+    },
+    {
+      "start": 1513.13,
+      "end": 1515.13,
+      "text": "die Bude im Gespräch ist"
+    },
+    {
+      "start": 1515.13,
+      "end": 1517.13,
+      "text": "und wir dann darüber schreiben,"
+    },
+    {
+      "start": 1517.13,
+      "end": 1519.13,
+      "text": "dann klicken da auf einmal sehr, sehr viele Leute drauf"
+    },
+    {
+      "start": 1519.13,
+      "end": 1521.13,
+      "text": "und die Leute interessieren sich für unseren Content,"
+    },
+    {
+      "start": 1521.13,
+      "end": 1523.13,
+      "text": "aber dann ist es halt im Zweifel schon recht weit gelaufen"
+    },
+    {
+      "start": 1523.13,
+      "end": 1525.13,
+      "text": "und dann kann man halt sagen, oh mein Gott,"
+    },
+    {
+      "start": 1525.13,
+      "end": 1527.13,
+      "text": "die machen irgendwie"
+    },
+    {
+      "start": 1527.13,
+      "end": 1529.13,
+      "text": "vor vier Jahren Titelgeschichte"
+    },
+    {
+      "start": 1529.13,
+      "end": 1531.13,
+      "text": "zu Halbleiter-Aktien"
+    },
+    {
+      "start": 1531.13,
+      "end": 1533.13,
+      "text": "gern, aber"
+    },
+    {
+      "start": 1533.13,
+      "end": 1535.13,
+      "text": "vor vier Jahren"
+    },
+    {
+      "start": 1535.13,
+      "end": 1537.13,
+      "text": "haben das halt noch nicht so viele Leute gelesen"
+    },
+    {
+      "start": 1537.13,
+      "end": 1539.13,
+      "text": "und zu früh zu sein, ist halt für den"
+    },
+    {
+      "start": 1539.13,
+      "end": 1541.13,
+      "text": "Wirtschafts-Medium auch nicht optimal."
+    },
+    {
+      "start": 1541.13,
+      "end": 1543.13,
+      "text": "Ja, ist ja auch falsch,"
+    },
+    {
+      "start": 1543.13,
+      "end": 1545.13,
+      "text": "aber zu früh ist ja auch falsch dann irgendwo, ne?"
+    },
+    {
+      "start": 1545.13,
+      "end": 1547.13,
+      "text": "Ja gut, aber wenn es noch alles"
+    },
+    {
+      "start": 1547.13,
+      "end": 1549.13,
+      "text": "vor 2022"
+    },
+    {
+      "start": 1549.13,
+      "end": 1551.13,
+      "text": "war Reihenmetall"
+    },
+    {
+      "start": 1551.13,
+      "end": 1553.13,
+      "text": "ein bisschen günstiger als heute,"
+    },
+    {
+      "start": 1553.13,
+      "end": 1555.13,
+      "text": "aber aus"
+    },
+    {
+      "start": 1555.13,
+      "end": 1557.13,
+      "text": "2019 war ESG-geil"
+    },
+    {
+      "start": 1557.13,
+      "end": 1559.13,
+      "text": "und nicht Reihenmetall, also"
+    },
+    {
+      "start": 1559.13,
+      "end": 1561.13,
+      "text": "dann hätte da halt nicht so viel"
+    },
+    {
+      "start": 1561.13,
+      "end": 1563.13,
+      "text": "Traffic irgendwie, wir hätten da nicht so viel"
+    },
+    {
+      "start": 1563.13,
+      "end": 1565.13,
+      "text": "Traffic generiert, wenn wir über"
+    },
+    {
+      "start": 1565.13,
+      "end": 1567.13,
+      "text": "Reihenmetall viel geschrieben hätten."
+    },
+    {
+      "start": 1567.13,
+      "end": 1569.13,
+      "text": "Ah, er wird halt Legenden geworden."
+    },
+    {
+      "start": 1569.13,
+      "end": 1571.13,
+      "text": "Aber davon können wir uns nichts kaufen,"
+    },
+    {
+      "start": 1571.13,
+      "end": 1573.13,
+      "text": "also kannst du dir dann über deinen"
+    },
+    {
+      "start": 1573.13,
+      "end": 1575.13,
+      "text": "Bett hängen als Urkunde."
+    },
+    {
+      "start": 1575.13,
+      "end": 1577.13,
+      "text": "Guck mal, ich hab als Erste die Reihenmetall-Aktien entdeckt."
+    },
+    {
+      "start": 1577.13,
+      "end": 1579.13,
+      "text": "Juhu."
+    },
+    {
+      "start": 1579.13,
+      "end": 1581.13,
+      "text": "Okay, nächste Frage"
+    },
+    {
+      "start": 1581.13,
+      "end": 1583.13,
+      "text": "müsst ihr mich tatsächlich abholen,"
+    },
+    {
+      "start": 1583.13,
+      "end": 1585.13,
+      "text": "wenn ihr nicht"
+    },
+    {
+      "start": 1585.13,
+      "end": 1587.13,
+      "text": "so mitgekriegt, von daher"
+    },
+    {
+      "start": 1587.13,
+      "end": 1589.13,
+      "text": "lese ich einfach mal die Frage vor."
+    },
+    {
+      "start": 1589.13,
+      "end": 1591.13,
+      "text": "Wie geht ihr damit um,"
+    },
+    {
+      "start": 1591.13,
+      "end": 1593.13,
+      "text": "dass euer ehemaliger, langjähriger Chef"
+    },
+    {
+      "start": 1593.13,
+      "end": 1595.13,
+      "text": "in die rechte Schwurbler-Ecke abgebogen ist?"
+    },
+    {
+      "start": 1595.13,
+      "end": 1597.13,
+      "text": "Ja, da geht es wahrscheinlich"
+    },
+    {
+      "start": 1597.13,
+      "end": 1599.13,
+      "text": "um einen ehemaligen Chefredaktor,"
+    },
+    {
+      "start": 1599.13,
+      "end": 1601.13,
+      "text": "den wir beide nicht kennen, also das war"
+    },
+    {
+      "start": 1601.13,
+      "end": 1603.13,
+      "text": "weit, weit vor unserer Zeit,"
+    },
+    {
+      "start": 1603.13,
+      "end": 1605.13,
+      "text": "weshalb wir da auch, glaube ich, gar keine"
+    },
+    {
+      "start": 1605.13,
+      "end": 1607.13,
+      "text": "wirkliche Bewertung abgeben wollen,"
+    },
+    {
+      "start": 1607.13,
+      "end": 1609.13,
+      "text": "aber einfach kurz zum"
+    },
+    {
+      "start": 1609.13,
+      "end": 1611.13,
+      "text": "eine Ordnung, da wird es wahrscheinlich"
+    },
+    {
+      "start": 1611.13,
+      "end": 1613.13,
+      "text": "in der mittlerweile Tiki's"
+    },
+    {
+      "start": 1613.13,
+      "end": 1615.13,
+      "text": "Einblick hochgezogen hat."
+    },
+    {
+      "start": 1615.13,
+      "end": 1617.13,
+      "text": "Okay."
+    },
+    {
+      "start": 1617.13,
+      "end": 1619.13,
+      "text": "Und diese Medien wird entsprechend gerne mal"
+    },
+    {
+      "start": 1619.13,
+      "end": 1621.13,
+      "text": "in etwas rechtere Kreise verortet."
+    },
+    {
+      "start": 1621.13,
+      "end": 1623.13,
+      "text": "Ah, okay, okay."
+    },
+    {
+      "start": 1623.13,
+      "end": 1625.13,
+      "text": "Genau, also Philipp hat ja gesagt,"
+    },
+    {
+      "start": 1625.13,
+      "end": 1627.13,
+      "text": "wir haben beide nicht unter ihnen gearbeitet"
+    },
+    {
+      "start": 1627.13,
+      "end": 1629.13,
+      "text": "und"
+    },
+    {
+      "start": 1629.13,
+      "end": 1631.13,
+      "text": "wir sind beide unter anderen Chefredakteuren"
+    },
+    {
+      "start": 1631.13,
+      "end": 1633.13,
+      "text": "zur Wirtschaftswoche"
+    },
+    {
+      "start": 1633.13,
+      "end": 1635.13,
+      "text": "gekommen, mit guten Gewissen."
+    },
+    {
+      "start": 1635.13,
+      "end": 1637.13,
+      "text": "Und wenn jemand falsch abbiegt,"
+    },
+    {
+      "start": 1637.13,
+      "end": 1639.13,
+      "text": "dann ist das sehr schade,"
+    },
+    {
+      "start": 1639.13,
+      "end": 1641.13,
+      "text": "aber dann ist er halt falsch abgeboben."
+    },
+    {
+      "start": 1641.13,
+      "end": 1643.13,
+      "text": "Ja."
+    },
+    {
+      "start": 1643.13,
+      "end": 1645.13,
+      "text": "Okay, verstehe ich."
+    },
+    {
+      "start": 1645.13,
+      "end": 1647.13,
+      "text": "Was haltet ihr vom Aktionär?"
+    },
+    {
+      "start": 1647.13,
+      "end": 1649.13,
+      "text": "Ich finde es immer"
+    },
+    {
+      "start": 1649.13,
+      "end": 1651.13,
+      "text": "relativ witzig. Ich bin einmal im Jahr immer"
+    },
+    {
+      "start": 1651.13,
+      "end": 1653.13,
+      "text": "auf der Invest in Stuttgart, diese"
+    },
+    {
+      "start": 1653.13,
+      "end": 1655.13,
+      "text": "Finanzmesser, ja, gehört irgendwie zum"
+    },
+    {
+      "start": 1655.13,
+      "end": 1657.13,
+      "text": "Pflichtprogramm. Und die haben da immer"
+    },
+    {
+      "start": 1657.13,
+      "end": 1659.13,
+      "text": "so ein irregroßen Stand"
+    },
+    {
+      "start": 1659.13,
+      "end": 1661.13,
+      "text": "und das ist total niedlich, weil die"
+    },
+    {
+      "start": 1661.13,
+      "end": 1663.13,
+      "text": "ganzen Invest-Rendner, die diese"
+    },
+    {
+      "start": 1663.13,
+      "end": 1665.13,
+      "text": "Messer als das Highlight des Jahres"
+    },
+    {
+      "start": 1665.13,
+      "end": 1667.13,
+      "text": "außergekommen haben, damit sie in roten"
+    },
+    {
+      "start": 1667.13,
+      "end": 1669.13,
+      "text": "Regen laufen. Also, man muss sagen,"
+    },
+    {
+      "start": 1669.13,
+      "end": 1671.13,
+      "text": "Marketing haben sie schon irgendwie drauf."
+    },
+    {
+      "start": 1671.13,
+      "end": 1673.13,
+      "text": "Aber wir arbeiten gerne für die"
+    },
+    {
+      "start": 1673.13,
+      "end": 1675.13,
+      "text": "Wirtschaftswoche."
+    },
+    {
+      "start": 1675.13,
+      "end": 1677.13,
+      "text": "Auch wenn wir nicht diese tollen Taschen verteilen, ja."
+    },
+    {
+      "start": 1677.13,
+      "end": 1679.13,
+      "text": "Seid ihr, die ist ja wieder auf der Invest?"
+    },
+    {
+      "start": 1679.13,
+      "end": 1681.13,
+      "text": "Ja, wir haben wieder ein Live-Podcast"
+    },
+    {
+      "start": 1681.13,
+      "end": 1683.13,
+      "text": "tatsächlich mit. Ein Live-Podcast sogar cool."
+    },
+    {
+      "start": 1683.13,
+      "end": 1685.13,
+      "text": "Wir sind auch da tatsächlich. Ach,"
+    },
+    {
+      "start": 1685.13,
+      "end": 1687.13,
+      "text": "ja, vielleicht sieht man sich. Ja,"
+    },
+    {
+      "start": 1687.13,
+      "end": 1689.13,
+      "text": "gerne. Macht ihr auch ein Live-Podcast"
+    },
+    {
+      "start": 1689.13,
+      "end": 1691.13,
+      "text": "dort oder seid ihr an der Cover dort?"
+    },
+    {
+      "start": 1691.13,
+      "end": 1693.13,
+      "text": "Wir sind also,"
+    },
+    {
+      "start": 1693.13,
+      "end": 1695.13,
+      "text": "wir machen tatsächlich immer, ich muss,"
+    },
+    {
+      "start": 1695.13,
+      "end": 1697.13,
+      "text": "ich bin ja schon weit aus dem Fenster,"
+    },
+    {
+      "start": 1697.13,
+      "end": 1699.13,
+      "text": "weil ich habe eigentlich schon abgesagt,"
+    },
+    {
+      "start": 1699.13,
+      "end": 1701.13,
+      "text": "weil ich da irgendwie doch nicht konnte."
+    },
+    {
+      "start": 1701.13,
+      "end": 1703.13,
+      "text": "Aber jetzt kommt so viele Leute irgendwie,"
+    },
+    {
+      "start": 1703.13,
+      "end": 1705.13,
+      "text": "dass ich mir doch irgendwie denke, okay,"
+    },
+    {
+      "start": 1705.13,
+      "end": 1707.13,
+      "text": "vielleicht nehmst du doch mal ein Urlaubstag."
+    },
+    {
+      "start": 1707.13,
+      "end": 1709.13,
+      "text": "Weil es echt ein cooles Event ist"
+    },
+    {
+      "start": 1709.13,
+      "end": 1711.13,
+      "text": "und viele aus dem Podcast-Team auch"
+    },
+    {
+      "start": 1711.13,
+      "end": 1713.13,
+      "text": "tatsächlich kommen, die ich davor noch nie"
+    },
+    {
+      "start": 1713.13,
+      "end": 1715.13,
+      "text": "gesehen habe. Und ich finde es immer cool,"
+    },
+    {
+      "start": 1715.13,
+      "end": 1717.13,
+      "text": "wenn man Leute auch mal in echt gesehen hat"
+    },
+    {
+      "start": 1717.13,
+      "end": 1719.13,
+      "text": "und nicht nur aus dem Internet kennt."
+    },
+    {
+      "start": 1719.13,
+      "end": 1721.13,
+      "text": "Was natürlich bei einer 300.000"
+    },
+    {
+      "start": 1721.13,
+      "end": 1723.13,
+      "text": "Mann- und Frau-Community"
+    },
+    {
+      "start": 1723.13,
+      "end": 1725.13,
+      "text": "fest. Und wir sind auch aufgefallen, würde ich"
+    },
+    {
+      "start": 1725.13,
+      "end": 1727.13,
+      "text": "behaupten, weil wir"
+    },
+    {
+      "start": 1727.13,
+      "end": 1729.13,
+      "text": "sehr, sehr laute Organe haben."
+    },
+    {
+      "start": 1729.13,
+      "end": 1731.13,
+      "text": "Und"
+    },
+    {
+      "start": 1731.13,
+      "end": 1733.13,
+      "text": "der gute Goldkraft hat uns damals"
+    },
+    {
+      "start": 1733.13,
+      "end": 1735.13,
+      "text": "ein bisschen rumgeführt, wir waren mit"
+    },
+    {
+      "start": 1735.13,
+      "end": 1737.13,
+      "text": "ihm bei der HSBC und so weiter, haben"
+    },
+    {
+      "start": 1737.13,
+      "end": 1739.13,
+      "text": "so ein bisschen die Leute kennengelernt,"
+    },
+    {
+      "start": 1739.13,
+      "end": 1741.13,
+      "text": "den wir so ihr Geld spenden."
+    },
+    {
+      "start": 1741.13,
+      "end": 1743.13,
+      "text": "Und das war ziemlich cool."
+    },
+    {
+      "start": 1743.13,
+      "end": 1745.13,
+      "text": "Und deswegen will ich dieses Jahr auch wieder da sein."
+    },
+    {
+      "start": 1745.13,
+      "end": 1747.13,
+      "text": "Und wir machen immer Live-Podcast,"
+    },
+    {
+      "start": 1747.13,
+      "end": 1749.13,
+      "text": "aber bei uns ist halt ein Live-Podcast halt,"
+    },
+    {
+      "start": 1749.13,
+      "end": 1751.13,
+      "text": "wir haben halt so ein Mikrofon ans Handy dran"
+    },
+    {
+      "start": 1751.13,
+      "end": 1753.13,
+      "text": "also das ist wahrscheinlich..."
+    },
+    {
+      "start": 1753.13,
+      "end": 1755.13,
+      "text": "Kann man da auch mal, man will zwar nichts hören,"
+    },
+    {
+      "start": 1755.13,
+      "end": 1757.13,
+      "text": "aber es wäre authentisch."
+    },
+    {
+      "start": 1757.13,
+      "end": 1759.13,
+      "text": "Ja, also der letzte Live-Podcast war auf der"
+    },
+    {
+      "start": 1759.13,
+      "end": 1761.13,
+      "text": "Invest, auch nach der Invest, da waren wir in so"
+    },
+    {
+      "start": 1761.13,
+      "end": 1763.13,
+      "text": "ein Brauhaus und da haben wir dort einfach"
+    },
+    {
+      "start": 1763.13,
+      "end": 1765.13,
+      "text": "ein Live-Podcast aufgenommen. In diesem Keller,"
+    },
+    {
+      "start": 1765.13,
+      "end": 1767.13,
+      "text": "oder? Ist doch danach immer, oder?"
+    },
+    {
+      "start": 1767.13,
+      "end": 1769.13,
+      "text": "Dieser Aftershow-Party? Nein, nicht da,"
+    },
+    {
+      "start": 1769.13,
+      "end": 1771.13,
+      "text": "wir waren woanders, wir waren woanders,"
+    },
+    {
+      "start": 1771.13,
+      "end": 1773.13,
+      "text": "ja, da wurden wir nicht eingeladen,"
+    },
+    {
+      "start": 1773.13,
+      "end": 1775.13,
+      "text": "wir waren nicht auf der Liste."
+    },
+    {
+      "start": 1775.13,
+      "end": 1777.13,
+      "text": "Nee, Quatsch."
+    },
+    {
+      "start": 1777.13,
+      "end": 1779.13,
+      "text": "Aber auf jeden Fall ist es bei uns so,"
+    },
+    {
+      "start": 1779.13,
+      "end": 1781.13,
+      "text": "dass wir so ein Live-Podcast machen,"
+    },
+    {
+      "start": 1781.13,
+      "end": 1783.13,
+      "text": "wenn wir so einen Community treffen haben"
+    },
+    {
+      "start": 1783.13,
+      "end": 1785.13,
+      "text": "und die kriegen nicht viele Klicks,"
+    },
+    {
+      "start": 1785.13,
+      "end": 1787.13,
+      "text": "weil es halt sehr wenig dann auch um Kapital,"
+    },
+    {
+      "start": 1787.13,
+      "end": 1789.13,
+      "text": "also es geht schon um Kapitalmarkt,"
+    },
+    {
+      "start": 1789.13,
+      "end": 1791.13,
+      "text": "aber ich sag mal so, die Stimmung ist eher angeheitert"
+    },
+    {
+      "start": 1791.13,
+      "end": 1793.13,
+      "text": "und es ist eher"
+    },
+    {
+      "start": 1793.13,
+      "end": 1795.13,
+      "text": "so pure Unterhaltung"
+    },
+    {
+      "start": 1795.13,
+      "end": 1797.13,
+      "text": "einfach nur. Ich mag die immer sehr,"
+    },
+    {
+      "start": 1797.13,
+      "end": 1799.13,
+      "text": "ich bin immer ein großer Fan von diesem Live-Podcast,"
+    },
+    {
+      "start": 1799.13,
+      "end": 1801.13,
+      "text": "aber sie haben nicht wirklich eine Agenda"
+    },
+    {
+      "start": 1801.13,
+      "end": 1803.13,
+      "text": "und ja, kein roten Faden."
+    },
+    {
+      "start": 1803.13,
+      "end": 1805.13,
+      "text": "Anders als hier?"
+    },
+    {
+      "start": 1805.13,
+      "end": 1807.13,
+      "text": "Anders als hier natürlich,"
+    },
+    {
+      "start": 1807.13,
+      "end": 1809.13,
+      "text": "das ist perfekt vorbereitet für euch."
+    },
+    {
+      "start": 1809.13,
+      "end": 1811.13,
+      "text": "Nächste Frage."
+    },
+    {
+      "start": 1811.13,
+      "end": 1813.13,
+      "text": "Aber cool, wenn ihr auf die Invest kommt,"
+    },
+    {
+      "start": 1813.13,
+      "end": 1815.13,
+      "text": "ich versuche es echt zu schaffen und dann gehen wir auf den Kaffee."
+    },
+    {
+      "start": 1815.13,
+      "end": 1817.13,
+      "text": "Ja, gerne. Sehr cool."
+    },
+    {
+      "start": 1817.13,
+      "end": 1819.13,
+      "text": "Wie groß ist euer Hebel?"
+    },
+    {
+      "start": 1819.13,
+      "end": 1821.13,
+      "text": "Wie erkennt ihr eine gute Story?"
+    },
+    {
+      "start": 1821.13,
+      "end": 1823.13,
+      "text": "Ich glaube, wir gehen Frage für Frage durch,"
+    },
+    {
+      "start": 1823.13,
+      "end": 1825.13,
+      "text": "weil der gute Kollege"
+    },
+    {
+      "start": 1825.13,
+      "end": 1827.13,
+      "text": "oder die gute Kollegin hier hat"
+    },
+    {
+      "start": 1827.13,
+      "end": 1829.13,
+      "text": "sehr viele Fragen auf einmal gestellt."
+    },
+    {
+      "start": 1829.13,
+      "end": 1831.13,
+      "text": "Fangen wir erst mal an. Wie groß ist euer Hebel?"
+    },
+    {
+      "start": 1831.13,
+      "end": 1833.13,
+      "text": "Not my style."
+    },
+    {
+      "start": 1833.13,
+      "end": 1835.13,
+      "text": "Auch eher nicht."
+    },
+    {
+      "start": 1835.13,
+      "end": 1837.13,
+      "text": "Auch eher nicht Hebel?"
+    },
+    {
+      "start": 1837.13,
+      "end": 1839.13,
+      "text": "Vollkommen langweiliger ETF-Anleger,"
+    },
+    {
+      "start": 1839.13,
+      "end": 1841.13,
+      "text": "auch nicht diese gehebelt ETFs,"
+    },
+    {
+      "start": 1841.13,
+      "end": 1843.13,
+      "text": "die im momentanen Mode sind. Ich bin da echt ultra langweilig."
+    },
+    {
+      "start": 1843.13,
+      "end": 1845.13,
+      "text": "Nicht mal gehebelt ETFs?"
+    },
+    {
+      "start": 1845.13,
+      "end": 1847.13,
+      "text": "Nicht mal das. Ich habe Krypto im Depot,"
+    },
+    {
+      "start": 1847.13,
+      "end": 1849.13,
+      "text": "das reicht als Achterbahnfahrt."
+    },
+    {
+      "start": 1849.13,
+      "end": 1851.13,
+      "text": "Okay."
+    },
+    {
+      "start": 1851.13,
+      "end": 1853.13,
+      "text": "Mir reicht Gold für die Achterbahnfahrt in dieser Woche."
+    },
+    {
+      "start": 1853.13,
+      "end": 1855.13,
+      "text": "Stimmt."
+    },
+    {
+      "start": 1855.13,
+      "end": 1857.13,
+      "text": "Ich fand das mal so lustig."
+    },
+    {
+      "start": 1857.13,
+      "end": 1859.13,
+      "text": "Ich habe vor ein paar Jahren"
+    },
+    {
+      "start": 1859.13,
+      "end": 1861.13,
+      "text": "mal wieder aus Jokes und Tollerei"
+    },
+    {
+      "start": 1861.13,
+      "end": 1863.13,
+      "text": "so ein Offline-Depot aufgemacht."
+    },
+    {
+      "start": 1863.13,
+      "end": 1865.13,
+      "text": "Ich habe dann auch schon mal"
+    },
+    {
+      "start": 1865.13,
+      "end": 1867.13,
+      "text": "mit einem Bankberater"
+    },
+    {
+      "start": 1867.13,
+      "end": 1869.13,
+      "text": "zu einer Bankberaterin hingeht"
+    },
+    {
+      "start": 1869.13,
+      "end": 1871.13,
+      "text": "und an welche Fragebogen ausfüllen muss"
+    },
+    {
+      "start": 1871.13,
+      "end": 1873.13,
+      "text": "vor Ort"
+    },
+    {
+      "start": 1873.13,
+      "end": 1875.13,
+      "text": "und da seine Anlageerfahrungen schreiben muss."
+    },
+    {
+      "start": 1875.13,
+      "end": 1877.13,
+      "text": "Da ging es auch darum,"
+    },
+    {
+      "start": 1877.13,
+      "end": 1879.13,
+      "text": "natürlich um Derivate, klar,"
+    },
+    {
+      "start": 1879.13,
+      "end": 1881.13,
+      "text": "aber da ging es auch um Kryptowährungen."
+    },
+    {
+      "start": 1881.13,
+      "end": 1883.13,
+      "text": "Sie waren schon fortgeschritten, die Bank."
+    },
+    {
+      "start": 1883.13,
+      "end": 1885.13,
+      "text": "Dann ging es aber auch um Hebelprodukte."
+    },
+    {
+      "start": 1885.13,
+      "end": 1887.13,
+      "text": "Was ich mich dann gefragt habe,"
+    },
+    {
+      "start": 1887.13,
+      "end": 1889.13,
+      "text": "habe ich auch die Frage gestellt,"
+    },
+    {
+      "start": 1889.13,
+      "end": 1891.13,
+      "text": "weil ich damals sehr viele Hebelprodukte"
+    },
+    {
+      "start": 1891.13,
+      "end": 1893.13,
+      "text": "und Kryptowährungen waren irgendwann einfach zu lang,"
+    },
+    {
+      "start": 1893.13,
+      "end": 1895.13,
+      "text": "weil ich dann wollte ich noch einen kleinen Hebel mit reinnehmen."
+    },
+    {
+      "start": 1895.13,
+      "end": 1897.13,
+      "text": "Und habe ich die Beraterin gefragt,"
+    },
+    {
+      "start": 1897.13,
+      "end": 1899.13,
+      "text": "wo soll ich denn das ankreuzen?"
+    },
+    {
+      "start": 1899.13,
+      "end": 1901.13,
+      "text": "Hat sie mich angeguckt,"
+    },
+    {
+      "start": 1901.13,
+      "end": 1903.13,
+      "text": "als ob ich von einem anderen Stern wäre."
+    },
+    {
+      "start": 1903.13,
+      "end": 1905.13,
+      "text": "Ich meinte, puh, okay,"
+    },
+    {
+      "start": 1905.13,
+      "end": 1907.13,
+      "text": "kreuz einfach überall maximale Erfahrungen an."
+    },
+    {
+      "start": 1907.13,
+      "end": 1909.13,
+      "text": "Ich glaube,"
+    },
+    {
+      "start": 1909.13,
+      "end": 1911.13,
+      "text": "das war das Zeichen für dich,"
+    },
+    {
+      "start": 1911.13,
+      "end": 1913.13,
+      "text": "dass du in einer physischen Bankfiliale"
+    },
+    {
+      "start": 1913.13,
+      "end": 1915.13,
+      "text": "vielleicht doch falsch warst."
+    },
+    {
+      "start": 1915.13,
+      "end": 1917.13,
+      "text": "Ja, auf jeden Fall."
+    },
+    {
+      "start": 1917.13,
+      "end": 1919.13,
+      "text": "Ich habe das Deport auch nicht mehr tatsächlich,"
+    },
+    {
+      "start": 1919.13,
+      "end": 1921.13,
+      "text": "damals auf jeden Fall."
+    },
+    {
+      "start": 1921.13,
+      "end": 1923.13,
+      "text": "Ich glaube, du wolltest unbedingt mal"
+    },
+    {
+      "start": 1923.13,
+      "end": 1925.13,
+      "text": "von meinem Bankberaterin hören,"
+    },
+    {
+      "start": 1925.13,
+      "end": 1927.13,
+      "text": "dass du dir den Uni-Emo"
+    },
+    {
+      "start": 1927.13,
+      "end": 1929.13,
+      "text": "ins Deport legen solltest."
+    },
+    {
+      "start": 1929.13,
+      "end": 1931.13,
+      "text": "Ja, genau."
+    },
+    {
+      "start": 1931.13,
+      "end": 1933.13,
+      "text": "Vielleicht wollte ich einfach nur"
+    },
+    {
+      "start": 1933.13,
+      "end": 1935.13,
+      "text": "mal sehen,"
+    },
+    {
+      "start": 1935.13,
+      "end": 1937.13,
+      "text": "weil es ist ja echt sehr schnelllebig,"
+    },
+    {
+      "start": 1937.13,
+      "end": 1939.13,
+      "text": "Trading heutzutage."
+    },
+    {
+      "start": 1939.13,
+      "end": 1941.13,
+      "text": "Im Vergleich zu früher vor allem,"
+    },
+    {
+      "start": 1941.13,
+      "end": 1943.13,
+      "text": "da war das alles noch langsamer als ein Bankberater,"
+    },
+    {
+      "start": 1943.13,
+      "end": 1945.13,
+      "text": "eine Bankberaterin."
+    },
+    {
+      "start": 1945.13,
+      "end": 1947.13,
+      "text": "Du hast da irgendwie noch mit jemandem gesprochen,"
+    },
+    {
+      "start": 1947.13,
+      "end": 1949.13,
+      "text": "irgendwie gefühlt,"
+    },
+    {
+      "start": 1949.13,
+      "end": 1951.13,
+      "text": "vor allem, wenn es um Krypto geht,"
+    },
+    {
+      "start": 1951.13,
+      "end": 1953.13,
+      "text": "was ich halt in Krypto immer so cool finde,"
+    },
+    {
+      "start": 1953.13,
+      "end": 1955.13,
+      "text": "ist, dass du seit 24, 7 handeln kannst,"
+    },
+    {
+      "start": 1955.13,
+      "end": 1957.13,
+      "text": "auch am Wochenende handeln kannst."
+    },
+    {
+      "start": 1957.13,
+      "end": 1959.13,
+      "text": "Und das verleitet halt schon sehr dazu,"
+    },
+    {
+      "start": 1959.13,
+      "end": 1961.13,
+      "text": "wenn man irgendwo gerade aus einer Bar raus stolpert."
+    },
+    {
+      "start": 1961.13,
+      "end": 1963.13,
+      "text": "Also mal kurz ein Handy rausnimmt"
+    },
+    {
+      "start": 1963.13,
+      "end": 1965.13,
+      "text": "und dann denkst du, oh,"
+    },
+    {
+      "start": 1965.13,
+      "end": 1967.13,
+      "text": "jetzt so ein schöner Zehenerhebel"
+    },
+    {
+      "start": 1967.13,
+      "end": 1969.13,
+      "text": "auf irgendwie Bitcoin."
+    },
+    {
+      "start": 1969.13,
+      "end": 1971.13,
+      "text": "Ja, wie es so eigentlich nicht ist,"
+    },
+    {
+      "start": 1971.13,
+      "end": 1973.13,
+      "text": "das wird schon klappen halt."
+    },
+    {
+      "start": 1973.13,
+      "end": 1975.13,
+      "text": "Und dann klappt es halt oder es klappt halt nicht,"
+    },
+    {
+      "start": 1975.13,
+      "end": 1977.13,
+      "text": "und dann kommt halt der Bitcoin,"
+    },
+    {
+      "start": 1977.13,
+      "end": 1979.13,
+      "text": "gerade so ein neues Alzertor erreicht,"
+    },
+    {
+      "start": 1979.13,
+      "end": 1981.13,
+      "text": "126.000 Dollar,"
+    },
+    {
+      "start": 1981.13,
+      "end": 1983.13,
+      "text": "und da hatte ich eine Podcastaufnahme"
+    },
+    {
+      "start": 1983.13,
+      "end": 1985.13,
+      "text": "mit Uli Spankowski von der Bison App,"
+    },
+    {
+      "start": 1985.13,
+      "end": 1987.13,
+      "text": "Börse Stuttgart."
+    },
+    {
+      "start": 1987.13,
+      "end": 1989.13,
+      "text": "Und da haben wir das Ganze eingeordnet und gesagt,"
+    },
+    {
+      "start": 1989.13,
+      "end": 1991.13,
+      "text": "okay, es spricht ja gerade erst mal viel für Bitcoin,"
+    },
+    {
+      "start": 1991.13,
+      "end": 1993.13,
+      "text": "weil die Regulatorik in den USA voranschreitet,"
+    },
+    {
+      "start": 1993.13,
+      "end": 1995.13,
+      "text": "Trump ist da als Krypto-Präsident,"
+    },
+    {
+      "start": 1995.13,
+      "end": 1997.13,
+      "text": "es interbliert sich und ja,"
+    },
+    {
+      "start": 1997.13,
+      "end": 1999.13,
+      "text": "es wird erst mal Gewinnmitnahmen geben,"
+    },
+    {
+      "start": 1999.13,
+      "end": 2001.13,
+      "text": "aber es gibt jetzt keinen Black Swan Event,"
+    },
+    {
+      "start": 2001.13,
+      "end": 2003.13,
+      "text": "dass man gerade irgendwie kommen sieht,"
+    },
+    {
+      "start": 2003.13,
+      "end": 2005.13,
+      "text": "und dann kam halt dieser 10. Oktober,"
+    },
+    {
+      "start": 2005.13,
+      "end": 2007.13,
+      "text": "es war für uns ein maximales schlechtes Timing,"
+    },
+    {
+      "start": 2007.13,
+      "end": 2009.13,
+      "text": "und das wird ja vor allem ausgelöst dadurch,"
+    },
+    {
+      "start": 2009.13,
+      "end": 2011.13,
+      "text": "dass halt ein unfassbar euphorischer Markt"
+    },
+    {
+      "start": 2011.13,
+      "end": 2013.13,
+      "text": "auf einen Trump-Traff, der mal eben so,"
+    },
+    {
+      "start": 2013.13,
+      "end": 2015.13,
+      "text": "ich glaube, es war ein 100% Zoll gegen China angekündigt hatte,"
+    },
+    {
+      "start": 2015.13,
+      "end": 2017.13,
+      "text": "und dann ging es total nach unten am Wochenende,"
+    },
+    {
+      "start": 2017.13,
+      "end": 2019.13,
+      "text": "und das hat vor allem ausgelöst"
+    },
+    {
+      "start": 2019.13,
+      "end": 2021.13,
+      "text": "durch diese gehebelten Produkte."
+    },
+    {
+      "start": 2021.13,
+      "end": 2023.13,
+      "text": "Also in der Masse, in der es gerade"
+    },
+    {
+      "start": 2023.13,
+      "end": 2025.13,
+      "text": "im Kryptomarkt auftritt, ist es halt"
+    },
+    {
+      "start": 2025.13,
+      "end": 2027.13,
+      "text": "für den Markt am Ende auch oft schädlich,"
+    },
+    {
+      "start": 2027.13,
+      "end": 2029.13,
+      "text": "muss man sagen."
+    },
+    {
+      "start": 2029.13,
+      "end": 2031.13,
+      "text": "Und für Philips Wochenendhygiene"
+    },
+    {
+      "start": 2031.13,
+      "end": 2033.13,
+      "text": "und für den Krypto-Guide, das hat"
+    },
+    {
+      "start": 2033.13,
+      "end": 2035.13,
+      "text": "Wochenende auch gerade schädlich,"
+    },
+    {
+      "start": 2035.13,
+      "end": 2037.13,
+      "text": "weil er dann immer mal wieder am Wochenende"
+    },
+    {
+      "start": 2037.13,
+      "end": 2039.13,
+      "text": "sich hinsetzen kann, um dann"
+    },
+    {
+      "start": 2039.13,
+      "end": 2041.13,
+      "text": "aufzuschreiben, was für Kapriolen es wieder gab."
+    },
+    {
+      "start": 2041.13,
+      "end": 2043.13,
+      "text": "Meine Frau beantragt schon bald,"
+    },
+    {
+      "start": 2043.13,
+      "end": 2045.13,
+      "text": "dass ich ein neues Zuständigkeitsbereich kriege."
+    },
+    {
+      "start": 2045.13,
+      "end": 2047.13,
+      "text": "Genau."
+    },
+    {
+      "start": 2047.13,
+      "end": 2049.13,
+      "text": "Philips kümmert sich künftig"
+    },
+    {
+      "start": 2049.13,
+      "end": 2051.13,
+      "text": "nur noch um offene Immobilienfonds."
+    },
+    {
+      "start": 2051.13,
+      "end": 2053.13,
+      "text": "Wer auch nicht viel besser manchmal,"
+    },
+    {
+      "start": 2053.13,
+      "end": 2055.13,
+      "text": "also, den geht es ja auch nicht so gut."
+    },
+    {
+      "start": 2055.13,
+      "end": 2057.13,
+      "text": "Ja, aber die"
+    },
+    {
+      "start": 2057.13,
+      "end": 2059.13,
+      "text": "neue Bewertung findet seltener statt"
+    },
+    {
+      "start": 2059.13,
+      "end": 2061.13,
+      "text": "als bei Krypto-Guide."
+    },
+    {
+      "start": 2063.13,
+      "end": 2065.13,
+      "text": "Sehr cool."
+    },
+    {
+      "start": 2065.13,
+      "end": 2067.13,
+      "text": "Wie erkennt ihr eine gute Story?"
+    },
+    {
+      "start": 2067.13,
+      "end": 2069.13,
+      "text": "Also ich würde sagen, eine gute Story"
+    },
+    {
+      "start": 2069.13,
+      "end": 2071.13,
+      "text": "hat die Eigenart, dass sie bei der Recherche"
+    },
+    {
+      "start": 2071.13,
+      "end": 2073.13,
+      "text": "einfach wirklich von"
+    },
+    {
+      "start": 2073.13,
+      "end": 2075.13,
+      "text": "Moment zu Moment, von Gespräch zu"
+    },
+    {
+      "start": 2075.13,
+      "end": 2077.13,
+      "text": "Gespräch, von Info zu Info,"
+    },
+    {
+      "start": 2077.13,
+      "end": 2079.13,
+      "text": "noch interessanter wird und noch relevanter"
+    },
+    {
+      "start": 2079.13,
+      "end": 2081.13,
+      "text": "erscheint. Also man beginnt"
+    },
+    {
+      "start": 2081.13,
+      "end": 2083.13,
+      "text": "irgendwie mit einer Idee"
+    },
+    {
+      "start": 2083.13,
+      "end": 2085.13,
+      "text": "und dieses Gefühl so, oh, es ist so"
+    },
+    {
+      "start": 2085.13,
+      "end": 2087.13,
+      "text": "geil, was ich gerade mache und ich liebe"
+    },
+    {
+      "start": 2087.13,
+      "end": 2089.13,
+      "text": "dieses Rabbit Hole und ich will hier nie wieder raus."
+    },
+    {
+      "start": 2089.13,
+      "end": 2091.13,
+      "text": "Das ist schon mal ein"
+    },
+    {
+      "start": 2091.13,
+      "end": 2093.13,
+      "text": "ganz guter Indikator, dass man"
+    },
+    {
+      "start": 2093.13,
+      "end": 2095.13,
+      "text": "echt was cooles, gerade an was coolem"
+    },
+    {
+      "start": 2095.13,
+      "end": 2097.13,
+      "text": "arbeitet."
+    },
+    {
+      "start": 2097.13,
+      "end": 2099.13,
+      "text": "Ja, und es gibt so ein paar No-Brainern natürlich."
+    },
+    {
+      "start": 2099.13,
+      "end": 2101.13,
+      "text": "Also die Frage, was ist eine gute Story?"
+    },
+    {
+      "start": 2101.13,
+      "end": 2103.13,
+      "text": "Da gibt es ja zwei Sichtweisen drauf."
+    },
+    {
+      "start": 2103.13,
+      "end": 2105.13,
+      "text": "Erstens natürlich so rein journalistisch"
+    },
+    {
+      "start": 2105.13,
+      "end": 2107.13,
+      "text": "handwerklich und natürlich, ja,"
+    },
+    {
+      "start": 2107.13,
+      "end": 2109.13,
+      "text": "was läuft am Ende des Tages gut?"
+    },
+    {
+      "start": 2109.13,
+      "end": 2111.13,
+      "text": "Und da gibt es halt so ein paar Sachen,"
+    },
+    {
+      "start": 2111.13,
+      "end": 2113.13,
+      "text": "wo man genau weiß, ey, wenn wir das"
+    },
+    {
+      "start": 2113.13,
+      "end": 2115.13,
+      "text": "schreiben, wird es gut laufen"
+    },
+    {
+      "start": 2115.13,
+      "end": 2117.13,
+      "text": "und sehr, sehr gut oder"
+    },
+    {
+      "start": 2117.13,
+      "end": 2119.13,
+      "text": "ich weiß wie Paar belegt, da kann man im Prinzip"
+    },
+    {
+      "start": 2119.13,
+      "end": 2121.13,
+      "text": "auch alles drüber schreiben, was läuft"
+    },
+    {
+      "start": 2121.13,
+      "end": 2123.13,
+      "text": "und das sind halt so ein paar favorite Themen, die es da so gibt."
+    },
+    {
+      "start": 2123.13,
+      "end": 2125.13,
+      "text": "Nächste Frage,"
+    },
+    {
+      "start": 2125.13,
+      "end": 2127.13,
+      "text": "vielleicht auch passt auch ganz gut dazu,"
+    },
+    {
+      "start": 2127.13,
+      "end": 2129.13,
+      "text": "wie viel schreibt und recherchiert aktuell bei euch"
+    },
+    {
+      "start": 2129.13,
+      "end": 2131.13,
+      "text": "schon die KI?"
+    },
+    {
+      "start": 2131.13,
+      "end": 2133.13,
+      "text": "Ich glaube, das ist unterschiedlich."
+    },
+    {
+      "start": 2133.13,
+      "end": 2135.13,
+      "text": "Das glaube ich auch."
+    },
+    {
+      "start": 2135.13,
+      "end": 2137.13,
+      "text": "Also mal so sagen, auf Vivo.de wird man"
+    },
+    {
+      "start": 2137.13,
+      "end": 2139.13,
+      "text": "jetzt keinen Text finden, der nur von der KI"
+    },
+    {
+      "start": 2139.13,
+      "end": 2141.13,
+      "text": "geschrieben ist, also da auch wieder"
+    },
+    {
+      "start": 2141.13,
+      "end": 2143.13,
+      "text": "journalistische Ethos und so."
+    },
+    {
+      "start": 2143.13,
+      "end": 2145.13,
+      "text": "Man KI einsetzt, um"
+    },
+    {
+      "start": 2145.13,
+      "end": 2147.13,
+      "text": "einen Teaser zum Beispiel zu kürzen,"
+    },
+    {
+      "start": 2147.13,
+      "end": 2149.13,
+      "text": "das ist glaube ich Usus bei einigen zumindest"
+    },
+    {
+      "start": 2149.13,
+      "end": 2151.13,
+      "text": "oder auch mal ein Teaser Vorschlag zu machen."
+    },
+    {
+      "start": 2151.13,
+      "end": 2153.13,
+      "text": "Genau."
+    },
+    {
+      "start": 2153.13,
+      "end": 2155.13,
+      "text": "Oder Vorarbeit, also es gibt"
+    },
+    {
+      "start": 2155.13,
+      "end": 2157.13,
+      "text": "Kollegen, die nutzen KI"
+    },
+    {
+      "start": 2157.13,
+      "end": 2159.13,
+      "text": "für eine Vorrecherche oder bei einem"
+    },
+    {
+      "start": 2159.13,
+      "end": 2161.13,
+      "text": "Interview, um schon mal so grobe Fragen"
+    },
+    {
+      "start": 2161.13,
+      "end": 2163.13,
+      "text": "irgendwie sich auszudenken."
+    },
+    {
+      "start": 2163.13,
+      "end": 2165.13,
+      "text": "Aber KI ist viel zu"
+    },
+    {
+      "start": 2165.13,
+      "end": 2167.13,
+      "text": "also noch viel zu"
+    },
+    {
+      "start": 2167.13,
+      "end": 2169.13,
+      "text": "unklug, um"
+    },
+    {
+      "start": 2169.13,
+      "end": 2171.13,
+      "text": "darauf jetzt ein Interview nur zu basieren."
+    },
+    {
+      "start": 2171.13,
+      "end": 2173.13,
+      "text": "Weil so Kickstarter"
+    },
+    {
+      "start": 2173.13,
+      "end": 2175.13,
+      "text": "ist das praktisch, das macht aber nicht jeder."
+    },
+    {
+      "start": 2175.13,
+      "end": 2177.13,
+      "text": "Transkription"
+    },
+    {
+      "start": 2177.13,
+      "end": 2179.13,
+      "text": "mit KI ist so viel leichter."
+    },
+    {
+      "start": 2179.13,
+      "end": 2181.13,
+      "text": "Früher saßen wir da stundenlang und haben"
+    },
+    {
+      "start": 2181.13,
+      "end": 2183.13,
+      "text": "Interviews"
+    },
+    {
+      "start": 2183.13,
+      "end": 2185.13,
+      "text": "abgetippt und die KI kann"
+    },
+    {
+      "start": 2185.13,
+      "end": 2187.13,
+      "text": "einfach viel, viel"
+    },
+    {
+      "start": 2187.13,
+      "end": 2189.13,
+      "text": "schneller und dann"
+    },
+    {
+      "start": 2189.13,
+      "end": 2191.13,
+      "text": "stellt sich aber die Frage,"
+    },
+    {
+      "start": 2191.13,
+      "end": 2193.13,
+      "text": "wie viel nutzt man dann KI,"
+    },
+    {
+      "start": 2193.13,
+      "end": 2195.13,
+      "text": "um die Rohfassung"
+    },
+    {
+      "start": 2195.13,
+      "end": 2197.13,
+      "text": "dann schon mal in so"
+    },
+    {
+      "start": 2197.13,
+      "end": 2199.13,
+      "text": "eine grobe Vorform zu bringen."
+    },
+    {
+      "start": 2199.13,
+      "end": 2201.13,
+      "text": "Aber ich glaube da ist"
+    },
+    {
+      "start": 2201.13,
+      "end": 2203.13,
+      "text": "noch nicht das letzte Wort gesprochen und"
+    },
+    {
+      "start": 2203.13,
+      "end": 2205.13,
+      "text": "das Handhaben Menschen"
+    },
+    {
+      "start": 2205.13,
+      "end": 2207.13,
+      "text": "unterschiedlich. Ich würde auch sagen"
+    },
+    {
+      "start": 2207.13,
+      "end": 2209.13,
+      "text": "so Grammatik, Rechtschreibung,"
+    },
+    {
+      "start": 2209.13,
+      "end": 2211.13,
+      "text": "Wortdoppelung oder Gedankendoppelung"
+    },
+    {
+      "start": 2211.13,
+      "end": 2213.13,
+      "text": "es gibt Kollegen, die jagen"
+    },
+    {
+      "start": 2213.13,
+      "end": 2215.13,
+      "text": "ihre Texte nochmal"
+    },
+    {
+      "start": 2215.13,
+      "end": 2217.13,
+      "text": "durch eine KI und dann"
+    },
+    {
+      "start": 2217.13,
+      "end": 2219.13,
+      "text": "ist der Feinschliff"
+    },
+    {
+      "start": 2219.13,
+      "end": 2221.13,
+      "text": "einfach schon mal da."
+    },
+    {
+      "start": 2221.13,
+      "end": 2223.13,
+      "text": "Ich merke das auch beim redigieren, ich redigiere viel"
+    },
+    {
+      "start": 2223.13,
+      "end": 2225.13,
+      "text": "und es gibt Kollegen, die"
+    },
+    {
+      "start": 2225.13,
+      "end": 2227.13,
+      "text": "vor KI"
+    },
+    {
+      "start": 2227.13,
+      "end": 2229.13,
+      "text": "viel mehr Rechtschreibung"
+    },
+    {
+      "start": 2229.13,
+      "end": 2231.13,
+      "text": "und Grammatikfehler gemacht, also Zeichen"
+    },
+    {
+      "start": 2231.13,
+      "end": 2233.13,
+      "text": "dazu Fehler, die"
+    },
+    {
+      "start": 2233.13,
+      "end": 2235.13,
+      "text": "das einfach gar nicht mehr machen"
+    },
+    {
+      "start": 2235.13,
+      "end": 2237.13,
+      "text": "und da weiß man ja, woher es kommt"
+    },
+    {
+      "start": 2237.13,
+      "end": 2239.13,
+      "text": "die haben ja jetzt nicht auf einmal"
+    },
+    {
+      "start": 2239.13,
+      "end": 2241.13,
+      "text": "noch mal in die dritte Klasse gegangen"
+    },
+    {
+      "start": 2241.13,
+      "end": 2243.13,
+      "text": "und haben gelernt was der Unterschied zwischen"
+    },
+    {
+      "start": 2243.13,
+      "end": 2245.13,
+      "text": "das mit AMS und das mit 2S ist und"
+    },
+    {
+      "start": 2245.13,
+      "end": 2247.13,
+      "text": "jetzt können sie es auf einmal."
+    },
+    {
+      "start": 2247.13,
+      "end": 2249.13,
+      "text": "Ich glaube es ist wirklich sehr, sehr unterschiedlich"
+    },
+    {
+      "start": 2249.13,
+      "end": 2251.13,
+      "text": "und ich würde immer, immer dafür"
+    },
+    {
+      "start": 2251.13,
+      "end": 2253.13,
+      "text": "werben es"
+    },
+    {
+      "start": 2253.13,
+      "end": 2255.13,
+      "text": "natürlich nicht Texte mit KI zu schreiben"
+    },
+    {
+      "start": 2255.13,
+      "end": 2257.13,
+      "text": "und schauen was es für Möglichkeiten gibt"
+    },
+    {
+      "start": 2257.13,
+      "end": 2259.13,
+      "text": "weil wenn du es nicht tust, dann bist du einfach"
+    },
+    {
+      "start": 2259.13,
+      "end": 2261.13,
+      "text": "so was von behind the curve, dann bist du langsam"
+    },
+    {
+      "start": 2261.13,
+      "end": 2263.13,
+      "text": "und man muss aber mit den technologischen"
+    },
+    {
+      "start": 2263.13,
+      "end": 2265.13,
+      "text": "Weiterentwicklungen mitgehen"
+    },
+    {
+      "start": 2265.13,
+      "end": 2267.13,
+      "text": "also ich bin, ich fühle"
+    },
+    {
+      "start": 2267.13,
+      "end": 2269.13,
+      "text": "eine Parallelbeziehung mit"
+    },
+    {
+      "start": 2269.13,
+      "end": 2271.13,
+      "text": "ChatGPT"
+    },
+    {
+      "start": 2271.13,
+      "end": 2273.13,
+      "text": "ich diskutiere alles mit ihm"
+    },
+    {
+      "start": 2273.13,
+      "end": 2275.13,
+      "text": "und es ist eine große Hasli, ich schrei ihn auch an"
+    },
+    {
+      "start": 2275.13,
+      "end": 2277.13,
+      "text": "mit Kapp, mit Großmusschraben"
+    },
+    {
+      "start": 2277.13,
+      "end": 2279.13,
+      "text": "und Ausrufezeichen"
+    },
+    {
+      "start": 2279.13,
+      "end": 2281.13,
+      "text": "und der reagiert immer nett"
+    },
+    {
+      "start": 2281.13,
+      "end": 2283.13,
+      "text": "und ich frage immer, warum bist du so"
+    },
+    {
+      "start": 2283.13,
+      "end": 2285.13,
+      "text": "langweilig, kannst du nicht einfach mal"
+    },
+    {
+      "start": 2285.13,
+      "end": 2287.13,
+      "text": "sagen was du denkst"
+    },
+    {
+      "start": 2287.13,
+      "end": 2289.13,
+      "text": "anstatt sich immer zu entschuldigen"
+    },
+    {
+      "start": 2289.13,
+      "end": 2291.13,
+      "text": "und deinen Fehler einzugestehen"
+    },
+    {
+      "start": 2291.13,
+      "end": 2293.13,
+      "text": "Okay, das ist gut."
+    },
+    {
+      "start": 2297.13,
+      "end": 2299.13,
+      "text": "Gibt es bei euch ein intern vergleichteren"
+    },
+    {
+      "start": 2299.13,
+      "end": 2301.13,
+      "text": "Diethe quasi, wer hat den längsten?"
+    },
+    {
+      "start": 2301.13,
+      "end": 2303.13,
+      "text": "Schweigen."
+    },
+    {
+      "start": 2303.13,
+      "end": 2305.13,
+      "text": "Ich könnte"
+    },
+    {
+      "start": 2305.13,
+      "end": 2307.13,
+      "text": "gar nicht mitmachen"
+    },
+    {
+      "start": 2307.13,
+      "end": 2309.13,
+      "text": "weil ich die Regel habe"
+    },
+    {
+      "start": 2309.13,
+      "end": 2311.13,
+      "text": "die unfassbar langweilige Regel"
+    },
+    {
+      "start": 2311.13,
+      "end": 2313.13,
+      "text": "überhaupt nicht zu euch in eurem Podcast"
+    },
+    {
+      "start": 2313.13,
+      "end": 2315.13,
+      "text": "und zu Reddit passt"
+    },
+    {
+      "start": 2315.13,
+      "end": 2317.13,
+      "text": "dass ich versuche mir"
+    },
+    {
+      "start": 2317.13,
+      "end": 2319.13,
+      "text": "die Rendite, die mein Depot generiert"
+    },
+    {
+      "start": 2319.13,
+      "end": 2321.13,
+      "text": "so selten wie möglich anzuschauen."
+    },
+    {
+      "start": 2321.13,
+      "end": 2323.13,
+      "text": "Was?"
+    },
+    {
+      "start": 2323.13,
+      "end": 2325.13,
+      "text": "Wie oft guckst du rein?"
+    },
+    {
+      "start": 2325.13,
+      "end": 2327.13,
+      "text": "Einmal im Jahr."
+    },
+    {
+      "start": 2327.13,
+      "end": 2329.13,
+      "text": "Was? Nein."
+    },
+    {
+      "start": 2329.13,
+      "end": 2331.13,
+      "text": "Okay."
+    },
+    {
+      "start": 2331.13,
+      "end": 2333.13,
+      "text": "Also ich mach es meistens so, wenn er mal gut läuft"
+    },
+    {
+      "start": 2333.13,
+      "end": 2335.13,
+      "text": "guck ich oft rein, um mich zu freuen"
+    },
+    {
+      "start": 2335.13,
+      "end": 2337.13,
+      "text": "und wenn es nötig läuft"
+    },
+    {
+      "start": 2337.13,
+      "end": 2339.13,
+      "text": "dann gucke ich gar nicht mehr rein."
+    },
+    {
+      "start": 2339.13,
+      "end": 2341.13,
+      "text": "Das ist eine Impulskontrolle."
+    },
+    {
+      "start": 2341.13,
+      "end": 2343.13,
+      "text": "Ich backe nicht,"
+    },
+    {
+      "start": 2343.13,
+      "end": 2345.13,
+      "text": "weil wenn von mir ein Kuchenstünde"
+    },
+    {
+      "start": 2345.13,
+      "end": 2347.13,
+      "text": "den ich gebacken habe"
+    },
+    {
+      "start": 2347.13,
+      "end": 2349.13,
+      "text": "dann würde ich halt den Kuchen essen"
+    },
+    {
+      "start": 2349.13,
+      "end": 2351.13,
+      "text": "und nicht einstücken."
+    },
+    {
+      "start": 2351.13,
+      "end": 2353.13,
+      "text": "Und wenn ich habe auch"
+    },
+    {
+      "start": 2353.13,
+      "end": 2355.13,
+      "text": "meine Broker App"
+    },
+    {
+      "start": 2355.13,
+      "end": 2357.13,
+      "text": "gelöscht von meinem Handy"
+    },
+    {
+      "start": 2357.13,
+      "end": 2359.13,
+      "text": "weil ich gar nicht den Impuls"
+    },
+    {
+      "start": 2359.13,
+      "end": 2361.13,
+      "text": "irgendwie widerstehen will"
+    },
+    {
+      "start": 2361.13,
+      "end": 2363.13,
+      "text": "oder nachgehen will vor allem"
+    },
+    {
+      "start": 2363.13,
+      "end": 2365.13,
+      "text": "da reinzugucken."
+    },
+    {
+      "start": 2365.13,
+      "end": 2367.13,
+      "text": "Deshalb habe ich mir einfach die Regel gesetzt"
+    },
+    {
+      "start": 2367.13,
+      "end": 2369.13,
+      "text": "um Geldanlage beschäftige"
+    },
+    {
+      "start": 2369.13,
+      "end": 2371.13,
+      "text": "und dass die Woche in der das okay ist"
+    },
+    {
+      "start": 2371.13,
+      "end": 2373.13,
+      "text": "und alles andere,"
+    },
+    {
+      "start": 2373.13,
+      "end": 2375.13,
+      "text": "da muss das einfach"
+    },
+    {
+      "start": 2375.13,
+      "end": 2377.13,
+      "text": "das Suchtpotenzial ist zu groß in mir."
+    },
+    {
+      "start": 2377.13,
+      "end": 2379.13,
+      "text": "Aber es ist auch gesund, also"
+    },
+    {
+      "start": 2379.13,
+      "end": 2381.13,
+      "text": "glaube ich auch."
+    },
+    {
+      "start": 2381.13,
+      "end": 2383.13,
+      "text": "Ja, es ist langweilig."
+    },
+    {
+      "start": 2383.13,
+      "end": 2385.13,
+      "text": "Ich meine, du hattest es ja gerade gesagt."
+    },
+    {
+      "start": 2385.13,
+      "end": 2387.13,
+      "text": "Es macht ja super Spaß eigentlich."
+    },
+    {
+      "start": 2387.13,
+      "end": 2389.13,
+      "text": "Aber ich weiß,"
+    },
+    {
+      "start": 2389.13,
+      "end": 2391.13,
+      "text": "weil ich wieder bei meinen Kindern,"
+    },
+    {
+      "start": 2391.13,
+      "end": 2393.13,
+      "text": "ich glaube die Fans sind nicht geil,"
+    },
+    {
+      "start": 2393.13,
+      "end": 2395.13,
+      "text": "wenn ich ständig den Impuls nicht widerstehen könnte"
+    },
+    {
+      "start": 2395.13,
+      "end": 2397.13,
+      "text": "auf mein Handy zu gucken"
+    },
+    {
+      "start": 2397.13,
+      "end": 2399.13,
+      "text": "und irgendwelche"
+    },
+    {
+      "start": 2399.13,
+      "end": 2401.13,
+      "text": "Trades zu machen,"
+    },
+    {
+      "start": 2401.13,
+      "end": 2403.13,
+      "text": "während sie irgendwie versuchen mir zu erzählen,"
+    },
+    {
+      "start": 2403.13,
+      "end": 2405.13,
+      "text": "was sie in der Kita gemacht haben."
+    },
+    {
+      "start": 2405.13,
+      "end": 2407.13,
+      "text": "Das ist ein Zeitfaktor auch letztlich."
+    },
+    {
+      "start": 2407.13,
+      "end": 2409.13,
+      "text": "Wir beschäftigen uns den ganzen Tag mit Finanzen."
+    },
+    {
+      "start": 2409.13,
+      "end": 2411.13,
+      "text": "Aber machen am Ende des Tages persönlich?"
+    },
+    {
+      "start": 2411.13,
+      "end": 2413.13,
+      "text": "Es ist auch wenig."
+    },
+    {
+      "start": 2413.13,
+      "end": 2415.13,
+      "text": "Es ist super boring."
+    },
+    {
+      "start": 2415.13,
+      "end": 2417.13,
+      "text": "Es soll auch mal irgendein Kollegen"
+    },
+    {
+      "start": 2417.13,
+      "end": 2419.13,
+      "text": "hier bei der Wirtschaftswoche gegeben haben."
+    },
+    {
+      "start": 2419.13,
+      "end": 2421.13,
+      "text": "Ich kenne ihn auch nicht."
+    },
+    {
+      "start": 2421.13,
+      "end": 2423.13,
+      "text": "Der hat die göttlichsten Aktienanalysen wohl geschrieben."
+    },
+    {
+      "start": 2423.13,
+      "end": 2425.13,
+      "text": "Null."
+    },
+    {
+      "start": 2425.13,
+      "end": 2427.13,
+      "text": "Okay, kein skin in the game."
+    },
+    {
+      "start": 2427.13,
+      "end": 2429.13,
+      "text": "Na gut."
+    },
+    {
+      "start": 2429.13,
+      "end": 2431.13,
+      "text": "Kommt vielleicht noch irgendwann wieder."
+    },
+    {
+      "start": 2431.13,
+      "end": 2433.13,
+      "text": "Ja, ja."
+    },
+    {
+      "start": 2433.13,
+      "end": 2435.13,
+      "text": "Vor allem bei Philipp mit Crypto hätte ich es jetzt vor allem gedacht,"
+    },
+    {
+      "start": 2435.13,
+      "end": 2437.13,
+      "text": "bei dir."
+    },
+    {
+      "start": 2437.13,
+      "end": 2439.13,
+      "text": "Nein, ich bin da auch konservativ, Sparplan."
+    },
+    {
+      "start": 2439.13,
+      "end": 2441.13,
+      "text": "Ach, ernsthaft?"
+    },
+    {
+      "start": 2441.13,
+      "end": 2443.13,
+      "text": "Ja, also ab und zu habe ich das mal gemacht hier"
+    },
+    {
+      "start": 2443.13,
+      "end": 2445.13,
+      "text": "und da war mal mehr und mal weniger"
+    },
+    {
+      "start": 2445.13,
+      "end": 2447.13,
+      "text": "Erfolge."
+    },
+    {
+      "start": 2447.13,
+      "end": 2449.13,
+      "text": "Ich meine, große Hassliebe war immer Solana."
+    },
+    {
+      "start": 2449.13,
+      "end": 2451.13,
+      "text": "Da schwankt es immer zu schön."
+    },
+    {
+      "start": 2451.13,
+      "end": 2453.13,
+      "text": "Ja, aber das"
+    },
+    {
+      "start": 2453.13,
+      "end": 2455.13,
+      "text": "mache ich seit der Geburt meiner Tochter glaub ich auch nicht mehr."
+    },
+    {
+      "start": 2455.13,
+      "end": 2457.13,
+      "text": "Okay, okay."
+    },
+    {
+      "start": 2457.13,
+      "end": 2459.13,
+      "text": "Ich sag es euch, ich genieße das"
+    },
+    {
+      "start": 2459.13,
+      "end": 2461.13,
+      "text": "Farbe."
+    },
+    {
+      "start": 2463.13,
+      "end": 2465.13,
+      "text": "Aus einer Bar heraustorkeln und noch"
+    },
+    {
+      "start": 2465.13,
+      "end": 2467.13,
+      "text": "nochmal schnell 100er Hebel"
+    },
+    {
+      "start": 2467.13,
+      "end": 2469.13,
+      "text": "auf Bitcoin."
+    },
+    {
+      "start": 2469.13,
+      "end": 2471.13,
+      "text": "Paralleluniversum, wirklich."
+    },
+    {
+      "start": 2471.13,
+      "end": 2473.13,
+      "text": "Deshalb noch konservativ."
+    },
+    {
+      "start": 2473.13,
+      "end": 2475.13,
+      "text": "Das war ja auf dem Bitcoin."
+    },
+    {
+      "start": 2475.13,
+      "end": 2477.13,
+      "text": "Das ist ja eine sichere Anlage."
+    },
+    {
+      "start": 2477.13,
+      "end": 2479.13,
+      "text": "Stimmt, stimmt."
+    },
+    {
+      "start": 2479.13,
+      "end": 2481.13,
+      "text": "Von daher"
+    },
+    {
+      "start": 2481.13,
+      "end": 2483.13,
+      "text": "nächste Frage."
+    },
+    {
+      "start": 2483.13,
+      "end": 2485.13,
+      "text": "Wann kommt mein Artikel über die Mauerstraße?"
+    },
+    {
+      "start": 2485.13,
+      "end": 2487.13,
+      "text": "Ja, kam doch schon längs in der Vivo."
+    },
+    {
+      "start": 2487.13,
+      "end": 2489.13,
+      "text": "Also, das muss man ja schon sagen."
+    },
+    {
+      "start": 2489.13,
+      "end": 2491.13,
+      "text": "Echt?"
+    },
+    {
+      "start": 2491.13,
+      "end": 2493.13,
+      "text": "Klar, es war ein letztes Jahr im August, glaub ich."
+    },
+    {
+      "start": 2493.13,
+      "end": 2495.13,
+      "text": "Das war die Zeit,"
+    },
+    {
+      "start": 2495.13,
+      "end": 2497.13,
+      "text": "als diese Memestock wieder kurzzeitig aufbaut."
+    },
+    {
+      "start": 2497.13,
+      "end": 2499.13,
+      "text": "Wie hießen ja all diese Immobiliendienstleister?"
+    },
+    {
+      "start": 2499.13,
+      "end": 2501.13,
+      "text": "Ach so."
+    },
+    {
+      "start": 2501.13,
+      "end": 2503.13,
+      "text": "Nee, nicht GameStop, diese Immobiliendienstleister aus den USA."
+    },
+    {
+      "start": 2503.13,
+      "end": 2505.13,
+      "text": "Das nahm ich gerade vergessen, aber ein paar andere Poppen so hoch."
+    },
+    {
+      "start": 2505.13,
+      "end": 2507.13,
+      "text": "Und dann habe ich mal einen Selbstversuch gemacht"
+    },
+    {
+      "start": 2507.13,
+      "end": 2509.13,
+      "text": "und habe auf die Tipps"
+    },
+    {
+      "start": 2509.13,
+      "end": 2511.13,
+      "text": "der Reddit-Community gehört."
+    },
+    {
+      "start": 2511.13,
+      "end": 2513.13,
+      "text": "Also, ich habe einfach geguckt,"
+    },
+    {
+      "start": 2513.13,
+      "end": 2515.13,
+      "text": "wo investieren gerade viele Leute in irgendwelche Memestocks"
+    },
+    {
+      "start": 2515.13,
+      "end": 2517.13,
+      "text": "und habe dann einfach mal gemacht."
+    },
+    {
+      "start": 2517.13,
+      "end": 2519.13,
+      "text": "Und bei einer Sache war ich ziemlich erfolgreich tatsächlich."
+    },
+    {
+      "start": 2519.13,
+      "end": 2521.13,
+      "text": "Das war American Eagle."
+    },
+    {
+      "start": 2521.13,
+      "end": 2523.13,
+      "text": "Okay, okay."
+    },
+    {
+      "start": 2523.13,
+      "end": 2525.13,
+      "text": "Diese Jeansmarke gewesen."
+    },
+    {
+      "start": 2525.13,
+      "end": 2527.13,
+      "text": "Die wurde schon, da hat Sidney Sreeny"
+    },
+    {
+      "start": 2527.13,
+      "end": 2529.13,
+      "text": "irgendwie eine Werbung für gemacht"
+    },
+    {
+      "start": 2529.13,
+      "end": 2531.13,
+      "text": "und dann kam auch unfassbar sexistische Sprüche"
+    },
+    {
+      "start": 2531.13,
+      "end": 2533.13,
+      "text": "aus der Community."
+    },
+    {
+      "start": 2533.13,
+      "end": 2535.13,
+      "text": "Ich habe dann einfach mal ein paar Euro da reininvestiert"
+    },
+    {
+      "start": 2535.13,
+      "end": 2537.13,
+      "text": "und dann gesagt, weil Sidney Sreeny"
+    },
+    {
+      "start": 2537.13,
+      "end": 2539.13,
+      "text": "für diesen Werbespot auch viel Kritik geernt hat,"
+    },
+    {
+      "start": 2539.13,
+      "end": 2541.13,
+      "text": "weil sie dann da stand und es irgendwie ..."
+    },
+    {
+      "start": 2541.13,
+      "end": 2543.13,
+      "text": "I have really good jeans."
+    },
+    {
+      "start": 2543.13,
+      "end": 2545.13,
+      "text": "Genau."
+    },
+    {
+      "start": 2545.13,
+      "end": 2547.13,
+      "text": "Blue jeans, weißt du, oder?"
+    },
+    {
+      "start": 2547.13,
+      "end": 2549.13,
+      "text": "Great jeans."
+    },
+    {
+      "start": 2549.13,
+      "end": 2551.13,
+      "text": "Great jeans weißt, genau."
+    },
+    {
+      "start": 2551.13,
+      "end": 2553.13,
+      "text": "Das kann man so und so übersetzen,"
+    },
+    {
+      "start": 2553.13,
+      "end": 2555.13,
+      "text": "aber ich glaube, der Augenswinker war klar."
+    },
+    {
+      "start": 2555.13,
+      "end": 2557.13,
+      "text": "Und dann ist natürlich eine unfassbar große Debatte entbrannt."
+    },
+    {
+      "start": 2557.13,
+      "end": 2559.13,
+      "text": "Es wurde unfassbar politisiert,"
+    },
+    {
+      "start": 2559.13,
+      "end": 2561.13,
+      "text": "verständlicherweise."
+    },
+    {
+      "start": 2561.13,
+      "end": 2563.13,
+      "text": "Und das war natürlich gefundenes Fressen"
+    },
+    {
+      "start": 2563.13,
+      "end": 2565.13,
+      "text": "und dann hat Trump sich noch eingeschaltet"
+    },
+    {
+      "start": 2565.13,
+      "end": 2567.13,
+      "text": "und gesagt, Sidney Sreeny"
+    },
+    {
+      "start": 2567.13,
+      "end": 2569.13,
+      "text": "ist eine tolle Republikanerin."
+    },
+    {
+      "start": 2569.13,
+      "end": 2571.13,
+      "text": "Dann ist die Aktie irgendwie mal um 20% nach oben geschossen."
+    },
+    {
+      "start": 2571.13,
+      "end": 2573.13,
+      "text": "Das haben wir auch ein paar Euro gebracht."
+    },
+    {
+      "start": 2573.13,
+      "end": 2575.13,
+      "text": "Ich habe leider extrem wenig eingesetzt."
+    },
+    {
+      "start": 2575.13,
+      "end": 2577.13,
+      "text": "Ich weiß nicht mehr, was man hat."
+    },
+    {
+      "start": 2577.13,
+      "end": 2579.13,
+      "text": "Euro oder so wie ich da eingesetzt habe."
+    },
+    {
+      "start": 2579.13,
+      "end": 2581.13,
+      "text": "Aber ich glaube, am Ende des Selbstversuches"
+    },
+    {
+      "start": 2581.13,
+      "end": 2583.13,
+      "text": "waren es so um die 80 Euro Gewinne,"
+    },
+    {
+      "start": 2583.13,
+      "end": 2585.13,
+      "text": "die ich gemacht habe."
+    },
+    {
+      "start": 2585.13,
+      "end": 2587.13,
+      "text": "Immerhin ein Ameisengewinn, die er sagen würde."
+    },
+    {
+      "start": 2587.13,
+      "end": 2589.13,
+      "text": "Du kennst dich ja doch aus."
+    },
+    {
+      "start": 2589.13,
+      "end": 2591.13,
+      "text": "Ein bisschen treibe ich mich da rum für"
+    },
+    {
+      "start": 2591.13,
+      "end": 2593.13,
+      "text": "ein bisschen."
+    },
+    {
+      "start": 2593.13,
+      "end": 2595.13,
+      "text": "Jetzt musst du aber noch vorstellen,"
+    },
+    {
+      "start": 2595.13,
+      "end": 2597.13,
+      "text": "wenn du da ein Zehnerhebel drauf gehabt hast."
+    },
+    {
+      "start": 2597.13,
+      "end": 2599.13,
+      "text": "Dann hätte es sich gelohnt, genau."
+    },
+    {
+      "start": 2599.13,
+      "end": 2601.13,
+      "text": "Dann hätte es sich gelohnt."
+    },
+    {
+      "start": 2601.13,
+      "end": 2603.13,
+      "text": "Da wären es schon 800 Euro gewesen."
+    },
+    {
+      "start": 2603.13,
+      "end": 2605.13,
+      "text": "Stimmt, ja, ja."
+    },
+    {
+      "start": 2605.13,
+      "end": 2607.13,
+      "text": "Aber mit Memescamp war uns auch ansonsten aus"
+    },
+    {
+      "start": 2607.13,
+      "end": 2609.13,
+      "text": "bei der Wirtschaftswoche."
+    },
+    {
+      "start": 2609.13,
+      "end": 2611.13,
+      "text": "Wir lieben ja dumme Selbstversuche."
+    },
+    {
+      "start": 2611.13,
+      "end": 2613.13,
+      "text": "Vor allem Philipp liebt dumme Selbstversuche."
+    },
+    {
+      "start": 2613.13,
+      "end": 2615.13,
+      "text": "Ich liebe es, wenn er dumme Selbstversuche vorschlägt."
+    },
+    {
+      "start": 2615.13,
+      "end": 2617.13,
+      "text": "Ja, das habe ich schon lange nicht mehr gemacht."
+    },
+    {
+      "start": 2617.13,
+      "end": 2619.13,
+      "text": "Das könnte ich dir in der Zeit machen."
+    },
+    {
+      "start": 2619.13,
+      "end": 2621.13,
+      "text": "Vielleicht kommt die Phase noch mal so richtig."
+    },
+    {
+      "start": 2621.13,
+      "end": 2623.13,
+      "text": "Aber das sind wir beim Thema."
+    },
+    {
+      "start": 2623.13,
+      "end": 2625.13,
+      "text": "Und zwar war es zum Thema Krypto."
+    },
+    {
+      "start": 2625.13,
+      "end": 2627.13,
+      "text": "Irgendwann hat mir mal einer erzählt,"
+    },
+    {
+      "start": 2627.13,
+      "end": 2629.13,
+      "text": "es ist super einfach,"
+    },
+    {
+      "start": 2629.13,
+      "end": 2631.13,
+      "text": "eine eigene Kryptowährung zu lancieren."
+    },
+    {
+      "start": 2631.13,
+      "end": 2633.13,
+      "text": "Okay, probieren wir mal."
+    },
+    {
+      "start": 2633.13,
+      "end": 2635.13,
+      "text": "Hab das Ganze dann mal durchgespielt"
+    },
+    {
+      "start": 2635.13,
+      "end": 2637.13,
+      "text": "und dann tatsächlich, ziemlich einfach,"
+    },
+    {
+      "start": 2637.13,
+      "end": 2639.13,
+      "text": "auf Ethereum war es,"
+    },
+    {
+      "start": 2639.13,
+      "end": 2641.13,
+      "text": "ein Coin erstellt in Toten."
+    },
+    {
+      "start": 2641.13,
+      "end": 2643.13,
+      "text": "Und zwar den Super Freddy."
+    },
+    {
+      "start": 2643.13,
+      "end": 2645.13,
+      "text": "Freddy, nach meinem Hund benannt,"
+    },
+    {
+      "start": 2645.13,
+      "end": 2647.13,
+      "text": "der liegt hier gerade übrigens"
+    },
+    {
+      "start": 2647.13,
+      "end": 2649.13,
+      "text": "auf der Hälfte den ganzen Tag."
+    },
+    {
+      "start": 2649.13,
+      "end": 2651.13,
+      "text": "Der ist so ein faules Tier."
+    },
+    {
+      "start": 2651.13,
+      "end": 2653.13,
+      "text": "Auf jeden Fall hat man diese Kryptowährung erstellt."
+    },
+    {
+      "start": 2653.13,
+      "end": 2655.13,
+      "text": "Und das war unfassbar lustig,"
+    },
+    {
+      "start": 2655.13,
+      "end": 2657.13,
+      "text": "weil ich glaube, ein Monat später wird es richtig cool."
+    },
+    {
+      "start": 2657.13,
+      "end": 2659.13,
+      "text": "Dann hat nämlich Donald Trump auch noch"
+    },
+    {
+      "start": 2659.13,
+      "end": 2661.13,
+      "text": "einen eigenen Meme-Coin rausgebracht,"
+    },
+    {
+      "start": 2661.13,
+      "end": 2663.13,
+      "text": "der aber nicht so ganz erfolgreich war"
+    },
+    {
+      "start": 2663.13,
+      "end": 2665.13,
+      "text": "am Ende des Tages."
+    },
+    {
+      "start": 2665.13,
+      "end": 2667.13,
+      "text": "Das Ganze sollten natürlich erstens mir Spaß machen"
+    },
+    {
+      "start": 2667.13,
+      "end": 2669.13,
+      "text": "und zwar uns auch aufzeigen,"
+    },
+    {
+      "start": 2669.13,
+      "end": 2671.13,
+      "text": "wie einfach das geht"
+    },
+    {
+      "start": 2671.13,
+      "end": 2673.13,
+      "text": "und wie schnell Leute mit diesem Meme-Coin"
+    },
+    {
+      "start": 2673.13,
+      "end": 2675.13,
+      "text": "Zeug auch Geld verlieren,"
+    },
+    {
+      "start": 2675.13,
+      "end": 2677.13,
+      "text": "Stichwort was?"
+    },
+    {
+      "start": 2677.13,
+      "end": 2679.13,
+      "text": "Teppich-Zier."
+    },
+    {
+      "start": 2679.13,
+      "end": 2681.13,
+      "text": "Wir übersetzen immer Sachen aus dem Englischen"
+    },
+    {
+      "start": 2681.13,
+      "end": 2683.13,
+      "text": "ins Deutsche und das ist halt der Rock-Pull,"
+    },
+    {
+      "start": 2683.13,
+      "end": 2685.13,
+      "text": "der also bei Meme-Stocks"
+    },
+    {
+      "start": 2685.13,
+      "end": 2687.13,
+      "text": "und der wird dann bei uns auf Teppich-Zier genannt."
+    },
+    {
+      "start": 2687.13,
+      "end": 2689.13,
+      "text": "Aber ja,"
+    },
+    {
+      "start": 2689.13,
+      "end": 2691.13,
+      "text": "ich stimme zu Meme-Coins"
+    },
+    {
+      "start": 2691.13,
+      "end": 2693.13,
+      "text": "und ein gefährliches Spiel."
+    },
+    {
+      "start": 2693.13,
+      "end": 2695.13,
+      "text": "Deswegen haben wir den Super Freddy"
+    },
+    {
+      "start": 2695.13,
+      "end": 2697.13,
+      "text": "auch dann nicht handelbar gemacht."
+    },
+    {
+      "start": 2697.13,
+      "end": 2699.13,
+      "text": "Der schläft in meiner Wallet."
+    },
+    {
+      "start": 2699.13,
+      "end": 2701.13,
+      "text": "21 Millionen."
+    },
+    {
+      "start": 2701.13,
+      "end": 2703.13,
+      "text": "Nee, jetzt dürfen wir es nicht mehr."
+    },
+    {
+      "start": 2703.13,
+      "end": 2705.13,
+      "text": "Wir hatten ja seinerzeit auch bei der Barfien"
+    },
+    {
+      "start": 2705.13,
+      "end": 2707.13,
+      "text": "sogar nachgefragt, ob es okay ist mit dem Meme-Coin"
+    },
+    {
+      "start": 2707.13,
+      "end": 2709.13,
+      "text": "und die Barfien sagte damals,"
+    },
+    {
+      "start": 2709.13,
+      "end": 2711.13,
+      "text": "ja, könnte er machen, aber"
+    },
+    {
+      "start": 2711.13,
+      "end": 2713.13,
+      "text": "gibt uns bitte Bescheid, was ihr macht."
+    },
+    {
+      "start": 2713.13,
+      "end": 2715.13,
+      "text": "Aber wir hätten den Handelbar machen dürfen"
+    },
+    {
+      "start": 2715.13,
+      "end": 2717.13,
+      "text": "dort Barfien damals."
+    },
+    {
+      "start": 2717.13,
+      "end": 2719.13,
+      "text": "Hat sich mittlerweile geändert, weil es jetzt"
+    },
+    {
+      "start": 2719.13,
+      "end": 2721.13,
+      "text": "eine Kryptoregulierung in dem Bereich auch gibt."
+    },
+    {
+      "start": 2721.13,
+      "end": 2723.13,
+      "text": "Jetzt ist gegen das nicht mehr."
+    },
+    {
+      "start": 2723.13,
+      "end": 2725.13,
+      "text": "Jetzt müssen wir mal durch ein Regulierungsprozess"
+    },
+    {
+      "start": 2725.13,
+      "end": 2727.13,
+      "text": "einmal durch, zum Glück."
+    },
+    {
+      "start": 2727.13,
+      "end": 2729.13,
+      "text": "Jetzt muss man natürlich sagen, wer Leute mit Meme-Coin"
+    },
+    {
+      "start": 2729.13,
+      "end": 2731.13,
+      "text": "abzocken möchte, der wird wahrscheinlich"
+    },
+    {
+      "start": 2731.13,
+      "end": 2733.13,
+      "text": "nicht."
+    },
+    {
+      "start": 2733.13,
+      "end": 2735.13,
+      "text": "Wahrscheinlich nicht, ja."
+    },
+    {
+      "start": 2735.13,
+      "end": 2737.13,
+      "text": "Aber ich meine gut, wenn der US-Präsident das"
+    },
+    {
+      "start": 2737.13,
+      "end": 2739.13,
+      "text": "machen darf, wieso nicht ihr auch, oder?"
+    },
+    {
+      "start": 2739.13,
+      "end": 2741.13,
+      "text": "Gut, der hat ja Immunitätsschutz."
+    },
+    {
+      "start": 2741.13,
+      "end": 2743.13,
+      "text": "Das gilt ja für uns nicht."
+    },
+    {
+      "start": 2743.13,
+      "end": 2745.13,
+      "text": "Ach so, ja, stimmt."
+    },
+    {
+      "start": 2745.13,
+      "end": 2747.13,
+      "text": "Ja, ich finde"
+    },
+    {
+      "start": 2747.13,
+      "end": 2749.13,
+      "text": "diese ganze Meme-Coin-Debatte"
+    },
+    {
+      "start": 2749.13,
+      "end": 2751.13,
+      "text": "ist, wow,"
+    },
+    {
+      "start": 2751.13,
+      "end": 2753.13,
+      "text": "das ist so heftig."
+    },
+    {
+      "start": 2753.13,
+      "end": 2755.13,
+      "text": "Das war eklig, ja. Ich glaube, 95%"
+    },
+    {
+      "start": 2755.13,
+      "end": 2757.13,
+      "text": "ist jetzt Trump-Coin abgestürzt, Melania noch mehr."
+    },
+    {
+      "start": 2757.13,
+      "end": 2759.13,
+      "text": "Neuer hat zumindest Trump"
+    },
+    {
+      "start": 2759.13,
+      "end": 2761.13,
+      "text": "in der Schule gemacht."
+    },
+    {
+      "start": 2761.13,
+      "end": 2763.13,
+      "text": "Ja, aber lustigerweise"
+    },
+    {
+      "start": 2763.13,
+      "end": 2765.13,
+      "text": "ist Krypto auf Mauerstraßenwetten"
+    },
+    {
+      "start": 2765.13,
+      "end": 2767.13,
+      "text": "gar nicht so beliebt,"
+    },
+    {
+      "start": 2767.13,
+      "end": 2769.13,
+      "text": "sondern die Leute sind eher Antikrypto."
+    },
+    {
+      "start": 2769.13,
+      "end": 2771.13,
+      "text": "Aber warum?"
+    },
+    {
+      "start": 2771.13,
+      "end": 2773.13,
+      "text": "Der Konsens"
+    },
+    {
+      "start": 2773.13,
+      "end": 2775.13,
+      "text": "in der Community ist,"
+    },
+    {
+      "start": 2775.13,
+      "end": 2777.13,
+      "text": "dass es kein Mehrwert hat."
+    },
+    {
+      "start": 2777.13,
+      "end": 2779.13,
+      "text": "Und dass die,"
+    },
+    {
+      "start": 2779.13,
+      "end": 2781.13,
+      "text": "ich zitiere, die wertlose Stückmünze"
+    },
+    {
+      "start": 2781.13,
+      "end": 2783.13,
+      "text": "endlich sterben soll."
+    },
+    {
+      "start": 2783.13,
+      "end": 2785.13,
+      "text": "Und ich weiß nicht, woher das kommt,"
+    },
+    {
+      "start": 2785.13,
+      "end": 2787.13,
+      "text": "weil ich selber,"
+    },
+    {
+      "start": 2787.13,
+      "end": 2789.13,
+      "text": "ein anderes Subway,"
+    },
+    {
+      "start": 2789.13,
+      "end": 2791.13,
+      "text": "das nennt sich Krypto-Straßenwetten,"
+    },
+    {
+      "start": 2791.13,
+      "end": 2793.13,
+      "text": "das haben wir vor längerer Zeit mal gegründet,"
+    },
+    {
+      "start": 2793.13,
+      "end": 2795.13,
+      "text": "einfach aus dem Hintergrund her,"
+    },
+    {
+      "start": 2795.13,
+      "end": 2797.13,
+      "text": "weil auf Mauerstraßenwetten"
+    },
+    {
+      "start": 2797.13,
+      "end": 2799.13,
+      "text": "wurde immer sehr ungern Krypto diskutiert."
+    },
+    {
+      "start": 2799.13,
+      "end": 2801.13,
+      "text": "Und dass wir einfach so einen Rückzugsort haben,"
+    },
+    {
+      "start": 2801.13,
+      "end": 2803.13,
+      "text": "Leute, die halt gerne auch über Krypto"
+    },
+    {
+      "start": 2803.13,
+      "end": 2805.13,
+      "text": "diskutieren wollen, aber auch über Krypto"
+    },
+    {
+      "start": 2805.13,
+      "end": 2807.13,
+      "text": "im Sinne von so wie Wall Street Bats"
+    },
+    {
+      "start": 2807.13,
+      "end": 2809.13,
+      "text": "diskutieren wollen, also quasi"
+    },
+    {
+      "start": 2809.13,
+      "end": 2811.13,
+      "text": "mit paar coolen Plays,"
+    },
+    {
+      "start": 2811.13,
+      "end": 2813.13,
+      "text": "mit hohem Risiko, mit Hebeln da rein"
+    },
+    {
+      "start": 2813.13,
+      "end": 2815.13,
+      "text": "und so weiter."
+    },
+    {
+      "start": 2815.13,
+      "end": 2817.13,
+      "text": "Also hier im Podcast,"
+    },
+    {
+      "start": 2817.13,
+      "end": 2819.13,
+      "text": "wir hatten Professor Walz da,"
+    },
+    {
+      "start": 2819.13,
+      "end": 2821.13,
+      "text": "der gesagt hat, Bitcoin wird auf Null fallen,"
+    },
+    {
+      "start": 2823.13,
+      "end": 2825.13,
+      "text": "indirekt zitiert natürlich"
+    },
+    {
+      "start": 2825.13,
+      "end": 2827.13,
+      "text": "und solche Geschichten, das kam zum Beispiel gut an."
+    },
+    {
+      "start": 2827.13,
+      "end": 2829.13,
+      "text": "Okay, ja."
+    },
+    {
+      "start": 2829.13,
+      "end": 2831.13,
+      "text": "Ich mein, bei Krypto gehen die Meinungen ja auseinander entweder."
+    },
+    {
+      "start": 2831.13,
+      "end": 2833.13,
+      "text": "Ja."
+    },
+    {
+      "start": 2833.13,
+      "end": 2835.13,
+      "text": "Also die meisten lieben es oder hassen es"
+    },
+    {
+      "start": 2835.13,
+      "end": 2837.13,
+      "text": "und dazwischen gibt es sehr, sehr wenige."
+    },
+    {
+      "start": 2837.13,
+      "end": 2839.13,
+      "text": "Ja, also, ihr fühlt gar nicht."
+    },
+    {
+      "start": 2839.13,
+      "end": 2841.13,
+      "text": "Ja, genau, also auch diese religiösen Züge,"
+    },
+    {
+      "start": 2841.13,
+      "end": 2843.13,
+      "text": "die es da manchmal annimmt,"
+    },
+    {
+      "start": 2843.13,
+      "end": 2845.13,
+      "text": "ist auch ein bisschen zweifelhaft, wie ich finde."
+    },
+    {
+      "start": 2845.13,
+      "end": 2847.13,
+      "text": "Aber gut, auch in der Redaktion"
+    },
+    {
+      "start": 2847.13,
+      "end": 2849.13,
+      "text": "diskutieren wir das."
+    },
+    {
+      "start": 2849.13,
+      "end": 2851.13,
+      "text": "Da gibt es auch den einen oder anderen Kollegen,"
+    },
+    {
+      "start": 2851.13,
+      "end": 2853.13,
+      "text": "der den Bitcoin schon mal in den Tod geschrieben hat."
+    },
+    {
+      "start": 2853.13,
+      "end": 2855.13,
+      "text": "Das haben viele Leute schon gemacht,"
+    },
+    {
+      "start": 2855.13,
+      "end": 2857.13,
+      "text": "bisher ist es nicht eingetreten,"
+    },
+    {
+      "start": 2857.13,
+      "end": 2859.13,
+      "text": "aber digitales Gold,"
+    },
+    {
+      "start": 2859.13,
+      "end": 2861.13,
+      "text": "da würde ich auch mal ein Fragezeichen hintermachen."
+    },
+    {
+      "start": 2861.13,
+      "end": 2863.13,
+      "text": "Inflationsschutze würde ich auch"
+    },
+    {
+      "start": 2863.13,
+      "end": 2865.13,
+      "text": "ein Fragezeichen dahinter setzen."
+    },
+    {
+      "start": 2865.13,
+      "end": 2867.13,
+      "text": "Ja, ich mein, dann wird immer gesagt,"
+    },
+    {
+      "start": 2867.13,
+      "end": 2869.13,
+      "text": "ich habe auch lange, lange sich,"
+    },
+    {
+      "start": 2869.13,
+      "end": 2871.13,
+      "text": "hat der Bitcoin so und so viel Prozent gemacht,"
+    },
+    {
+      "start": 2871.13,
+      "end": 2873.13,
+      "text": "ja, ja, auf jeden Fall."
+    },
+    {
+      "start": 2873.13,
+      "end": 2875.13,
+      "text": "Ich glaube, wenn man weiß, worauf man sich einlässt,"
+    },
+    {
+      "start": 2875.13,
+      "end": 2877.13,
+      "text": "dann ist es eigentlich eine gute Sache."
+    },
+    {
+      "start": 2877.13,
+      "end": 2879.13,
+      "text": "Wir haben ja schon mal kurz darüber gesprochen,"
+    },
+    {
+      "start": 2879.13,
+      "end": 2881.13,
+      "text": "24-Diemenhandel war auch am Wochenende und so weiter,"
+    },
+    {
+      "start": 2881.13,
+      "end": 2883.13,
+      "text": "ist echt top, so cooles Ding."
+    },
+    {
+      "start": 2883.13,
+      "end": 2885.13,
+      "text": "Aber ich glaube,"
+    },
+    {
+      "start": 2885.13,
+      "end": 2887.13,
+      "text": "wenn man irgendwie versucht,"
+    },
+    {
+      "start": 2887.13,
+      "end": 2889.13,
+      "text": "einen inneren Wert, sag ich mal,"
+    },
+    {
+      "start": 2889.13,
+      "end": 2891.13,
+      "text": "zu finden, du hast halt kein Cash,"
+    },
+    {
+      "start": 2891.13,
+      "end": 2893.13,
+      "text": "so wie halt bei Aktien."
+    },
+    {
+      "start": 2893.13,
+      "end": 2895.13,
+      "text": "Oder bei Gold hast du auch nicht wirklich einen inneren Wert."
+    },
+    {
+      "start": 2895.13,
+      "end": 2897.13,
+      "text": "Also da kannst du sagen, es gibt die Industrieproduktion."
+    },
+    {
+      "start": 2897.13,
+      "end": 2899.13,
+      "text": "Aber die ist so gering bei Gold."
+    },
+    {
+      "start": 2899.13,
+      "end": 2901.13,
+      "text": "Das ist am Ende des Tages,"
+    },
+    {
+      "start": 2901.13,
+      "end": 2903.13,
+      "text": "es hat einen historisch gewachsenen Wert,"
+    },
+    {
+      "start": 2903.13,
+      "end": 2905.13,
+      "text": "der Bitcoin halt noch nicht hat."
+    },
+    {
+      "start": 2905.13,
+      "end": 2907.13,
+      "text": "Bei Edelmetallen, oder wie sie auch genannt werden,"
+    },
+    {
+      "start": 2907.13,
+      "end": 2909.13,
+      "text": "Eselmetalle, warum auch immer,"
+    },
+    {
+      "start": 2909.13,
+      "end": 2911.13,
+      "text": "ist anscheinend witzig."
+    },
+    {
+      "start": 2911.13,
+      "end": 2913.13,
+      "text": "Habe ich eh nicht verstanden,"
+    },
+    {
+      "start": 2913.13,
+      "end": 2915.13,
+      "text": "da bin ich komplett raus, was so was angeht halt."
+    },
+    {
+      "start": 2915.13,
+      "end": 2917.13,
+      "text": "Weil da habe ich ja immer schon gesehen, okay,"
+    },
+    {
+      "start": 2917.13,
+      "end": 2919.13,
+      "text": "wenn du den Use-Case haben willst,"
+    },
+    {
+      "start": 2919.13,
+      "end": 2921.13,
+      "text": "wie bei Gold für die Industrie,"
+    },
+    {
+      "start": 2921.13,
+      "end": 2923.13,
+      "text": "dann geht auch zu Silber, oder?"
+    },
+    {
+      "start": 2923.13,
+      "end": 2925.13,
+      "text": "Das hat einen viel größeren Use-Case für die Industrie."
+    },
+    {
+      "start": 2925.13,
+      "end": 2927.13,
+      "text": "Aber ich bin da kein Experte,"
+    },
+    {
+      "start": 2927.13,
+      "end": 2929.13,
+      "text": "das ist so weniger dieses sichere Hafen-Narrativ."
+    },
+    {
+      "start": 2929.13,
+      "end": 2931.13,
+      "text": "Wahrscheinlich, ja."
+    },
+    {
+      "start": 2931.13,
+      "end": 2933.13,
+      "text": "Aber gut."
+    },
+    {
+      "start": 2933.13,
+      "end": 2935.13,
+      "text": "Ich klag falsch."
+    },
+    {
+      "start": 2935.13,
+      "end": 2937.13,
+      "text": "Alles gut."
+    },
+    {
+      "start": 2937.13,
+      "end": 2939.13,
+      "text": "Kommt ja vielleicht noch."
+    },
+    {
+      "start": 2939.13,
+      "end": 2941.13,
+      "text": "Ja, genau, kommt vielleicht noch."
+    },
+    {
+      "start": 2941.13,
+      "end": 2943.13,
+      "text": "Wie kann es vorkommen,"
+    },
+    {
+      "start": 2943.13,
+      "end": 2945.13,
+      "text": "dass wenn Friedrich Merz"
+    },
+    {
+      "start": 2945.13,
+      "end": 2947.13,
+      "text": "über Finanzen redet,"
+    },
+    {
+      "start": 2947.13,
+      "end": 2949.13,
+      "text": "er ist so inkompetent vorkommt."
+    },
+    {
+      "start": 2949.13,
+      "end": 2951.13,
+      "text": "Bei Olaf Scholz war das noch mehr so."
+    },
+    {
+      "start": 2951.13,
+      "end": 2953.13,
+      "text": "Aber da verstehe ich zumindest, wo es herkommt."
+    },
+    {
+      "start": 2953.13,
+      "end": 2955.13,
+      "text": "Aber Merz hatte lange Zeit in der Finanzbranche gearbeitet."
+    },
+    {
+      "start": 2955.13,
+      "end": 2957.13,
+      "text": "Da würde ich sagen,"
+    },
+    {
+      "start": 2957.13,
+      "end": 2959.13,
+      "text": "nur weil jemand einen Job hat, heißt es nicht,"
+    },
+    {
+      "start": 2959.13,
+      "end": 2961.13,
+      "text": "dass er auch gut in diesem Job ist."
+    },
+    {
+      "start": 2963.13,
+      "end": 2965.13,
+      "text": "Sonst würde er wahrscheinlich auch nicht in die Politik gehen,"
+    },
+    {
+      "start": 2965.13,
+      "end": 2967.13,
+      "text": "nach so einem Deal."
+    },
+    {
+      "start": 2967.13,
+      "end": 2969.13,
+      "text": "Ich wollte ganz sagen,"
+    },
+    {
+      "start": 2969.13,
+      "end": 2971.13,
+      "text": "viele Politiker sind in der Politik."
+    },
+    {
+      "start": 2971.13,
+      "end": 2973.13,
+      "text": "Sind sie deshalb automatisch gute Politiker?"
+    },
+    {
+      "start": 2973.13,
+      "end": 2975.13,
+      "text": "Weiß ich nicht."
+    },
+    {
+      "start": 2975.13,
+      "end": 2977.13,
+      "text": "Das ist eine gute Antwort."
+    },
+    {
+      "start": 2977.13,
+      "end": 2979.13,
+      "text": "Okay."
+    },
+    {
+      "start": 2979.13,
+      "end": 2981.13,
+      "text": "In welche Kuscheldecke wickelt ihr euch"
+    },
+    {
+      "start": 2981.13,
+      "end": 2983.13,
+      "text": "bei hohen Verlusten?"
+    },
+    {
+      "start": 2983.13,
+      "end": 2985.13,
+      "text": "Die Burrito-Methode,"
+    },
+    {
+      "start": 2985.13,
+      "end": 2987.13,
+      "text": "den klassischen Schulter-Wickel"
+    },
+    {
+      "start": 2987.13,
+      "end": 2989.13,
+      "text": "oder den Double-Layer?"
+    },
+    {
+      "start": 2989.13,
+      "end": 2991.13,
+      "text": "Das weiß man ja ja nicht."
+    },
+    {
+      "start": 2991.13,
+      "end": 2993.13,
+      "text": "Du weißt nicht, ob du hohe Verluste hast."
+    },
+    {
+      "start": 2993.13,
+      "end": 2995.13,
+      "text": "Genau, das ist die Lösung."
+    },
+    {
+      "start": 2995.13,
+      "end": 2997.13,
+      "text": "Einfach nicht nachschauen."
+    },
+    {
+      "start": 2997.13,
+      "end": 2999.13,
+      "text": "Dann kann man einfach ohne Decke durch die Gegend laufen."
+    },
+    {
+      "start": 2999.13,
+      "end": 3001.13,
+      "text": "Du machst was, Philipp?"
+    },
+    {
+      "start": 3001.13,
+      "end": 3003.13,
+      "text": "Ja, da würde ich mich irgendwie anschließen."
+    },
+    {
+      "start": 3003.13,
+      "end": 3005.13,
+      "text": "Klar, ich bin da auch eher Augenzuhlndurch."
+    },
+    {
+      "start": 3005.13,
+      "end": 3007.13,
+      "text": "Also,"
+    },
+    {
+      "start": 3007.13,
+      "end": 3009.13,
+      "text": "gerade als jemand,"
+    },
+    {
+      "start": 3009.13,
+      "end": 3011.13,
+      "text": "der in Kryptoabung zu anlegt,"
+    },
+    {
+      "start": 3011.13,
+      "end": 3013.13,
+      "text": "muss das abstumpfen."
+    },
+    {
+      "start": 3013.13,
+      "end": 3015.13,
+      "text": "Mhm, mhm, mhm."
+    },
+    {
+      "start": 3015.13,
+      "end": 3017.13,
+      "text": "Okay."
+    },
+    {
+      "start": 3017.13,
+      "end": 3019.13,
+      "text": "So, die nächste Frage."
+    },
+    {
+      "start": 3019.13,
+      "end": 3021.13,
+      "text": "Was für Schnittmengen haben denn ..."
+    },
+    {
+      "start": 3021.13,
+      "end": 3023.13,
+      "text": "Oh, man, ich ..."
+    },
+    {
+      "start": 3023.13,
+      "end": 3025.13,
+      "text": "Ich lese die Fragen eins zu eins vor."
+    },
+    {
+      "start": 3025.13,
+      "end": 3027.13,
+      "text": "Auch wenn ..."
+    },
+    {
+      "start": 3027.13,
+      "end": 3029.13,
+      "text": "Ich will mich hier nur absichern."
+    },
+    {
+      "start": 3029.13,
+      "end": 3031.13,
+      "text": "Was für Schnittmengen haben denn die Wirtschaftswoche"
+    },
+    {
+      "start": 3031.13,
+      "end": 3033.13,
+      "text": "und Mauerstraßenbetten,"
+    },
+    {
+      "start": 3033.13,
+      "end": 3035.13,
+      "text": "die in diesem Artikel irgendeine Relevanz haben?"
+    },
+    {
+      "start": 3035.13,
+      "end": 3037.13,
+      "text": "Mit Artikel ist wahrscheinlich dieser Podcast gemeint."
+    },
+    {
+      "start": 3037.13,
+      "end": 3039.13,
+      "text": "Okay."
+    },
+    {
+      "start": 3039.13,
+      "end": 3041.13,
+      "text": "Alle, unfassbar lustig und nett."
+    },
+    {
+      "start": 3041.13,
+      "end": 3043.13,
+      "text": "Hahaha."
+    },
+    {
+      "start": 3043.13,
+      "end": 3045.13,
+      "text": "Aber vor allem, dass uns alle irgendwie verbindet"
+    },
+    {
+      "start": 3045.13,
+      "end": 3047.13,
+      "text": "und klug und schön."
+    },
+    {
+      "start": 3047.13,
+      "end": 3049.13,
+      "text": "Alles natürlich, nur positive Umschreibungen"
+    },
+    {
+      "start": 3049.13,
+      "end": 3051.13,
+      "text": "und auch nicht unhöflich und rüppelhaft."
+    },
+    {
+      "start": 3051.13,
+      "end": 3053.13,
+      "text": "Ähm, nee, aber,"
+    },
+    {
+      "start": 3053.13,
+      "end": 3055.13,
+      "text": "dass wir alle irgendwie Interesse an Finanzen"
+    },
+    {
+      "start": 3055.13,
+      "end": 3057.13,
+      "text": "und Börse haben."
+    },
+    {
+      "start": 3057.13,
+      "end": 3059.13,
+      "text": "Vielleicht in der einen oder anderen Weise anders ausgeprägt,"
+    },
+    {
+      "start": 3059.13,
+      "end": 3061.13,
+      "text": "so was den Sprachhabitus angeht"
+    },
+    {
+      "start": 3061.13,
+      "end": 3063.13,
+      "text": "und vielleicht auch die Risikoneigung."
+    },
+    {
+      "start": 3063.13,
+      "end": 3065.13,
+      "text": "Prinzipiell haben erst mal alle"
+    },
+    {
+      "start": 3065.13,
+      "end": 3067.13,
+      "text": "auf Mauerstraßenbetten"
+    },
+    {
+      "start": 3067.13,
+      "end": 3069.13,
+      "text": "die Vivolesen Bock auf Finanzen und Wirtschaft."
+    },
+    {
+      "start": 3069.13,
+      "end": 3071.13,
+      "text": "Und das ist, glaube ich,"
+    },
+    {
+      "start": 3071.13,
+      "end": 3073.13,
+      "text": "die gemeinsame Schnittmengen,"
+    },
+    {
+      "start": 3073.13,
+      "end": 3075.13,
+      "text": "so als man auch durchaus was voneinander"
+    },
+    {
+      "start": 3075.13,
+      "end": 3077.13,
+      "text": "in Anführungsstrichen lernen kann."
+    },
+    {
+      "start": 3077.13,
+      "end": 3079.13,
+      "text": "Also wie gesagt, für Recherchen schaue ich auch gerne mal bei Reddit nach."
+    },
+    {
+      "start": 3079.13,
+      "end": 3081.13,
+      "text": "Einfach umzugucken,"
+    },
+    {
+      "start": 3081.13,
+      "end": 3083.13,
+      "text": "wo gerade das Momentum ist, was die Leute auch interessiert."
+    },
+    {
+      "start": 3083.13,
+      "end": 3085.13,
+      "text": "Und auch, was für Probleme es im Zweifel"
+    },
+    {
+      "start": 3085.13,
+      "end": 3087.13,
+      "text": "bei irgendetwas gibt."
+    },
+    {
+      "start": 3087.13,
+      "end": 3089.13,
+      "text": "Und wir haben ja schon über euch geschrieben"
+    },
+    {
+      "start": 3089.13,
+      "end": 3091.13,
+      "text": "und hier habt ihr uns in euren Podcast eingeladen."
+    },
+    {
+      "start": 3091.13,
+      "end": 3093.13,
+      "text": "Also es ist ja ..."
+    },
+    {
+      "start": 3093.13,
+      "end": 3095.13,
+      "text": "Eben, eben."
+    },
+    {
+      "start": 3095.13,
+      "end": 3097.13,
+      "text": "Da haben wir uns noch sehr gefreut, dass ihr zugesagt habt."
+    },
+    {
+      "start": 3097.13,
+      "end": 3099.13,
+      "text": "Ich hätte nicht damit gerechnet, irgendwie."
+    },
+    {
+      "start": 3099.13,
+      "end": 3101.13,
+      "text": "Weißt du, warum?"
+    },
+    {
+      "start": 3101.13,
+      "end": 3103.13,
+      "text": "Wir sind so spießig für euch."
+    },
+    {
+      "start": 3103.13,
+      "end": 3105.13,
+      "text": "Nein, ich dachte, wir sind einfach zu unseriös für euch."
+    },
+    {
+      "start": 3105.13,
+      "end": 3107.13,
+      "text": "Aber ich wundere mich ..."
+    },
+    {
+      "start": 3107.13,
+      "end": 3109.13,
+      "text": "Besser als andersrum."
+    },
+    {
+      "start": 3109.13,
+      "end": 3111.13,
+      "text": "Ich wundere mich jedes Mal,"
+    },
+    {
+      "start": 3111.13,
+      "end": 3113.13,
+      "text": "was für coole Gäste wir kriegen."
+    },
+    {
+      "start": 3113.13,
+      "end": 3115.13,
+      "text": "Da bin ich immer, immer sehr,"
+    },
+    {
+      "start": 3115.13,
+      "end": 3117.13,
+      "text": "sehr stolz auf die Community auch,"
+    },
+    {
+      "start": 3117.13,
+      "end": 3119.13,
+      "text": "wie sie das geschafft hat."
+    },
+    {
+      "start": 3119.13,
+      "end": 3121.13,
+      "text": "Auch damals, dass wir irgendwie"
+    },
+    {
+      "start": 3121.13,
+      "end": 3123.13,
+      "text": "den Podcast erst angefangen haben"
+    },
+    {
+      "start": 3123.13,
+      "end": 3125.13,
+      "text": "und immer komplett unprofessionell natürlich, aber ..."
+    },
+    {
+      "start": 3125.13,
+      "end": 3127.13,
+      "text": "Aber vielleicht macht er trotzdem mal einen guten Job,"
+    },
+    {
+      "start": 3127.13,
+      "end": 3129.13,
+      "text": "deshalb kriegt er auch die Gäste."
+    },
+    {
+      "start": 3129.13,
+      "end": 3131.13,
+      "text": "Wahrscheinlich, irgendwas machen wir anscheinend richtig."
+    },
+    {
+      "start": 3131.13,
+      "end": 3133.13,
+      "text": "Ich weiß noch nicht was,"
+    },
+    {
+      "start": 3133.13,
+      "end": 3135.13,
+      "text": "aber irgendwas machen wir anscheinend richtig."
+    },
+    {
+      "start": 3135.13,
+      "end": 3137.13,
+      "text": "Ihr seid lustig und nett, so Philipp am Anfang."
+    },
+    {
+      "start": 3137.13,
+      "end": 3139.13,
+      "text": "Das ist schon mal eine gute Voraussetzung."
+    },
+    {
+      "start": 3139.13,
+      "end": 3141.13,
+      "text": "Genau, wahrscheinlich das."
+    },
+    {
+      "start": 3141.13,
+      "end": 3143.13,
+      "text": "Das müssen wir das intro nehmen, glaube ich."
+    },
+    {
+      "start": 3143.13,
+      "end": 3145.13,
+      "text": "Das freut mich nämlich."
+    },
+    {
+      "start": 3145.13,
+      "end": 3147.13,
+      "text": "Das freut auch die Zuhörer."
+    },
+    {
+      "start": 3147.13,
+      "end": 3149.13,
+      "text": "Ein bisschen Bauchpinseli muss ja sein."
+    },
+    {
+      "start": 3149.13,
+      "end": 3151.13,
+      "text": "Genau."
+    },
+    {
+      "start": 3151.13,
+      "end": 3153.13,
+      "text": "Wie viel hat Leutschuhe euch dafür bezahlt,"
+    },
+    {
+      "start": 3153.13,
+      "end": 3155.13,
+      "text": "dass sie früher regelmäßig lobend"
+    },
+    {
+      "start": 3155.13,
+      "end": 3157.13,
+      "text": "im redaktionellen Teil erwähnt wurden?"
+    },
+    {
+      "start": 3157.13,
+      "end": 3159.13,
+      "text": "Das fanden wir sehr lustig, die Frage."
+    },
+    {
+      "start": 3159.13,
+      "end": 3161.13,
+      "text": "Wir haben uns gerade bei älteren Kollegen"
+    },
+    {
+      "start": 3161.13,
+      "end": 3163.13,
+      "text": "in der Redaktion auch umgehört,"
+    },
+    {
+      "start": 3163.13,
+      "end": 3165.13,
+      "text": "was diese Frage wohl meinen könnte,"
+    },
+    {
+      "start": 3165.13,
+      "end": 3167.13,
+      "text": "weil wir keinen blassend Schimmer haben."
+    },
+    {
+      "start": 3167.13,
+      "end": 3169.13,
+      "text": "Okay."
+    },
+    {
+      "start": 3169.13,
+      "end": 3171.13,
+      "text": "Wann wir jemals positiv über Leutschuhe geschrieben haben."
+    },
+    {
+      "start": 3171.13,
+      "end": 3173.13,
+      "text": "Wann wir überhaupt mal bei Leutschuhe geschrieben haben."
+    },
+    {
+      "start": 3173.13,
+      "end": 3175.13,
+      "text": "Keine Ahnung."
+    },
+    {
+      "start": 3175.13,
+      "end": 3177.13,
+      "text": "Ich befürchte, das war lange vor unserer Zeit."
+    },
+    {
+      "start": 3177.13,
+      "end": 3179.13,
+      "text": "Ja, ich glaube auch,"
+    },
+    {
+      "start": 3179.13,
+      "end": 3181.13,
+      "text": "ich kenne Newster tatsächlich,"
+    },
+    {
+      "start": 3181.13,
+      "end": 3183.13,
+      "text": "der das gefragt hat."
+    },
+    {
+      "start": 3183.13,
+      "end": 3185.13,
+      "text": "Und ich weiß,"
+    },
+    {
+      "start": 3185.13,
+      "end": 3187.13,
+      "text": "dass er auch Ruf aus,"
+    },
+    {
+      "start": 3187.13,
+      "end": 3189.13,
+      "text": "auf jeden Fall an dich, Bre, du bist ein guter."
+    },
+    {
+      "start": 3189.13,
+      "end": 3191.13,
+      "text": "Aber ich glaube,"
+    },
+    {
+      "start": 3191.13,
+      "end": 3193.13,
+      "text": "dass er eher auch eine ältere Generation ist."
+    },
+    {
+      "start": 3193.13,
+      "end": 3195.13,
+      "text": "Und er meint wirklich halt mit früher,"
+    },
+    {
+      "start": 3195.13,
+      "end": 3197.13,
+      "text": "wirklich früher."
+    },
+    {
+      "start": 3197.13,
+      "end": 3199.13,
+      "text": "Früher, zeitalltag vor Internet."
+    },
+    {
+      "start": 3199.13,
+      "end": 3201.13,
+      "text": "Okay, der Gabsum."
+    },
+    {
+      "start": 3201.13,
+      "end": 3203.13,
+      "text": "Von daher."
+    },
+    {
+      "start": 3203.13,
+      "end": 3205.13,
+      "text": "Okay, ich habe erst das zweite, was ich dachte,"
+    },
+    {
+      "start": 3205.13,
+      "end": 3207.13,
+      "text": "ist vielleicht ist das auch irgendwie ein Meme,"
+    },
+    {
+      "start": 3207.13,
+      "end": 3209.13,
+      "text": "in unserer analogen Welt."
+    },
+    {
+      "start": 3209.13,
+      "end": 3211.13,
+      "text": "Aber ja."
+    },
+    {
+      "start": 3211.13,
+      "end": 3213.13,
+      "text": "Interessant."
+    },
+    {
+      "start": 3213.13,
+      "end": 3215.13,
+      "text": "Ich werde es auf jeden Fall nochmal nachschauen"
+    },
+    {
+      "start": 3215.13,
+      "end": 3217.13,
+      "text": "im Archiv."
+    },
+    {
+      "start": 3217.13,
+      "end": 3219.13,
+      "text": "Okay, das können wir ja nachreichen."
+    },
+    {
+      "start": 3219.13,
+      "end": 3221.13,
+      "text": "Da den Show-Notes an,"
+    },
+    {
+      "start": 3221.13,
+      "end": 3223.13,
+      "text": "wenn es eine Antwort gibt dazu."
+    },
+    {
+      "start": 3223.13,
+      "end": 3225.13,
+      "text": "Vielleicht ist es auch gar nicht digitalisiert."
+    },
+    {
+      "start": 3225.13,
+      "end": 3227.13,
+      "text": "Das können wir dann auch noch machen."
+    },
+    {
+      "start": 3227.13,
+      "end": 3229.13,
+      "text": "Die Artikel sind digitalisiert."
+    },
+    {
+      "start": 3229.13,
+      "end": 3231.13,
+      "text": "Okay."
+    },
+    {
+      "start": 3231.13,
+      "end": 3233.13,
+      "text": "Gibt es Pläne?"
+    },
+    {
+      "start": 3233.13,
+      "end": 3235.13,
+      "text": "Die Frage finde ich auch gut, ehrlicherweise."
+    },
+    {
+      "start": 3235.13,
+      "end": 3237.13,
+      "text": "Um das Humancapital zu hebeln"
+    },
+    {
+      "start": 3237.13,
+      "end": 3239.13,
+      "text": "und dann den Veröffentlichungsrhythmus"
+    },
+    {
+      "start": 3239.13,
+      "end": 3241.13,
+      "text": "auf täglich zu beschleunigen."
+    },
+    {
+      "start": 3241.13,
+      "end": 3243.13,
+      "text": "Und würdet ihr in diesem Fall"
+    },
+    {
+      "start": 3243.13,
+      "end": 3245.13,
+      "text": "die Marke auf Wirtschaftstag"
+    },
+    {
+      "start": 3245.13,
+      "end": 3247.13,
+      "text": "abändern"
+    },
+    {
+      "start": 3247.13,
+      "end": 3249.13,
+      "text": "oder beim etablierten Namen bleiben?"
+    },
+    {
+      "start": 3249.13,
+      "end": 3251.13,
+      "text": "Also wir haben ja einen Wirtschaftstag,"
+    },
+    {
+      "start": 3251.13,
+      "end": 3253.13,
+      "text": "der nennt sich Vivo.de."
+    },
+    {
+      "start": 3253.13,
+      "end": 3255.13,
+      "text": "Also wir veröffentlichen das täglich."
+    },
+    {
+      "start": 3255.13,
+      "end": 3257.13,
+      "text": "Das Internet auszudrucken"
+    },
+    {
+      "start": 3257.13,
+      "end": 3259.13,
+      "text": "wäre, glaube ich,"
+    },
+    {
+      "start": 3259.13,
+      "end": 3261.13,
+      "text": "eine Ressourcenverschwendung."
+    },
+    {
+      "start": 3261.13,
+      "end": 3263.13,
+      "text": "Ich glaube, wir bleiben dann"
+    },
+    {
+      "start": 3263.13,
+      "end": 3265.13,
+      "text": "im Digitalen."
+    },
+    {
+      "start": 3265.13,
+      "end": 3267.13,
+      "text": "Okay."
+    },
+    {
+      "start": 3267.13,
+      "end": 3269.13,
+      "text": "Ja, ich glaube, das ist halt so etwas,"
+    },
+    {
+      "start": 3269.13,
+      "end": 3271.13,
+      "text": "was viele nicht so intuitiv finden."
+    },
+    {
+      "start": 3271.13,
+      "end": 3273.13,
+      "text": "Allein wegen des Namen, das Wirtschaftswoche"
+    },
+    {
+      "start": 3273.13,
+      "end": 3275.13,
+      "text": "stammt natürlich aus einer anderen Zeit,"
+    },
+    {
+      "start": 3275.13,
+      "end": 3277.13,
+      "text": "in der es halt wirklich so einen Publikationsweg"
+    },
+    {
+      "start": 3277.13,
+      "end": 3279.13,
+      "text": "Print gab."
+    },
+    {
+      "start": 3279.13,
+      "end": 3281.13,
+      "text": "Aber das hat sich natürlich radikal geändert."
+    },
+    {
+      "start": 3281.13,
+      "end": 3283.13,
+      "text": "Wir haben eine tagesaktuelle Online-Berichterstattung,"
+    },
+    {
+      "start": 3283.13,
+      "end": 3285.13,
+      "text": "plus halt die Weekly-Edition"
+    },
+    {
+      "start": 3285.13,
+      "end": 3287.13,
+      "text": "wie Horst, unser Chefsdemonent."
+    },
+    {
+      "start": 3287.13,
+      "end": 3289.13,
+      "text": "Also das gedruckte Heft"
+    },
+    {
+      "start": 3289.13,
+      "end": 3291.13,
+      "text": "und man sieht natürlich auch"
+    },
+    {
+      "start": 3291.13,
+      "end": 3293.13,
+      "text": "und die machen mittlerweile"
+    },
+    {
+      "start": 3293.13,
+      "end": 3295.13,
+      "text": "einen ausführlicheren Wochenende."
+    },
+    {
+      "start": 3295.13,
+      "end": 3297.13,
+      "text": "Also wir bewegen uns mehr ins Tagesgeschehen"
+    },
+    {
+      "start": 3297.13,
+      "end": 3299.13,
+      "text": "und viele Tageszeitungen bewegen sich"
+    },
+    {
+      "start": 3299.13,
+      "end": 3301.13,
+      "text": "auch in Richtung tiefergehende Recherchen"
+    },
+    {
+      "start": 3301.13,
+      "end": 3303.13,
+      "text": "fürs Wochenende."
+    },
+    {
+      "start": 3303.13,
+      "end": 3305.13,
+      "text": "Also der Bedarf gibt es in beiden Richtungen zu geben."
+    },
+    {
+      "start": 3305.13,
+      "end": 3307.13,
+      "text": "Einmal das fix so schnell für den Alltag"
+    },
+    {
+      "start": 3307.13,
+      "end": 3309.13,
+      "text": "und das Ausgerutere fürs Wochenende."
+    },
+    {
+      "start": 3309.13,
+      "end": 3311.13,
+      "text": "Was noch hinzukommt,"
+    },
+    {
+      "start": 3311.13,
+      "end": 3313.13,
+      "text": "wir haben zum Beispiel auch jeden Tag,"
+    },
+    {
+      "start": 3313.13,
+      "end": 3315.13,
+      "text": "also von Montag bis Sonntag"
+    },
+    {
+      "start": 3315.13,
+      "end": 3317.13,
+      "text": "auch finanzten Newsletter."
+    },
+    {
+      "start": 3317.13,
+      "end": 3319.13,
+      "text": "Also von Montag bis Freitag haben wir den Börsentag."
+    },
+    {
+      "start": 3319.13,
+      "end": 3321.13,
+      "text": "Wir haben am Samstag die Börsenwoche"
+    },
+    {
+      "start": 3321.13,
+      "end": 3323.13,
+      "text": "und am Sonntag das Beste für ihr Geld."
+    },
+    {
+      "start": 3323.13,
+      "end": 3325.13,
+      "text": "Noch mal für eine andere Zielgruppe,"
+    },
+    {
+      "start": 3325.13,
+      "end": 3327.13,
+      "text": "die ein bisschen niedrigschwelliger und breiter ist."
+    },
+    {
+      "start": 3327.13,
+      "end": 3329.13,
+      "text": "Also wer Lust hat,"
+    },
+    {
+      "start": 3329.13,
+      "end": 3331.13,
+      "text": "sich von der Vivo täglich mit Finanzthemen"
+    },
+    {
+      "start": 3331.13,
+      "end": 3333.13,
+      "text": "bescheiden zu lassen."
+    },
+    {
+      "start": 3333.13,
+      "end": 3335.13,
+      "text": "Für den haben wir auch jenseits"
+    },
+    {
+      "start": 3335.13,
+      "end": 3337.13,
+      "text": "unserer Website und unserer App auch noch"
+    },
+    {
+      "start": 3337.13,
+      "end": 3339.13,
+      "text": "diese Formate."
+    },
+    {
+      "start": 3339.13,
+      "end": 3341.13,
+      "text": "Und noch Podcasts, ich glaube 3, 4?"
+    },
+    {
+      "start": 3341.13,
+      "end": 3343.13,
+      "text": "4 mittlerweile, ja."
+    },
+    {
+      "start": 3343.13,
+      "end": 3345.13,
+      "text": "2 Finanzpodcasts, ja."
+    },
+    {
+      "start": 3345.13,
+      "end": 3347.13,
+      "text": "Ein True Success und History."
+    },
+    {
+      "start": 3347.13,
+      "end": 3349.13,
+      "text": "Da sprechen wir momentan historische Magen."
+    },
+    {
+      "start": 3349.13,
+      "end": 3351.13,
+      "text": "Also einmal Deutschland,"
+    },
+    {
+      "start": 3351.13,
+      "end": 3353.13,
+      "text": "einmal durch 100 Jahre Wirtschaftsgeschichte"
+    },
+    {
+      "start": 3353.13,
+      "end": 3355.13,
+      "text": "Deutschland filmen wir da"
+    },
+    {
+      "start": 3355.13,
+      "end": 3357.13,
+      "text": "anhand verschiedener Magen."
+    },
+    {
+      "start": 3357.13,
+      "end": 3359.13,
+      "text": "Für jeden was dabei."
+    },
+    {
+      "start": 3359.13,
+      "end": 3361.13,
+      "text": "Für jeden was dabei und jeden Fall jeden Tag"
+    },
+    {
+      "start": 3361.13,
+      "end": 3363.13,
+      "text": "wer darauf lustet."
+    },
+    {
+      "start": 3363.13,
+      "end": 3365.13,
+      "text": "Sehr cool."
+    },
+    {
+      "start": 3365.13,
+      "end": 3367.13,
+      "text": "Wenn ihr euch als Tier beschreiben müsstet,"
+    },
+    {
+      "start": 3367.13,
+      "end": 3369.13,
+      "text": "welches Wert ihr und warum,"
+    },
+    {
+      "start": 3369.13,
+      "end": 3371.13,
+      "text": "Bulle und Bär zählen nicht."
+    },
+    {
+      "start": 3371.13,
+      "end": 3373.13,
+      "text": "Faultier. Also wer bei uns mal in der Hause kommt,"
+    },
+    {
+      "start": 3373.13,
+      "end": 3375.13,
+      "text": "der wird sehen, dass überall irgendwelche Faultierbilder hängen."
+    },
+    {
+      "start": 3375.13,
+      "end": 3377.13,
+      "text": "Das ist schon fast krankhaft um ehrlich zu sein."
+    },
+    {
+      "start": 3377.13,
+      "end": 3379.13,
+      "text": "Also vom Badezimmer bis"
+    },
+    {
+      "start": 3379.13,
+      "end": 3381.13,
+      "text": "Kinderzimmer überall sind irgendwelche Faultiere."
+    },
+    {
+      "start": 3381.13,
+      "end": 3383.13,
+      "text": "Ich finde die einfach cool."
+    },
+    {
+      "start": 3383.13,
+      "end": 3385.13,
+      "text": "Weiß nicht, diese Gelassenheit"
+    },
+    {
+      "start": 3385.13,
+      "end": 3387.13,
+      "text": "und dieses Tüllige."
+    },
+    {
+      "start": 3387.13,
+      "end": 3389.13,
+      "text": "Ich glaube die gehen nur einmal in der Woche auf Toilette."
+    },
+    {
+      "start": 3389.13,
+      "end": 3391.13,
+      "text": "Das ist auch ein Zeitersparnis."
+    },
+    {
+      "start": 3391.13,
+      "end": 3393.13,
+      "text": "Das sind einfach wundervolle Tiere."
+    },
+    {
+      "start": 3393.13,
+      "end": 3395.13,
+      "text": "Ich glaube ein Drittel stirbt dabei, muss man sagen."
+    },
+    {
+      "start": 3395.13,
+      "end": 3397.13,
+      "text": "Das möchte ich nicht."
+    },
+    {
+      "start": 3397.13,
+      "end": 3399.13,
+      "text": "Aber ansonsten sind es wunderbare Tiere."
+    },
+    {
+      "start": 3399.13,
+      "end": 3401.13,
+      "text": "Ich werde gerne ein Faultier."
+    },
+    {
+      "start": 3401.13,
+      "end": 3403.13,
+      "text": "Maja, du?"
+    },
+    {
+      "start": 3403.13,
+      "end": 3405.13,
+      "text": "Du kannst gerne ein Murmeltier oder ein Bär."
+    },
+    {
+      "start": 3405.13,
+      "end": 3407.13,
+      "text": "Bär darfst du nicht."
+    },
+    {
+      "start": 3407.13,
+      "end": 3409.13,
+      "text": "Ach Gott, guck mal."
+    },
+    {
+      "start": 3411.13,
+      "end": 3413.13,
+      "text": "Irgend ein Murmeltier,"
+    },
+    {
+      "start": 3413.13,
+      "end": 3415.13,
+      "text": "dass hin und wieder mal lange schlafen darf."
+    },
+    {
+      "start": 3415.13,
+      "end": 3417.13,
+      "text": "Es kommt"
+    },
+    {
+      "start": 3417.13,
+      "end": 3419.13,
+      "text": "so viel zu Farb."
+    },
+    {
+      "start": 3423.13,
+      "end": 3425.13,
+      "text": "Wobei man fairerweise auch sagen muss,"
+    },
+    {
+      "start": 3425.13,
+      "end": 3427.13,
+      "text": "bei uns sind die meisten natürlich auch,"
+    },
+    {
+      "start": 3427.13,
+      "end": 3429.13,
+      "text": "wir sind ja eher,"
+    },
+    {
+      "start": 3429.13,
+      "end": 3431.13,
+      "text": "ich gehöre nicht mehr dazu,"
+    },
+    {
+      "start": 3431.13,
+      "end": 3433.13,
+      "text": "ich bin auf der Bauerstraße"
+    },
+    {
+      "start": 3433.13,
+      "end": 3435.13,
+      "text": "und die meisten sind halt auch Farb,"
+    },
+    {
+      "start": 3435.13,
+      "end": 3437.13,
+      "text": "weil sie halt in die Arbeit gehen."
+    },
+    {
+      "start": 3437.13,
+      "end": 3439.13,
+      "text": "Das ist halt dann auch,"
+    },
+    {
+      "start": 3439.13,
+      "end": 3441.13,
+      "text": "das ist halt dann auch der Grund."
+    },
+    {
+      "start": 3441.13,
+      "end": 3443.13,
+      "text": "Ja, mein Wecker hat heute Morgen um halb sechs geklingelt."
+    },
+    {
+      "start": 3443.13,
+      "end": 3445.13,
+      "text": "Das ist schon superfarb."
+    },
+    {
+      "start": 3445.13,
+      "end": 3447.13,
+      "text": "Und"
+    },
+    {
+      "start": 3447.13,
+      "end": 3449.13,
+      "text": "meine Kinder waren schon wach."
+    },
+    {
+      "start": 3449.13,
+      "end": 3451.13,
+      "text": "Also"
+    },
+    {
+      "start": 3451.13,
+      "end": 3453.13,
+      "text": "egal um wie viel ich mein Wecker stelle,"
+    },
+    {
+      "start": 3453.13,
+      "end": 3455.13,
+      "text": "es ist unmöglich meine Kinder zu schlagen."
+    },
+    {
+      "start": 3455.13,
+      "end": 3457.13,
+      "text": "Die sind Wecker."
+    },
+    {
+      "start": 3457.13,
+      "end": 3459.13,
+      "text": "Als hätten die so Sensoren"
+    },
+    {
+      "start": 3459.13,
+      "end": 3461.13,
+      "text": "wenn man den Wecker gestellt hat,"
+    },
+    {
+      "start": 3461.13,
+      "end": 3463.13,
+      "text": "dann müssen wir auf jeden Fall"
+    },
+    {
+      "start": 3463.13,
+      "end": 3465.13,
+      "text": "mindestens zehn Minuten früher schon"
+    },
+    {
+      "start": 3465.13,
+      "end": 3467.13,
+      "text": "auf sie drauf hüpfen."
+    },
+    {
+      "start": 3469.13,
+      "end": 3471.13,
+      "text": "Deshalb Murmeltier."
+    },
+    {
+      "start": 3471.13,
+      "end": 3473.13,
+      "text": "Mega Bock."
+    },
+    {
+      "start": 3473.13,
+      "end": 3475.13,
+      "text": "Sehr gut."
+    },
+    {
+      "start": 3475.13,
+      "end": 3477.13,
+      "text": "Machen wir noch eine Frage?"
+    },
+    {
+      "start": 3477.13,
+      "end": 3479.13,
+      "text": "Schaffen wir noch eine?"
+    },
+    {
+      "start": 3479.13,
+      "end": 3481.13,
+      "text": "Ja."
+    },
+    {
+      "start": 3481.13,
+      "end": 3483.13,
+      "text": "Ich habe ein bisschen gekattet"
+    },
+    {
+      "start": 3483.13,
+      "end": 3485.13,
+      "text": "auch mit den anderen Fragen,"
+    },
+    {
+      "start": 3485.13,
+      "end": 3487.13,
+      "text": "aber die wollte ich unbedingt noch stellen."
+    },
+    {
+      "start": 3487.13,
+      "end": 3489.13,
+      "text": "Aber warum schreibt ihr immer negativ"
+    },
+    {
+      "start": 3489.13,
+      "end": 3491.13,
+      "text": "über Toy Republic?"
+    },
+    {
+      "start": 3491.13,
+      "end": 3493.13,
+      "text": "Wie viel erhaltet ihr von Scalable,"
+    },
+    {
+      "start": 3493.13,
+      "end": 3495.13,
+      "text": "dass ihr positiv über sie berichtet?"
+    },
+    {
+      "start": 3495.13,
+      "end": 3497.13,
+      "text": "Ja, also ich weiß nicht,"
+    },
+    {
+      "start": 3497.13,
+      "end": 3499.13,
+      "text": "wann derjenige, der die Frage geschält hat,"
+    },
+    {
+      "start": 3499.13,
+      "end": 3501.13,
+      "text": "das letzte Mal, wie wo der war."
+    },
+    {
+      "start": 3501.13,
+      "end": 3503.13,
+      "text": "Also wir berichten auch durchaus negativ"
+    },
+    {
+      "start": 3503.13,
+      "end": 3505.13,
+      "text": "oder kritisch besser gesagt über Scalable."
+    },
+    {
+      "start": 3505.13,
+      "end": 3507.13,
+      "text": "Es ist nicht so, als würden wir Scalable"
+    },
+    {
+      "start": 3507.13,
+      "end": 3509.13,
+      "text": "in die Höhe schreiben."
+    },
+    {
+      "start": 3509.13,
+      "end": 3511.13,
+      "text": "Im Gegenteil, also wir hatten jetzt zum Beispiel"
+    },
+    {
+      "start": 3511.13,
+      "end": 3513.13,
+      "text": "am Montag war das"
+    },
+    {
+      "start": 3513.13,
+      "end": 3515.13,
+      "text": "eine ausführlicheren Artikel über Kritik,"
+    },
+    {
+      "start": 3515.13,
+      "end": 3517.13,
+      "text": "weil letzte Woche erstens die Zinsen angehoben"
+    },
+    {
+      "start": 3517.13,
+      "end": 3519.13,
+      "text": "auf 2,5% und im gleichen Artum zum Tagesgeld eingeführt."
+    },
+    {
+      "start": 3519.13,
+      "end": 3521.13,
+      "text": "Und jetzt sagen die Verbraucherschützer,"
+    },
+    {
+      "start": 3521.13,
+      "end": 3523.13,
+      "text": "dass die Bezeichnung Tagesgeld passt nicht,"
+    },
+    {
+      "start": 3523.13,
+      "end": 3525.13,
+      "text": "weil zumindest in einem Modell"
+    },
+    {
+      "start": 3525.13,
+      "end": 3527.13,
+      "text": "auch Geldmarkfonds mit drin sind"
+    },
+    {
+      "start": 3527.13,
+      "end": 3529.13,
+      "text": "und Geldmarkfonds ungleich Tagesgeld."
+    },
+    {
+      "start": 3529.13,
+      "end": 3531.13,
+      "text": "Du hast da keine Einlagensicherung,"
+    },
+    {
+      "start": 3531.13,
+      "end": 3533.13,
+      "text": "sondern Sondervermögen."
+    },
+    {
+      "start": 3533.13,
+      "end": 3535.13,
+      "text": "Und das, was Tagesgeld zu bezeichnen, ist Murks."
+    },
+    {
+      "start": 3535.13,
+      "end": 3537.13,
+      "text": "Also wir berichten da natürlich auch kritisch über Scalable."
+    },
+    {
+      "start": 3537.13,
+      "end": 3539.13,
+      "text": "Ich glaube der Eindruck,"
+    },
+    {
+      "start": 3539.13,
+      "end": 3541.13,
+      "text": "dass wir besonders kritisch über Trade Republic berichten,"
+    },
+    {
+      "start": 3541.13,
+      "end": 3543.13,
+      "text": "liegt einfach ein bisschen am Gesetz der Größe am Ende des Tages."
+    },
+    {
+      "start": 3543.13,
+      "end": 3545.13,
+      "text": "Trade Republic ist halt viel größer,"
+    },
+    {
+      "start": 3545.13,
+      "end": 3547.13,
+      "text": "da ist die Aufmerksamkeit deutlich mehr drauf."
+    },
+    {
+      "start": 3547.13,
+      "end": 3549.13,
+      "text": "Und momentan ist halt der Fokus"
+    },
+    {
+      "start": 3549.13,
+      "end": 3551.13,
+      "text": "eher auf negative Berichterstattung"
+    },
+    {
+      "start": 3551.13,
+      "end": 3553.13,
+      "text": "im Zuge des Kundenservice,"
+    },
+    {
+      "start": 3553.13,
+      "end": 3555.13,
+      "text": "der leider sehr ausbauffähig ist."
+    },
+    {
+      "start": 3555.13,
+      "end": 3557.13,
+      "text": "Deswegen entsteht da, glaube ich, gerne mal dieser Eindruck."
+    },
+    {
+      "start": 3557.13,
+      "end": 3559.13,
+      "text": "Ich glaube, wir können"
+    },
+    {
+      "start": 3559.13,
+      "end": 3561.13,
+      "text": "wirklich guten Gewissen sagen,"
+    },
+    {
+      "start": 3561.13,
+      "end": 3563.13,
+      "text": "wir schreiben über Trade Republic negativ,"
+    },
+    {
+      "start": 3563.13,
+      "end": 3565.13,
+      "text": "wenn sie dumme Sachen machen"
+    },
+    {
+      "start": 3565.13,
+      "end": 3567.13,
+      "text": "und wir schreiben über Scalable negativ,"
+    },
+    {
+      "start": 3567.13,
+      "end": 3569.13,
+      "text": "wenn sie dumme Sachen machen."
+    },
+    {
+      "start": 3569.13,
+      "end": 3571.13,
+      "text": "Und schreiben positiv, wenn sie tolle Sachen machen."
+    },
+    {
+      "start": 3571.13,
+      "end": 3573.13,
+      "text": "Das ist doch gut, das ist doch gut."
+    },
+    {
+      "start": 3573.13,
+      "end": 3575.13,
+      "text": "Ja,"
+    },
+    {
+      "start": 3575.13,
+      "end": 3577.13,
+      "text": "vielen Dank, dass ihr da wart."
+    },
+    {
+      "start": 3577.13,
+      "end": 3579.13,
+      "text": "Vielen Dank, dass ihr euch die Zeit genommen habt."
+    },
+    {
+      "start": 3579.13,
+      "end": 3581.13,
+      "text": "Vielen Dank, dass ihr euch der Mauerstraße gestellt habt,"
+    },
+    {
+      "start": 3581.13,
+      "end": 3583.13,
+      "text": "muss ich schon sagen bei den Fragen teilweise."
+    },
+    {
+      "start": 3583.13,
+      "end": 3585.13,
+      "text": "Und es hat mir super viel Spaß gemacht."
+    },
+    {
+      "start": 3585.13,
+      "end": 3587.13,
+      "text": "Jedenfalls."
+    },
+    {
+      "start": 3587.13,
+      "end": 3589.13,
+      "text": "Vielen Dank für die Einladung."
+    },
+    {
+      "start": 3589.13,
+      "end": 3591.13,
+      "text": "Habt ihr noch irgendwelche"
+    },
+    {
+      "start": 3591.13,
+      "end": 3593.13,
+      "text": "letzten Worte, die ihr der Mauerstraße mitgeben möcht?"
+    },
+    {
+      "start": 3593.13,
+      "end": 3595.13,
+      "text": "Gut, in der Mauerstraße geht nicht mehr."
+    },
+    {
+      "start": 3595.13,
+      "end": 3597.13,
+      "text": "Grüß dir ja sonst immer sein Mama am Ende,"
+    },
+    {
+      "start": 3597.13,
+      "end": 3599.13,
+      "text": "aber ich glaube, man muss da ist da nicht."
+    },
+    {
+      "start": 3600.13,
+      "end": 3603.13,
+      "text": "Ich grüße meine Mama."
+    },
+    {
+      "start": 3605.13,
+      "end": 3607.13,
+      "text": "Sehr, sehr cool."
+    },
+    {
+      "start": 3607.13,
+      "end": 3609.13,
+      "text": "Sehr, sehr cool."
+    },
+    {
+      "start": 3609.13,
+      "end": 3611.13,
+      "text": "Vielen Dank fürs Zuhören."
+    },
+    {
+      "start": 3611.13,
+      "end": 3613.13,
+      "text": "Ehe, ewige Liebe, euer Manchella."
+    },
+    {
+      "start": 3629.13,
+      "end": 3631.13,
+      "text": "Grünen bei Schließung."
+    },
+    {
+      "start": 3631.13,
+      "end": 3633.13,
+      "text": "Mein Credo Angst und Zweifel verwebt."
+    },
+    {
+      "start": 3633.13,
+      "end": 3635.13,
+      "text": "Schatz, tanzen im Takt."
+    },
+    {
+      "start": 3635.13,
+      "end": 3637.13,
+      "text": "Kurse fliegen, gewinne immens."
+    },
+    {
+      "start": 3637.13,
+      "end": 3639.13,
+      "text": "Vergiss die Bedenken,"
+    },
+    {
+      "start": 3639.13,
+      "end": 3641.13,
+      "text": "vertraue den Trend."
+    },
+    {
+      "start": 3641.13,
+      "end": 3646.36,
+      "text": "Verlöse, schnick, schnack, alles egal."
+    },
+    {
+      "start": 3646.36,
+      "end": 3648.36,
+      "text": "Nur lang auf Deck."
+    },
+    {
+      "start": 3648.36,
+      "end": 3650.36,
+      "text": "24, 7, 3,"
+    },
+    {
+      "start": 3650.36,
+      "end": 3652.36,
+      "text": "vom A65-Tage-Gewinn."
+    },
+    {
+      "start": 3652.36,
+      "end": 3654.36,
+      "text": "Nass, Dachs, immer Land,"
+    },
+    {
+      "start": 3654.36,
+      "end": 3656.36,
+      "text": "Freitag immer Grün, so ist es bekannt."
+    },
+    {
+      "start": 3656.36,
+      "end": 3658.36,
+      "text": "Grünen bei Schließung."
+    },
+    {
+      "start": 3658.36,
+      "end": 3660.36,
+      "text": "Mein Marken zeichnen Diamanten in der Hand."
+    },
+    {
+      "start": 3660.36,
+      "end": 3662.36,
+      "text": "Börse so sanft,"
+    },
+    {
+      "start": 3662.36,
+      "end": 3664.36,
+      "text": "Antomaten zeichnen Diamanten."
+    },
+    {
+      "start": 3664.36,
+      "end": 3666.36,
+      "text": "Börse so simpel,"
+    },
+    {
+      "start": 3666.36,
+      "end": 3668.36,
+      "text": "lang auf Deck, die vorne still."
+    },
+    {
+      "start": 3668.36,
+      "end": 3670.36,
+      "text": "Grünen bei Schließung."
+    },
+    {
+      "start": 3670.36,
+      "end": 3672.36,
+      "text": "Mein Credo Angst und Zweifel verwebt."
+    },
+    {
+      "start": 3672.36,
+      "end": 3674.36,
+      "text": "Schatz, tanzen im Takt."
+    },
+    {
+      "start": 3674.36,
+      "end": 3676.36,
+      "text": "Kurse fliegen, gewinne immens."
+    },
+    {
+      "start": 3676.36,
+      "end": 3678.36,
+      "text": "Vergiss die Bedenken,"
+    },
+    {
+      "start": 3678.36,
+      "end": 3680.36,
+      "text": "vertraue den Trend."
+    },
+    {
+      "start": 3680.36,
+      "end": 3685.02,
+      "text": "Analyse, schnick, schnack,"
+    },
+    {
+      "start": 3685.02,
+      "end": 3687.02,
+      "text": "alles egal."
+    },
+    {
+      "start": 3687.02,
+      "end": 3689.02,
+      "text": "Nur lang auf Deck."
+    },
+    {
+      "start": 3689.02,
+      "end": 3691.02,
+      "text": "24, 7, 3,"
+    },
+    {
+      "start": 3691.02,
+      "end": 3734.23,
+      "text": "vom A65-Tage-Gewinn."
+    },
+    {
+      "start": 3734.23,
+      "end": 3736.23,
+      "text": "Nass, Dachs, immer Land,"
+    },
+    {
+      "start": 3736.23,
+      "end": 3738.23,
+      "text": "Freitag immer Grün, so ist es bekannt."
+    },
+    {
+      "start": 3738.23,
+      "end": 3740.23,
+      "text": "Grünen bei Schließung."
+    },
+    {
+      "start": 3740.23,
+      "end": 3742.23,
+      "text": "Börse so simpel,"
+    },
+    {
+      "start": 3742.23,
+      "end": 3744.23,
+      "text": "lang auf Deck, die vorne still."
+    },
+    {
+      "start": 3744.23,
+      "end": 3746.23,
+      "text": "Grünen bei Schließung."
+    },
+    {
+      "start": 3746.23,
+      "end": 3748.23,
+      "text": "Mein Credo Angst und Zweifel verwebt."
+    },
+    {
+      "start": 3748.23,
+      "end": 3750.23,
+      "text": "Schatz, tanzen im Takt."
+    },
+    {
+      "start": 3750.23,
+      "end": 3752.23,
+      "text": "Kurse fliegen, gewinne immens."
+    },
+    {
+      "start": 3752.23,
+      "end": 3754.23,
+      "text": "Vergiss die Bedenken,"
+    },
+    {
+      "start": 3754.23,
+      "end": 3756.23,
+      "text": "vertraue den Trend."
+    },
+    {
+      "start": 3756.23,
+      "end": 3758.23,
+      "text": "Börse so sanft,"
+    },
+    {
+      "start": 3758.23,
+      "end": 3760.23,
+      "text": "Antomaten zeichnen Diamanten in der Hand."
+    },
+    {
+      "start": 3760.23,
+      "end": 3762.23,
+      "text": "Vergiss die Bedenken,"
+    },
+    {
+      "start": 3762.23,
+      "end": 3764.23,
+      "text": "vertraue den Trend."
+    }
+  ]
+}
