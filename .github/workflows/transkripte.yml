@@ -10,9 +10,9 @@ on:
   schedule:
     # Mehrmals täglich, bis alle Folgen ein Transkript haben.
     - cron: "20 */3 * * *"
-    # Nach dem Episoden-Build am Donnerstag und Freitag.
-    - cron: "40 19 * * 4"
-    - cron: "40 7 * * 5"
+    # Nach der Donnerstagsfolge: Sommer kurz nach 23:00 UTC Mittwoch, Winter kurz nach 00:00 UTC.
+    - cron: "40 23 * * 3"
+    - cron: "15 1 * * 4"
   workflow_dispatch:
 
 permissions:
@@ -106,6 +106,7 @@ jobs:
             echo "Keine neuen Transkripte."
             exit 0
           fi
+          python3 -m pip install pillow
           python3 scripts/build_preview.py
 
       - name: Transkripte und Seiten committen

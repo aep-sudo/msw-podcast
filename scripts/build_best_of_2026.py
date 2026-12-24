@@ -9,8 +9,6 @@ import re
 import sys
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFont
-
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from build_episodes import (  # noqa: E402
@@ -237,6 +235,8 @@ def episode_href(episode: dict) -> str:
 
 
 def render_og(cover: Path) -> None:
+    from PIL import Image, ImageDraw, ImageFont
+
     image = Image.new("RGB", (1200, 630), "#07060a")
     draw = ImageDraw.Draw(image)
     draw.rectangle((0, 0, 16, 630), fill="#ff3fd1")
