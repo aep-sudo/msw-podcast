@@ -6,7 +6,7 @@
   "compute_type": "int8",
   "vad": true,
   "audio_seconds": 4204.9,
-  "transcribe_seconds": 595.7,
+  "transcribe_seconds": 639.4,
   "segments": [
     {
       "start": 1.04,
@@ -8331,12 +8331,7 @@
     {
       "start": 4039.76,
       "end": 4041.76,
-      "text": "es ist geil"
-    },
-    {
-      "start": 4041.76,
-      "end": 4043.76,
-      "text": "bis nächsten Donnerstag"
+      "text": "es ist geil, bis nächsten Donnerstag"
     },
     {
       "start": 4098.29,
@@ -8356,7 +8351,7 @@
     {
       "start": 4104.29,
       "end": 4106.29,
-      "text": "mein Credo ans Wurzweife"
+      "text": "ein Credo ans Wurzweife"
     },
     {
       "start": 4106.29,
@@ -8371,17 +8366,17 @@
     {
       "start": 4110.29,
       "end": 4112.29,
-      "text": "Kurse fliegen, gewinne immens"
+      "text": "Kurse fliegen, Gewinne immens"
     },
     {
       "start": 4112.29,
       "end": 4114.29,
-      "text": "vergiss die Bedenken, vertraue den Trend"
+      "text": "vergisst die Bedenken, Vertrauen trennt"
     },
     {
       "start": 4114.29,
       "end": 4118.75,
-      "text": "Analyse, Schnickschnack"
+      "text": "Analyses, Schnickschnack"
     },
     {
       "start": 4118.75,
@@ -8396,12 +8391,12 @@
     {
       "start": 4122.75,
       "end": 4124.75,
-      "text": "24, 7, 3, vor dem Trend"
+      "text": "24, 7, 2, vor dem Trend"
     },
     {
       "start": 4124.75,
       "end": 4168.13,
-      "text": "Analyse, Schnickschnack"
+      "text": "Analyses, Schnickschnack"
     },
     {
       "start": 4168.13,
@@ -8446,7 +8441,7 @@
     {
       "start": 4186.13,
       "end": 4188.13,
-      "text": "mein Credo ans Wurzweife"
+      "text": "ein Credo ans Wurzweife"
     },
     {
       "start": 4188.13,
@@ -8461,12 +8456,12 @@
     {
       "start": 4192.13,
       "end": 4194.13,
-      "text": "Kurse fliegen, gewinne immens"
+      "text": "Kurse fliegen, Gewinne immens"
     },
     {
       "start": 4194.13,
       "end": 4196.13,
-      "text": "vergiss die Bedenken, vertraue den Trend"
+      "text": "vergisst die Bedenken, Vertrauen trennt"
     }
   ]
 }
