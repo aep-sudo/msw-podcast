@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import gzip
 import html
 import json
 import re
@@ -10,6 +11,7 @@ import shutil
 import sys
 import urllib.request
 import xml.etree.ElementTree as ET
+import zlib
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
@@ -207,13 +209,54 @@ def iso_duration(raw: str) -> str:
     return out
 
 
-def fetch_feed() -> bytes:
+def _decode_feed(raw: bytes, encoding: str | None) -> bytes:
+    if encoding == "gzip":
+        return gzip.decompress(raw)
+    if encoding == "deflate":
+        return zlib.decompress(raw)
+    return raw
+
+
+def _download_feed(encoding: str) -> bytes:
     req = urllib.request.Request(
         FEED_URL,
-        headers={"User-Agent": "msw-podcast-episode-build/1.0"},
+        headers={
+            "User-Agent": "msw-podcast-episode-build/1.0",
+            "Accept-Encoding": encoding,
+            "Cache-Control": "no-cache",
+        },
     )
     with urllib.request.urlopen(req, timeout=90) as response:
-        return response.read()
+        return _decode_feed(response.read(), response.headers.get("Content-Encoding"))
+
+
+def _newest_pubdate(feed: bytes) -> datetime:
+    root = ET.fromstring(feed)
+    newest = datetime.min.replace(tzinfo=timezone.utc)
+    for item in root.findall("./channel/item"):
+        raw = text_of(item, "pubDate")
+        if not raw:
+            continue
+        published = parsedate_to_datetime(raw)
+        if published.tzinfo is None:
+            published = published.replace(tzinfo=timezone.utc)
+        if published > newest:
+            newest = published
+    return newest
+
+
+def fetch_feed() -> bytes:
+    """Liest den RSS-Feed und nimmt die frischere CDN-Variante, falls eine Kodierung veraltet ist."""
+    feeds: list[bytes] = []
+    errors: list[str] = []
+    for encoding in ("identity", "gzip"):
+        try:
+            feeds.append(_download_feed(encoding))
+        except Exception as exc:  # noqa: BLE001 - eine Kodierung darf ausfallen
+            errors.append(f"{encoding}: {exc}")
+    if not feeds:
+        raise SystemExit("RSS-Feed nicht erreichbar: " + "; ".join(errors))
+    return max(feeds, key=_newest_pubdate)
 
 
 def text_of(item: ET.Element, tag: str) -> str:
