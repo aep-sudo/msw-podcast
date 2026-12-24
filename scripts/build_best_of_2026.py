@@ -234,17 +234,42 @@ def episode_href(episode: dict) -> str:
     return f"../episoden/{html.escape(episode['slug'], quote=True)}/index.html"
 
 
+def _font(candidates: tuple[str, ...], size: int):
+    from PIL import ImageFont
+
+    for path in candidates:
+        if Path(path).is_file():
+            return ImageFont.truetype(path, size)
+    return ImageFont.load_default()
+
+
 def render_og(cover: Path) -> None:
-    from PIL import Image, ImageDraw, ImageFont
+    from PIL import Image, ImageDraw
 
     image = Image.new("RGB", (1200, 630), "#07060a")
     draw = ImageDraw.Draw(image)
     draw.rectangle((0, 0, 16, 630), fill="#ff3fd1")
     draw.rectangle((0, 614, 1200, 630), fill="#8b7cff")
-    serif = ImageFont.truetype("/usr/share/fonts/truetype/noto/NotoSerif-Regular.ttf", 78)
-    serif_i = ImageFont.truetype("/usr/share/fonts/truetype/noto/NotoSerif-Italic.ttf", 78)
-    sans = ImageFont.truetype("/usr/share/fonts/truetype/macos/Inter-Regular.ttf", 28)
-    mono = ImageFont.truetype("/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-Regular.ttf", 22)
+    serif = _font((
+        "/usr/share/fonts/truetype/noto/NotoSerif-Regular.ttf",
+        "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf",
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    ), 78)
+    serif_i = _font((
+        "/usr/share/fonts/truetype/noto/NotoSerif-Italic.ttf",
+        "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Italic.ttf",
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    ), 78)
+    sans = _font((
+        "/usr/share/fonts/truetype/macos/Inter-Regular.ttf",
+        "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    ), 28)
+    mono = _font((
+        "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-Regular.ttf",
+        "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf",
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    ), 22)
     draw.text((64, 72), "mauerstrassenwetten Podcast", font=mono, fill="#b7adc4")
     draw.text((64, 150), "Das war", font=serif, fill="#f6f1fa")
     draw.text((64, 240), "2026", font=serif_i, fill="#ffd0f3")

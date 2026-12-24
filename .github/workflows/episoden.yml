@@ -20,8 +20,11 @@ jobs:
       - name: Repository auschecken
         uses: actions/checkout@v4
 
-      - name: Pillow installieren
-        run: python3 -m pip install pillow
+      - name: Pillow und Schriften installieren
+        run: |
+          python3 -m pip install pillow
+          sudo apt-get update
+          sudo apt-get install -y fonts-dejavu-core fonts-noto-core fonts-liberation
 
       - name: Episodenseiten erzeugen
         run: |
