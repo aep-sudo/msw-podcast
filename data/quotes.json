@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T23:51:09Z",
+  "updated": "2026-12-24T00:14:28Z",
   "source": "yahoo",
   "checked_against": "cnbc",
   "delayed": true,
@@ -202,15 +202,14 @@
     {
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 46985.61,
-      "change_pct": -2.06,
+      "price": 46935.91,
+      "change_pct": -0.14,
       "group": "crypto",
       "spark": [
-        47046.8398,
         46406.3281,
         44984.3203,
         47983.5195,
-        46985.6094
+        46935.9102
       ]
     }
   ]
