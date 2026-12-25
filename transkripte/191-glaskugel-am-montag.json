@@ -1,0 +1,897 @@
+{
+  "slug": "191-glaskugel-am-montag",
+  "title": "#191 | Glaskugel am Montag 🚀🚀🚀",
+  "language": "de",
+  "model": "small",
+  "compute_type": "int8",
+  "vad": true,
+  "audio_seconds": 760.0,
+  "transcribe_seconds": 166.2,
+  "segments": [
+    {
+      "start": 0.75,
+      "end": 14.6,
+      "text": "China ist im Urlaub, Margarene Meier, ich bin dafür zu dumm."
+    },
+    {
+      "start": 14.6,
+      "end": 20.6,
+      "text": "Blaulida ist auch so richtig schön, muss ich sagen. Lang auf Blaulida."
+    },
+    {
+      "start": 20.6,
+      "end": 39.97,
+      "text": "Herzlich willkommen zum neuen Format, die MSW-Klaskugel."
+    },
+    {
+      "start": 39.97,
+      "end": 44.97,
+      "text": "Heute bin ich mit der guten Ehrebu und im Molf. Mein Name ist Margarene Meier"
+    },
+    {
+      "start": 44.97,
+      "end": 49.97,
+      "text": "und in diesem kurzen Format wollen wir euch einen kurzen Einblick"
+    },
+    {
+      "start": 49.97,
+      "end": 53.97,
+      "text": "in die nächste Handelswoche geben und Revue posieren,"
+    },
+    {
+      "start": 53.97,
+      "end": 55.97,
+      "text": "was in der letzten Handelswoche passiert ist."
+    },
+    {
+      "start": 55.97,
+      "end": 62.97,
+      "text": "Das Ganze soll immer kommen, wenn eine Gastfolge von MSW-Podcast erscheint."
+    },
+    {
+      "start": 62.97,
+      "end": 69.97,
+      "text": "So, jetzt wollen wir zum globalen Rundflug ansetzen."
+    },
+    {
+      "start": 69.97,
+      "end": 73.97,
+      "text": "Ja, ich glaube, das wäre mein sein gewesen."
+    },
+    {
+      "start": 73.97,
+      "end": 76.97,
+      "text": "Was ist denn letzte Woche so passiert?"
+    },
+    {
+      "start": 76.97,
+      "end": 79.97,
+      "text": "Also das Wichtigste, was eigentlich passiert ist,"
+    },
+    {
+      "start": 79.97,
+      "end": 84.97,
+      "text": "waren die Verbraucherspreise, die eigentlich sehr stark kommen sind."
+    },
+    {
+      "start": 84.97,
+      "end": 90.97,
+      "text": "Die sind gesunden auf 2,4 Prozent, die waren noch 2,7 Prozent im Dezember"
+    },
+    {
+      "start": 90.97,
+      "end": 94.97,
+      "text": "und Analysten hatten so mit 2,5 Prozent gerechnet."
+    },
+    {
+      "start": 94.97,
+      "end": 97.97,
+      "text": "Die Monatsrate war auch wesentlich besser"
+    },
+    {
+      "start": 97.97,
+      "end": 102.97,
+      "text": "und das hat der Aktienmarkt eigentlich generell sehr, sehr gut aufgefasst."
+    },
+    {
+      "start": 102.97,
+      "end": 106.97,
+      "text": "Dann gab es auch noch die Zinsen und den Arbeitsmarkt."
+    },
+    {
+      "start": 106.97,
+      "end": 110.97,
+      "text": "Dann wurden ca. 130.000 neue Stellen geschaffen"
+    },
+    {
+      "start": 110.97,
+      "end": 113.97,
+      "text": "und die Anleihen haben daraufhin reagiert,"
+    },
+    {
+      "start": 113.97,
+      "end": 119.97,
+      "text": "indem das die 10-Year-Treaseries leicht nach 4,07 Prozent geregelt sind."
+    },
+    {
+      "start": 119.97,
+      "end": 124.97,
+      "text": "Tech-Werte haben eigentlich relativ Verhalten darauf reagiert"
+    },
+    {
+      "start": 124.97,
+      "end": 129.97,
+      "text": "und ja, die Rezession wurde so ein bisschen wieder noch mehr ausgepreist"
+    },
+    {
+      "start": 129.97,
+      "end": 132.97,
+      "text": "und das Goldilocks-Szenario wieder eingepreist."
+    },
+    {
+      "start": 132.97,
+      "end": 137.97,
+      "text": "Dann gab es auch noch ein paar sehr, sehr wilde Dinge"
+    },
+    {
+      "start": 137.97,
+      "end": 140.97,
+      "text": "mit chinesischer Karaoke-Maschinen."
+    },
+    {
+      "start": 140.97,
+      "end": 145.97,
+      "text": "Und zwar gab es da eine absurde Nuckelbude."
+    },
+    {
+      "start": 145.97,
+      "end": 148.97,
+      "text": "Ich glaube, die hatte so 6 Millionen Wert"
+    },
+    {
+      "start": 148.97,
+      "end": 152.97,
+      "text": "und die hat die letzten 10 bis 15 Jahre eigentlich"
+    },
+    {
+      "start": 152.97,
+      "end": 154.97,
+      "text": "chinesische Karaoke-Maschinen gemacht."
+    },
+    {
+      "start": 154.97,
+      "end": 157.97,
+      "text": "Die haben sich jetzt aber umorientiert"
+    },
+    {
+      "start": 157.97,
+      "end": 160.97,
+      "text": "und bieten jetzt Logistik-Lösungen an"
+    },
+    {
+      "start": 160.97,
+      "end": 162.97,
+      "text": "und haben daraufhin White Paper veröffentlicht,"
+    },
+    {
+      "start": 162.97,
+      "end": 166.97,
+      "text": "wo sie gesagt haben, dass sie bis zu 70 Prozent"
+    },
+    {
+      "start": 166.97,
+      "end": 172.97,
+      "text": "der leeren Rückschübe von Containern damit zu nicht machen können"
+    },
+    {
+      "start": 172.97,
+      "end": 176.97,
+      "text": "und da haben eigentlich die ganzen Logistikunternehmen"
+    },
+    {
+      "start": 176.97,
+      "end": 179.97,
+      "text": "und Frachtunternehmen relativ stark reagiert,"
+    },
+    {
+      "start": 179.97,
+      "end": 182.97,
+      "text": "teilweise bis zu 20, 25 Prozent im Minus."
+    },
+    {
+      "start": 182.97,
+      "end": 185.97,
+      "text": "So, dann kommen wir doch gleich."
+    },
+    {
+      "start": 185.97,
+      "end": 187.97,
+      "text": "Was wird nächste Woche interessant?"
+    },
+    {
+      "start": 187.97,
+      "end": 190.97,
+      "text": "Am 16. Montag haben wir Precedence Day."
+    },
+    {
+      "start": 190.97,
+      "end": 193.97,
+      "text": "Das heißt, in den USA ist die Börse geschlossen."
+    },
+    {
+      "start": 193.97,
+      "end": 196.97,
+      "text": "Am Mittwoch haben wir FMC-Meeting."
+    },
+    {
+      "start": 196.97,
+      "end": 201.97,
+      "text": "Am Freitag haben wir PCI Preisindex für Dezember und Januar."
+    },
+    {
+      "start": 201.97,
+      "end": 204.97,
+      "text": "Dann China ist im Urlaub zu der Feiligkeiten"
+    },
+    {
+      "start": 204.97,
+      "end": 206.97,
+      "text": "vom Neujahrsfest."
+    },
+    {
+      "start": 206.97,
+      "end": 208.97,
+      "text": "Wir haben folgende Earnings."
+    },
+    {
+      "start": 208.97,
+      "end": 211.97,
+      "text": "Am Dienstag, den 17. Palo Alto Networks."
+    },
+    {
+      "start": 211.97,
+      "end": 213.97,
+      "text": "Walmart am Donnerstag, den 19."
+    },
+    {
+      "start": 213.97,
+      "end": 215.97,
+      "text": "Ring Holdings am 18."
+    },
+    {
+      "start": 215.97,
+      "end": 218.97,
+      "text": "Metronics am 17."
+    },
+    {
+      "start": 218.97,
+      "end": 224.97,
+      "text": "Und dann gehen wir gleich weiter zu den wirklich wichtigen Initias."
+    },
+    {
+      "start": 224.97,
+      "end": 227.97,
+      "text": "Da haben wir uns rausgesucht, den Amombo,"
+    },
+    {
+      "start": 227.97,
+      "end": 231.97,
+      "text": "der hat in der letzten Woche Minus 3,1 Prozent gemacht."
+    },
+    {
+      "start": 231.97,
+      "end": 235.97,
+      "text": "Der Doppelte Nikai hat auch Minus 1 Prozent gemacht"
+    },
+    {
+      "start": 235.97,
+      "end": 241.97,
+      "text": "und der Doppelte Dux hat 1,9 Prozent gemacht."
+    },
+    {
+      "start": 241.97,
+      "end": 249.97,
+      "text": "Den Ticker vom Amombo, CL2 vom Nikai, 15, 79"
+    },
+    {
+      "start": 249.97,
+      "end": 254.97,
+      "text": "und vom Doppelte Dux L, Y, Y, 8."
+    },
+    {
+      "start": 254.97,
+      "end": 260.97,
+      "text": "Jetzt wollen wir aber einen speziellen neuen Index-Tafari mal machen"
+    },
+    {
+      "start": 260.97,
+      "end": 264.97,
+      "text": "und vielleicht kann uns da die gute Erebo was dazu erzählen."
+    },
+    {
+      "start": 264.97,
+      "end": 266.97,
+      "text": "Ja, genau."
+    },
+    {
+      "start": 266.97,
+      "end": 271.97,
+      "text": "Wir haben euch einen richtig toll neuen Index rausgesucht,"
+    },
+    {
+      "start": 271.97,
+      "end": 274.97,
+      "text": "den MSCI Vietnam Index."
+    },
+    {
+      "start": 274.97,
+      "end": 280.97,
+      "text": "Und zwar gilt Vietnam als der neue Tiger im Dschungel in Asien"
+    },
+    {
+      "start": 280.97,
+      "end": 283.97,
+      "text": "und profitiert momentan massiv davon,"
+    },
+    {
+      "start": 283.97,
+      "end": 286.97,
+      "text": "das für ihre Produktion aus China abziehen."
+    },
+    {
+      "start": 286.97,
+      "end": 290.97,
+      "text": "Und die meisten Werte oder überwiegend sind Immobilien"
+    },
+    {
+      "start": 290.97,
+      "end": 294.97,
+      "text": "im Index vertreten, natürlich aber auch Finanzwerte"
+    },
+    {
+      "start": 294.97,
+      "end": 296.97,
+      "text": "und Konsumgüter."
+    },
+    {
+      "start": 296.97,
+      "end": 298.97,
+      "text": "Warum finden wir den toll?"
+    },
+    {
+      "start": 298.97,
+      "end": 301.97,
+      "text": "Er ist volatilexotisch, aber greifbar,"
+    },
+    {
+      "start": 301.97,
+      "end": 305.97,
+      "text": "weil auf jedem Hemd hinten steht, Made in Vietnam."
+    },
+    {
+      "start": 305.97,
+      "end": 309.97,
+      "text": "Deswegen lang auf den neuen Tiger im Dschungel."
+    },
+    {
+      "start": 309.97,
+      "end": 312.97,
+      "text": "Und damit kommen wir zum Element der Woche,"
+    },
+    {
+      "start": 312.97,
+      "end": 314.97,
+      "text": "zurück an Margarine Maier."
+    },
+    {
+      "start": 314.97,
+      "end": 317.97,
+      "text": "Ja, wir haben uns herausgesucht, Rodium."
+    },
+    {
+      "start": 317.97,
+      "end": 320.97,
+      "text": "Warum Rodium? Rodium ist ein Edelmetall."
+    },
+    {
+      "start": 320.97,
+      "end": 323.97,
+      "text": "Das heißt, es reagiert nicht so schnell durch Säuren etc."
+    },
+    {
+      "start": 323.97,
+      "end": 328.97,
+      "text": "Es wird ganz wichtig im Katanisator in der Elektronikindustrie."
+    },
+    {
+      "start": 328.97,
+      "end": 335.97,
+      "text": "Letzte Woche wurde die Feinhunze mit ca. 10.750 US-Dollar gehandelt."
+    },
+    {
+      "start": 335.97,
+      "end": 338.97,
+      "text": "Letzte Woche hat sie leicht zugelegt."
+    },
+    {
+      "start": 338.97,
+      "end": 340.97,
+      "text": "Im Monatsvergleich hat sie noch weiter zugelegt"
+    },
+    {
+      "start": 340.97,
+      "end": 342.97,
+      "text": "und 6% sogar."
+    },
+    {
+      "start": 342.97,
+      "end": 347.97,
+      "text": "Die wichtigsten Förderländer sind Südafrika mit 80%."
+    },
+    {
+      "start": 347.97,
+      "end": 350.97,
+      "text": "Russland mit 10-12%."
+    },
+    {
+      "start": 350.97,
+      "end": 353.97,
+      "text": "Nordamerika sind kleinere Mengen."
+    },
+    {
+      "start": 353.97,
+      "end": 357.97,
+      "text": "Ein weiterer Quell dieses Edelmetalls"
+    },
+    {
+      "start": 357.97,
+      "end": 361.97,
+      "text": "ist das Recycling aus Auto-Katalysator-Rennen."
+    },
+    {
+      "start": 361.97,
+      "end": 366.97,
+      "text": "Ja, damit kommen wir zum neuesten Mystery der Woche"
+    },
+    {
+      "start": 366.97,
+      "end": 368.97,
+      "text": "in der Mystery-Ecke von MSW."
+    },
+    {
+      "start": 368.97,
+      "end": 371.97,
+      "text": "Erzähl uns mehr, Margarine Maier."
+    },
+    {
+      "start": 371.97,
+      "end": 376.97,
+      "text": "Ja, also, wir haben uns überlegt,"
+    },
+    {
+      "start": 376.97,
+      "end": 380.97,
+      "text": "wir wollen alle ganzheitlich aufnehmen"
+    },
+    {
+      "start": 380.97,
+      "end": 385.97,
+      "text": "und es gibt ja doch einige, die etwas exotischer handeln"
+    },
+    {
+      "start": 385.97,
+      "end": 388.97,
+      "text": "und die wollen wir natürlich nicht außen vorlassen."
+    },
+    {
+      "start": 388.97,
+      "end": 391.97,
+      "text": "Deswegen, welche Mondphase haben wir nächste Woche?"
+    },
+    {
+      "start": 391.97,
+      "end": 393.97,
+      "text": "Wir haben einen abnehmten Mond."
+    },
+    {
+      "start": 393.97,
+      "end": 395.97,
+      "text": "Das steht für loslassen."
+    },
+    {
+      "start": 395.97,
+      "end": 398.97,
+      "text": "Wir können gern mal Verluste realisieren."
+    },
+    {
+      "start": 398.97,
+      "end": 401.97,
+      "text": "Dann gehen wir weiter zur Sternenkonstellation."
+    },
+    {
+      "start": 401.97,
+      "end": 403.97,
+      "text": "Die Sonne befindet sich in dieser Woche"
+    },
+    {
+      "start": 403.97,
+      "end": 405.97,
+      "text": "im Tierkreis Zeichen Wassermann"
+    },
+    {
+      "start": 405.97,
+      "end": 407.97,
+      "text": "oder geht da gerade hinein?"
+    },
+    {
+      "start": 407.97,
+      "end": 410.97,
+      "text": "Wofür steht der für Innovation, Technologie, Rebellion"
+    },
+    {
+      "start": 410.97,
+      "end": 412.97,
+      "text": "und plötzliche Veränderung?"
+    },
+    {
+      "start": 412.97,
+      "end": 415.97,
+      "text": "Margarine Maier, ich bin dafür zu dumm."
+    },
+    {
+      "start": 415.97,
+      "end": 418.97,
+      "text": "Was sagt die Sonne jetzt für eine WKN?"
+    },
+    {
+      "start": 418.97,
+      "end": 422.97,
+      "text": "Ja, also, Innovation, Technologie, Rebellion,"
+    },
+    {
+      "start": 422.97,
+      "end": 425.97,
+      "text": "das sind die jungen Tech-Werte"
+    },
+    {
+      "start": 425.97,
+      "end": 427.97,
+      "text": "und die sollte man am besten"
+    },
+    {
+      "start": 427.97,
+      "end": 430.97,
+      "text": "mit der ausgewählten Farbe,"
+    },
+    {
+      "start": 430.97,
+      "end": 435.97,
+      "text": "Blaulila mit der Ralfarbe 4005 machen."
+    },
+    {
+      "start": 435.97,
+      "end": 437.97,
+      "text": "Damit kann man diese Woche die besten"
+    },
+    {
+      "start": 437.97,
+      "end": 441.97,
+      "text": "Unterstützungslinien oder Tops markieren,"
+    },
+    {
+      "start": 441.97,
+      "end": 445.97,
+      "text": "Schulterkopfformation etc."
+    },
+    {
+      "start": 445.97,
+      "end": 446.97,
+      "text": "Ihr kennt das."
+    },
+    {
+      "start": 446.97,
+      "end": 450.97,
+      "text": "Also kurz gesagt, all in 10 XDNA-Fo von Frank Thielen."
+    },
+    {
+      "start": 450.97,
+      "end": 452.97,
+      "text": "Keine Anlageempfehlung?"
+    },
+    {
+      "start": 452.97,
+      "end": 454.97,
+      "text": "Wie nichts natürlich."
+    },
+    {
+      "start": 454.97,
+      "end": 457.97,
+      "text": "In diesem Podcast ist das eine nichts-nichtige Empfehlung,"
+    },
+    {
+      "start": 457.97,
+      "end": 460.97,
+      "text": "aber ich glaube, dass dieses Blaulila"
+    },
+    {
+      "start": 460.97,
+      "end": 462.97,
+      "text": "sehr erfolgreich verspeichend nächste Woche ist."
+    },
+    {
+      "start": 462.97,
+      "end": 465.97,
+      "text": "Blaulila ist auch so richtig schön, muss ich sagen."
+    },
+    {
+      "start": 465.97,
+      "end": 467.97,
+      "text": "Lang auf Blaulila."
+    },
+    {
+      "start": 467.97,
+      "end": 471.97,
+      "text": "Und damit können wir vielleicht noch ein kleines Top"
+    },
+    {
+      "start": 471.97,
+      "end": 473.97,
+      "text": "weiß, doch was besonderes ist,"
+    },
+    {
+      "start": 473.97,
+      "end": 477.97,
+      "text": "vielleicht mag der gute Molf noch kurz was erzählen,"
+    },
+    {
+      "start": 477.97,
+      "end": 481.97,
+      "text": "was es mit der 100-jährigen Google-Anlage auf sich hat."
+    },
+    {
+      "start": 481.97,
+      "end": 484.97,
+      "text": "Wir haben eigentlich die Earning Seasons"
+    },
+    {
+      "start": 484.97,
+      "end": 488.97,
+      "text": "sehr, sehr viel über CapEx von Big Tech geredet."
+    },
+    {
+      "start": 488.97,
+      "end": 491.97,
+      "text": "Und ich habe eigentlich immer Google-Geschild"
+    },
+    {
+      "start": 491.97,
+      "end": 494.97,
+      "text": "im Format der lahmen Enden, weil es eigentlich"
+    },
+    {
+      "start": 494.97,
+      "end": 498.97,
+      "text": "die Firma ist, die den größen Freak-Fash-Flow hat."
+    },
+    {
+      "start": 498.97,
+      "end": 499.97,
+      "text": "Immer noch."
+    },
+    {
+      "start": 499.97,
+      "end": 501.97,
+      "text": "Die hatten ja angekündigt, dass sie nächstes Jahr"
+    },
+    {
+      "start": 501.97,
+      "end": 504.97,
+      "text": "180 Milliarden in CapEx machen,"
+    },
+    {
+      "start": 504.97,
+      "end": 507.97,
+      "text": "primär in Chips und ins Cloud-Segment."
+    },
+    {
+      "start": 507.97,
+      "end": 509.97,
+      "text": "Die haben jetzt aber tatsächlich"
+    },
+    {
+      "start": 509.97,
+      "end": 511.97,
+      "text": "noch mal Schulden aufgenommen."
+    },
+    {
+      "start": 511.97,
+      "end": 515.97,
+      "text": "Und zwar war das in Form von einer 100-Jahre-Anleihe"
+    },
+    {
+      "start": 515.97,
+      "end": 518.97,
+      "text": "in komischer Weise Pfund."
+    },
+    {
+      "start": 518.97,
+      "end": 522.97,
+      "text": "Es liegt eigentlich am Währungs-Matching,"
+    },
+    {
+      "start": 522.97,
+      "end": 525.97,
+      "text": "weil eigentlich Google enorme Einnahmen"
+    },
+    {
+      "start": 525.97,
+      "end": 529.97,
+      "text": "in Europa und UK hat und seine Schulden"
+    },
+    {
+      "start": 529.97,
+      "end": 532.97,
+      "text": "sehr, sehr gerne in der gleichen Währung haben will,"
+    },
+    {
+      "start": 532.97,
+      "end": 536.97,
+      "text": "um die potenziell halt schneller abzahlen zu können,"
+    },
+    {
+      "start": 536.97,
+      "end": 539.97,
+      "text": "dass sie halt keinen Forex-Risk haben."
+    },
+    {
+      "start": 539.97,
+      "end": 543.97,
+      "text": "Die institutionelle Nachfrage war wirklich sehr, sehr hoch."
+    },
+    {
+      "start": 543.97,
+      "end": 546.97,
+      "text": "Also sie war, glaube ich, sechs oder siebenfach gezeichnet."
+    },
+    {
+      "start": 546.97,
+      "end": 549.97,
+      "text": "Wir hatten jetzt letzte Woche auch deutsche 20-jährige"
+    },
+    {
+      "start": 549.97,
+      "end": 553.97,
+      "text": "Staatsanleihen, die auch ca. dreimal überzeichnet waren."
+    },
+    {
+      "start": 553.97,
+      "end": 556.97,
+      "text": "Die haben, glaube ich, aktuell die 100-Jahre-Anleihe"
+    },
+    {
+      "start": 556.97,
+      "end": 560.97,
+      "text": "in Hielt von ca. 6,1 Prozent."
+    },
+    {
+      "start": 560.97,
+      "end": 565.97,
+      "text": "Ja, 4,85 Prozent per Annum sehe ich gerade."
+    },
+    {
+      "start": 565.97,
+      "end": 568.97,
+      "text": "Und die Anleihe war so fest überzeichnet,"
+    },
+    {
+      "start": 568.97,
+      "end": 572.97,
+      "text": "dass die halt momentan noch mit dem Up-Price handelt."
+    },
+    {
+      "start": 572.97,
+      "end": 577.97,
+      "text": "Die Frage ist halt, wird es Google überhaupt noch in 100 Jahren geben?"
+    },
+    {
+      "start": 577.97,
+      "end": 581.97,
+      "text": "Denn die letzte große Firma, die eine 100-jährige"
+    },
+    {
+      "start": 581.97,
+      "end": 585.97,
+      "text": "Geschäftsanleihe ausgegeben hat, war Motorola."
+    },
+    {
+      "start": 585.97,
+      "end": 588.97,
+      "text": "Ich glaube, Mitte der 90er."
+    },
+    {
+      "start": 588.97,
+      "end": 591.97,
+      "text": "Und es sind keine 100 Jahre um."
+    },
+    {
+      "start": 591.97,
+      "end": 594.97,
+      "text": "Und von Motorola hört man nicht mehr so viel."
+    },
+    {
+      "start": 594.97,
+      "end": 597.97,
+      "text": "Die haben das relativ schnell verspielt."
+    },
+    {
+      "start": 597.97,
+      "end": 599.97,
+      "text": "Und ich finde das eigentlich cool."
+    },
+    {
+      "start": 599.97,
+      "end": 602.97,
+      "text": "Aber ich an das Anleger fehlt das eigentlich cooler,"
+    },
+    {
+      "start": 602.97,
+      "end": 605.97,
+      "text": "wenn sie alles prinzipiell mit dem FreeCash-Schlutzer einwirren."
+    },
+    {
+      "start": 605.97,
+      "end": 609.97,
+      "text": "Danke für diesen Einblick in Google."
+    },
+    {
+      "start": 609.97,
+      "end": 612.97,
+      "text": "Nun, wollen wir es wirklich bei einem kurzen,"
+    },
+    {
+      "start": 612.97,
+      "end": 614.97,
+      "text": "knackigen Format belassen?"
+    },
+    {
+      "start": 614.97,
+      "end": 615.97,
+      "text": "Erebogen haben? Nein."
+    },
+    {
+      "start": 615.97,
+      "end": 618.97,
+      "text": "Möchtest du zum Abstärken verfahren?"
+    },
+    {
+      "start": 618.97,
+      "end": 621.97,
+      "text": "Nee, tatsächlich nicht."
+    },
+    {
+      "start": 621.97,
+      "end": 625.25,
+      "text": "Fand ich richtig gut so."
+    },
+    {
+      "start": 625.25,
+      "end": 626.25,
+      "text": "Guten Mal."
+    },
+    {
+      "start": 626.25,
+      "end": 628.25,
+      "text": "Ich grüße die Mesoma."
+    },
+    {
+      "start": 629.25,
+      "end": 632.25,
+      "text": "Also, okay, ihr habt's gehört."
+    },
+    {
+      "start": 632.25,
+      "end": 636.25,
+      "text": "Euer MSW Glass-Google-Team ist bald."
+    }
+  ]
+}
