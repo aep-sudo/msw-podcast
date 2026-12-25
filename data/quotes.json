@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T00:09:07Z",
+  "updated": "2026-12-25T14:08:51Z",
   "source": "yahoo",
   "checked_against": "cnbc",
   "delayed": true,
@@ -183,7 +183,7 @@
         27897.9199,
         27528.2598,
         27865.0391,
-        28003.5117
+        28003.5098
       ]
     },
     {
@@ -204,10 +204,9 @@
       "symbol": "VIX",
       "name": "VIX",
       "price": 14.82,
-      "change_pct": -5.48,
+      "change_pct": 0.0,
       "group": "index",
       "spark": [
-        17.39,
         17.0,
         17.35,
         15.68,
@@ -217,14 +216,15 @@
     {
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 49129.11,
-      "change_pct": -0.13,
+      "price": 49788.01,
+      "change_pct": 1.21,
       "group": "crypto",
       "spark": [
         44984.3203,
         47983.5195,
         46998.7852,
-        49129.1094
+        49187.4961,
+        49804.6719
       ]
     }
   ]
