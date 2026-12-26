@@ -1,0 +1,5817 @@
+{
+  "slug": "160-roboteralarm-mit-fabrikcharme",
+  "title": "#160 | Roboteralarm mit Fabrikcharme",
+  "language": "de",
+  "model": "small",
+  "compute_type": "int8",
+  "vad": true,
+  "audio_seconds": 2179.9,
+  "transcribe_seconds": 543.1,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 21.19,
+      "text": "Herzlich willkommen zum Mauerstraßenbetten Podcast. Heute wieder mit dem guten Safari-Leiter"
+    },
+    {
+      "start": 21.19,
+      "end": 26.11,
+      "text": "dabei. Wir haben Ram mit bei uns. Ram mit, wie geht's dir? Oh, mir geht's super. Alles frisch,"
+    },
+    {
+      "start": 26.11,
+      "end": 32.27,
+      "text": "stressiger Tag, aber mal wieder als Gast im Podcast. Ja, ja, genau. Ist ja ungewöhnlich,"
+    },
+    {
+      "start": 32.27,
+      "end": 36.23,
+      "text": "aber wir freuen uns darauf natürlich nach der letzten Safari zu hören, was es denn Neues"
+    },
+    {
+      "start": 36.23,
+      "end": 39.59,
+      "text": "gibt. Ja, das könnte spannend werden. Ich weiß nicht genau, ob wir das auch Safari nennen"
+    },
+    {
+      "start": 39.59,
+      "end": 45.31,
+      "text": "können. Ich meine, der MDMX hat das inoffiziell mit mir jetzt schon nach meiner fälligen Sorgfalt"
+    },
+    {
+      "start": 45.31,
+      "end": 54.59,
+      "text": "leicht beerdigt, weil dieser Safari hat ja was mit Zebras zu tun und jetzt nicht mehr. Und was"
+    },
+    {
+      "start": 54.59,
+      "end": 59.55,
+      "text": "es jetzt geht, hören wir gleich. Und zwar fangen wir direkt los. Es geht um Intralogistik. Was"
+    },
+    {
+      "start": 59.55,
+      "end": 64.67,
+      "text": "ist das eigentlich? Ja, also ich mein, Intralogistik ist für die meisten Menschen das gleiche so"
+    },
+    {
+      "start": 64.67,
+      "end": 68.55,
+      "text": "bisschen, der rote Faden, der sich durch dieses gleiche mit Zebra zieht und jetzt mit"
+    },
+    {
+      "start": 68.59,
+      "end": 73.83,
+      "text": "Intralogistik ist es, das ist alles das, was wir als, sagen wir mal End-Consumer von ganz vielen"
+    },
+    {
+      "start": 73.83,
+      "end": 80.11,
+      "text": "Produkten eigentlich gar nicht sehen. Intralogistik ist all das, was die Produkte, die wir tagtäglich"
+    },
+    {
+      "start": 80.11,
+      "end": 85.03,
+      "text": "konsumieren, die Unternehmen verbauen, wenn sie euch ein Haus bauen und so weiter, die quasi"
+    },
+    {
+      "start": 85.03,
+      "end": 89.87,
+      "text": "benötigt ist, um Rohware zur Produktionslinie zu bringen, von der Produktionslinie zurück,"
+    },
+    {
+      "start": 89.87,
+      "end": 95.79,
+      "text": "ins Lager, vom Lager dann zum LKW und der, der das ganze zu Amazon und dann hinterher zu"
+    },
+    {
+      "start": 95.79,
+      "end": 100.35,
+      "text": "euch liefert. Also Intralogistik ist, das kann eine Fördertechnik sein, also eine Rollenbahn,"
+    },
+    {
+      "start": 100.35,
+      "end": 106.63,
+      "text": "das kann ein vollautomatisiertes Hochregallager sein, das kann ein Stapler sein oder einfach"
+    },
+    {
+      "start": 106.63,
+      "end": 111.15,
+      "text": "irgendjemand, der das händisch von einem Regal ins nächste packt. Also der obere"
+    },
+    {
+      "start": 111.15,
+      "end": 117.63,
+      "text": "Griff ist sehr groß und tatsächlich ist das, schätzen einige, sagen wir mal maßgebliche"
+    },
+    {
+      "start": 117.63,
+      "end": 124.39,
+      "text": "Institutionen im Bereich und Studien, Intralogistik ist für 30 bis 35 Prozent der Kosten"
+    },
+    {
+      "start": 124.39,
+      "end": 129.99,
+      "text": "von einem Produkt verantwortlich. Wie man natürlich irgendwie mittragen muss. Also wenn"
+    },
+    {
+      "start": 129.99,
+      "end": 135.59,
+      "text": "ich eine, sagen wir mal, keine Ahnung, eine Sicherung kaufe bei Siemens und die in den"
+    },
+    {
+      "start": 135.59,
+      "end": 140.27,
+      "text": "Haus verbauen will und die Sicherung kostet einen Honey, dann sind von den Kosten vom"
+    },
+    {
+      "start": 140.27,
+      "end": 144.43,
+      "text": "Hersteller Siemens, wenn der, sagen wir mal weiß ich nicht, 30 Euro Kosten hat, sind"
+    },
+    {
+      "start": 144.43,
+      "end": 150.43,
+      "text": "davon 30 Prozent, also 10 Euro nur, deutlich zu bezahlen, die das von einem Punkt in"
+    },
+    {
+      "start": 150.43,
+      "end": 153.27,
+      "text": "der Produktion zur nächsten bringen oder vielleicht eine Fördertechnik oder sowas."
+    },
+    {
+      "start": 153.27,
+      "end": 157.87,
+      "text": "Das ist schon ein sehr großer Kostenfaktor und eben auch ein Unfallfaktor. Also ich weiß"
+    },
+    {
+      "start": 157.87,
+      "end": 162.67,
+      "text": "nicht, ob einige von euch, die da hier zuhören, diesen bestimmten Mal im fairen Job oder im"
+    },
+    {
+      "start": 162.67,
+      "end": 168.27,
+      "text": "sehr berufsleben Stapler gefahren, den Stapler ist ganz schön gefährlich, vor allem auf"
+    },
+    {
+      "start": 168.27,
+      "end": 172.91,
+      "text": "engem Raum. Und also es ist einmal ein Kostenfaktor und natürlich ein Sicherheitsthema."
+    },
+    {
+      "start": 172.91,
+      "end": 178.83,
+      "text": "Ja, auch nicht zu unterschätzen natürlich das ganze, weil das, wenn da irgendwelche"
+    },
+    {
+      "start": 178.83,
+      "end": 182.19,
+      "text": "Unfälle passieren oder so weiter, ist immer nur, wie vieler was sicher ist, wie"
+    },
+    {
+      "start": 182.23,
+      "end": 186.95,
+      "text": "vieles nicht versichert. Und dann kommt es ja steigend wahrscheinlich für die Beitragsätze,"
+    },
+    {
+      "start": 186.95,
+      "end": 189.11,
+      "text": "die ist das halt irgendwie, es sind alles Kosten."
+    },
+    {
+      "start": 189.11,
+      "end": 193.75,
+      "text": "Ja, es sind Kosten und das ist natürlich auch eine Imagefrage, wie inwiefern kann ich"
+    },
+    {
+      "start": 193.75,
+      "end": 198.39,
+      "text": "mir als Arbeitnehmer oder Arbeitgeber das leisten, gewisse Probleme am Arbeitsplatz"
+    },
+    {
+      "start": 198.39,
+      "end": 202.47,
+      "text": "zu haben, Arbeitsunfälle werden massiv getrackt, aber natürlich auch das ganze"
+    },
+    {
+      "start": 202.47,
+      "end": 206.07,
+      "text": "Thema, welche Kosten verursacht das, aber auch kann ich überhaupt Mitarbeiter"
+    },
+    {
+      "start": 206.07,
+      "end": 209.67,
+      "text": "halten. Es gibt ganz viele Firmen, vor allem wenn es irgendwie um kühlere Bereiche"
+    },
+    {
+      "start": 209.67,
+      "end": 214.03,
+      "text": "geht, Tiefkühl, Dachsa oder so, wenn die in der Logistik jemand suchen für"
+    },
+    {
+      "start": 214.03,
+      "end": 219.59,
+      "text": "Nachtschichten und Tiefkühl, da müssen Risikopremien bezahlt würden, das kostet"
+    },
+    {
+      "start": 219.59,
+      "end": 222.95,
+      "text": "ein Haufen Geld dann hinterher, weil die müssen sich erst mal 20 Minuten"
+    },
+    {
+      "start": 222.95,
+      "end": 226.75,
+      "text": "ankleiden und die müssen auch alle 3-4 Stunden raus aus der Kälte, damit sie"
+    },
+    {
+      "start": 226.75,
+      "end": 230.03,
+      "text": "nicht die Finger abfrieren. Also das sind natürlich alle Sachen, die Geldkosten,"
+    },
+    {
+      "start": 230.03,
+      "end": 233.99,
+      "text": "Zeitkosten, wo einfach auch niemand arbeiten will. Und das Thema, worüber"
+    },
+    {
+      "start": 233.99,
+      "end": 236.99,
+      "text": "heute sprechen wollen und was ich mitgebracht habe, ist einfach der"
+    },
+    {
+      "start": 237.03,
+      "end": 242.91,
+      "text": "Sache, was tun Unternehmen, um das zu automatisieren, teilt zu automatisieren."
+    },
+    {
+      "start": 243.23,
+      "end": 247.23,
+      "text": "Und wie geht dieser Fahri weiter, das ist jetzt der Ausblick."
+    },
+    {
+      "start": 248.55,
+      "end": 252.03,
+      "text": "Welche Firmen kann man sich auf die Watchtest stellen und welche schortet"
+    },
+    {
+      "start": 252.03,
+      "end": 254.71,
+      "text": "man lieber? Das wäre jetzt die nächste Frage gewesen."
+    },
+    {
+      "start": 254.71,
+      "end": 258.35,
+      "text": "Welche Players sind schon lange dabei? Also wen kennt man in dem Bereich?"
+    },
+    {
+      "start": 258.67,
+      "end": 261.67,
+      "text": "Ja, also ich glaube, wir hatten ja mal eine Star-Bandung, glaube ich, auf der"
+    },
+    {
+      "start": 261.67,
+      "end": 265.67,
+      "text": "Mauerstraße. Gabs es mal, dass das ist? Ich glaube, ja, das war, glaube"
+    },
+    {
+      "start": 265.67,
+      "end": 269.11,
+      "text": "ich, eine Abspaltung von der Stahlbande und es gab die Star-Bandepande."
+    },
+    {
+      "start": 269.75,
+      "end": 273.07,
+      "text": "Es wäre cool, wenn die Leute den Podcast hören und sich damit identifizieren,"
+    },
+    {
+      "start": 273.07,
+      "end": 275.39,
+      "text": "dass sie das noch mal reinschreiben können, dass das war."
+    },
+    {
+      "start": 275.39,
+      "end": 278.67,
+      "text": "Aber ich war auch nur zu einigen, zu kurz dabei."
+    },
+    {
+      "start": 279.23,
+      "end": 282.15,
+      "text": "Hingips, ich meine, wir sind in Europa, haben wir mit die größten Player."
+    },
+    {
+      "start": 282.15,
+      "end": 284.87,
+      "text": "Es ist witzig, es gibt in den USA fast keinen Hersteller für Star-Band,"
+    },
+    {
+      "start": 284.87,
+      "end": 287.87,
+      "text": "den man kennt. Also es gibt natürlich Toyota in Japan,"
+    },
+    {
+      "start": 287.87,
+      "end": 289.47,
+      "text": "Toyota Material Handling, die kennt jeder."
+    },
+    {
+      "start": 290.11,
+      "end": 293.11,
+      "text": "Beim Gehirn zum Toyota-Konzern riesig weltweit vertreten."
+    },
+    {
+      "start": 293.11,
+      "end": 296.59,
+      "text": "Die stellen klassisch stapler, automatisierte Anlagen her, aber auch"
+    },
+    {
+      "start": 296.59,
+      "end": 300.27,
+      "text": "ganz normale Armeisen, Flurförder, Fahrzeuge, wie man die nennt,"
+    },
+    {
+      "start": 300.71,
+      "end": 303.91,
+      "text": "Jungheinrich, ein Riesenplayer aus Hamburg, ursprünglich weltweit"
+    },
+    {
+      "start": 303.91,
+      "end": 306.95,
+      "text": "vertreten. Die stellen auch alles Mögliche in dem Bereich her, aber"
+    },
+    {
+      "start": 306.95,
+      "end": 309.79,
+      "text": "eben auch Greenfield-Anlagen. Also die sind auch in der Lage, dass sie"
+    },
+    {
+      "start": 309.79,
+      "end": 314.11,
+      "text": "quasi für den Unternehmen kompletten neue Logistik-Plattformen planen,"
+    },
+    {
+      "start": 314.11,
+      "end": 316.95,
+      "text": "also auf einer grünen Wiese und dann bauen sie hoch in Garnager hier und"
+    },
+    {
+      "start": 317.27,
+      "end": 319.55,
+      "text": "die entsprechenden Fahrzeuge und automatisierten Lösungen rein."
+    },
+    {
+      "start": 319.95,
+      "end": 320.55,
+      "text": "Okay."
+    },
+    {
+      "start": 324.15,
+      "end": 329.95,
+      "text": "Kion ist der nächste große Player, sitzt in Aschaffenburg und Kion zu"
+    },
+    {
+      "start": 329.95,
+      "end": 332.75,
+      "text": "dem gehört Linde, zu dem gehört Stil, zu dem gehört Dematik."
+    },
+    {
+      "start": 332.75,
+      "end": 335.63,
+      "text": "Das ist ein Generalunternehmer und dann gibt es knapp, dann gibt es"
+    },
+    {
+      "start": 335.63,
+      "end": 338.31,
+      "text": "Funderlande. Also das sind alles Unternehmen, größtenteils Börsen"
+    },
+    {
+      "start": 338.31,
+      "end": 341.27,
+      "text": "genistet sogar. Man muss natürlich dazu sagen, das sind alles"
+    },
+    {
+      "start": 341.27,
+      "end": 344.35,
+      "text": "Firmen, die sagen wir aus dieser, wie wir sagen, Old School"
+    },
+    {
+      "start": 344.35,
+      "end": 347.39,
+      "text": "Material Handling Welt kommen, also alles, was eben manuelle"
+    },
+    {
+      "start": 347.43,
+      "end": 350.43,
+      "text": "Transporte sind, die das natürlich auch können. Aber die sich mit"
+    },
+    {
+      "start": 350.43,
+      "end": 352.79,
+      "text": "dieser neuen Welle an automatisierten Lösungen nicht immer leicht"
+    },
+    {
+      "start": 352.79,
+      "end": 355.07,
+      "text": "tun, weil es einfach nicht deren Philosophie ist, das habe ich auch"
+    },
+    {
+      "start": 355.07,
+      "end": 358.11,
+      "text": "in die fällige Sorgfalt geschrieben. Das ist so ein bisschen das"
+    },
+    {
+      "start": 358.11,
+      "end": 361.11,
+      "text": "Thema dieses Kodak-Problem. Die verdienen so viel Geld mit ihren"
+    },
+    {
+      "start": 361.35,
+      "end": 363.71,
+      "text": "normalen Starplan und mit der Instandhaltung und dem Service"
+    },
+    {
+      "start": 363.71,
+      "end": 366.43,
+      "text": "und den ganzen Ersatzteilen, dass eigentlich Innovation für die"
+    },
+    {
+      "start": 366.43,
+      "end": 367.75,
+      "text": "S-Bahn nur eine Kostenstelle ist."
+    },
+    {
+      "start": 368.43,
+      "end": 368.75,
+      "text": "Okay."
+    },
+    {
+      "start": 368.75,
+      "end": 371.31,
+      "text": "Und das wird natürlich zum Problem. Vor allem, wenn man dann"
+    },
+    {
+      "start": 371.31,
+      "end": 373.91,
+      "text": "chinesische Player hat, die für ein Drittel vom Preis um die"
+    },
+    {
+      "start": 373.91,
+      "end": 375.87,
+      "text": "Ecke kommen und sagen, hey, du brauchst halt nicht für einen"
+    },
+    {
+      "start": 375.91,
+      "end": 378.67,
+      "text": "Starplan-Fahrer, du kannst das Fahrzeug von Selbstpaletten"
+    },
+    {
+      "start": 378.67,
+      "end": 381.55,
+      "text": "durchslagen. Das ist so ein bisschen die Herausforderung."
+    },
+    {
+      "start": 381.55,
+      "end": 384.63,
+      "text": "Und das heißt, du hast, witzigerweise in Amerika, da wo sonst"
+    },
+    {
+      "start": 384.63,
+      "end": 387.27,
+      "text": "der Warnersetek wahnsinnig großgeschrieben wird, wie wir alle"
+    },
+    {
+      "start": 387.27,
+      "end": 393.67,
+      "text": "wissen, am Robo, gibt es da fast keine. Also es gibt keinen"
+    },
+    {
+      "start": 393.67,
+      "end": 398.39,
+      "text": "mir bekannten großen amerikanischen Player, der sowohl"
+    },
+    {
+      "start": 398.39,
+      "end": 400.35,
+      "text": "Börsen gelistet ist als auch wirklich Geld damit verdient."
+    },
+    {
+      "start": 400.35,
+      "end": 402.43,
+      "text": "Es gibt immer Mechanismen, die auf dem Markt drängen."
+    },
+    {
+      "start": 402.43,
+      "end": 405.31,
+      "text": "Da gehört Hick Robotics dazu, zum Beispiel diesen"
+    },
+    {
+      "start": 405.39,
+      "end": 408.99,
+      "text": "Abspeitung von Hick Vision verkauft die ganzen Überwachungskameras"
+    },
+    {
+      "start": 408.99,
+      "end": 412.51,
+      "text": "an chinesische Government. Also das ist Grün-Bei-Schließung."
+    },
+    {
+      "start": 414.11,
+      "end": 416.91,
+      "text": "Überwachungsvertkameras herstellen, du alter Schwede."
+    },
+    {
+      "start": 417.67,
+      "end": 422.11,
+      "text": "Das ist geil. Aber die Bauern haben halt jetzt auch so Robotik, so"
+    },
+    {
+      "start": 422.11,
+      "end": 425.71,
+      "text": "mobile Roboter, so AGVs heißen die, Automated Guided Vehicles"
+    },
+    {
+      "start": 425.71,
+      "end": 427.95,
+      "text": "oder halt AMRs, Autonomous Mobile Robots."
+    },
+    {
+      "start": 428.35,
+      "end": 431.19,
+      "text": "Und dann gibt es aber jetzt zum Beispiel auch eine Firma und"
+    },
+    {
+      "start": 431.19,
+      "end": 433.47,
+      "text": "dann geht ja mal eine fällige Sackfahrt über Geek Plus."
+    },
+    {
+      "start": 433.79,
+      "end": 436.83,
+      "text": "Die Plus ist eine Firma, die hat jetzt in sehr kurzer Zeit sehr"
+    },
+    {
+      "start": 436.83,
+      "end": 440.51,
+      "text": "viele Roboter verkauft, aber halt ist nicht unbedingt um damit"
+    },
+    {
+      "start": 440.51,
+      "end": 443.79,
+      "text": "Gewinn zu schreiben. Also keine Ahnung, Umsatz 300 Millionen"
+    },
+    {
+      "start": 443.79,
+      "end": 446.51,
+      "text": "Dollar. Warte mal, was machen die für einen Profit?"
+    },
+    {
+      "start": 446.95,
+      "end": 449.83,
+      "text": "So einfach ins Blaue. Du bist also, du kennst dich ja"
+    },
+    {
+      "start": 449.83,
+      "end": 450.51,
+      "text": "bezahlen aus."
+    },
+    {
+      "start": 450.67,
+      "end": 451.79,
+      "text": "Natürlich, ich sag null."
+    },
+    {
+      "start": 452.91,
+      "end": 459.03,
+      "text": "Minus 150 Millionen. Also auf 1 Dollar Revenue 50, wenn ich"
+    },
+    {
+      "start": 459.03,
+      "end": 460.03,
+      "text": "verbrähe."
+    },
+    {
+      "start": 461.15,
+      "end": 464.03,
+      "text": "Ich muss dir mal vorstellen, das ist geil. Also das, das, das nicht"
+    },
+    {
+      "start": 464.03,
+      "end": 468.31,
+      "text": "mal, das ist genau billuangbundisch."
+    },
+    {
+      "start": 470.43,
+      "end": 472.87,
+      "text": "Völlig überhebelt die Bräs. Aber die sind jetzt an die Börse"
+    },
+    {
+      "start": 472.87,
+      "end": 474.55,
+      "text": "gegangen. Die haben jetzt die Bücher erfüllt. Die sind"
+    },
+    {
+      "start": 474.55,
+      "end": 478.39,
+      "text": "jetzt drei Wochen an der Börse. Ich habe leider noch keinen"
+    },
+    {
+      "start": 478.75,
+      "end": 481.23,
+      "text": "Brecher gefunden und auch der Ganbaro noch nicht und der"
+    },
+    {
+      "start": 481.23,
+      "end": 483.19,
+      "text": "Bender DeLorean. Wir haben noch keinen Brecher gefunden,"
+    },
+    {
+      "start": 483.75,
+      "end": 485.31,
+      "text": "wo man Schwarz kaufen kann."
+    },
+    {
+      "start": 485.63,
+      "end": 488.83,
+      "text": "Okay, weil das ist ganz keine Bude, wo ich sage, Alter."
+    },
+    {
+      "start": 490.67,
+      "end": 494.95,
+      "text": "Bitte warst du, wie geht das, dass die, dass die so viel Geld"
+    },
+    {
+      "start": 494.95,
+      "end": 496.71,
+      "text": "verbrennen, aber das ist tatsächlich gangendgebe."
+    },
+    {
+      "start": 496.79,
+      "end": 499.11,
+      "text": "Die werden vom Governement ähnlich wie die Elektro,"
+    },
+    {
+      "start": 499.11,
+      "end": 502.79,
+      "text": "Autosparte massiv subventioniert kaufen sich die Kunden"
+    },
+    {
+      "start": 502.79,
+      "end": 504.71,
+      "text": "irgendwie. Ich meine, die Kunden, die es in Nutzung haben,"
+    },
+    {
+      "start": 504.71,
+      "end": 507.63,
+      "text": "die sind froh. Ich würde kriegen, das ganze discountet"
+    },
+    {
+      "start": 507.63,
+      "end": 512.19,
+      "text": "einfach, weil es für will kann man literarisch nicht"
+    },
+    {
+      "start": 512.19,
+      "end": 518.99,
+      "text": "billiger selber machen. Ja, klar. Aber halt ohne Geld dahinter."
+    },
+    {
+      "start": 520.11,
+      "end": 522.63,
+      "text": "Ja, und jetzt mal sehen, wo das hingeht. Also wirklich ein"
+    },
+    {
+      "start": 522.63,
+      "end": 525.03,
+      "text": "spannender und sehr dynamischer Markt, weil halt ganz viele"
+    },
+    {
+      "start": 525.31,
+      "end": 527.59,
+      "text": "Player auf den Markt drängen aktuell. Also wenn man da auf"
+    },
+    {
+      "start": 527.59,
+      "end": 529.71,
+      "text": "einen Schläge gemessen geht, da gibt es einen Stuttgart jedes"
+    },
+    {
+      "start": 529.71,
+      "end": 532.43,
+      "text": "Jahr, die wo ganze Hallen gefüllt werden damit mit diesem"
+    },
+    {
+      "start": 532.43,
+      "end": 535.71,
+      "text": "Zeug. Okay. Und von einem auf das andere sind, ich würde"
+    },
+    {
+      "start": 535.71,
+      "end": 538.95,
+      "text": "sagen, 20 Prozent der Teilnehmer neu. Aber auch 20"
+    },
+    {
+      "start": 538.95,
+      "end": 540.51,
+      "text": "Prozent der Teilnehmer, die letztes Jahr da voran sind"
+    },
+    {
+      "start": 540.51,
+      "end": 546.07,
+      "text": "nicht mehr da. Okay, okay. Das zeigt ganz gut, wie da die das"
+    },
+    {
+      "start": 546.07,
+      "end": 548.87,
+      "text": "Turnover ist. Ja, ja. Und das steht natürlich die Firmen, die"
+    },
+    {
+      "start": 548.87,
+      "end": 551.23,
+      "text": "in so einen Zeug investieren, vor massive Probleme, weil die"
+    },
+    {
+      "start": 551.23,
+      "end": 553.99,
+      "text": "mich wissen, wenn ich jetzt heute das Zeug von der Firma"
+    },
+    {
+      "start": 553.99,
+      "end": 557.15,
+      "text": "X kaufe. Ja. Gibt es die morgen in Europa noch? Gibt es die"
+    },
+    {
+      "start": 557.15,
+      "end": 560.15,
+      "text": "überhaupt noch? Ja. Gibt es noch ein Satzteil dafür? Also ein"
+    },
+    {
+      "start": 560.15,
+      "end": 564.71,
+      "text": "Riesen Headache. Aber super spannend, weil natürlich, ich"
+    },
+    {
+      "start": 564.71,
+      "end": 567.23,
+      "text": "würde sagen, diese klassischen Kodak Player nenne ich"
+    },
+    {
+      "start": 567.23,
+      "end": 570.99,
+      "text": "sie mal. Die haben halt die Challenge, dass sie einfach so"
+    },
+    {
+      "start": 570.99,
+      "end": 573.39,
+      "text": "bisschen den Zug verpasst haben, ehrlich gesagt. Die sind"
+    },
+    {
+      "start": 573.39,
+      "end": 576.35,
+      "text": "halt einfach lahmarschig. Also die haben halt einfach"
+    },
+    {
+      "start": 576.35,
+      "end": 579.19,
+      "text": "Sensorik an einen Starbrett dran gebaut und gesagt, hey, das"
+    },
+    {
+      "start": 579.19,
+      "end": 582.39,
+      "text": "ist jetzt ein Roboter. Die sind aber nicht. Ist so"
+    },
+    {
+      "start": 582.39,
+      "end": 585.07,
+      "text": "bisschen die, wie soll man sagen, die Parallel ist so"
+    },
+    {
+      "start": 585.07,
+      "end": 587.67,
+      "text": "bisschen, baue ich ein Elektroauto von Grund auf Neue"
+    },
+    {
+      "start": 587.67,
+      "end": 591.87,
+      "text": "wie Tesla oder haue ich einfach ein E-Motor in einen"
+    },
+    {
+      "start": 591.87,
+      "end": 595.87,
+      "text": "Opel rein. Und das Ergebnis ist ähnlich. Wie ein E-Motor"
+    },
+    {
+      "start": 595.87,
+      "end": 599.27,
+      "text": "in einem Opel. Ja, es ist einfach, es ist zwar auf dem"
+    },
+    {
+      "start": 599.27,
+      "end": 604.27,
+      "text": "Papier ein E-Motor, aber es ist einfach scheiße. Es passt"
+    },
+    {
+      "start": 604.27,
+      "end": 606.67,
+      "text": "nicht, weil es einfach nicht für Design ist. Das fängt"
+    },
+    {
+      "start": 606.67,
+      "end": 608.19,
+      "text": "bei der E-Rodin aber gerne bei den Autos und bei den"
+    },
+    {
+      "start": 608.19,
+      "end": 610.31,
+      "text": "Starbrett. Und es ist halt, wenn ich keinen Starblerfahrer"
+    },
+    {
+      "start": 610.31,
+      "end": 613.99,
+      "text": "drauf habe, dann brauche ich auch keine Kabine. Aber 90"
+    },
+    {
+      "start": 613.99,
+      "end": 615.95,
+      "text": "Prozent der Hersteller von diesen Dingern haben halt"
+    },
+    {
+      "start": 615.95,
+      "end": 617.83,
+      "text": "trotzdem nur eine Kabine drauf. Allein das du Platz"
+    },
+    {
+      "start": 617.83,
+      "end": 620.03,
+      "text": "weg, du musst die Sensoren an das platzieren, dass du"
+    },
+    {
+      "start": 620.03,
+      "end": 623.03,
+      "text": "das überwachen kannst, bla, bla, bla. Eine Firma"
+    },
+    {
+      "start": 623.03,
+      "end": 625.07,
+      "text": "zum Beispiel, die massiv von diesem Trend profitiert,"
+    },
+    {
+      "start": 625.19,
+      "end": 627.51,
+      "text": "die leider nicht an der Börse gelistet ist. Leider, und jetzt"
+    },
+    {
+      "start": 627.51,
+      "end": 630.91,
+      "text": "ist es sorry für den nicht fehlenden Kapitalbezug, ist"
+    },
+    {
+      "start": 630.91,
+      "end": 634.51,
+      "text": "SIG, die Firma SIG, die sitzen im Schwarzwald und die"
+    },
+    {
+      "start": 634.51,
+      "end": 636.95,
+      "text": "verkaufen Safety Scanner. Das sind Scanner, die dafür sorgen,"
+    },
+    {
+      "start": 636.95,
+      "end": 638.55,
+      "text": "dass du halt nicht in der Maschine greifen kannst, die"
+    },
+    {
+      "start": 638.55,
+      "end": 642.99,
+      "text": "halt alles totschalten, Kill Switches. Und das ist"
+    },
+    {
+      "start": 642.99,
+      "end": 646.35,
+      "text": "Wahnsinn, die machen 1,7 Milliarden Euro Umsatz mit"
+    },
+    {
+      "start": 646.35,
+      "end": 648.95,
+      "text": "irgendwie nur 11.000 Mitarbeitern. Wahnsinn,"
+    },
+    {
+      "start": 649.67,
+      "end": 652.95,
+      "text": "extrem profitabel für Familienunternehmen, aber"
+    },
+    {
+      "start": 652.95,
+      "end": 654.83,
+      "text": "leider nicht an der Börse, der sich gelistet."
+    },
+    {
+      "start": 655.51,
+      "end": 656.35,
+      "text": "Die haben es nicht nötig."
+    },
+    {
+      "start": 657.03,
+      "end": 660.31,
+      "text": "Nee, das ist das Problem in Deutschland mit der Börsenkut."
+    },
+    {
+      "start": 660.31,
+      "end": 661.55,
+      "text": "Haben wir ja schon mal drüber gesprochen."
+    },
+    {
+      "start": 661.55,
+      "end": 663.43,
+      "text": "Ja, genau. Mann ey."
+    },
+    {
+      "start": 664.31,
+      "end": 665.99,
+      "text": "Echt scheiße, wir haben echt geile Unternehmen hier,"
+    },
+    {
+      "start": 665.99,
+      "end": 668.47,
+      "text": "aber leider alle nicht Börsen gelistet, das echt."
+    },
+    {
+      "start": 669.31,
+      "end": 672.23,
+      "text": "Na ja. Und was sind jetzt in die Player auf? Was muss"
+    },
+    {
+      "start": 672.23,
+      "end": 674.11,
+      "text": "ich denn jetzt achten? Also bei welchen Playern jetzt die"
+    },
+    {
+      "start": 674.11,
+      "end": 676.27,
+      "text": "aktuell seit lang dabei sind? Sind da welche Börsen"
+    },
+    {
+      "start": 676.27,
+      "end": 679.07,
+      "text": "gelistet oder? Ja, ja, klar. Also Junge Heinrich ist"
+    },
+    {
+      "start": 679.07,
+      "end": 681.79,
+      "text": "Börsen gelistet. Ich meine, die haben halt ihr"
+    },
+    {
+      "start": 681.79,
+      "end": 684.31,
+      "text": "klassisches Geschäft. Aktuell haben sie sagen noch"
+    },
+    {
+      "start": 684.31,
+      "end": 686.95,
+      "text": "ein bisschen Probleme, weil sie zum Beispiel Lüneburg ein"
+    },
+    {
+      "start": 686.95,
+      "end": 688.83,
+      "text": "paar Stellenstrichen haben, aber das ist ja erst mal"
+    },
+    {
+      "start": 688.83,
+      "end": 691.67,
+      "text": "buddlisch, wie wir wissen. Ja, klar. Die haben halt ein"
+    },
+    {
+      "start": 691.67,
+      "end": 693.23,
+      "text": "bisschen das Problem, dass sie dieses Thema mit der"
+    },
+    {
+      "start": 693.23,
+      "end": 694.59,
+      "text": "Automatisierung ein bisschen verpasst haben, aber die"
+    },
+    {
+      "start": 694.59,
+      "end": 696.07,
+      "text": "haben halt eine riesen Kundenbasis. Also die haben"
+    },
+    {
+      "start": 696.07,
+      "end": 698.67,
+      "text": "eigentlich 5.000 Kundentechniker weltweit, die"
+    },
+    {
+      "start": 698.67,
+      "end": 701.11,
+      "text": "halt rausfahren zu Installationen, alles Mögliche."
+    },
+    {
+      "start": 701.11,
+      "end": 702.83,
+      "text": "Also ich glaube, das ist tatsächlich ein Bei."
+    },
+    {
+      "start": 703.03,
+      "end": 705.23,
+      "text": "Ich würde sagen, das ist langfristig immer noch ein"
+    },
+    {
+      "start": 705.23,
+      "end": 708.71,
+      "text": "Gewinner, weil wir sehen sehr, wenn Logistik wird"
+    },
+    {
+      "start": 708.71,
+      "end": 711.23,
+      "text": "überall gebraucht, die Lage werden gebraucht, ob"
+    },
+    {
+      "start": 711.23,
+      "end": 713.35,
+      "text": "das jetzt der Player ist, der das, die werden auf"
+    },
+    {
+      "start": 713.39,
+      "end": 714.83,
+      "text": "jeden Fall die nächsten Jahre noch existieren, das ist"
+    },
+    {
+      "start": 714.83,
+      "end": 717.39,
+      "text": "ein riesen Vorteil, andere nicht. Und ich bin auch"
+    },
+    {
+      "start": 717.39,
+      "end": 719.19,
+      "text": "tatsächlich nach wie vor ein Verfechter von der Kion"
+    },
+    {
+      "start": 719.19,
+      "end": 721.99,
+      "text": "Aktie selbst, finde ich. Die standen zwischendurch zum"
+    },
+    {
+      "start": 721.99,
+      "end": 726.47,
+      "text": "Covid-Hochpunkt, irgendwie kurz Ende 2021, und"
+    },
+    {
+      "start": 726.47,
+      "end": 729.87,
+      "text": "davon standen die bei 100 Euro, jetzt sind sie bei 50."
+    },
+    {
+      "start": 730.07,
+      "end": 732.27,
+      "text": "Okay. Und eher wieder in einem Aufwärtstrend. Und die"
+    },
+    {
+      "start": 732.27,
+      "end": 734.31,
+      "text": "verdient tatsächlich Geld. Also ich meine, die haben"
+    },
+    {
+      "start": 734.31,
+      "end": 739.67,
+      "text": "einen Market Cap von irgendwie 6,6 Milliarden KGV32 ist"
+    },
+    {
+      "start": 739.67,
+      "end": 741.35,
+      "text": "vielleicht für ein Unternehmen, was eher viel"
+    },
+    {
+      "start": 741.35,
+      "end": 745.19,
+      "text": "Mechanik machen, bisschen viel, aber sie schütten sogar"
+    },
+    {
+      "start": 745.19,
+      "end": 747.43,
+      "text": "eine Dividende aus, obwohl jetzt werden wir ja fast"
+    },
+    {
+      "start": 747.43,
+      "end": 749.51,
+      "text": "wieder finanzen, ja finanzlar."
+    },
+    {
+      "start": 749.91,
+      "end": 751.27,
+      "text": "Wir müssen jetzt, müssen wir gerade aufpassen, wir"
+    },
+    {
+      "start": 751.27,
+      "end": 753.03,
+      "text": "bewegen uns wirklich in einem schmalen Grat hier."
+    },
+    {
+      "start": 753.15,
+      "end": 755.31,
+      "text": "Auf jeden Fall, jetzt, wenn du über Dividendenaktien"
+    },
+    {
+      "start": 755.31,
+      "end": 756.59,
+      "text": "gesprochen musst, müssen wir ihn jetzt geladen."
+    },
+    {
+      "start": 758.23,
+      "end": 759.71,
+      "text": "Nicht mehr Mein Job hast, ja."
+    },
+    {
+      "start": 759.95,
+      "end": 761.59,
+      "text": "Genau. Also wenn du für drei Jahre eingestiegen"
+    },
+    {
+      "start": 761.59,
+      "end": 763.27,
+      "text": "wärst, hättest du damit kein Geld verdient. Das ist"
+    },
+    {
+      "start": 763.27,
+      "end": 764.99,
+      "text": "relativ klar, dann warst du auch im Hochpunkt"
+    },
+    {
+      "start": 764.99,
+      "end": 767.27,
+      "text": "eingestiegen. Aber sagen wir mal, jetzt heute,"
+    },
+    {
+      "start": 767.59,
+      "end": 769.95,
+      "text": "ich meine die Unternehmen wissen, dass sie irgendwie"
+    },
+    {
+      "start": 769.95,
+      "end": 772.35,
+      "text": "automatisiert müssen, die wissen noch nicht so"
+    },
+    {
+      "start": 772.35,
+      "end": 775.47,
+      "text": "richtig, wie viel und wann, aber die sich nicht damit"
+    },
+    {
+      "start": 775.47,
+      "end": 778.03,
+      "text": "beschäftigen, werden in vielen Jahren einfach, in einigen"
+    },
+    {
+      "start": 778.03,
+      "end": 779.79,
+      "text": "Jahren einfach auf die Fresse kriegen, weil sie keine"
+    },
+    {
+      "start": 779.79,
+      "end": 782.31,
+      "text": "Mitarbeiter mehr finden. Und deswegen muss das stattfinden."
+    },
+    {
+      "start": 782.31,
+      "end": 784.87,
+      "text": "Also mein großer Call, deswegen ja auch mein fälliges"
+    },
+    {
+      "start": 784.87,
+      "end": 787.39,
+      "text": "Sorgfalt. Also so eine Firma wie Geek Plus, die einfach"
+    },
+    {
+      "start": 787.71,
+      "end": 790.75,
+      "text": "durch Geld schneller durchbrennt als keine Ahnung,"
+    },
+    {
+      "start": 790.75,
+      "end": 793.71,
+      "text": "als ein Messer durch rohe Butter, die kann nicht"
+    },
+    {
+      "start": 793.71,
+      "end": 795.55,
+      "text": "langgehen. Also das, entweder die finden"
+    },
+    {
+      "start": 795.55,
+      "end": 798.63,
+      "text": "weiterhin Investoren und irgendwann findet ein"
+    },
+    {
+      "start": 798.63,
+      "end": 800.79,
+      "text": "Break-even statt. Aber selbst das ist ja"
+    },
+    {
+      "start": 800.79,
+      "end": 803.23,
+      "text": "aktuell die Frage. Die erste IPO war für"
+    },
+    {
+      "start": 803.23,
+      "end": 805.23,
+      "text": "2023 geplantet. Der wurde von der Börse"
+    },
+    {
+      "start": 805.23,
+      "end": 807.23,
+      "text": "abgelehnt. Das ist ein relativ gutes Zeichen."
+    },
+    {
+      "start": 808.67,
+      "end": 810.71,
+      "text": "Hick Robotics übrigens auch. Also Hick Robotics,"
+    },
+    {
+      "start": 810.71,
+      "end": 812.51,
+      "text": "die versuchen gerade in Chansons an die Börse"
+    },
+    {
+      "start": 812.51,
+      "end": 815.19,
+      "text": "zu gehen. Und die haben das riesen Thema, dass"
+    },
+    {
+      "start": 815.19,
+      "end": 816.87,
+      "text": "sie auch einfach nicht profitabel genug sind."
+    },
+    {
+      "start": 817.11,
+      "end": 819.51,
+      "text": "Okay. Die verbrennen Geld. Und die haben"
+    },
+    {
+      "start": 819.51,
+      "end": 821.23,
+      "text": "halt auch tatsächlich das Problem, ich meine,"
+    },
+    {
+      "start": 821.23,
+      "end": 822.63,
+      "text": "das ist ein bisschen eine Spezifizierung"
+    },
+    {
+      "start": 822.63,
+      "end": 824.91,
+      "text": "aus dem, aus dem Sektor. Du hast immer"
+    },
+    {
+      "start": 824.91,
+      "end": 826.15,
+      "text": "das Problem, dass du nicht nur ein Produkt"
+    },
+    {
+      "start": 826.15,
+      "end": 827.35,
+      "text": "lieferst, sondern dass du natürlich auch"
+    },
+    {
+      "start": 827.35,
+      "end": 829.63,
+      "text": "die Performance lieferst. Und wenn du"
+    },
+    {
+      "start": 829.63,
+      "end": 831.43,
+      "text": "das Produkt geliefert hast, aber das Gerät"
+    },
+    {
+      "start": 831.43,
+      "end": 832.63,
+      "text": "vor Ort nicht funktioniert oder die"
+    },
+    {
+      "start": 832.63,
+      "end": 833.99,
+      "text": "Anlage, dann kriegst du die letzte"
+    },
+    {
+      "start": 833.99,
+      "end": 835.63,
+      "text": "Rechnung nicht bezahlt. Und die haben"
+    },
+    {
+      "start": 835.63,
+      "end": 836.79,
+      "text": "tatsächlich in ihrer Bilanz, die sie"
+    },
+    {
+      "start": 836.79,
+      "end": 838.07,
+      "text": "jetzt für den Börsinger vorbereitet haben,"
+    },
+    {
+      "start": 838.07,
+      "end": 839.35,
+      "text": "haben die einen hohen Anteil an"
+    },
+    {
+      "start": 839.35,
+      "end": 841.51,
+      "text": "Outstanding-Invoices, einfach weil sie"
+    },
+    {
+      "start": 841.51,
+      "end": 842.63,
+      "text": "das Geld nicht eintreiben können, weil"
+    },
+    {
+      "start": 842.63,
+      "end": 844.07,
+      "text": "die Anlagen nicht laufen. Also"
+    },
+    {
+      "start": 844.07,
+      "end": 845.35,
+      "text": "erstens funktioniert die Technik nicht."
+    },
+    {
+      "start": 845.35,
+      "end": 847.67,
+      "text": "Und zweitens verdienen sie dann kein"
+    },
+    {
+      "start": 847.67,
+      "end": 849.71,
+      "text": "Geld damit. Also nicht cool für die"
+    },
+    {
+      "start": 849.71,
+      "end": 851.23,
+      "text": "Firma. Ein weiterer Player, der"
+    },
+    {
+      "start": 851.23,
+      "end": 852.31,
+      "text": "wahnsinnig spannend ist, der leider"
+    },
+    {
+      "start": 852.31,
+      "end": 854.67,
+      "text": "auch noch nicht Börsengelist ist aus"
+    },
+    {
+      "start": 854.67,
+      "end": 856.47,
+      "text": "meinem Heimatland, nicht Heimatland."
+    },
+    {
+      "start": 856.51,
+      "end": 858.27,
+      "text": "Ihr aktuellen Heimatland Frankreich"
+    },
+    {
+      "start": 858.27,
+      "end": 860.11,
+      "text": "Exotec. Exotec, okay."
+    },
+    {
+      "start": 860.51,
+      "end": 862.07,
+      "text": "Guck mal, das ist Pornografie."
+    },
+    {
+      "start": 862.67,
+      "end": 864.51,
+      "text": "Okay. Exotec. Guck mal."
+    },
+    {
+      "start": 865.03,
+      "end": 868.15,
+      "text": "Exotec. Die machen nichts anderes, als"
+    },
+    {
+      "start": 868.15,
+      "end": 870.23,
+      "text": "dass sie ganz viele, viele kleine"
+    },
+    {
+      "start": 870.23,
+      "end": 872.07,
+      "text": "Behälte auf engstem Raum mit so ganz"
+    },
+    {
+      "start": 872.07,
+      "end": 874.03,
+      "text": "vielen kleinen Shuttles durch die"
+    },
+    {
+      "start": 874.03,
+      "end": 875.39,
+      "text": "Gegend fahren. Das heißt, du hast"
+    },
+    {
+      "start": 875.75,
+      "end": 877.19,
+      "text": "eine Art Blackbox in deinem Lager."
+    },
+    {
+      "start": 877.31,
+      "end": 878.95,
+      "text": "Du weißt als Betreiber nicht, wo"
+    },
+    {
+      "start": 878.95,
+      "end": 880.63,
+      "text": "was ist. Aber die Anlage kümmert"
+    },
+    {
+      "start": 880.63,
+      "end": 881.67,
+      "text": "sich darum, dass du, ich drück"
+    },
+    {
+      "start": 881.67,
+      "end": 882.47,
+      "text": "auf den Knopf und sage ich will"
+    },
+    {
+      "start": 882.47,
+      "end": 884.63,
+      "text": "meine Art, die das Sneaker in der"
+    },
+    {
+      "start": 884.63,
+      "end": 886.31,
+      "text": "Farbe zum Versand haben, dann"
+    },
+    {
+      "start": 886.31,
+      "end": 887.87,
+      "text": "schickt er dir die Kiste mit den"
+    },
+    {
+      "start": 887.87,
+      "end": 889.11,
+      "text": "Adidas Sneaker in genau der"
+    },
+    {
+      "start": 889.11,
+      "end": 890.39,
+      "text": "richtigen Schuhröße, anderthalb"
+    },
+    {
+      "start": 890.39,
+      "end": 891.27,
+      "text": "Minuten später ist das bei dir"
+    },
+    {
+      "start": 891.27,
+      "end": 892.59,
+      "text": "unten, beim Pick-in du tust"
+    },
+    {
+      "start": 892.59,
+      "end": 893.39,
+      "text": "den Karton und dann wird es"
+    },
+    {
+      "start": 893.39,
+      "end": 894.87,
+      "text": "versagt. Okay, ich sehe gerade, die"
+    },
+    {
+      "start": 894.87,
+      "end": 896.07,
+      "text": "haben schon einige Szenarziehungsfonden"
+    },
+    {
+      "start": 896.07,
+      "end": 897.23,
+      "text": "hinter sich auch gar nicht mal so"
+    },
+    {
+      "start": 897.23,
+      "end": 899.79,
+      "text": "schlecht. Ja, hier das hier, das"
+    },
+    {
+      "start": 899.79,
+      "end": 901.23,
+      "text": "ist, die haben es hier zuerst gehört"
+    },
+    {
+      "start": 901.23,
+      "end": 902.83,
+      "text": "ne, wie immer. Es ist nicht schlecht."
+    },
+    {
+      "start": 902.83,
+      "end": 904.87,
+      "text": "335 Millionen in der letzten Runde."
+    },
+    {
+      "start": 904.87,
+      "end": 906.99,
+      "text": "Wow, krass. Das ist eines der"
+    },
+    {
+      "start": 906.99,
+      "end": 908.19,
+      "text": "ersten Unicorns in Frankreich"
+    },
+    {
+      "start": 908.19,
+      "end": 909.95,
+      "text": "gewesen seit langem. Ja, okay."
+    },
+    {
+      "start": 910.43,
+      "end": 911.63,
+      "text": "Ja, das sind die sehr stolze"
+    },
+    {
+      "start": 911.63,
+      "end": 912.51,
+      "text": "auf die Franzosen und das ist"
+    },
+    {
+      "start": 912.51,
+      "end": 913.35,
+      "text": "auch wirklich ein cooles System,"
+    },
+    {
+      "start": 913.35,
+      "end": 914.83,
+      "text": "muss man sagen. Also du hast"
+    },
+    {
+      "start": 914.83,
+      "end": 917.71,
+      "text": "halt so ein Turnkey und alles,"
+    },
+    {
+      "start": 917.71,
+      "end": 920.27,
+      "text": "alles eine Handlösung, extrem"
+    },
+    {
+      "start": 920.35,
+      "end": 923.71,
+      "text": "enge, also optimierte Platzverhältnisse,"
+    },
+    {
+      "start": 924.03,
+      "end": 925.07,
+      "text": "weil das, was für dich vergessen"
+    },
+    {
+      "start": 925.07,
+      "end": 926.71,
+      "text": "dürfen in Europa ist, vom"
+    },
+    {
+      "start": 926.71,
+      "end": 928.75,
+      "text": "Gesetzgeber haben wir die Auflage,"
+    },
+    {
+      "start": 928.99,
+      "end": 930.11,
+      "text": "dass so wenig Flächen wie"
+    },
+    {
+      "start": 930.11,
+      "end": 931.23,
+      "text": "möglich versiegelt werden. Das"
+    },
+    {
+      "start": 931.23,
+      "end": 933.19,
+      "text": "heißt, um Ballungsräume rum,"
+    },
+    {
+      "start": 933.43,
+      "end": 935.75,
+      "text": "zum Beispiel Paris, darfst"
+    },
+    {
+      "start": 935.75,
+      "end": 937.79,
+      "text": "du aktuell keine neue Bauten"
+    },
+    {
+      "start": 937.79,
+      "end": 939.87,
+      "text": "mehr machen. Gewerbegebiete,"
+    },
+    {
+      "start": 940.27,
+      "end": 941.27,
+      "text": "weil die einfach verhindern wollen,"
+    },
+    {
+      "start": 941.27,
+      "end": 942.19,
+      "text": "dass die Böden versiegelt werden,"
+    },
+    {
+      "start": 942.19,
+      "end": 943.83,
+      "text": "das bedeutet, wenn du aktuell"
+    },
+    {
+      "start": 943.83,
+      "end": 944.99,
+      "text": "den Grundstück da hast, keine"
+    },
+    {
+      "start": 944.99,
+      "end": 946.27,
+      "text": "Ahnung, du bist ein Hersteller"
+    },
+    {
+      "start": 946.27,
+      "end": 947.47,
+      "text": "für Elektronikgeräte oder was"
+    },
+    {
+      "start": 947.47,
+      "end": 948.59,
+      "text": "weiß ich, und du hast eine"
+    },
+    {
+      "start": 948.59,
+      "end": 950.39,
+      "text": "Fabrik, die ist 15.000 Quadratmeter"
+    },
+    {
+      "start": 950.39,
+      "end": 951.39,
+      "text": "groß und du brauchst dabei mehr"
+    },
+    {
+      "start": 951.39,
+      "end": 952.83,
+      "text": "Fläche, kriegst du nicht. Das"
+    },
+    {
+      "start": 952.83,
+      "end": 953.67,
+      "text": "heißt, du musst irgendwie"
+    },
+    {
+      "start": 953.67,
+      "end": 954.63,
+      "text": "gucken, dass du die Flächen, die"
+    },
+    {
+      "start": 954.63,
+      "end": 956.23,
+      "text": "du hast, optimierst. Das heißt,"
+    },
+    {
+      "start": 956.23,
+      "end": 956.95,
+      "text": "du kannst entweder höher"
+    },
+    {
+      "start": 956.95,
+      "end": 957.75,
+      "text": "bauen oder du musst einen"
+    },
+    {
+      "start": 957.75,
+      "end": 959.43,
+      "text": "Keller gaben. Keller ist"
+    },
+    {
+      "start": 959.43,
+      "end": 960.43,
+      "text": "teuer, höher bauen ist auch"
+    },
+    {
+      "start": 960.43,
+      "end": 961.71,
+      "text": "teuer. Oder man setzt dich"
+    },
+    {
+      "start": 961.71,
+      "end": 962.83,
+      "text": "halt so ein Exotec oder das"
+    },
+    {
+      "start": 962.83,
+      "end": 963.51,
+      "text": "haben wir auch schon mal drüber"
+    },
+    {
+      "start": 963.51,
+      "end": 964.27,
+      "text": "gesprochen, in einem der"
+    },
+    {
+      "start": 964.27,
+      "end": 966.15,
+      "text": "Zebra Safari Podcast, ein"
+    },
+    {
+      "start": 966.15,
+      "end": 967.55,
+      "text": "Autostore. Das ist ein"
+    },
+    {
+      "start": 967.55,
+      "end": 968.79,
+      "text": "ehemaliger System. Hat halt"
+    },
+    {
+      "start": 968.79,
+      "end": 970.19,
+      "text": "einen Formfaktor, ist nicht"
+    },
+    {
+      "start": 970.19,
+      "end": 971.07,
+      "text": "ganz so flexibel vielleicht"
+    },
+    {
+      "start": 971.07,
+      "end": 972.35,
+      "text": "ein Exotec, aber Autostore"
+    },
+    {
+      "start": 972.35,
+      "end": 973.03,
+      "text": "ist zum Beispiel Börsen"
+    },
+    {
+      "start": 973.03,
+      "end": 973.95,
+      "text": "gelistet. Und diese im Moment"
+    },
+    {
+      "start": 973.95,
+      "end": 975.55,
+      "text": "in einem Tal drin, und zwar"
+    },
+    {
+      "start": 975.55,
+      "end": 977.07,
+      "text": "seit Monaten, weiß ich, wenn"
+    },
+    {
+      "start": 977.07,
+      "end": 978.43,
+      "text": "ich erklären kann, weil die"
+    },
+    {
+      "start": 978.59,
+      "end": 979.79,
+      "text": "drucken mit dem, was sie machen"
+    },
+    {
+      "start": 979.79,
+      "end": 981.83,
+      "text": "tatsächlich Geld. Autostore"
+    },
+    {
+      "start": 981.83,
+      "end": 983.15,
+      "text": "heißen die? Ich muss mal"
+    },
+    {
+      "start": 983.15,
+      "end": 984.07,
+      "text": "gerade die, hab ich die,"
+    },
+    {
+      "start": 984.07,
+      "end": 984.99,
+      "text": "müssen wir mal, wir machen"
+    },
+    {
+      "start": 984.99,
+      "end": 985.99,
+      "text": "in die Show-Nose, kann man"
+    },
+    {
+      "start": 985.99,
+      "end": 986.91,
+      "text": "die Weka eintun, glaube ich,"
+    },
+    {
+      "start": 986.91,
+      "end": 988.71,
+      "text": "ne? Ja, ja, genau. Autostore"
+    },
+    {
+      "start": 988.71,
+      "end": 990.11,
+      "text": "Weka einen. Ich guck grad"
+    },
+    {
+      "start": 990.11,
+      "end": 992.43,
+      "text": "mal, ja, Auto. Autostore."
+    },
+    {
+      "start": 993.11,
+      "end": 994.15,
+      "text": "Ah, nee, ich hab was"
+    },
+    {
+      "start": 994.15,
+      "end": 995.43,
+      "text": "falsch. Dann hier Autostore"
+    },
+    {
+      "start": 995.43,
+      "end": 998.51,
+      "text": "Holding. Genau. Ja, das"
+    },
+    {
+      "start": 998.51,
+      "end": 999.59,
+      "text": "sind sie, das sieht auch gut"
+    },
+    {
+      "start": 999.59,
+      "end": 1001.51,
+      "text": "aus. Die sind, die waren"
+    },
+    {
+      "start": 1001.51,
+      "end": 1003.55,
+      "text": "zwischendurch mal auch Covid"
+    },
+    {
+      "start": 1003.55,
+      "end": 1005.63,
+      "text": "Boom, Dezember, Schießmichtod,"
+    },
+    {
+      "start": 1005.63,
+      "end": 1007.71,
+      "text": "irgendwann im 21,"
+    },
+    {
+      "start": 1007.87,
+      "end": 1010.07,
+      "text": "voll auf den Peak, sind minus"
+    },
+    {
+      "start": 1010.07,
+      "end": 1012.39,
+      "text": "84 Prozent. Aber wenn du dir das"
+    },
+    {
+      "start": 1012.39,
+      "end": 1013.35,
+      "text": "KGV und sagen, wenn du die"
+    },
+    {
+      "start": 1013.35,
+      "end": 1015.51,
+      "text": "Basics anguckst, ja, ist das"
+    },
+    {
+      "start": 1015.51,
+      "end": 1016.39,
+      "text": "echt eine ziemlich, ziemlich"
+    },
+    {
+      "start": 1016.39,
+      "end": 1017.55,
+      "text": "attraktive Sache, weil die"
+    },
+    {
+      "start": 1017.55,
+      "end": 1018.39,
+      "text": "verdient tatsächlich mit dem,"
+    },
+    {
+      "start": 1018.39,
+      "end": 1019.67,
+      "text": "was sie machen Geld. Und die"
+    },
+    {
+      "start": 1019.67,
+      "end": 1021.23,
+      "text": "Kunden, die sie haben, sind"
+    },
+    {
+      "start": 1021.23,
+      "end": 1022.39,
+      "text": "extrem abhängig von denen,"
+    },
+    {
+      "start": 1022.59,
+      "end": 1024.51,
+      "text": "weil auch Autostore ist ne"
+    },
+    {
+      "start": 1024.51,
+      "end": 1026.59,
+      "text": "komplette Blackbox. Autostore"
+    },
+    {
+      "start": 1026.59,
+      "end": 1027.67,
+      "text": "ist nichts anderes als eine"
+    },
+    {
+      "start": 1027.67,
+      "end": 1028.71,
+      "text": "sehr gute Softwarelösung mit"
+    },
+    {
+      "start": 1028.71,
+      "end": 1029.87,
+      "text": "ein paar Hardware-Komponenten."
+    },
+    {
+      "start": 1030.07,
+      "end": 1031.83,
+      "text": "Und die haben halt den Kunden"
+    },
+    {
+      "start": 1031.83,
+      "end": 1033.11,
+      "text": "in der Hand damit. Also wenn du"
+    },
+    {
+      "start": 1033.11,
+      "end": 1034.11,
+      "text": "einmal Autostore gekauft, das"
+    },
+    {
+      "start": 1034.11,
+      "end": 1034.91,
+      "text": "kommst du dann nicht ohne"
+    },
+    {
+      "start": 1034.91,
+      "end": 1036.43,
+      "text": "weiteres wieder raus. Und man"
+    },
+    {
+      "start": 1036.43,
+      "end": 1037.11,
+      "text": "muss halt auch sagen, es ist"
+    },
+    {
+      "start": 1037.11,
+      "end": 1038.79,
+      "text": "einfach ein extrem geiles System."
+    },
+    {
+      "start": 1039.11,
+      "end": 1040.95,
+      "text": "Also für Intra-Logistik"
+    },
+    {
+      "start": 1040.95,
+      "end": 1043.27,
+      "text": "Fetischisten ist das, ist"
+    },
+    {
+      "start": 1043.27,
+      "end": 1044.43,
+      "text": "das ziemlich eine Pornografie."
+    },
+    {
+      "start": 1046.47,
+      "end": 1047.59,
+      "text": "Was sind ein paar Neu-Player,"
+    },
+    {
+      "start": 1047.71,
+      "end": 1048.55,
+      "text": "Player, die auf den Markt"
+    },
+    {
+      "start": 1048.55,
+      "end": 1049.59,
+      "text": "treten, dass wir darüber"
+    },
+    {
+      "start": 1049.59,
+      "end": 1051.27,
+      "text": "ein bisschen sprechen? Also ich"
+    },
+    {
+      "start": 1051.27,
+      "end": 1052.27,
+      "text": "glaub, Exotec ist ein"
+    },
+    {
+      "start": 1052.27,
+      "end": 1053.51,
+      "text": "interessanter Kandidat. Das ist"
+    },
+    {
+      "start": 1053.51,
+      "end": 1054.15,
+      "text": "jetzt wieder mit dem"
+    },
+    {
+      "start": 1054.15,
+      "end": 1055.67,
+      "text": "Kapitalmarktbezug noch,"
+    },
+    {
+      "start": 1055.67,
+      "end": 1056.27,
+      "text": "bis die schwierig sind,"
+    },
+    {
+      "start": 1056.27,
+      "end": 1057.07,
+      "text": "auch nicht an der Börse"
+    },
+    {
+      "start": 1057.07,
+      "end": 1058.03,
+      "text": "sind. Aber ich glaube,"
+    },
+    {
+      "start": 1058.07,
+      "end": 1059.07,
+      "text": "da wird es in den nächsten"
+    },
+    {
+      "start": 1059.07,
+      "end": 1060.71,
+      "text": "Monaten und Jahren viele"
+    },
+    {
+      "start": 1060.71,
+      "end": 1062.23,
+      "text": "Player geben, die verschwinden,"
+    },
+    {
+      "start": 1062.95,
+      "end": 1064.11,
+      "text": "weil es ein extrem"
+    },
+    {
+      "start": 1064.11,
+      "end": 1065.55,
+      "text": "cash-intensive ist mit jedes"
+    },
+    {
+      "start": 1065.55,
+      "end": 1066.71,
+      "text": "und ganz ganz viel nicht"
+    },
+    {
+      "start": 1066.71,
+      "end": 1067.99,
+      "text": "überleben werden. Aber es wird"
+    },
+    {
+      "start": 1067.99,
+      "end": 1068.75,
+      "text": "eben auch Firmen geben, wie"
+    },
+    {
+      "start": 1068.75,
+      "end": 1069.63,
+      "text": "zum Beispiel Exotec, die"
+    },
+    {
+      "start": 1069.63,
+      "end": 1070.59,
+      "text": "einen Börsengang machen."
+    },
+    {
+      "start": 1070.79,
+      "end": 1072.43,
+      "text": "Und wenn man da irgendwie"
+    },
+    {
+      "start": 1072.55,
+      "end": 1073.67,
+      "text": "überkündig ist, damit man"
+    },
+    {
+      "start": 1073.67,
+      "end": 1074.75,
+      "text": "nicht herankommt, aber wenn man"
+    },
+    {
+      "start": 1074.75,
+      "end": 1076.03,
+      "text": "da irgendwie entweder früh"
+    },
+    {
+      "start": 1076.03,
+      "end": 1077.47,
+      "text": "einsteigt oder die zumindest"
+    },
+    {
+      "start": 1077.47,
+      "end": 1078.95,
+      "text": "auf dem Schirmant, kann"
+    },
+    {
+      "start": 1078.95,
+      "end": 1079.55,
+      "text": "man sagen, glaube ich, in den"
+    },
+    {
+      "start": 1079.55,
+      "end": 1081.03,
+      "text": "nächsten Monaten einiges an"
+    },
+    {
+      "start": 1081.03,
+      "end": 1082.27,
+      "text": "Geld verdienen. Weil es"
+    },
+    {
+      "start": 1082.27,
+      "end": 1083.71,
+      "text": "einfach ein Zukunfts-"
+    },
+    {
+      "start": 1083.71,
+      "end": 1084.67,
+      "text": "Thema ist. Also ich meine,"
+    },
+    {
+      "start": 1085.47,
+      "end": 1086.03,
+      "text": "ich finde, keiner mehr"
+    },
+    {
+      "start": 1086.03,
+      "end": 1087.03,
+      "text": "Mitarbeiter, so wie keiner mehr"
+    },
+    {
+      "start": 1087.03,
+      "end": 1088.03,
+      "text": "in der Realistik arbeiten."
+    },
+    {
+      "start": 1088.11,
+      "end": 1089.11,
+      "text": "Die Plätze werden eng."
+    },
+    {
+      "start": 1089.43,
+      "end": 1090.67,
+      "text": "Ich glaube, die Firmen, die bei"
+    },
+    {
+      "start": 1090.67,
+      "end": 1092.19,
+      "text": "uns in sagen, Mitteleuropa"
+    },
+    {
+      "start": 1092.19,
+      "end": 1093.03,
+      "text": "arbeiten, die müssen"
+    },
+    {
+      "start": 1093.03,
+      "end": 1094.43,
+      "text": "automatisieren oder sie"
+    },
+    {
+      "start": 1094.43,
+      "end": 1095.67,
+      "text": "verschwinden. Und deswegen"
+    },
+    {
+      "start": 1095.67,
+      "end": 1096.99,
+      "text": "lang auf Auto Store, lang auf"
+    },
+    {
+      "start": 1096.99,
+      "end": 1099.15,
+      "text": "Exotec, kurz auf chinesische"
+    },
+    {
+      "start": 1099.15,
+      "end": 1100.71,
+      "text": "Bumsbuden, wie Gig Plus."
+    },
+    {
+      "start": 1102.83,
+      "end": 1103.95,
+      "text": "Wen haben wir noch?"
+    },
+    {
+      "start": 1104.11,
+      "end": 1105.19,
+      "text": "Es gibt noch eine ganz schlimme"
+    },
+    {
+      "start": 1105.19,
+      "end": 1106.03,
+      "text": "französische Bumsbuden,"
+    },
+    {
+      "start": 1106.03,
+      "end": 1107.03,
+      "text": "der ist Baleo."
+    },
+    {
+      "start": 1107.51,
+      "end": 1108.63,
+      "text": "Okay, Baleo."
+    },
+    {
+      "start": 1108.63,
+      "end": 1109.43,
+      "text": "Dass die überhaupt noch an"
+    },
+    {
+      "start": 1109.43,
+      "end": 1110.39,
+      "text": "der Börse geniessen sein"
+    },
+    {
+      "start": 1110.39,
+      "end": 1111.35,
+      "text": "dürfen, ist kriminell."
+    },
+    {
+      "start": 1111.43,
+      "end": 1112.43,
+      "text": "Guck dir nie mal an."
+    },
+    {
+      "start": 1112.51,
+      "end": 1113.51,
+      "text": "Den Kurs, also einfach"
+    },
+    {
+      "start": 1113.51,
+      "end": 1114.71,
+      "text": "nur mal, schau es dir einfach"
+    },
+    {
+      "start": 1114.71,
+      "end": 1116.47,
+      "text": "nur mal an. Allein vom"
+    },
+    {
+      "start": 1116.47,
+      "end": 1118.27,
+      "text": "Umsatz. Die haben einen"
+    },
+    {
+      "start": 1118.27,
+      "end": 1120.19,
+      "text": "Market Cap von 67 Millionen."
+    },
+    {
+      "start": 1121.43,
+      "end": 1122.95,
+      "text": "Wenn mich die alles so ist,"
+    },
+    {
+      "start": 1123.55,
+      "end": 1124.59,
+      "text": "haben die, glaube ich, nur 9"
+    },
+    {
+      "start": 1124.59,
+      "end": 1125.87,
+      "text": "Millionen Umsatz gemacht letztes"
+    },
+    {
+      "start": 1125.87,
+      "end": 1128.11,
+      "text": "Jahr. Also ziemlich schlecht."
+    },
+    {
+      "start": 1128.11,
+      "end": 1129.35,
+      "text": "Und sie verdienen auch aktuell"
+    },
+    {
+      "start": 1129.35,
+      "end": 1131.31,
+      "text": "Geld. Also es ist kein schöner"
+    },
+    {
+      "start": 1131.31,
+      "end": 1132.31,
+      "text": "Börsenkurs. Es ist so."
+    },
+    {
+      "start": 1132.67,
+      "end": 1134.47,
+      "text": "Wow. Das ist beschissen,"
+    },
+    {
+      "start": 1134.47,
+      "end": 1136.23,
+      "text": "ne? Das ist so dieser Simpsons"
+    },
+    {
+      "start": 1136.23,
+      "end": 1137.43,
+      "text": "Meme. Stopp, stopp, er ist"
+    },
+    {
+      "start": 1137.43,
+      "end": 1138.43,
+      "text": "schon tot."
+    },
+    {
+      "start": 1139.55,
+      "end": 1141.79,
+      "text": "Minus 3 Millionen Umsatz,"
+    },
+    {
+      "start": 1141.79,
+      "end": 1142.91,
+      "text": "minus 3 Millionen Netto gewinnen"
+    },
+    {
+      "start": 1142.91,
+      "end": 1144.55,
+      "text": "auf 7,6 Millionen Umsatz."
+    },
+    {
+      "start": 1145.03,
+      "end": 1146.03,
+      "text": "Okay."
+    },
+    {
+      "start": 1146.03,
+      "end": 1147.23,
+      "text": "Das ist nicht schön, ne?"
+    },
+    {
+      "start": 1147.23,
+      "end": 1148.47,
+      "text": "Das ist nicht schön."
+    },
+    {
+      "start": 1148.47,
+      "end": 1152.23,
+      "text": "Nette Umsatzrendite, 38,5 Millionen."
+    },
+    {
+      "start": 1154.95,
+      "end": 1156.43,
+      "text": "Ja, siehst du mal."
+    },
+    {
+      "start": 1156.43,
+      "end": 1157.91,
+      "text": "Das ist also von daher ist das"
+    },
+    {
+      "start": 1157.91,
+      "end": 1159.59,
+      "text": "ein bisschen, ist das schwierig?"
+    },
+    {
+      "start": 1159.59,
+      "end": 1160.39,
+      "text": "Also wie man sieht, es ist ein"
+    },
+    {
+      "start": 1160.39,
+      "end": 1162.63,
+      "text": "Markt, da ist viel Potenzial"
+    },
+    {
+      "start": 1162.63,
+      "end": 1165.03,
+      "text": "drin. Und was haben wir in Europa"
+    },
+    {
+      "start": 1165.03,
+      "end": 1166.03,
+      "text": "für Player?"
+    },
+    {
+      "start": 1166.39,
+      "end": 1167.39,
+      "text": "Also ein Gerät, den ich auf dem"
+    },
+    {
+      "start": 1167.39,
+      "end": 1169.27,
+      "text": "Schirm habe und der spannend"
+    },
+    {
+      "start": 1169.27,
+      "end": 1170.27,
+      "text": "sein kann."
+    },
+    {
+      "start": 1170.83,
+      "end": 1172.43,
+      "text": "Es gab vor einigen, das war"
+    },
+    {
+      "start": 1172.43,
+      "end": 1173.23,
+      "text": "mal ein Meme. Ich weiß nicht,"
+    },
+    {
+      "start": 1173.23,
+      "end": 1174.23,
+      "text": "wer das war."
+    },
+    {
+      "start": 1174.35,
+      "end": 1176.15,
+      "text": "Aber irgendjemand war im Podcast"
+    },
+    {
+      "start": 1177.15,
+      "end": 1178.11,
+      "text": "und hat erzählt, was er für"
+    },
+    {
+      "start": 1178.11,
+      "end": 1179.43,
+      "text": "Griffe ins Klo gemacht hat, hat"
+    },
+    {
+      "start": 1179.43,
+      "end": 1180.83,
+      "text": "erzählt, dass er irgendwie von"
+    },
+    {
+      "start": 1180.83,
+      "end": 1182.11,
+      "text": "der Handelsrepublik damals im"
+    },
+    {
+      "start": 1182.11,
+      "end": 1183.11,
+      "text": "Podcast gehört hat."
+    },
+    {
+      "start": 1183.63,
+      "end": 1184.79,
+      "text": "Wo die Kaleil Group, das ist"
+    },
+    {
+      "start": 1184.79,
+      "end": 1185.83,
+      "text": "so ein Private Equity-Fonds,"
+    },
+    {
+      "start": 1185.83,
+      "end": 1186.83,
+      "text": "den du bestimmt kennst,"
+    },
+    {
+      "start": 1188.51,
+      "end": 1189.43,
+      "text": "investiert hat und dann erst"
+    },
+    {
+      "start": 1189.43,
+      "end": 1190.51,
+      "text": "mal irgendwie 30 Prozent"
+    },
+    {
+      "start": 1190.51,
+      "end": 1191.51,
+      "text": "verloren hat."
+    },
+    {
+      "start": 1192.15,
+      "end": 1194.75,
+      "text": "Die Kaleil Group hat 2022"
+    },
+    {
+      "start": 1195.03,
+      "end": 1197.03,
+      "text": "eine Mehrheitsbeteiligung"
+    },
+    {
+      "start": 1197.03,
+      "end": 1198.23,
+      "text": "einem Unternehmen aus Österreich"
+    },
+    {
+      "start": 1198.23,
+      "end": 1199.47,
+      "text": "gekauft, die Agidox heißt."
+    },
+    {
+      "start": 1199.83,
+      "end": 1200.83,
+      "text": "Okay."
+    },
+    {
+      "start": 1200.83,
+      "end": 1201.83,
+      "text": "Und die sind tatsächlich der"
+    },
+    {
+      "start": 1201.83,
+      "end": 1203.59,
+      "text": "einzige, wie wir sagen,"
+    },
+    {
+      "start": 1203.59,
+      "end": 1204.67,
+      "text": "interlogistisch bekannte"
+    },
+    {
+      "start": 1204.67,
+      "end": 1206.23,
+      "text": "Hersteller, die mit dem, was"
+    },
+    {
+      "start": 1206.23,
+      "end": 1207.27,
+      "text": "sie tun, in Europa wirklich Geld"
+    },
+    {
+      "start": 1207.27,
+      "end": 1208.27,
+      "text": "verdienen."
+    },
+    {
+      "start": 1208.79,
+      "end": 1210.11,
+      "text": "Weil die eine extrem einfache"
+    },
+    {
+      "start": 1210.11,
+      "end": 1211.11,
+      "text": "Lösung haben."
+    },
+    {
+      "start": 1211.15,
+      "end": 1212.47,
+      "text": "Die fahren einfach, was wie ein"
+    },
+    {
+      "start": 1212.47,
+      "end": 1213.47,
+      "text": "Staubsaugerrobote."
+    },
+    {
+      "start": 1213.47,
+      "end": 1214.67,
+      "text": "Du stellst das Ding ins Lager und"
+    },
+    {
+      "start": 1214.67,
+      "end": 1216.75,
+      "text": "die Büchse fährt weniger, innerhalb"
+    },
+    {
+      "start": 1216.75,
+      "end": 1218.55,
+      "text": "von anderthalb Tagen, wo andere"
+    },
+    {
+      "start": 1218.55,
+      "end": 1219.71,
+      "text": "Wochen brauchen, dass wir überall"
+    },
+    {
+      "start": 1219.71,
+      "end": 1220.55,
+      "text": "Reflektoren aufhängen müssen."
+    },
+    {
+      "start": 1220.55,
+      "end": 1222.03,
+      "text": "Also es ist eine sehr einfache"
+    },
+    {
+      "start": 1222.03,
+      "end": 1223.03,
+      "text": "Lösung und dadurch eine sehr"
+    },
+    {
+      "start": 1223.03,
+      "end": 1224.03,
+      "text": "schnell, eine, die sich sehr"
+    },
+    {
+      "start": 1224.03,
+      "end": 1225.03,
+      "text": "schnell verkauft."
+    },
+    {
+      "start": 1225.27,
+      "end": 1226.51,
+      "text": "Und die haben halt auch dieses"
+    },
+    {
+      "start": 1226.51,
+      "end": 1227.51,
+      "text": "Software First."
+    },
+    {
+      "start": 1227.51,
+      "end": 1228.35,
+      "text": "Mein Set, das heißt, die haben"
+    },
+    {
+      "start": 1228.35,
+      "end": 1229.67,
+      "text": "angefangen mit Software und"
+    },
+    {
+      "start": 1229.67,
+      "end": 1230.51,
+      "text": "hinterher so ein Stapel"
+    },
+    {
+      "start": 1230.51,
+      "end": 1231.87,
+      "text": "drum gebaut. Das heißt, die"
+    },
+    {
+      "start": 1231.87,
+      "end": 1233.75,
+      "text": "ganze Philosophie ist eine"
+    },
+    {
+      "start": 1233.75,
+      "end": 1234.75,
+      "text": "andere."
+    },
+    {
+      "start": 1234.99,
+      "end": 1236.99,
+      "text": "Und was ich gehört habe, ist"
+    },
+    {
+      "start": 1236.99,
+      "end": 1238.31,
+      "text": "die Software Subscriptions"
+    },
+    {
+      "start": 1238.31,
+      "end": 1240.11,
+      "text": "extrem schön"
+    },
+    {
+      "start": 1240.91,
+      "end": 1241.91,
+      "text": "für das Unternehmen. Also es ist"
+    },
+    {
+      "start": 1241.91,
+      "end": 1242.51,
+      "text": "ein Unternehmen, was Geld"
+    },
+    {
+      "start": 1242.51,
+      "end": 1243.91,
+      "text": "verdient und ist ein Unternehmen,"
+    },
+    {
+      "start": 1243.91,
+      "end": 1245.71,
+      "text": "was einfach solide aufgestellt"
+    },
+    {
+      "start": 1245.71,
+      "end": 1246.71,
+      "text": "ist."
+    },
+    {
+      "start": 1246.71,
+      "end": 1247.71,
+      "text": "Die sind leider noch nicht eine"
+    },
+    {
+      "start": 1247.71,
+      "end": 1248.71,
+      "text": "Börse, aber ich kann mir"
+    },
+    {
+      "start": 1248.71,
+      "end": 1249.71,
+      "text": "vorstellen, dass Karl die"
+    },
+    {
+      "start": 1249.71,
+      "end": 1250.71,
+      "text": "irgendwann in die Börse bringen"
+    },
+    {
+      "start": 1250.71,
+      "end": 1251.71,
+      "text": "kann, möchte."
+    },
+    {
+      "start": 1251.71,
+      "end": 1253.31,
+      "text": "Die sind 2022 eingestiegen,"
+    },
+    {
+      "start": 1253.31,
+      "end": 1254.59,
+      "text": "Private Equity, wie lang halten"
+    },
+    {
+      "start": 1254.59,
+      "end": 1255.59,
+      "text": "die Unternehmen?"
+    },
+    {
+      "start": 1256.59,
+      "end": 1257.59,
+      "text": "Bis lange."
+    },
+    {
+      "start": 1258.59,
+      "end": 1260.47,
+      "text": "Bis es langweilig wird, bis"
+    },
+    {
+      "start": 1260.47,
+      "end": 1261.47,
+      "text": "einer, bis einer weint."
+    },
+    {
+      "start": 1261.99,
+      "end": 1262.99,
+      "text": "Keine Ahnung."
+    },
+    {
+      "start": 1263.67,
+      "end": 1265.19,
+      "text": "Aber man kann das ein bisschen auf"
+    },
+    {
+      "start": 1265.19,
+      "end": 1266.43,
+      "text": "Norddeater nachverfolgen."
+    },
+    {
+      "start": 1266.43,
+      "end": 1267.99,
+      "text": "Also Mitarbeiter Anzahl, keine"
+    },
+    {
+      "start": 1267.99,
+      "end": 1270.43,
+      "text": "Ahnung, 150 an 250 Umsatz"
+    },
+    {
+      "start": 1270.43,
+      "end": 1271.63,
+      "text": "Zahlen sind jetzt bald irgendwo"
+    },
+    {
+      "start": 1271.63,
+      "end": 1273.55,
+      "text": "auf 100 Millionen mit sehr,"
+    },
+    {
+      "start": 1273.55,
+      "end": 1275.23,
+      "text": "sehr soliden Zahlen drunter."
+    },
+    {
+      "start": 1275.23,
+      "end": 1276.51,
+      "text": "Also auch was EBIT da und auch"
+    },
+    {
+      "start": 1276.51,
+      "end": 1277.79,
+      "text": "was wirklich ein Reingewinn"
+    },
+    {
+      "start": 1277.79,
+      "end": 1278.79,
+      "text": "betrifft."
+    },
+    {
+      "start": 1278.79,
+      "end": 1280.51,
+      "text": "Und sobald die"
+    },
+    {
+      "start": 1280.51,
+      "end": 1281.39,
+      "text": "irgendwie mal an die Börse"
+    },
+    {
+      "start": 1281.39,
+      "end": 1282.95,
+      "text": "gehen, entweder man kauft"
+    },
+    {
+      "start": 1282.95,
+      "end": 1283.99,
+      "text": "für die Karel-Aktien und"
+    },
+    {
+      "start": 1283.99,
+      "end": 1284.91,
+      "text": "guckt, dass die halt einfach"
+    },
+    {
+      "start": 1284.91,
+      "end": 1286.27,
+      "text": "von diesem Verkauf dann"
+    },
+    {
+      "start": 1286.27,
+      "end": 1287.19,
+      "text": "profitieren, wenn sie die"
+    },
+    {
+      "start": 1287.19,
+      "end": 1288.19,
+      "text": "an die Börse bringen."
+    },
+    {
+      "start": 1288.55,
+      "end": 1289.23,
+      "text": "Das kann man sich gut"
+    },
+    {
+      "start": 1289.23,
+      "end": 1290.23,
+      "text": "vorstellen."
+    },
+    {
+      "start": 1290.23,
+      "end": 1291.03,
+      "text": "Oder man muss halt dann"
+    },
+    {
+      "start": 1291.03,
+      "end": 1292.03,
+      "text": "einsteigen, wenn sie"
+    },
+    {
+      "start": 1292.35,
+      "end": 1293.35,
+      "text": "für eine Börse sind."
+    },
+    {
+      "start": 1295.03,
+      "end": 1296.51,
+      "text": "OK, was hat das Ganze mit"
+    },
+    {
+      "start": 1296.51,
+      "end": 1297.51,
+      "text": "Safari zu tun?"
+    },
+    {
+      "start": 1298.79,
+      "end": 1300.31,
+      "text": "Ja, ich weiß, was das Ganze"
+    },
+    {
+      "start": 1300.31,
+      "end": 1301.31,
+      "text": "mit Safari zu tun."
+    },
+    {
+      "start": 1301.31,
+      "end": 1302.31,
+      "text": "Ich mein, letztes Mal haben wir"
+    },
+    {
+      "start": 1302.31,
+      "end": 1303.83,
+      "text": "uns, das haben wir uns darüber"
+    },
+    {
+      "start": 1304.59,
+      "end": 1305.91,
+      "text": "Zebra und für die, die es nicht"
+    },
+    {
+      "start": 1305.91,
+      "end": 1306.91,
+      "text": "wissen, die einfach nur"
+    },
+    {
+      "start": 1307.43,
+      "end": 1308.99,
+      "text": "über mit mir blind reinordern,"
+    },
+    {
+      "start": 1308.99,
+      "end": 1309.83,
+      "text": "ist ja auch OK, ich habe ja"
+    },
+    {
+      "start": 1309.83,
+      "end": 1310.51,
+      "text": "auch keine Ahnung von dem,"
+    },
+    {
+      "start": 1310.51,
+      "end": 1311.51,
+      "text": "was ich tue."
+    },
+    {
+      "start": 1312.99,
+      "end": 1314.99,
+      "text": "Zebra ist ja die Firma, die"
+    },
+    {
+      "start": 1315.67,
+      "end": 1316.87,
+      "text": "behauptet, dass sie, oder"
+    },
+    {
+      "start": 1316.87,
+      "end": 1318.19,
+      "text": "die es ja auch macht, deren"
+    },
+    {
+      "start": 1318.19,
+      "end": 1319.31,
+      "text": "Hauptmitje ist, dass sie"
+    },
+    {
+      "start": 1319.31,
+      "end": 1320.31,
+      "text": "Mitarbeiter auf dem Shop-Floch"
+    },
+    {
+      "start": 1320.31,
+      "end": 1321.31,
+      "text": "produktiver machen."
+    },
+    {
+      "start": 1321.31,
+      "end": 1322.31,
+      "text": "D.h. Mitarbeiter, die im Lager"
+    },
+    {
+      "start": 1322.31,
+      "end": 1323.91,
+      "text": "sind, die kriegen ein Scanner auf"
+    },
+    {
+      "start": 1323.91,
+      "end": 1325.27,
+      "text": "den Handrücken und ein Sprach"
+    },
+    {
+      "start": 1325.27,
+      "end": 1326.27,
+      "text": "und Headset auf dem Kopf, dass"
+    },
+    {
+      "start": 1326.27,
+      "end": 1327.79,
+      "text": "sie schneller plicken können,"
+    },
+    {
+      "start": 1327.79,
+      "end": 1328.79,
+      "text": "dass sie produktiver sind, dass"
+    },
+    {
+      "start": 1328.79,
+      "end": 1330.23,
+      "text": "sie weniger Fehler machen und"
+    },
+    {
+      "start": 1330.23,
+      "end": 1331.23,
+      "text": "dass einfach das Paket, was ihr"
+    },
+    {
+      "start": 1331.23,
+      "end": 1332.95,
+      "text": "bei Amazon oder wo auch immer"
+    },
+    {
+      "start": 1332.95,
+      "end": 1333.83,
+      "text": "bestellt, dass das pünktlich"
+    },
+    {
+      "start": 1333.83,
+      "end": 1334.83,
+      "text": "bei euch ankommt."
+    },
+    {
+      "start": 1334.83,
+      "end": 1335.83,
+      "text": "Kundenzufriedenheit steigern,"
+    },
+    {
+      "start": 1336.03,
+      "end": 1337.11,
+      "text": "Produktivität, Durchsatz,"
+    },
+    {
+      "start": 1337.11,
+      "end": 1338.59,
+      "text": "weniger Unfälle haben wir"
+    },
+    {
+      "start": 1338.59,
+      "end": 1339.59,
+      "text": "halt darüber gesprochen."
+    },
+    {
+      "start": 1339.75,
+      "end": 1340.99,
+      "text": "Und jetzt der nächste Schritt"
+    },
+    {
+      "start": 1340.99,
+      "end": 1342.95,
+      "text": "ist halt das auch, das ist"
+    },
+    {
+      "start": 1342.95,
+      "end": 1344.67,
+      "text": "auch ein Zebra-Thema, die"
+    },
+    {
+      "start": 1344.67,
+      "end": 1345.59,
+      "text": "haben ja vor einigen Jahren"
+    },
+    {
+      "start": 1345.59,
+      "end": 1346.59,
+      "text": "in diese Boomstboot of Hedge"
+    },
+    {
+      "start": 1346.59,
+      "end": 1348.59,
+      "text": "Robotics investiert, haben"
+    },
+    {
+      "start": 1348.71,
+      "end": 1351.27,
+      "text": "350 Millionen Dollar für"
+    },
+    {
+      "start": 1351.27,
+      "end": 1353.03,
+      "text": "eine Butze hingelegt, die 45"
+    },
+    {
+      "start": 1353.03,
+      "end": 1354.15,
+      "text": "Millionen Dollar Umsatz im Jahr"
+    },
+    {
+      "start": 1354.15,
+      "end": 1355.71,
+      "text": "gemacht hat, auch kein Geld"
+    },
+    {
+      "start": 1355.71,
+      "end": 1357.19,
+      "text": "verdient, richtig, richtig"
+    },
+    {
+      "start": 1357.19,
+      "end": 1358.71,
+      "text": "Mauer-Straßenwetten-Style"
+    },
+    {
+      "start": 1360.07,
+      "end": 1361.27,
+      "text": "und haben jetzt die letzten Jahre"
+    },
+    {
+      "start": 1361.27,
+      "end": 1362.75,
+      "text": "daran rumgedruckst, irgendwie"
+    },
+    {
+      "start": 1362.75,
+      "end": 1364.31,
+      "text": "diese Bude profitabel zu machen."
+    },
+    {
+      "start": 1364.55,
+      "end": 1365.11,
+      "text": "Die haben überhaupt"
+    },
+    {
+      "start": 1365.11,
+      "end": 1365.83,
+      "text": "nächster wird verdient, die"
+    },
+    {
+      "start": 1365.83,
+      "end": 1367.03,
+      "text": "haben auch keine davon verkauft,"
+    },
+    {
+      "start": 1367.47,
+      "end": 1367.95,
+      "text": "aber sie haben jetzt die"
+    },
+    {
+      "start": 1367.95,
+      "end": 1368.83,
+      "text": "Basis dafür genommen und"
+    },
+    {
+      "start": 1368.83,
+      "end": 1370.07,
+      "text": "nennen das Zebra Robotics."
+    },
+    {
+      "start": 1370.43,
+      "end": 1372.27,
+      "text": "Und die arbeiten"
+    },
+    {
+      "start": 1372.27,
+      "end": 1374.19,
+      "text": "halt jetzt an"
+    },
+    {
+      "start": 1374.19,
+      "end": 1375.55,
+      "text": "diesen Picking-Roboter, also"
+    },
+    {
+      "start": 1375.55,
+      "end": 1376.99,
+      "text": "quasi Roboter, die dich"
+    },
+    {
+      "start": 1376.99,
+      "end": 1378.03,
+      "text": "als Mitarbeiter durchs Lager"
+    },
+    {
+      "start": 1378.03,
+      "end": 1380.15,
+      "text": "begleiten, weil das, was"
+    },
+    {
+      "start": 1380.15,
+      "end": 1382.27,
+      "text": "am teuersten ist, das bist du,"
+    },
+    {
+      "start": 1382.27,
+      "end": 1383.35,
+      "text": "wenn du im Lager arbeitest"
+    },
+    {
+      "start": 1383.35,
+      "end": 1385.55,
+      "text": "und Pakete aus dem Regal"
+    },
+    {
+      "start": 1385.55,
+      "end": 1386.91,
+      "text": "nimmst, um die dazu verpacken,"
+    },
+    {
+      "start": 1387.39,
+      "end": 1388.47,
+      "text": "die Laufstrecke, die du hast,"
+    },
+    {
+      "start": 1388.47,
+      "end": 1390.07,
+      "text": "ist teuer. Und was machen"
+    },
+    {
+      "start": 1390.07,
+      "end": 1391.39,
+      "text": "die jetzt und noch ein anderer"
+    },
+    {
+      "start": 1391.39,
+      "end": 1392.39,
+      "text": "Player, die Locos Robotics"
+    },
+    {
+      "start": 1392.39,
+      "end": 1393.79,
+      "text": "heißen, die haben quasi so"
+    },
+    {
+      "start": 1393.79,
+      "end": 1396.03,
+      "text": "kleine, wie Rostocker-Roboter"
+    },
+    {
+      "start": 1396.03,
+      "end": 1397.75,
+      "text": "mit Regalen drauf, die"
+    },
+    {
+      "start": 1397.75,
+      "end": 1398.95,
+      "text": "dir quasi hinterherfahren."
+    },
+    {
+      "start": 1399.39,
+      "end": 1400.39,
+      "text": "Und wenn du das Paket aus dem"
+    },
+    {
+      "start": 1400.39,
+      "end": 1401.03,
+      "text": "Lager nimmst, dass du dich"
+    },
+    {
+      "start": 1401.03,
+      "end": 1401.87,
+      "text": "nur umdrehen musst und das"
+    },
+    {
+      "start": 1401.87,
+      "end": 1402.87,
+      "text": "drauf legst."
+    },
+    {
+      "start": 1402.87,
+      "end": 1404.07,
+      "text": "Das ist wild."
+    },
+    {
+      "start": 1404.07,
+      "end": 1405.07,
+      "text": "Das ist geil."
+    },
+    {
+      "start": 1405.07,
+      "end": 1405.83,
+      "text": "Das ist ziemlich geil."
+    },
+    {
+      "start": 1405.83,
+      "end": 1407.55,
+      "text": "Also auch Multi-Picking."
+    },
+    {
+      "start": 1407.59,
+      "end": 1409.07,
+      "text": "Also so, dass die quasi"
+    },
+    {
+      "start": 1409.07,
+      "end": 1410.75,
+      "text": "nicht nur für eine Bestellung,"
+    },
+    {
+      "start": 1410.75,
+      "end": 1411.87,
+      "text": "du bestellst, keine Ahnung,"
+    },
+    {
+      "start": 1411.87,
+      "end": 1413.39,
+      "text": "Montsella bestellt, Gleitgill"
+    },
+    {
+      "start": 1413.39,
+      "end": 1415.19,
+      "text": "und eine Flasche, eine Flasche"
+    },
+    {
+      "start": 1415.19,
+      "end": 1416.79,
+      "text": "Tequila. Wie immer."
+    },
+    {
+      "start": 1416.79,
+      "end": 1417.99,
+      "text": "Genau, so ein normaler"
+    },
+    {
+      "start": 1417.99,
+      "end": 1419.03,
+      "text": "Dienstag-Nachmittag halt."
+    },
+    {
+      "start": 1419.03,
+      "end": 1421.63,
+      "text": "Genau. Aber ich bestelle,"
+    },
+    {
+      "start": 1421.63,
+      "end": 1422.75,
+      "text": "keine Ahnung, was bestelle ich,"
+    },
+    {
+      "start": 1422.75,
+      "end": 1424.59,
+      "text": "ich bestelle Adderall"
+    },
+    {
+      "start": 1424.59,
+      "end": 1426.79,
+      "text": "und Wodka."
+    },
+    {
+      "start": 1426.79,
+      "end": 1428.43,
+      "text": "Dann fährt der, wenn Tequila"
+    },
+    {
+      "start": 1428.43,
+      "end": 1430.19,
+      "text": "neben Wodka steht, trotzdem"
+    },
+    {
+      "start": 1430.19,
+      "end": 1430.91,
+      "text": "zweimal beim gleichen"
+    },
+    {
+      "start": 1430.91,
+      "end": 1432.27,
+      "text": "Mitarbeiter vorbei und"
+    },
+    {
+      "start": 1432.27,
+      "end": 1433.19,
+      "text": "verteilt dann die Sachen"
+    },
+    {
+      "start": 1433.19,
+      "end": 1434.51,
+      "text": "an der richtigen Drop-of-Lill."
+    },
+    {
+      "start": 1434.51,
+      "end": 1436.59,
+      "text": "Das heißt, Goods to Person."
+    },
+    {
+      "start": 1436.59,
+      "end": 1437.27,
+      "text": "Krass."
+    },
+    {
+      "start": 1437.31,
+      "end": 1438.27,
+      "text": "Das heißt, dass die quasi die"
+    },
+    {
+      "start": 1438.27,
+      "end": 1439.87,
+      "text": "Dinge, du musst nicht mehr so viel"
+    },
+    {
+      "start": 1439.87,
+      "end": 1440.99,
+      "text": "laufen als Mitarbeiter."
+    },
+    {
+      "start": 1440.99,
+      "end": 1442.23,
+      "text": "Und das Zeug kommt trotzdem"
+    },
+    {
+      "start": 1442.23,
+      "end": 1442.95,
+      "text": "schnell dann an die"
+    },
+    {
+      "start": 1442.95,
+      "end": 1444.39,
+      "text": "Übergabestelle."
+    },
+    {
+      "start": 1444.39,
+      "end": 1445.71,
+      "text": "Und Logos Robotics hat das"
+    },
+    {
+      "start": 1445.71,
+      "end": 1446.99,
+      "text": "großartig gemacht."
+    },
+    {
+      "start": 1446.99,
+      "end": 1447.67,
+      "text": "Die machen das auch."
+    },
+    {
+      "start": 1447.67,
+      "end": 1448.67,
+      "text": "Das ist so der Marktführer in"
+    },
+    {
+      "start": 1448.67,
+      "end": 1449.55,
+      "text": "diesem Bereich und Zebra"
+    },
+    {
+      "start": 1449.55,
+      "end": 1450.31,
+      "text": "will jetzt auf diesen Zug"
+    },
+    {
+      "start": 1450.31,
+      "end": 1451.23,
+      "text": "aufspringen."
+    },
+    {
+      "start": 1451.23,
+      "end": 1452.59,
+      "text": "Langsam kriegen sie, glaube"
+    },
+    {
+      "start": 1452.59,
+      "end": 1453.91,
+      "text": "ich, die Kurve, was ich so"
+    },
+    {
+      "start": 1453.91,
+      "end": 1456.15,
+      "text": "mitbekomme, was ich so sehe."
+    },
+    {
+      "start": 1456.15,
+      "end": 1456.83,
+      "text": "Ich weiß es nicht."
+    },
+    {
+      "start": 1456.83,
+      "end": 1457.31,
+      "text": "Ich glaube, ich lasse"
+    },
+    {
+      "start": 1457.31,
+      "end": 1458.95,
+      "text": "gleich nochmal eine Bombe"
+    },
+    {
+      "start": 1458.95,
+      "end": 1459.83,
+      "text": "platzen lassen zu der"
+    },
+    {
+      "start": 1459.83,
+      "end": 1460.75,
+      "text": "letzten Safari, die wir"
+    },
+    {
+      "start": 1460.75,
+      "end": 1462.07,
+      "text": "machen, ob das Ding hoch"
+    },
+    {
+      "start": 1462.07,
+      "end": 1462.83,
+      "text": "geht oder runter geht."
+    },
+    {
+      "start": 1462.83,
+      "end": 1465.07,
+      "text": "Ich hab jetzt,"
+    },
+    {
+      "start": 1465.07,
+      "end": 1466.67,
+      "text": "ich hab in der fälligen"
+    },
+    {
+      "start": 1466.67,
+      "end": 1468.67,
+      "text": "Sorgfalt gesagt, dass meine"
+    },
+    {
+      "start": 1468.67,
+      "end": 1471.23,
+      "text": "Inspiration, Insider,"
+    },
+    {
+      "start": 1471.23,
+      "end": 1472.35,
+      "text": "Informationen,"
+    },
+    {
+      "start": 1472.35,
+      "end": 1476.19,
+      "text": "dass ich einfach keine"
+    },
+    {
+      "start": 1476.19,
+      "end": 1479.07,
+      "text": "Inspiration mehr zu dem Stock"
+    },
+    {
+      "start": 1479.07,
+      "end": 1480.91,
+      "text": "habe, zu dem Stock und deshalb"
+    },
+    {
+      "start": 1480.91,
+      "end": 1482.19,
+      "text": "keine Aussage mehr dazu treffen"
+    },
+    {
+      "start": 1482.19,
+      "end": 1482.59,
+      "text": "kann."
+    },
+    {
+      "start": 1482.59,
+      "end": 1483.91,
+      "text": "Komme ich nachher nochmal zu,"
+    },
+    {
+      "start": 1483.91,
+      "end": 1486.55,
+      "text": "dass man halt quasi dadurch"
+    },
+    {
+      "start": 1486.55,
+      "end": 1487.55,
+      "text": "jetzt wieder neue Marktanteile"
+    },
+    {
+      "start": 1487.55,
+      "end": 1487.87,
+      "text": "erschließt."
+    },
+    {
+      "start": 1487.87,
+      "end": 1488.83,
+      "text": "Also das, was quasi für den"
+    },
+    {
+      "start": 1488.83,
+      "end": 1489.83,
+      "text": "Mitarbeiter produktiver gemacht"
+    },
+    {
+      "start": 1489.83,
+      "end": 1490.71,
+      "text": "hat, mit du kann jetzt gerne"
+    },
+    {
+      "start": 1490.71,
+      "end": 1491.51,
+      "text": "mit dem ganzen Kram was"
+    },
+    {
+      "start": 1491.51,
+      "end": 1492.35,
+      "text": "her machen."
+    },
+    {
+      "start": 1492.35,
+      "end": 1493.07,
+      "text": "Dass jetzt eben auch, dass"
+    },
+    {
+      "start": 1493.07,
+      "end": 1494.55,
+      "text": "die Robotik, würde ich sagen,"
+    },
+    {
+      "start": 1494.55,
+      "end": 1495.39,
+      "text": "wieder aufgeholt haben."
+    },
+    {
+      "start": 1495.39,
+      "end": 1495.83,
+      "text": "Das glaube ich erst mal"
+    },
+    {
+      "start": 1495.87,
+      "end": 1496.91,
+      "text": "ein positives Zeichen."
+    },
+    {
+      "start": 1496.91,
+      "end": 1497.91,
+      "text": "Aber auch da gibt es natürlich"
+    },
+    {
+      "start": 1497.91,
+      "end": 1499.43,
+      "text": "Player und einen, der aus"
+    },
+    {
+      "start": 1499.43,
+      "end": 1500.87,
+      "text": "wirklich allen bekannt ist,"
+    },
+    {
+      "start": 1500.87,
+      "end": 1501.79,
+      "text": "steht ja auch in der fälligen"
+    },
+    {
+      "start": 1501.79,
+      "end": 1505.55,
+      "text": "Sorgfalt drin, Amazon."
+    },
+    {
+      "start": 1505.55,
+      "end": 1507.35,
+      "text": "Amazon ist der größte Nutzer"
+    },
+    {
+      "start": 1507.35,
+      "end": 1509.19,
+      "text": "und Hersteller von mobilen"
+    },
+    {
+      "start": 1509.19,
+      "end": 1510.67,
+      "text": "Robotern."
+    },
+    {
+      "start": 1510.67,
+      "end": 1512.23,
+      "text": "Eine Million Roboter haben"
+    },
+    {
+      "start": 1512.23,
+      "end": 1514.35,
+      "text": "die ausgerollt."
+    },
+    {
+      "start": 1514.35,
+      "end": 1515.19,
+      "text": "Eine Million, das musst du"
+    },
+    {
+      "start": 1515.19,
+      "end": 1515.79,
+      "text": "mal vorstellen."
+    },
+    {
+      "start": 1515.79,
+      "end": 1517.79,
+      "text": "Also die haben wirklich,"
+    },
+    {
+      "start": 1517.79,
+      "end": 1519.31,
+      "text": "die haben in ihren, die haben"
+    },
+    {
+      "start": 1519.31,
+      "end": 1520.39,
+      "text": "mal verschiedene Arten von"
+    },
+    {
+      "start": 1520.39,
+      "end": 1522.67,
+      "text": "Distributionszentren."
+    },
+    {
+      "start": 1522.67,
+      "end": 1523.39,
+      "text": "Und das kann ich offen"
+    },
+    {
+      "start": 1523.39,
+      "end": 1524.19,
+      "text": "sagen, weil das auch selber"
+    },
+    {
+      "start": 1524.19,
+      "end": 1526.91,
+      "text": "so publizieren."
+    },
+    {
+      "start": 1526.91,
+      "end": 1528.03,
+      "text": "Und die größte Sorte, das"
+    },
+    {
+      "start": 1528.03,
+      "end": 1529.31,
+      "text": "sind Space Shuttles, die heißen"
+    },
+    {
+      "start": 1529.31,
+      "end": 1531.39,
+      "text": "ARS, das sind Amazon"
+    },
+    {
+      "start": 1531.39,
+      "end": 1533.11,
+      "text": "Robotics Sortables."
+    },
+    {
+      "start": 1533.11,
+      "end": 1534.03,
+      "text": "Und da gibt es nicht so viele"
+    },
+    {
+      "start": 1534.03,
+      "end": 1534.75,
+      "text": "von, da gibt es glaube ich in"
+    },
+    {
+      "start": 1534.75,
+      "end": 1537.27,
+      "text": "Europa nur 52 von."
+    },
+    {
+      "start": 1537.27,
+      "end": 1540.15,
+      "text": "Und das sind Lager auf 3"
+    },
+    {
+      "start": 1540.15,
+      "end": 1542.15,
+      "text": "beziehungsweise 4 Etagen."
+    },
+    {
+      "start": 1542.15,
+      "end": 1544.03,
+      "text": "Du hast nur im Erdgeschoss"
+    },
+    {
+      "start": 1544.03,
+      "end": 1546.47,
+      "text": "Leute und im Obergeschoss"
+    },
+    {
+      "start": 1546.47,
+      "end": 1547.71,
+      "text": "hast du auf dem Großteil"
+    },
+    {
+      "start": 1547.71,
+      "end": 1549.15,
+      "text": "der Fläche Roboter, die"
+    },
+    {
+      "start": 1549.15,
+      "end": 1549.79,
+      "text": "hin und her fahren."
+    },
+    {
+      "start": 1549.79,
+      "end": 1551.27,
+      "text": "Die quasi regale, voll"
+    },
+    {
+      "start": 1551.27,
+      "end": 1552.67,
+      "text": "mit Zeug, da ist kein"
+    },
+    {
+      "start": 1552.67,
+      "end": 1553.67,
+      "text": "Kram drin ohne Ende."
+    },
+    {
+      "start": 1553.67,
+      "end": 1555.55,
+      "text": "Die sind 2,5 Meter hoch."
+    },
+    {
+      "start": 1555.55,
+      "end": 1556.23,
+      "text": "Und die werden natürlich die"
+    },
+    {
+      "start": 1556.23,
+      "end": 1558.07,
+      "text": "Gegend gefahren von diesen"
+    },
+    {
+      "start": 1558.07,
+      "end": 1559.31,
+      "text": "Plattformen, von diesen Roboter,"
+    },
+    {
+      "start": 1559.31,
+      "end": 1560.67,
+      "text": "die von QR-Code zu QR-Code"
+    },
+    {
+      "start": 1560.67,
+      "end": 1561.27,
+      "text": "fahren."
+    },
+    {
+      "start": 1561.27,
+      "end": 1562.35,
+      "text": "Und die machen nichts anderes,"
+    },
+    {
+      "start": 1562.35,
+      "end": 1563.75,
+      "text": "als dass sie den Leuten,"
+    },
+    {
+      "start": 1563.75,
+      "end": 1565.23,
+      "text": "die am Ende des Ganges"
+    },
+    {
+      "start": 1565.23,
+      "end": 1567.59,
+      "text": "stehen, das Regal in die"
+    },
+    {
+      "start": 1567.59,
+      "end": 1568.95,
+      "text": "richtige Richtung gedreht"
+    },
+    {
+      "start": 1568.95,
+      "end": 1570.03,
+      "text": "hinhalten, dann geht ein"
+    },
+    {
+      "start": 1570.03,
+      "end": 1571.55,
+      "text": "Lichtstrahl von oben an"
+    },
+    {
+      "start": 1571.55,
+      "end": 1572.55,
+      "text": "und zeigt den Mitarbeiter,"
+    },
+    {
+      "start": 1572.55,
+      "end": 1573.39,
+      "text": "wo er hingeleifen muss."
+    },
+    {
+      "start": 1573.39,
+      "end": 1574.15,
+      "text": "Und der packt das dann in"
+    },
+    {
+      "start": 1574.15,
+      "end": 1574.99,
+      "text": "ein Paket und dann kommt es"
+    },
+    {
+      "start": 1574.99,
+      "end": 1578.19,
+      "text": "beim On-Chall an."
+    },
+    {
+      "start": 1578.19,
+      "end": 1579.23,
+      "text": "Das ist wirklich, also das"
+    },
+    {
+      "start": 1579.23,
+      "end": 1579.87,
+      "text": "musst du dir überlegen."
+    },
+    {
+      "start": 1579.87,
+      "end": 1581.23,
+      "text": "Und in einem ARS haben die"
+    },
+    {
+      "start": 1581.23,
+      "end": 1582.67,
+      "text": "irgendwas zwischen 3- bis 5.000"
+    },
+    {
+      "start": 1582.67,
+      "end": 1583.99,
+      "text": "von diesen Dinger."
+    },
+    {
+      "start": 1583.99,
+      "end": 1584.99,
+      "text": "Und diese Teile sind auf dem"
+    },
+    {
+      "start": 1584.99,
+      "end": 1586.39,
+      "text": "Boden, Grundfläche, sind die"
+    },
+    {
+      "start": 1586.39,
+      "end": 1587.99,
+      "text": "50- bis 60.000 Quadratmeter"
+    },
+    {
+      "start": 1587.99,
+      "end": 1588.75,
+      "text": "groß."
+    },
+    {
+      "start": 1588.75,
+      "end": 1589.31,
+      "text": "Du musst dir mal vorstellen,"
+    },
+    {
+      "start": 1589.31,
+      "end": 1590.79,
+      "text": "auf 3.000, 180.000"
+    },
+    {
+      "start": 1590.79,
+      "end": 1593.71,
+      "text": "Quadratmeter Lagerfläche."
+    },
+    {
+      "start": 1593.71,
+      "end": 1594.91,
+      "text": "Und halt extrem optimierter"
+    },
+    {
+      "start": 1594.91,
+      "end": 1595.35,
+      "text": "durch."
+    },
+    {
+      "start": 1595.35,
+      "end": 1595.91,
+      "text": "Also du hast jetzt nicht"
+    },
+    {
+      "start": 1595.91,
+      "end": 1597.03,
+      "text": "irgendwie fixe Hochregale,"
+    },
+    {
+      "start": 1597.03,
+      "end": 1598.11,
+      "text": "die da stehen und leer sind,"
+    },
+    {
+      "start": 1598.11,
+      "end": 1599.35,
+      "text": "sondern du hast halt in jedem"
+    },
+    {
+      "start": 1599.35,
+      "end": 1600.31,
+      "text": "von diesen Regalen,"
+    },
+    {
+      "start": 1600.31,
+      "end": 1602.07,
+      "text": "da hast du Bleitcreme,"
+    },
+    {
+      "start": 1602.07,
+      "end": 1603.95,
+      "text": "da hast du Bleistifte,"
+    },
+    {
+      "start": 1603.95,
+      "end": 1605.19,
+      "text": "dann hast du, keine Ahnung,"
+    },
+    {
+      "start": 1605.19,
+      "end": 1606.67,
+      "text": "was man halt sonst so kauft"
+    },
+    {
+      "start": 1606.67,
+      "end": 1608.79,
+      "text": "bei Amazon."
+    },
+    {
+      "start": 1608.79,
+      "end": 1609.75,
+      "text": "Und halt so optimiert,"
+    },
+    {
+      "start": 1609.75,
+      "end": 1610.35,
+      "text": "dass die diese Dinger"
+    },
+    {
+      "start": 1610.35,
+      "end": 1610.95,
+      "text": "das bringen."
+    },
+    {
+      "start": 1610.95,
+      "end": 1611.83,
+      "text": "Und die Geschichte hinter"
+    },
+    {
+      "start": 1611.91,
+      "end": 1613.03,
+      "text": "dieser Robotik, und das ist"
+    },
+    {
+      "start": 1613.03,
+      "end": 1613.87,
+      "text": "vielleicht auch ganz lustig"
+    },
+    {
+      "start": 1613.87,
+      "end": 1615.39,
+      "text": "für die Zuhörer,"
+    },
+    {
+      "start": 1615.39,
+      "end": 1615.99,
+      "text": "das ist eine Firma, die"
+    },
+    {
+      "start": 1615.99,
+      "end": 1617.23,
+      "text": "ursprünglich Kiva Robotics"
+    },
+    {
+      "start": 1617.23,
+      "end": 1617.99,
+      "text": "hieß."
+    },
+    {
+      "start": 1617.99,
+      "end": 1618.59,
+      "text": "Das war eine kleine"
+    },
+    {
+      "start": 1618.59,
+      "end": 1620.39,
+      "text": "amerikanische Firma."
+    },
+    {
+      "start": 1620.39,
+      "end": 1622.95,
+      "text": "Und die haben mit Amazon"
+    },
+    {
+      "start": 1622.95,
+      "end": 1623.59,
+      "text": "halt gelieböigelt."
+    },
+    {
+      "start": 1623.59,
+      "end": 1624.35,
+      "text": "Und Amazon fand die auch"
+    },
+    {
+      "start": 1624.35,
+      "end": 1624.79,
+      "text": "ganz cool."
+    },
+    {
+      "start": 1624.79,
+      "end": 1625.75,
+      "text": "Haben gesagt, ja super"
+    },
+    {
+      "start": 1625.75,
+      "end": 1626.71,
+      "text": "Geschichte."
+    },
+    {
+      "start": 1626.71,
+      "end": 1627.51,
+      "text": "Und die wurden dann von"
+    },
+    {
+      "start": 1627.51,
+      "end": 1629.03,
+      "text": "Amazon auf einen Schlag,"
+    },
+    {
+      "start": 1629.03,
+      "end": 1631.31,
+      "text": "nachdem die getestet wurden"
+    },
+    {
+      "start": 1631.31,
+      "end": 1633.07,
+      "text": "und die gekauft."
+    },
+    {
+      "start": 1633.07,
+      "end": 1634.19,
+      "text": "Wild West Style."
+    },
+    {
+      "start": 1634.19,
+      "end": 1635.31,
+      "text": "Einfach gesagt, OK,"
+    },
+    {
+      "start": 1635.31,
+      "end": 1636.47,
+      "text": "ja, wie viel wollte haben?"
+    },
+    {
+      "start": 1636.47,
+      "end": 1638.23,
+      "text": "Hier, mach mal."
+    },
+    {
+      "start": 1638.23,
+      "end": 1641.03,
+      "text": "Und was ist dann passiert?"
+    },
+    {
+      "start": 1641.03,
+      "end": 1642.23,
+      "text": "Das Witzige ist nämlich,"
+    },
+    {
+      "start": 1642.23,
+      "end": 1643.19,
+      "text": "dass Kiva natürlich auch"
+    },
+    {
+      "start": 1643.19,
+      "end": 1644.75,
+      "text": "noch andere Kunden als Amazon"
+    },
+    {
+      "start": 1644.75,
+      "end": 1645.59,
+      "text": "hatte."
+    },
+    {
+      "start": 1645.59,
+      "end": 1647.35,
+      "text": "Die wurden aber für 775 Millionen"
+    },
+    {
+      "start": 1647.35,
+      "end": 1648.47,
+      "text": "2012 wurden die gekauft."
+    },
+    {
+      "start": 1648.47,
+      "end": 1649.47,
+      "text": "Aber Kiva hatte schon andere"
+    },
+    {
+      "start": 1649.47,
+      "end": 1650.87,
+      "text": "Kunden."
+    },
+    {
+      "start": 1650.87,
+      "end": 1652.43,
+      "text": "Und was ist dann passiert?"
+    },
+    {
+      "start": 1652.43,
+      "end": 1653.23,
+      "text": "Amazon hat von jetzt auf"
+    },
+    {
+      "start": 1653.23,
+      "end": 1654.87,
+      "text": "gleich gesagt, 2012."
+    },
+    {
+      "start": 1654.87,
+      "end": 1655.71,
+      "text": "Kein Bock mehr."
+    },
+    {
+      "start": 1655.71,
+      "end": 1656.23,
+      "text": "Wir machen keine"
+    },
+    {
+      "start": 1656.23,
+      "end": 1656.91,
+      "text": "anderen Kunden mehr."
+    },
+    {
+      "start": 1656.91,
+      "end": 1657.99,
+      "text": "Kiva gleich als sonst."
+    },
+    {
+      "start": 1657.99,
+      "end": 1659.43,
+      "text": "Und hat Support für alle"
+    },
+    {
+      "start": 1659.43,
+      "end": 1660.27,
+      "text": "anderen Kunden abgekündigt."
+    },
+    {
+      "start": 1660.27,
+      "end": 1661.03,
+      "text": "Von jetzt auf gleich."
+    },
+    {
+      "start": 1661.03,
+      "end": 1661.71,
+      "text": "Perfekt."
+    },
+    {
+      "start": 1661.71,
+      "end": 1662.95,
+      "text": "OK."
+    },
+    {
+      "start": 1662.95,
+      "end": 1663.83,
+      "text": "Super, ne?"
+    },
+    {
+      "start": 1663.83,
+      "end": 1664.03,
+      "text": "Ja."
+    },
+    {
+      "start": 1664.03,
+      "end": 1665.03,
+      "text": "Da war Schluss."
+    },
+    {
+      "start": 1665.03,
+      "end": 1666.27,
+      "text": "Und dann war es halt so"
+    },
+    {
+      "start": 1666.27,
+      "end": 1667.15,
+      "text": "weit, dass einfach Kunden"
+    },
+    {
+      "start": 1667.15,
+      "end": 1667.75,
+      "text": "gesagt haben, was machen"
+    },
+    {
+      "start": 1667.75,
+      "end": 1668.03,
+      "text": "wir jetzt?"
+    },
+    {
+      "start": 1668.03,
+      "end": 1669.11,
+      "text": "Und aus dieser Geschichte"
+    },
+    {
+      "start": 1669.11,
+      "end": 1669.63,
+      "text": "ist dann Locos"
+    },
+    {
+      "start": 1669.63,
+      "end": 1670.15,
+      "text": "entstanden."
+    },
+    {
+      "start": 1670.19,
+      "end": 1671.95,
+      "text": "Locos klingt nach Klo."
+    },
+    {
+      "start": 1671.95,
+      "end": 1672.71,
+      "text": "Ist aber nicht Klo."
+    },
+    {
+      "start": 1672.71,
+      "end": 1674.63,
+      "text": "Ist wirklich vernünftige."
+    },
+    {
+      "start": 1674.63,
+      "end": 1675.47,
+      "text": "Funktioniert wirklich gut."
+    },
+    {
+      "start": 1675.47,
+      "end": 1676.31,
+      "text": "Und auch die Planen, übrigens"
+    },
+    {
+      "start": 1676.31,
+      "end": 1677.47,
+      "text": "ein IPO, soweit ich weiß."
+    },
+    {
+      "start": 1677.47,
+      "end": 1679.35,
+      "text": "OK."
+    },
+    {
+      "start": 1679.35,
+      "end": 1680.23,
+      "text": "Die haben halt tatsächlich"
+    },
+    {
+      "start": 1680.23,
+      "end": 1682.15,
+      "text": "dieses Kiva genommen und"
+    },
+    {
+      "start": 1682.15,
+      "end": 1684.03,
+      "text": "anders gedacht, weitergedacht"
+    },
+    {
+      "start": 1684.03,
+      "end": 1685.63,
+      "text": "eben auf E-Commerce-Plattformen."
+    },
+    {
+      "start": 1685.63,
+      "end": 1686.71,
+      "text": "Also heute fahren die Dinger"
+    },
+    {
+      "start": 1686.71,
+      "end": 1688.43,
+      "text": "bei DAXA im Lager."
+    },
+    {
+      "start": 1688.43,
+      "end": 1690.27,
+      "text": "Die fahren bei"
+    },
+    {
+      "start": 1690.27,
+      "end": 1692.27,
+      "text": "ja, allen möglichen großen"
+    },
+    {
+      "start": 1692.27,
+      "end": 1693.47,
+      "text": "Logistikern, die man so"
+    },
+    {
+      "start": 1693.47,
+      "end": 1695.51,
+      "text": "kennt, 3PLs."
+    },
+    {
+      "start": 1695.51,
+      "end": 1696.11,
+      "text": "Wer ist das denn?"
+    },
+    {
+      "start": 1696.11,
+      "end": 1697.75,
+      "text": "DAXA, Kühne und Nagel."
+    },
+    {
+      "start": 1697.75,
+      "end": 1698.83,
+      "text": "Also alle, die eben für"
+    },
+    {
+      "start": 1698.87,
+      "end": 1700.87,
+      "text": "E-Commerce-Plattformen oder wen"
+    },
+    {
+      "start": 1700.87,
+      "end": 1702.59,
+      "text": "auch immer Shopify-Lager-Fäche"
+    },
+    {
+      "start": 1702.59,
+      "end": 1703.71,
+      "text": "bereitstellen, fährt eigentlich"
+    },
+    {
+      "start": 1703.71,
+      "end": 1704.71,
+      "text": "in Locos."
+    },
+    {
+      "start": 1704.71,
+      "end": 1705.95,
+      "text": "Weil die jetzt extrem flexibel"
+    },
+    {
+      "start": 1705.95,
+      "end": 1707.51,
+      "text": "sind, extrem schnell."
+    },
+    {
+      "start": 1707.51,
+      "end": 1708.51,
+      "text": "Zeitsparen."
+    },
+    {
+      "start": 1708.51,
+      "end": 1710.59,
+      "text": "Und ja, aber witzigerweise"
+    },
+    {
+      "start": 1710.59,
+      "end": 1713.39,
+      "text": "Kiva für 775 Minuten gekauft."
+    },
+    {
+      "start": 1713.39,
+      "end": 1714.59,
+      "text": "Eine Million Roboter ausgerollt."
+    },
+    {
+      "start": 1714.59,
+      "end": 1716.31,
+      "text": "Das heißt, pro Roboter,"
+    },
+    {
+      "start": 1716.31,
+      "end": 1717.15,
+      "text": "wenn man nur den Kaufpreis"
+    },
+    {
+      "start": 1717.15,
+      "end": 1718.11,
+      "text": "anguckt, hat Amazon"
+    },
+    {
+      "start": 1718.11,
+      "end": 1718.63,
+      "text": "dann ein ganz schönes"
+    },
+    {
+      "start": 1718.63,
+      "end": 1721.47,
+      "text": "Fäbchen gestorgen."
+    },
+    {
+      "start": 1721.47,
+      "end": 1722.83,
+      "text": "Also Keto Holst zum Beispiel,"
+    },
+    {
+      "start": 1722.83,
+      "end": 1724.63,
+      "text": "die hat 2023 voraus"
+    },
+    {
+      "start": 1724.63,
+      "end": 1726.23,
+      "text": "gesagt, dass in 2030,"
+    },
+    {
+      "start": 1726.23,
+      "end": 1727.79,
+      "text": "also im Jahr 2030,"
+    },
+    {
+      "start": 1727.83,
+      "end": 1729.27,
+      "text": "dass Amazon mehr Roboter"
+    },
+    {
+      "start": 1729.27,
+      "end": 1731.23,
+      "text": "im Lager haben wird als Menschen."
+    },
+    {
+      "start": 1731.23,
+      "end": 1733.67,
+      "text": "Was aber wahrscheinlich,"
+    },
+    {
+      "start": 1733.67,
+      "end": 1734.67,
+      "text": "was die Schätzungen denken,"
+    },
+    {
+      "start": 1734.67,
+      "end": 1736.55,
+      "text": "wahrscheinlich heute schon der Fall ist."
+    },
+    {
+      "start": 1736.55,
+      "end": 1738.19,
+      "text": "Also was heute in jedem Amazon"
+    },
+    {
+      "start": 1738.19,
+      "end": 1739.39,
+      "text": "Lager, also zumindest in den großen"
+    },
+    {
+      "start": 1739.39,
+      "end": 1741.59,
+      "text": "ARS ist, hast du mehr von diesen"
+    },
+    {
+      "start": 1741.59,
+      "end": 1742.99,
+      "text": "Tiefelbüchsen und die rumfahren"
+    },
+    {
+      "start": 1742.99,
+      "end": 1745.19,
+      "text": "als Leute, die da arbeiten."
+    },
+    {
+      "start": 1745.19,
+      "end": 1746.35,
+      "text": "Das ist schon ganz schön krass,"
+    },
+    {
+      "start": 1746.35,
+      "end": 1747.35,
+      "text": "finde ich."
+    },
+    {
+      "start": 1747.35,
+      "end": 1748.67,
+      "text": "Das ist richtig heftig, ja."
+    },
+    {
+      "start": 1748.67,
+      "end": 1750.31,
+      "text": "Ja, die Frage ist"
+    },
+    {
+      "start": 1750.31,
+      "end": 1751.99,
+      "text": "wie, keine Ahnung, wir werden"
+    },
+    {
+      "start": 1751.99,
+      "end": 1752.67,
+      "text": "wieder alle fetter."
+    },
+    {
+      "start": 1752.67,
+      "end": 1753.51,
+      "text": "Das heißt, lange auf"
+    },
+    {
+      "start": 1753.51,
+      "end": 1754.39,
+      "text": "Duvon Nord ist, oder was?"
+    },
+    {
+      "start": 1754.39,
+      "end": 1757.47,
+      "text": "Keiner bewegt sich mehr."
+    },
+    {
+      "start": 1757.51,
+      "end": 1758.59,
+      "text": "Ich hab damals noch in Edeka"
+    },
+    {
+      "start": 1758.59,
+      "end": 1759.87,
+      "text": "lange die getränklichsten selber"
+    },
+    {
+      "start": 1759.87,
+      "end": 1761.87,
+      "text": "geschleppt, du."
+    },
+    {
+      "start": 1763.19,
+      "end": 1764.31,
+      "text": "Muss ich nicht ins Fitnessstudio"
+    },
+    {
+      "start": 1764.31,
+      "end": 1765.47,
+      "text": "gehen, aber dafür konnte ich mich"
+    },
+    {
+      "start": 1765.47,
+      "end": 1766.71,
+      "text": "auch nicht duschen."
+    },
+    {
+      "start": 1766.71,
+      "end": 1768.07,
+      "text": "Ja, das stimmt, das stimmt."
+    },
+    {
+      "start": 1768.07,
+      "end": 1771.51,
+      "text": "Das ist für den Finanzler schlecht."
+    },
+    {
+      "start": 1771.51,
+      "end": 1772.15,
+      "text": "Wenn ich noch eine Dusche"
+    },
+    {
+      "start": 1772.15,
+      "end": 1773.31,
+      "text": "eingebaut hätte, dann wäre das"
+    },
+    {
+      "start": 1773.31,
+      "end": 1775.35,
+      "text": "das Freie Gletschungsfinanzen."
+    },
+    {
+      "start": 1775.35,
+      "end": 1776.19,
+      "text": "Ja, es kommt nur beim"
+    },
+    {
+      "start": 1776.19,
+      "end": 1777.99,
+      "text": "Pfand in der Pfandflaschenabteilung."
+    },
+    {
+      "start": 1777.99,
+      "end": 1778.91,
+      "text": "Da konntest du ab und zu"
+    },
+    {
+      "start": 1778.91,
+      "end": 1780.71,
+      "text": "so eine halblehre getränkte"
+    },
+    {
+      "start": 1780.71,
+      "end": 1781.79,
+      "text": "Dose, die über den Kopf hießen."
+    },
+    {
+      "start": 1781.79,
+      "end": 1784.59,
+      "text": "Das war schön."
+    },
+    {
+      "start": 1784.59,
+      "end": 1786.03,
+      "text": "Du mit 16, das war"
+    },
+    {
+      "start": 1786.03,
+      "end": 1787.67,
+      "text": "so ein hartes Digitaler."
+    },
+    {
+      "start": 1787.67,
+      "end": 1788.99,
+      "text": "Ja, da sparsst ihr noch mehr Geld,"
+    },
+    {
+      "start": 1788.99,
+      "end": 1789.59,
+      "text": "weil du wirst auch keine"
+    },
+    {
+      "start": 1789.59,
+      "end": 1790.35,
+      "text": "Freundin haben."
+    },
+    {
+      "start": 1790.35,
+      "end": 1792.07,
+      "text": "Richtig, das ist ja wieder"
+    },
+    {
+      "start": 1792.07,
+      "end": 1793.71,
+      "text": "ein Sparer, der noch hochgetrieben."
+    },
+    {
+      "start": 1793.71,
+      "end": 1796.31,
+      "text": "Ihr habt es hier zuerst gehört."
+    },
+    {
+      "start": 1796.31,
+      "end": 1797.27,
+      "text": "Ja, Edeka kann ja auch"
+    },
+    {
+      "start": 1797.27,
+      "end": 1798.31,
+      "text": "keine WKN kaufen."
+    },
+    {
+      "start": 1798.31,
+      "end": 1799.35,
+      "text": "Das ist ja scheiße."
+    },
+    {
+      "start": 1799.35,
+      "end": 1801.83,
+      "text": "Ja, das ist langweilig hier."
+    },
+    {
+      "start": 1801.83,
+      "end": 1802.71,
+      "text": "Ja, das ist echt doof."
+    },
+    {
+      "start": 1802.71,
+      "end": 1803.91,
+      "text": "Guck mal, alle, die Geld verdienen"
+    },
+    {
+      "start": 1803.91,
+      "end": 1804.75,
+      "text": "bei uns im Land, die kann man"
+    },
+    {
+      "start": 1804.75,
+      "end": 1805.07,
+      "text": "allen nicht."
+    },
+    {
+      "start": 1805.07,
+      "end": 1805.83,
+      "text": "Bosch kann man keine"
+    },
+    {
+      "start": 1805.83,
+      "end": 1806.91,
+      "text": "Aktien kaufen, man kann"
+    },
+    {
+      "start": 1806.91,
+      "end": 1808.31,
+      "text": "keine Aktien von Sieg kaufen."
+    },
+    {
+      "start": 1808.31,
+      "end": 1809.03,
+      "text": "Siehst du mal, so ist die"
+    },
+    {
+      "start": 1809.03,
+      "end": 1809.95,
+      "text": "scheiße."
+    },
+    {
+      "start": 1809.95,
+      "end": 1811.35,
+      "text": "Echt langweilig."
+    },
+    {
+      "start": 1811.35,
+      "end": 1812.71,
+      "text": "Aber echt eng."
+    },
+    {
+      "start": 1812.79,
+      "end": 1814.03,
+      "text": "Mai, oh, Mai, oh, Mai."
+    },
+    {
+      "start": 1814.03,
+      "end": 1815.71,
+      "text": "Aber du hast nur Sachen für mich."
+    },
+    {
+      "start": 1815.71,
+      "end": 1817.27,
+      "text": "Du, ich weiß nicht, ich hab"
+    },
+    {
+      "start": 1817.27,
+      "end": 1818.19,
+      "text": "eben, glaube ich, schneller geredet,"
+    },
+    {
+      "start": 1818.19,
+      "end": 1819.47,
+      "text": "als ich das sonst mache."
+    },
+    {
+      "start": 1819.47,
+      "end": 1820.91,
+      "text": "Wie viel haben wir denn jetzt?"
+    },
+    {
+      "start": 1820.91,
+      "end": 1822.07,
+      "text": "Ich hab eine halbe Stunde"
+    },
+    {
+      "start": 1822.07,
+      "end": 1823.47,
+      "text": "hier Qualitätskontent voll."
+    },
+    {
+      "start": 1823.47,
+      "end": 1824.23,
+      "text": "Sonst labere ich ja nur"
+    },
+    {
+      "start": 1824.23,
+      "end": 1825.35,
+      "text": "und stelle dumme Fragen."
+    },
+    {
+      "start": 1825.35,
+      "end": 1826.35,
+      "text": "Darf ich mal auf Fragen"
+    },
+    {
+      "start": 1826.35,
+      "end": 1827.19,
+      "text": "antworten?"
+    },
+    {
+      "start": 1827.19,
+      "end": 1828.47,
+      "text": "Eben, eben, eben, jetzt."
+    },
+    {
+      "start": 1828.47,
+      "end": 1829.79,
+      "text": "Und ich hab extra nicht viele"
+    },
+    {
+      "start": 1829.79,
+      "end": 1830.67,
+      "text": "Fragen gestellt, weil ich"
+    },
+    {
+      "start": 1830.67,
+      "end": 1831.79,
+      "text": "einfach reden lassen wollte,"
+    },
+    {
+      "start": 1831.79,
+      "end": 1833.75,
+      "text": "weil es war so spannend teilweise."
+    },
+    {
+      "start": 1833.75,
+      "end": 1834.87,
+      "text": "Also wirklich mal den ganzen"
+    },
+    {
+      "start": 1834.87,
+      "end": 1835.75,
+      "text": "Einbring in diese ganze"
+    },
+    {
+      "start": 1835.75,
+      "end": 1836.63,
+      "text": "Szene zu kriegen."
+    },
+    {
+      "start": 1836.63,
+      "end": 1837.15,
+      "text": "Vor allem, ich bin ja"
+    },
+    {
+      "start": 1837.15,
+      "end": 1838.23,
+      "text": "komplett fachfremd."
+    },
+    {
+      "start": 1838.23,
+      "end": 1838.91,
+      "text": "Und ich glaube, viele"
+    },
+    {
+      "start": 1838.91,
+      "end": 1839.91,
+      "text": "dazuhör sind wahrscheinlich"
+    },
+    {
+      "start": 1839.91,
+      "end": 1841.27,
+      "text": "auch fachfremd,"
+    },
+    {
+      "start": 1841.27,
+      "end": 1842.59,
+      "text": "was es da alles für Player gibt."
+    },
+    {
+      "start": 1842.59,
+      "end": 1844.87,
+      "text": "Ist doch ganz interessant."
+    },
+    {
+      "start": 1844.87,
+      "end": 1846.47,
+      "text": "Ja, ich meine, es ist irgendwie"
+    },
+    {
+      "start": 1846.47,
+      "end": 1847.23,
+      "text": "es ist irgendwie wieder"
+    },
+    {
+      "start": 1847.23,
+      "end": 1848.83,
+      "text": "so ein unsichtbarer Teil"
+    },
+    {
+      "start": 1848.83,
+      "end": 1850.07,
+      "text": "der der Wirt für viele."
+    },
+    {
+      "start": 1850.07,
+      "end": 1851.47,
+      "text": "Wie ich meine,"
+    },
+    {
+      "start": 1851.47,
+      "end": 1852.91,
+      "text": "ich meine, wie gesagt, bestellt"
+    },
+    {
+      "start": 1852.91,
+      "end": 1854.11,
+      "text": "es immer so, das wird geliefert"
+    },
+    {
+      "start": 1854.11,
+      "end": 1855.19,
+      "text": "oder auch auf irgendeinem"
+    },
+    {
+      "start": 1855.19,
+      "end": 1856.99,
+      "text": "sonstigen Portal."
+    },
+    {
+      "start": 1856.99,
+      "end": 1858.15,
+      "text": "Und durch wie viele Hände"
+    },
+    {
+      "start": 1858.15,
+      "end": 1858.95,
+      "text": "so ein Paket geht,"
+    },
+    {
+      "start": 1858.95,
+      "end": 1860.03,
+      "text": "erst mal, bevor es produziert"
+    },
+    {
+      "start": 1860.03,
+      "end": 1861.07,
+      "text": "wird, was für Rohmaterial"
+    },
+    {
+      "start": 1861.07,
+      "end": 1861.99,
+      "text": "da drin ist."
+    },
+    {
+      "start": 1861.99,
+      "end": 1863.39,
+      "text": "Das sind halt Sachen, die wissen"
+    },
+    {
+      "start": 1863.39,
+      "end": 1864.83,
+      "text": "haben wir nicht auf dem Schirm."
+    },
+    {
+      "start": 1864.83,
+      "end": 1865.55,
+      "text": "Und ich meine, da gibt es"
+    },
+    {
+      "start": 1865.55,
+      "end": 1866.83,
+      "text": "halt ganz viele Firmen,"
+    },
+    {
+      "start": 1866.83,
+      "end": 1867.71,
+      "text": "die davon profitieren,"
+    },
+    {
+      "start": 1867.71,
+      "end": 1868.35,
+      "text": "dass eben das Zeug"
+    },
+    {
+      "start": 1868.35,
+      "end": 1869.15,
+      "text": "transportiert werden muss,"
+    },
+    {
+      "start": 1869.15,
+      "end": 1870.55,
+      "text": "eingelagert wir auch."
+    },
+    {
+      "start": 1870.63,
+      "end": 1872.55,
+      "text": "Und ja, ich finde das"
+    },
+    {
+      "start": 1872.55,
+      "end": 1873.31,
+      "text": "ich finde es irgendwie spannend."
+    },
+    {
+      "start": 1873.31,
+      "end": 1874.47,
+      "text": "Das ist irgendwie ein"
+    },
+    {
+      "start": 1874.47,
+      "end": 1875.51,
+      "text": "ganz interessanter,"
+    },
+    {
+      "start": 1875.51,
+      "end": 1877.11,
+      "text": "ganz interessanter Teil."
+    },
+    {
+      "start": 1877.11,
+      "end": 1879.19,
+      "text": "Und ich glaube, als nächstes,"
+    },
+    {
+      "start": 1879.19,
+      "end": 1880.91,
+      "text": "was man sich mal überlegen könnte,"
+    },
+    {
+      "start": 1880.91,
+      "end": 1882.11,
+      "text": "aber das ist halt akzentächtig"
+    },
+    {
+      "start": 1882.11,
+      "end": 1883.75,
+      "text": "auch eher mäßig spannend,"
+    },
+    {
+      "start": 1883.75,
+      "end": 1885.07,
+      "text": "sind die ganzen Logistiker."
+    },
+    {
+      "start": 1885.07,
+      "end": 1886.07,
+      "text": "Das wäre vielleicht mal eine"
+    },
+    {
+      "start": 1886.07,
+      "end": 1887.47,
+      "text": "andere Folge wert irgendwann,"
+    },
+    {
+      "start": 1887.47,
+      "end": 1888.63,
+      "text": "dass wir uns mal mit den"
+    },
+    {
+      "start": 1888.63,
+      "end": 1889.59,
+      "text": "Lammenden hinsetzen"
+    },
+    {
+      "start": 1889.59,
+      "end": 1891.15,
+      "text": "und uns angucken,"
+    },
+    {
+      "start": 1891.15,
+      "end": 1892.79,
+      "text": "die Welt der Logistik,"
+    },
+    {
+      "start": 1892.79,
+      "end": 1893.67,
+      "text": "was es da so zu tun gibt."
+    },
+    {
+      "start": 1893.67,
+      "end": 1894.39,
+      "text": "Weil ich meine, da gibt es die"
+    },
+    {
+      "start": 1894.39,
+      "end": 1895.43,
+      "text": "Riesenplayer, da gibt es die"
+    },
+    {
+      "start": 1895.43,
+      "end": 1897.07,
+      "text": "FedEx, die DHL, die UPS."
+    },
+    {
+      "start": 1897.07,
+      "end": 1898.35,
+      "text": "Also wirklich die"
+    },
+    {
+      "start": 1898.35,
+      "end": 1899.47,
+      "text": "Capp-Dienstleister, die"
+    },
+    {
+      "start": 1899.47,
+      "end": 1900.51,
+      "text": "hauptsächlich Pakete"
+    },
+    {
+      "start": 1900.51,
+      "end": 1901.99,
+      "text": "zustellen in der Größe."
+    },
+    {
+      "start": 1901.99,
+      "end": 1903.39,
+      "text": "Aber es gibt halt auch Unternehmen"
+    },
+    {
+      "start": 1903.39,
+      "end": 1904.19,
+      "text": "wie"
+    },
+    {
+      "start": 1904.19,
+      "end": 1906.15,
+      "text": "Dev in Frankreich,"
+    },
+    {
+      "start": 1906.15,
+      "end": 1907.39,
+      "text": "die keine Ahnung,"
+    },
+    {
+      "start": 1907.39,
+      "end": 1909.03,
+      "text": "wie viele Milliarden mit"
+    },
+    {
+      "start": 1909.03,
+      "end": 1909.99,
+      "text": "Cue-Transporten machen"
+    },
+    {
+      "start": 1909.99,
+      "end": 1911.83,
+      "text": "oder DAXA oder"
+    },
+    {
+      "start": 1911.83,
+      "end": 1912.75,
+      "text": "ID-Logistics."
+    },
+    {
+      "start": 1912.75,
+      "end": 1913.63,
+      "text": "Also ich meine, diese ganzen"
+    },
+    {
+      "start": 1913.63,
+      "end": 1914.43,
+      "text": "Firmen, die sind"
+    },
+    {
+      "start": 1914.43,
+      "end": 1915.43,
+      "text": "tatsächlich auch häufig"
+    },
+    {
+      "start": 1915.43,
+      "end": 1916.83,
+      "text": "börsengelistet."
+    },
+    {
+      "start": 1916.83,
+      "end": 1917.55,
+      "text": "Aber die verdienen halt"
+    },
+    {
+      "start": 1917.55,
+      "end": 1918.23,
+      "text": "tatsächlich,"
+    },
+    {
+      "start": 1918.23,
+      "end": 1919.91,
+      "text": "aber das ist auch wieder"
+    },
+    {
+      "start": 1919.91,
+      "end": 1920.59,
+      "text": "gut für Bauernstraße,"
+    },
+    {
+      "start": 1920.59,
+      "end": 1921.59,
+      "text": "die verdienen kein Geld."
+    },
+    {
+      "start": 1921.59,
+      "end": 1922.67,
+      "text": "Also lang"
+    },
+    {
+      "start": 1922.67,
+      "end": 1923.51,
+      "text": "müssen wir eigentlich alle"
+    },
+    {
+      "start": 1923.51,
+      "end": 1925.19,
+      "text": "dann auf jeden Fall bulisch"
+    },
+    {
+      "start": 1925.19,
+      "end": 1925.91,
+      "text": "komplett."
+    },
+    {
+      "start": 1925.91,
+      "end": 1926.55,
+      "text": "Obwohl wir die jetzt"
+    },
+    {
+      "start": 1926.55,
+      "end": 1927.27,
+      "text": "alle automatisieren,"
+    },
+    {
+      "start": 1927.27,
+      "end": 1928.03,
+      "text": "verdienen sie vielleicht"
+    },
+    {
+      "start": 1928.07,
+      "end": 1928.75,
+      "text": "irgendetwas Geld."
+    },
+    {
+      "start": 1930.75,
+      "end": 1932.19,
+      "text": "Das muss mal aufpassen, ja."
+    },
+    {
+      "start": 1932.67,
+      "end": 1933.75,
+      "text": "Ja, ja, nicht, dass wir zu früh"
+    },
+    {
+      "start": 1933.75,
+      "end": 1935.35,
+      "text": "einsteigen."
+    },
+    {
+      "start": 1935.35,
+      "end": 1936.31,
+      "text": "Genau, am Ende machen wir"
+    },
+    {
+      "start": 1936.31,
+      "end": 1936.95,
+      "text": "noch Geld."
+    },
+    {
+      "start": 1936.95,
+      "end": 1938.31,
+      "text": "Stimmt, das wär's schlimm."
+    },
+    {
+      "start": 1940.03,
+      "end": 1940.71,
+      "text": "Ja."
+    },
+    {
+      "start": 1941.39,
+      "end": 1941.99,
+      "text": "Cool."
+    },
+    {
+      "start": 1941.99,
+      "end": 1943.11,
+      "text": "Na gut, dann, Ravitz, vielen"
+    },
+    {
+      "start": 1943.11,
+      "end": 1944.03,
+      "text": "Dank, dass du da warst."
+    },
+    {
+      "start": 1944.03,
+      "end": 1944.67,
+      "text": "Noch irgendwelche"
+    },
+    {
+      "start": 1944.67,
+      "end": 1946.11,
+      "text": "Läsenportdios sagen willst."
+    },
+    {
+      "start": 1947.99,
+      "end": 1949.27,
+      "text": "Ich hab mir diesen Mambu"
+    },
+    {
+      "start": 1949.27,
+      "end": 1951.31,
+      "text": "Amumbo in der Sommer-Edition"
+    },
+    {
+      "start": 1951.31,
+      "end": 1952.27,
+      "text": "Hebel 5 mal angeholt."
+    },
+    {
+      "start": 1952.27,
+      "end": 1953.35,
+      "text": "Der ist nicht cool."
+    },
+    {
+      "start": 1953.35,
+      "end": 1954.47,
+      "text": "Der ist geil geworden, ne?"
+    },
+    {
+      "start": 1954.47,
+      "end": 1956.15,
+      "text": "Da hat Ben, Ben, Ben,"
+    },
+    {
+      "start": 1956.15,
+      "end": 1957.07,
+      "text": "Ben hatte Lorin richtig"
+    },
+    {
+      "start": 1957.07,
+      "end": 1958.15,
+      "text": "was rausgehauen."
+    },
+    {
+      "start": 1958.15,
+      "end": 1959.47,
+      "text": "Muss ich echt sagen, also ich"
+    },
+    {
+      "start": 1959.47,
+      "end": 1960.79,
+      "text": "hört's tatsächlich noch,"
+    },
+    {
+      "start": 1960.79,
+      "end": 1962.07,
+      "text": "noch lieber höre ich den ganzen"
+    },
+    {
+      "start": 1962.07,
+      "end": 1963.79,
+      "text": "normalen Mambu Amumbo,"
+    },
+    {
+      "start": 1963.79,
+      "end": 1964.59,
+      "text": "weil der einfach super"
+    },
+    {
+      "start": 1964.59,
+      "end": 1965.59,
+      "text": "entspannt ist."
+    },
+    {
+      "start": 1965.87,
+      "end": 1966.27,
+      "text": "Ja."
+    },
+    {
+      "start": 1966.27,
+      "end": 1967.03,
+      "text": "Denn der ist letztens einfach"
+    },
+    {
+      "start": 1967.03,
+      "end": 1968.03,
+      "text": "in meiner Playlist aufgetauscht"
+    },
+    {
+      "start": 1968.03,
+      "end": 1968.95,
+      "text": "für meine Frau im Urlaub"
+    },
+    {
+      "start": 1968.95,
+      "end": 1969.63,
+      "text": "und irgendwann hat"
+    },
+    {
+      "start": 1969.63,
+      "end": 1971.11,
+      "text": "normal meine Playlist."
+    },
+    {
+      "start": 1971.11,
+      "end": 1972.55,
+      "text": "Dann kam Mambu Amumbo"
+    },
+    {
+      "start": 1972.55,
+      "end": 1973.27,
+      "text": "bei mir in die Playlist,"
+    },
+    {
+      "start": 1973.27,
+      "end": 1973.71,
+      "text": "weil ich halt den"
+    },
+    {
+      "start": 1973.71,
+      "end": 1974.99,
+      "text": "tatsächlich relativ oft höre."
+    },
+    {
+      "start": 1975.87,
+      "end": 1976.67,
+      "text": "Und normalerweise,"
+    },
+    {
+      "start": 1976.67,
+      "end": 1977.71,
+      "text": "wenn irgendwie"
+    },
+    {
+      "start": 1977.71,
+      "end": 1978.39,
+      "text": "keine Grünbeile"
+    },
+    {
+      "start": 1978.39,
+      "end": 1979.07,
+      "text": "Prism kommen,"
+    },
+    {
+      "start": 1979.07,
+      "end": 1979.91,
+      "text": "gibt sie immer"
+    },
+    {
+      "start": 1979.91,
+      "end": 1981.07,
+      "text": "bei Mambu Amumbo nicht."
+    },
+    {
+      "start": 1982.35,
+      "end": 1982.79,
+      "text": "Wie das so, dass"
+    },
+    {
+      "start": 1982.79,
+      "end": 1983.59,
+      "text": "wär ein normales Lied."
+    },
+    {
+      "start": 1986.19,
+      "end": 1986.71,
+      "text": "Geil."
+    },
+    {
+      "start": 1988.07,
+      "end": 1989.23,
+      "text": "Fitt und Reich will sie nicht"
+    },
+    {
+      "start": 1989.23,
+      "end": 1989.79,
+      "text": "hören."
+    },
+    {
+      "start": 1989.79,
+      "end": 1990.95,
+      "text": "Panzer Tier will sie nicht"
+    },
+    {
+      "start": 1990.95,
+      "end": 1991.55,
+      "text": "hören."
+    },
+    {
+      "start": 1991.55,
+      "end": 1993.23,
+      "text": "Rache Hebel mag sie nicht."
+    },
+    {
+      "start": 1993.23,
+      "end": 1994.03,
+      "text": "Was ist das denn?"
+    },
+    {
+      "start": 1995.11,
+      "end": 1995.79,
+      "text": "Eibs Volk."
+    },
+    {
+      "start": 1998.55,
+      "end": 1999.67,
+      "text": "Siehst du auch wieder"
+    },
+    {
+      "start": 1999.67,
+      "end": 2001.55,
+      "text": "ein Finanzen Thema, ne?"
+    },
+    {
+      "start": 2001.55,
+      "end": 2002.95,
+      "text": "Keine Fonds."
+    },
+    {
+      "start": 2002.95,
+      "end": 2003.79,
+      "text": "Schass du besser eure"
+    },
+    {
+      "start": 2003.79,
+      "end": 2004.95,
+      "text": "Sparkote und du kannst grün"
+    },
+    {
+      "start": 2004.95,
+      "end": 2005.83,
+      "text": "bei Schließung und Urhe."
+    },
+    {
+      "start": 2007.87,
+      "end": 2009.43,
+      "text": "Ohne gestört zu werden."
+    },
+    {
+      "start": 2009.43,
+      "end": 2010.67,
+      "text": "Richtig, genau."
+    },
+    {
+      "start": 2012.55,
+      "end": 2013.79,
+      "text": "Vielen Dank, dass du da warst."
+    },
+    {
+      "start": 2014.83,
+      "end": 2016.11,
+      "text": "Alle, die zugehört haben."
+    },
+    {
+      "start": 2016.11,
+      "end": 2017.35,
+      "text": "Vielen Dank, dass ihr zuhört."
+    },
+    {
+      "start": 2017.35,
+      "end": 2018.83,
+      "text": "Jeden Donnerstag eine neue Folge"
+    },
+    {
+      "start": 2018.83,
+      "end": 2020.31,
+      "text": "in ewig erliebe euer Munchella."
+    },
+    {
+      "start": 2046.11,
+      "end": 2047.63,
+      "text": "Gewinne im Ent."
+    },
+    {
+      "start": 2047.63,
+      "end": 2049.23,
+      "text": "Vergiss die Bedenken."
+    },
+    {
+      "start": 2049.23,
+      "end": 2053.74,
+      "text": "Vertrau den Trenn."
+    },
+    {
+      "start": 2053.74,
+      "end": 2054.9,
+      "text": "Analysisch."
+    },
+    {
+      "start": 2054.9,
+      "end": 2056.62,
+      "text": "Nick, Schnack, alles egal."
+    },
+    {
+      "start": 2056.62,
+      "end": 2058.02,
+      "text": "Nur lang auf Deck."
+    },
+    {
+      "start": 2058.02,
+      "end": 2059.66,
+      "text": "24, 7, 3."
+    },
+    {
+      "start": 2059.66,
+      "end": 2062.18,
+      "text": "Vom A65 Tage Gewinn."
+    },
+    {
+      "start": 2062.18,
+      "end": 2063.38,
+      "text": "Nass, Dachs, immer Land,"
+    },
+    {
+      "start": 2063.38,
+      "end": 2064.54,
+      "text": "Freitag, immer Grün."
+    },
+    {
+      "start": 2064.54,
+      "end": 2065.86,
+      "text": "So ist es bekannt."
+    },
+    {
+      "start": 2065.86,
+      "end": 2067.34,
+      "text": "Grün, bei Schließung."
+    },
+    {
+      "start": 2067.34,
+      "end": 2068.42,
+      "text": "Mein Markenzeichen."
+    },
+    {
+      "start": 2068.42,
+      "end": 2070.22,
+      "text": "Diamanten in der Hand."
+    },
+    {
+      "start": 2070.22,
+      "end": 2071.3,
+      "text": "Börse so sanft."
+    },
+    {
+      "start": 2071.3,
+      "end": 2072.54,
+      "text": "Antomatenzeichen."
+    },
+    {
+      "start": 2072.54,
+      "end": 2074.06,
+      "text": "Diamanten in der Hörse."
+    },
+    {
+      "start": 2074.06,
+      "end": 2075.3,
+      "text": "So simpel."
+    },
+    {
+      "start": 2075.3,
+      "end": 2076.14,
+      "text": "Long auf Deck."
+    },
+    {
+      "start": 2076.14,
+      "end": 2078.22,
+      "text": "Die Form ist still."
+    },
+    {
+      "start": 2078.26,
+      "end": 2079.66,
+      "text": "Grün, bei Schließung."
+    },
+    {
+      "start": 2079.66,
+      "end": 2083.06,
+      "text": "Mein Credo Angst und Zweifel verweht."
+    },
+    {
+      "start": 2083.06,
+      "end": 2084.82,
+      "text": "Schatz, tanzen, Takt."
+    },
+    {
+      "start": 2084.82,
+      "end": 2087.06,
+      "text": "Kurse, fliegen Gewinne immens."
+    },
+    {
+      "start": 2087.06,
+      "end": 2088.66,
+      "text": "Vergiss die Bedenken."
+    },
+    {
+      "start": 2088.66,
+      "end": 2093.19,
+      "text": "Vertrau den Trenn."
+    },
+    {
+      "start": 2093.19,
+      "end": 2094.43,
+      "text": "Analysisch."
+    },
+    {
+      "start": 2094.43,
+      "end": 2096.11,
+      "text": "Nick, Schnack, alles egal."
+    },
+    {
+      "start": 2096.11,
+      "end": 2097.55,
+      "text": "Nur lang auf Deck."
+    },
+    {
+      "start": 2097.55,
+      "end": 2099.15,
+      "text": "24, 7, 3."
+    },
+    {
+      "start": 2099.15,
+      "end": 2100.51,
+      "text": "Vom Ent."
+    },
+    {
+      "start": 2100.51,
+      "end": 2143.97,
+      "text": "Niesisch, Nick, Schnack."
+    },
+    {
+      "start": 2143.97,
+      "end": 2144.97,
+      "text": "Alles egal."
+    },
+    {
+      "start": 2144.97,
+      "end": 2147.49,
+      "text": "Nur lang auf."
+    },
+    {
+      "start": 2147.49,
+      "end": 2148.89,
+      "text": "Marken im Anlauf."
+    },
+    {
+      "start": 2148.89,
+      "end": 2150.33,
+      "text": "Vom Kompagnas."
+    },
+    {
+      "start": 2150.33,
+      "end": 2151.77,
+      "text": "Nass, Dachs, immer Land,"
+    },
+    {
+      "start": 2151.77,
+      "end": 2152.85,
+      "text": "Freitag, immer Grün."
+    },
+    {
+      "start": 2152.89,
+      "end": 2153.85,
+      "text": "Perfekt."
+    },
+    {
+      "start": 2153.85,
+      "end": 2155.57,
+      "text": "Grün, bei Schließung."
+    },
+    {
+      "start": 2155.57,
+      "end": 2157.49,
+      "text": "Börse so simpel."
+    },
+    {
+      "start": 2157.49,
+      "end": 2159.01,
+      "text": "Long auf Deck."
+    },
+    {
+      "start": 2159.01,
+      "end": 2160.41,
+      "text": "Die Form ist still."
+    },
+    {
+      "start": 2160.41,
+      "end": 2162.09,
+      "text": "Grün, bei Schließung."
+    },
+    {
+      "start": 2162.09,
+      "end": 2165.29,
+      "text": "Mein Credo Angst und Zweifel verweht."
+    },
+    {
+      "start": 2165.29,
+      "end": 2167.01,
+      "text": "Schatz, tanzen, Takt."
+    },
+    {
+      "start": 2167.01,
+      "end": 2169.29,
+      "text": "Kurse, fliegen Gewinne immens."
+    },
+    {
+      "start": 2169.29,
+      "end": 2170.93,
+      "text": "Vergiss die Bedenken."
+    },
+    {
+      "start": 2170.93,
+      "end": 2172.53,
+      "text": "Vertrau den Trenn."
+    }
+  ]
+}

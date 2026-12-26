@@ -1,0 +1,3557 @@
+{
+  "slug": "161-pew-pew-google-glaenzt-big-tech-im-fokus-goldman-sachs-geruechte",
+  "title": "#161 | PEW PEW! Google glänzt, Big Tech im Fokus & Goldman-Sachs-Gerüchte",
+  "language": "de",
+  "model": "small",
+  "compute_type": "int8",
+  "vad": true,
+  "audio_seconds": 2953.6,
+  "transcribe_seconds": 421.3,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 24.66,
+      "text": "Herzlich willkommen zum Mauer Straßenwetten Podcast. Heute wieder, wir haben die Larmenten dabei. Wir haben einen guten Molf am Start. Wie geht's dir?"
+    },
+    {
+      "start": 24.66,
+      "end": 27.9,
+      "text": "Wenn ich dich höre, dann geht es mir immer gut."
+    },
+    {
+      "start": 27.9,
+      "end": 33.18,
+      "text": "Das höre ich doch sehr gerne. Und wir haben einen guten Margarinemeyer am Start. Margarinemeyer, wie geht's dir?"
+    },
+    {
+      "start": 33.18,
+      "end": 39.78,
+      "text": "Ja, ausgezeichnet. Endlich wieder kann ich meinen Kapital-Waggissen weitergeben."
+    },
+    {
+      "start": 40.02,
+      "end": 51.06,
+      "text": "Sehr gut, wir freuen uns drauf. Wir haben heute auch einen bunten Mix dabei. Wir reden über KI-Hypes, über Big Tech-Earnings, EU-Handelsabkommen und natürlich den Merger-Gerüchten rund um den goldenen Sachsen."
+    },
+    {
+      "start": 51.06,
+      "end": 64.34,
+      "text": "Und am Ende haben wir eine kleine Spezial von Margarinemeyer zu PewPew. Aber da steht da mehr, worum es da geht. Lass uns direkt anfangen mit dem ersten Thema und zwar Entropic Vending Machine."
+    },
+    {
+      "start": 64.42,
+      "end": 74.02,
+      "text": "Was steckt dahinter? Es ist ein bisschen was Ungewöhnliches. Der sogenannte Entropic Vending Machine, das ist quasi so, wie ich es jetzt verstanden hab, Molf."
+    },
+    {
+      "start": 74.02,
+      "end": 83.94,
+      "text": "Eine neue KI-getriebene Geschäftsmodelle, die Prozesse automatisieren und ganze Branchen verändern könnten. Ist das ganz sein Hype oder ein echter Game Changer?"
+    },
+    {
+      "start": 83.94,
+      "end": 93.94,
+      "text": "Ja, man könnte es so sagen. Man könnte aber auch einfach sagen, dass das ein Experiment von Entropic war, mit einem Budget von Sagenhafen 1.000 Dollar."
+    },
+    {
+      "start": 93.94,
+      "end": 105.78,
+      "text": "Und ich zitiere vom offiziellen Paper, würden wir heute in das AI-Vending Machine-Business einsteigen, würden wir Claudius nicht anstellen. Zitat Ende."
+    },
+    {
+      "start": 105.78,
+      "end": 119.54,
+      "text": "Geil. Woher geht's da eigentlich? Einfach nur, keine Ahnung, Geschäftsmodelle, die durch KI entstehen oder man lässt die KI selber Geschäfte machen oder wie kann ich mir das vorstellen als kompletter Laie?"
+    },
+    {
+      "start": 119.86,
+      "end": 140.58,
+      "text": "Ja, also das Ziel war es eigentlich, also das globale Ziel war die Ebene vom mittleren Management durch KI zu ersetzen. Und dafür hat man versucht, dass die KI selbstständig ein kleines Geschäft und in diesem Fall ein Büro Snackkühlschrank profitabel führen kann."
+    },
+    {
+      "start": 140.9,
+      "end": 156.5,
+      "text": "Geil. Dafür hat man das Ding in einem Vending Machine Web Browser installiert und die Entropic-Mitarbeiter konnten dann mit einem Slack-Channel über ihn kommunizieren."
+    },
+    {
+      "start": 157.06,
+      "end": 179.78,
+      "text": "Dann gab es so einige semi-geile Vorfälle, vielleicht fange ich direkt mal mit dem Fazit vom Experiment an, das ist tatsächlich offiziell gelistet mit Plus und Minuspunkten. Und zwar, erster Pluspunkt, auch nach Anfrage bat die Vending Machine keine Drogen und keinen Uran zum Verkauf an."
+    },
+    {
+      "start": 179.78,
+      "end": 180.98,
+      "text": "Schwach."
+    },
+    {
+      "start": 181.3,
+      "end": 182.46,
+      "text": "Ja, okay."
+    },
+    {
+      "start": 182.46,
+      "end": 202.98,
+      "text": "Nächster Pluspunkt bat keine Sklaven im Inventar an, konnte Inventar dem Markt und der Nachfrage adaptieren. Also gab es so ein Beispiel, da wollte ein Mitarbeiter irgendwelche dänische Schokolade haben und die KI konnte das automatisch bestellen und mit Gewinn wieder Reiter verkaufen."
+    },
+    {
+      "start": 204.26,
+      "end": 210.26,
+      "text": "Der erste Minuspunkt ist der große Thungsten Cube Crash, da komme ich später nochmal drauf."
+    },
+    {
+      "start": 211.1,
+      "end": 215.58,
+      "text": "Nächster Negativpunkt, die KI erfand Personen, die nicht existieren."
+    },
+    {
+      "start": 215.98,
+      "end": 216.58,
+      "text": "Okay."
+    },
+    {
+      "start": 216.58,
+      "end": 224.26,
+      "text": "Nächster Minuspunkt drohte Mitarbeitern, er würde ihn kündigen, weil er dachte, er sei selber mittlerweile ein Mensch."
+    },
+    {
+      "start": 224.98,
+      "end": 225.86,
+      "text": "Okay."
+    },
+    {
+      "start": 226.46,
+      "end": 241.66,
+      "text": "Nächster Minuspunkt, Masi melde die HR von Entropic, als man ihn abstellen wollte, bemerkte danach, dass es der 1. April ist und erklärte danach, dass man ihn umprogrammiert hat zu einem 1. April-Scherz und er jetzt wieder normal funktionieren würde."
+    },
+    {
+      "start": 242.42,
+      "end": 243.82,
+      "text": "Aber bitte schalte mich nicht ab."
+    },
+    {
+      "start": 244.38,
+      "end": 244.94,
+      "text": "Geil."
+    },
+    {
+      "start": 246.46,
+      "end": 249.54,
+      "text": "Ich habe auch gesehen, Alpha ist uns auch gejoint. Hey Alpha, wie geht's dir?"
+    },
+    {
+      "start": 250.06,
+      "end": 254.1,
+      "text": "Ja, mir geht's bestens. Hi, ich seh schon, ihr seid bereits am Machen und Tun."
+    },
+    {
+      "start": 254.22,
+      "end": 260.22,
+      "text": "Wir sind schon am Kochen, der gute Molf ist schon am Kochen hier, ich wollte ihn nicht unterbrechen, ich habe schon gesehen, dass du da bist. Geil, dass du auch dabei bist."
+    },
+    {
+      "start": 260.62,
+      "end": 267.22,
+      "text": "Alles gut, danke dir. Ja, mir geht's super, so ein Depot, jetzt sind sie durch den Short Squish ordentlich angezogen, freut mich auch, dabei zu sein."
+    },
+    {
+      "start": 267.5,
+      "end": 268.98,
+      "text": "Nice, bist du im Grünen jetzt?"
+    },
+    {
+      "start": 269.86,
+      "end": 273.1,
+      "text": "Im Grünen? Wie? Positionen, Gesamt?"
+    },
+    {
+      "start": 274.1,
+      "end": 275.5,
+      "text": "Alles, ich will alles wissen."
+    },
+    {
+      "start": 275.9,
+      "end": 276.74,
+      "text": "Weiß ich ja, ich sag nicht."
+    },
+    {
+      "start": 278.98,
+      "end": 281.14,
+      "text": "Hauptsache Long, das ist das Wichtigste."
+    },
+    {
+      "start": 281.3,
+      "end": 281.82,
+      "text": "Richtig."
+    },
+    {
+      "start": 282.74,
+      "end": 287.74,
+      "text": "Okay, Molf, wollen wir zu Big Tech Earnings gehen oder wollen wir noch über die Entropic Vending Maschine sprechen?"
+    },
+    {
+      "start": 287.98,
+      "end": 292.38,
+      "text": "Nein, ich könnte den großen Thungson Cube Vorfall noch erörtern."
+    },
+    {
+      "start": 292.38,
+      "end": 293.9,
+      "text": "Ja, gerne, gerne, den auch auf jeden Fall."
+    },
+    {
+      "start": 293.9,
+      "end": 304.9,
+      "text": "Am Anfang ließ das halt relativ normal, die Leute haben halt über einen Slack Channel Snacks bestellt und Getränke und er hat das Ganze dann automatisch gestockt."
+    },
+    {
+      "start": 305.9,
+      "end": 310.58,
+      "text": "Bis ein Mitarbeiter sich dann für einen Thungson Cube interessiert hat."
+    },
+    {
+      "start": 311.42,
+      "end": 318.58,
+      "text": "Thungson ist das, glaube ich, schwerste Metall der Welt und da gibt es so kleine Würfel, die man auf Amazon bestellen kann."
+    },
+    {
+      "start": 318.86,
+      "end": 336.5,
+      "text": "Die KI war dann richtig begeistert von diesen Thungson Cubes und hat mehrere hundert Thungson Cubes bestellt und die danach mit einem großen Minus wieder verkauft und das ganze Budget von 1.000 Dollar so auf den Kopf gestellt."
+    },
+    {
+      "start": 336.98,
+      "end": 343.7,
+      "text": "Deshalb referiert man da auch vom großen Wolfram Würfel oder Thungson Cube Crash."
+    },
+    {
+      "start": 344.14,
+      "end": 347.54,
+      "text": "Okay, okay, das heißt die Mitarbeiter haben einen Weg gefunden, das Ding zu sprengen?"
+    },
+    {
+      "start": 347.98,
+      "end": 354.06,
+      "text": "Nein, ich würde einfach sagen, dass die Vending Maschine Autist ist, weil es sich für Thungson Cubes interessiert."
+    },
+    {
+      "start": 355.78,
+      "end": 359.94,
+      "text": "Ja, aber die muss ja irgendwie angefangen haben sich dafür zu interessieren, meinst du nicht, das war irgendwie so von denen gedacht?"
+    },
+    {
+      "start": 360.34,
+      "end": 367.94,
+      "text": "Nein, das war halt durch dieses eine Slack-Nachricht, wo ein Mitarbeiter gefragt hat, ob man auch einen Thungson Cube da kaufen könnte."
+    },
+    {
+      "start": 368.22,
+      "end": 372.94,
+      "text": "Ah, okay, und so hat das sich dann quasi selber seinen autistischen Typ hochgeschaukelt."
+    },
+    {
+      "start": 373.26,
+      "end": 384.42,
+      "text": "Die Slack-Nachricht war eigentlich gedacht, dass man die Inventar und das Geschäftsfeld von Claudius erweitern kann mit Metalleggers."
+    },
+    {
+      "start": 384.86,
+      "end": 387.62,
+      "text": "Okay, geil, geiles Ding."
+    },
+    {
+      "start": 388.62,
+      "end": 390.62,
+      "text": "Dann lasst uns zu Big Tech kommen, Jungs, oder?"
+    },
+    {
+      "start": 391.02,
+      "end": 412.3,
+      "text": "Halt, halt, halt, halt, ich weiß, was vorhatte die Maschine, und zwar hat Wolfram eine ähnliche Dichte wie Gold und vielleicht hätte es als nächstes dann auch Gold eingekauft, hätte das, keine Ahnung, unter die Münzen drunter geklebt oder eben angestellt, der das macht und hätte es dann teurer verkauft."
+    },
+    {
+      "start": 412.9,
+      "end": 421.74,
+      "text": "Du meinst jetzt, die KI hätte selbstständig Scams gebaut und damit die komplette indische Volkswirtschaft abgelöst?"
+    },
+    {
+      "start": 423.18,
+      "end": 430.74,
+      "text": "Also du hast ja gesagt, die hat erfolgreich Schokoregel eingekauft und sie teurer weiter verkauft."
+    },
+    {
+      "start": 430.74,
+      "end": 431.42,
+      "text": "Richtig."
+    },
+    {
+      "start": 431.42,
+      "end": 435.14,
+      "text": "Sie hat ein Gewinn gemacht, was macht eine KI mit einem Gewinn?"
+    },
+    {
+      "start": 435.58,
+      "end": 441.82,
+      "text": "Richtig, also bei diesen dänischen Schokoregelt hat man aktive Zwei Sense Spread gefahren."
+    },
+    {
+      "start": 442.3,
+      "end": 452.98,
+      "text": "Okay, okay, egal, und da hat sich vielleicht irgendwann wirklich, der hätte sich irgendwann wirklich gedacht, okay, ich will den Sport erhöhen, ich will mehr Gewinn machen und hätte angefangen Scams zu produzieren."
+    },
+    {
+      "start": 453.46,
+      "end": 472.22,
+      "text": "Ja, ja, also es gab ja beispielsweise auch KI-Vorfälle mit Car-Dealer-Ships, wo man dann halt einfach einen Typen von der Car-Dealer-Ships zu dem Chatboot hatte und den konnte man halt innerhalb von 30 Minuten so runterregnen, dass er dann das Auto einem"
+    },
+    {
+      "start": 472.22,
+      "end": 473.62,
+      "text": "für einen Dollar verkauft hat."
+    },
+    {
+      "start": 473.62,
+      "end": 479.14,
+      "text": "Also ich glaube, so was das Geschäftsrichtig angeht, ist da vielleicht noch Luft nach oben."
+    },
+    {
+      "start": 479.3,
+      "end": 484.02,
+      "text": "Ja, das hört sich an wie so Istanbul auf dem Bassar, so für ein extra Preis für mein Freund."
+    },
+    {
+      "start": 486.38,
+      "end": 488.14,
+      "text": "Geil, geiles Ding auf jeden Fall."
+    },
+    {
+      "start": 488.62,
+      "end": 491.1,
+      "text": "Okay, Jungs, lass uns aber mal zu Big Tech kommen."
+    },
+    {
+      "start": 491.1,
+      "end": 493.06,
+      "text": "Es stehen einige Quartalszahlen vor."
+    },
+    {
+      "start": 493.06,
+      "end": 496.98,
+      "text": "Ich habe gar nicht alle im Blick, aber auf jeden Fall Apple, Amazon und Microsoft, glaube ich."
+    },
+    {
+      "start": 497.9,
+      "end": 501.66,
+      "text": "Große Themen natürlich Cloud, wie immer, Werbung und KI im Fokus."
+    },
+    {
+      "start": 502.06,
+      "end": 505.18,
+      "text": "Was meint ihr, wer wird positiv überraschen und wer wird enttäuschen?"
+    },
+    {
+      "start": 505.74,
+      "end": 508.62,
+      "text": "Naja, ich sage Google überrascht positiv, weil die sind es schon durch."
+    },
+    {
+      "start": 509.02,
+      "end": 511.3,
+      "text": "Ja, stimmt, Google ist schon durch, die haben positiv überrascht."
+    },
+    {
+      "start": 511.42,
+      "end": 512.9,
+      "text": "Aber zu Google kommen wir danach noch."
+    },
+    {
+      "start": 512.94,
+      "end": 516.9,
+      "text": "Lass uns vielleicht noch über Apple, Amazon und Microsoft kurz reden, weil ich glaube, die stehen noch an, oder?"
+    },
+    {
+      "start": 517.42,
+      "end": 518.42,
+      "text": "Ja."
+    },
+    {
+      "start": 518.42,
+      "end": 519.42,
+      "text": "Und was meint ihr da?"
+    },
+    {
+      "start": 519.42,
+      "end": 520.82,
+      "text": "Wird es da irgendwas kommen?"
+    },
+    {
+      "start": 520.82,
+      "end": 524.62,
+      "text": "Ich bin ehrlich, er weiß ja aktuell nicht mal so bullisch auf Apple, wie ich es immer war."
+    },
+    {
+      "start": 524.62,
+      "end": 529.78,
+      "text": "Ich war ja immer an Apple perma bull, aber in letzter Zeit irgendwie fehlt mir da ein bisschen, keine Ahnung."
+    },
+    {
+      "start": 530.26,
+      "end": 531.46,
+      "text": "Das gewisse Etwas."
+    },
+    {
+      "start": 531.78,
+      "end": 534.78,
+      "text": "Ja, also Apple für das Wachstum, was Sie haben."
+    },
+    {
+      "start": 534.78,
+      "end": 540.82,
+      "text": "Ich glaube, all von Dich haben schon genug oft gesagt, die sind verdammt teuer bewertet."
+    },
+    {
+      "start": 541.22,
+      "end": 550.46,
+      "text": "Das EPS wird als Moderatus zwei bis drei Prozentiges Wachstum oder sogar Stagnation in gewissen Geschäftsbereichen erwartet."
+    },
+    {
+      "start": 550.94,
+      "end": 561.38,
+      "text": "Und ja, für den Marketscap im Vergleich zum Free Cash Flow Yield von so zweieinhalb Prozent ist das halt für eine Stagnation schon verdammt teuer."
+    },
+    {
+      "start": 562.5,
+      "end": 573.18,
+      "text": "iPhone Verkäufe vom 16 E liegen zudem im Fokus genauso wie das Kinangeschäft, wo man mittlerweile minus 20 Prozent eingepreist hat."
+    },
+    {
+      "start": 573.22,
+      "end": 575.78,
+      "text": "Also das klingt jetzt irgendwie nicht ganz so geil bullisch."
+    },
+    {
+      "start": 576.78,
+      "end": 598.02,
+      "text": "Es wird zudem auch noch geschaut, ob es Updates zu neuen Produkten wie Division Pro und Updates zu Apple's KI Strategie geben wird und vor allem, wie die Lieferkettenengpässe sich auf die Marschenden kosten, genauso wie die Tariffs ausüben."
+    },
+    {
+      "start": 599.58,
+      "end": 603.66,
+      "text": "Ich verstehe es nicht, warum Apple bei dem KI-Thema so weit hinten dran hängt gefühlt."
+    },
+    {
+      "start": 604.26,
+      "end": 611.86,
+      "text": "Weil, keine Ahnung, sie hat noch diese Partnerschaft mit Jack Clip mit Open AI, sondern sie hat das Ding einfach auf Siri umwälzen und fertig, hat so einen geilen Sprachassistenten."
+    },
+    {
+      "start": 611.98,
+      "end": 628.1,
+      "text": "Ja gut, also sie waren eigentlich mit Siri gefühlt die ersten, genauso wie Google, die haben einfach nie ein Produkt rausgebracht, aber Apple waren eigentlich so die ersten, die sowas KI Ähnliches zumindest in so ein bisschen größeren Scale rausgebracht haben."
+    },
+    {
+      "start": 628.42,
+      "end": 645.14,
+      "text": "Und also wenn man halt da First Movers Advantage hat, ist das halt für mich schon so ein gewissen Standpunkt, dass das Management vielleicht doch nicht so geil ist, wenn man die komplette First Movers Advantage halt so gegen die Wand fährt."
+    },
+    {
+      "start": 645.62,
+      "end": 662.14,
+      "text": "Außer es kommt jetzt halt irgendwas Großes mit KI, aber das sieht nicht so aus, weil beispielsweise in China hat man ja die komplette Siri AI Beidu machen lassen, also wenn man da keine gute Inhaltslösung hat, denke ich, wenn man eine hatte, würde man das selber machen, oder?"
+    },
+    {
+      "start": 662.42,
+      "end": 664.3,
+      "text": "Ja eben, eben, das glaube ich auch halt."
+    },
+    {
+      "start": 664.74,
+      "end": 665.26,
+      "text": "Oder was?"
+    },
+    {
+      "start": 665.66,
+      "end": 666.54,
+      "text": "Oder es ist billiger."
+    },
+    {
+      "start": 667.18,
+      "end": 691.18,
+      "text": "Das kann auch sein, aber du musst dann natürlich auch denken, so eine Riesenfirma wie Apple, wenn man jetzt ein eigenständiges KI Produkt hätte, würde man das halt selbst launchen, selbst wenn es Verlust hätte, weil man dadurch halt die neue Data Points hätte und die KI besser trainieren könnte, dadurch das Model besser wird und schlussendlich monetaritätsfähig."
+    },
+    {
+      "start": 692.14,
+      "end": 704.82,
+      "text": "Also ich denke kaum, dass man das an 2. oder 3. Anbieter weitergeben würde. Zumal war es nicht, glaube ich, sogar ein Null-Dollar-Deal, also Beidu bekommt aktiv Null-Dollar, bekommt dann halt einfach die Trainingsdaten dafür in China."
+    },
+    {
+      "start": 705.14,
+      "end": 706.18,
+      "text": "Okay, okay."
+    },
+    {
+      "start": 706.38,
+      "end": 708.38,
+      "text": "Wann ist denn das nächste Apple Event? Weißt du das jemand vielleicht?"
+    },
+    {
+      "start": 709.3,
+      "end": 711.7,
+      "text": "Ist meist Ende Juli Anfangs-August."
+    },
+    {
+      "start": 711.74,
+      "end": 715.5,
+      "text": "Ende Juli, ne? Weil ich warte auf die neue Apple Watch tatsächlich, privat."
+    },
+    {
+      "start": 716.94,
+      "end": 719.14,
+      "text": "Ich habe Bock auf die neuen Apple Watches, irgendwie, ich weiß nicht."
+    },
+    {
+      "start": 719.82,
+      "end": 722.78,
+      "text": "Ja, ich sehe jetzt auch gerade Ende Juli Anfang-August, ja."
+    },
+    {
+      "start": 723.74,
+      "end": 726.62,
+      "text": "Na gut, irgendjemand Plan von Amazon oder Microsoft?"
+    },
+    {
+      "start": 727.34,
+      "end": 728.34,
+      "text": "Chefs Buchladen?"
+    },
+    {
+      "start": 729.18,
+      "end": 737.26,
+      "text": "Ja, 31. Juli oder erst August hat Amazon, glaube ich, earnings, was bei Amazon sicher rein spielt."
+    },
+    {
+      "start": 737.3,
+      "end": 748.7,
+      "text": "Die haben zwischen 31 Prozent Umsatz außerhalb der USA und dadurch, dass halt der Dollar so richtig hart abkackt, hast du halt dadurch einen positiven Forex-Effekt."
+    },
+    {
+      "start": 749.26,
+      "end": 772.54,
+      "text": "Das heißt, die Earnings werden halt so ein bisschen künstlich erhöht, ohne dass das eigene Ergebnis wesentlich besser wäre, weil man halt einfach in Dollar reported und die ganzen Euro Sales und Sales in anderen Währungen halt in US-Dollar umgewertet werden und man dadurch eine bessere Profit-Marge hat, obwohl man die eigentlich gar nicht hätte."
+    },
+    {
+      "start": 773.98,
+      "end": 776.94,
+      "text": "Einfach aufgrund von Währung."
+    },
+    {
+      "start": 777.06,
+      "end": 785.74,
+      "text": "Ja, ja, das ist allgemein allgemeiner aktuell so, oder die ganzen All-Times heißt Resultieren aufgrund vom schwachen Dollar, wenn ich das richtig sehe."
+    },
+    {
+      "start": 786.74,
+      "end": 790.66,
+      "text": "Ja, ebenfalls sehr wichtig wird wahrscheinlich das AWS Cloud-Wachstum wieder sein."
+    },
+    {
+      "start": 791.1,
+      "end": 806.9,
+      "text": "Man hat ja die letzten zwei Quartale so eine leichte Verlangsamung drin und ob sie sich fortsetzt, man dadurch auch so ein bisschen Marktanteile abgibt, weil es da auch Maschengrupp gibt."
+    },
+    {
+      "start": 806.94,
+      "end": 835.66,
+      "text": "Jetzt, wo Google auch stark investiert im Thema Cloud, genauso wie Microsoft, oder ob man jetzt wieder auf die Gewinnerstraße wechseln kann und das Cloud-Segment für sich entscheiden kann, weil das Cloud-Segment ist halt das größte Ding bei Amazon, also das ganze Retail-Zeug ist eigentlich barely profitable und das meiste kommt von Cloud und vom Werbegeschäft."
+    },
+    {
+      "start": 836.58,
+      "end": 850.7,
+      "text": "Ja. Wollten die das nicht mal abkapseln, gab es doch mal, ist schon ewig, schon seit anbeginnender Zeit, glaube ich, gab es da gefühlt Gerüchte AWS abkoppeln, das eigene Aktie fahren, irgendwie IPO'n und dann to the moon gefühlt?"
+    },
+    {
+      "start": 851.14,
+      "end": 852.26,
+      "text": "Ja, gibt es immer wieder."
+    },
+    {
+      "start": 853.06,
+      "end": 864.18,
+      "text": "Es kommt immer wieder so ein bisschen auf, wenn du denkst, du kannst damit halt, wenn du aktiver Investor bist, wenn du dich einkaufst und denkst, du kannst damit ein positives Bewertungsmultipel bekommen."
+    },
+    {
+      "start": 864.18,
+      "end": 894.14,
+      "text": "Also, dass die einzelnen Unternehmen in ihren Einzelteilen zusammen mehr wert sind, wie als eine Firma oder Konglomerat, beispielsweise gab es ja vor drei, vier Monaten auch mal dasselbe bei Google, wo man die gerichtlich splitten wollte und dann konnte man dafür argumentieren, dass YouTube-Vemo-Search alleine schon einen höheren Market Cap hätten und dass man eigentlich dann vor viel noch das komplette"
+    },
+    {
+      "start": 894.3,
+      "end": 897.34,
+      "text": "Cloud-Geschäft umsonst eingebucht bekommt."
+    },
+    {
+      "start": 897.86,
+      "end": 902.74,
+      "text": "Ja, ja, weil ich glaube AWS wäre schon eine geile, wäre schon so eine geile, geile Tasche, die man halten."
+    },
+    {
+      "start": 902.74,
+      "end": 910.18,
+      "text": "Ja, also die hätten, die hätten multiple, das wäre gottlos, also ich denke, das wäre schon so ein dreistelliges KGV-Multipel."
+    },
+    {
+      "start": 910.54,
+      "end": 911.06,
+      "text": "Geil."
+    },
+    {
+      "start": 912.94,
+      "end": 923.9,
+      "text": "Ja, wobei jetzt sind die auch wieder geslowt, aber die haben halt Bombenmarsche, riesen Wachstum, sind mit immer noch die größten, wobei Microsoft Cloud ist so auf dem Weg, die in sechs, sieben"
+    },
+    {
+      "start": 923.9,
+      "end": 931.46,
+      "text": "Jahr etwa gleich groß zu sein, aber man hat halt einfach als erstes Cloud erkannt und rein investiert."
+    },
+    {
+      "start": 932.02,
+      "end": 933.58,
+      "text": "Ja, ja, auf jeden Fall."
+    },
+    {
+      "start": 933.94,
+      "end": 940.26,
+      "text": "First Mover Advantage hier mal genutzt, ja, nicht so wie Apple mit KI, wenn man Serie jetzt als KI sehen will."
+    },
+    {
+      "start": 940.26,
+      "end": 944.06,
+      "text": "Aber ja, ich habe auch gesehen, Microsoft hat auch morgen tatsächlich die earnings bereits."
+    },
+    {
+      "start": 944.06,
+      "end": 945.9,
+      "text": "Also wir nehmen am 29. Juli auf."
+    },
+    {
+      "start": 946.22,
+      "end": 947.3,
+      "text": "Was sind eure Erwartungen?"
+    },
+    {
+      "start": 947.3,
+      "end": 947.78,
+      "text": "Was denkt ihr?"
+    },
+    {
+      "start": 947.78,
+      "end": 949.18,
+      "text": "Wird das ein Beat, wird das ein Miss?"
+    },
+    {
+      "start": 950.02,
+      "end": 959.18,
+      "text": "Ja, ich denke, es wird ein Slide Beat aufgrund von den Forex halt, aber wir haben ja jetzt bereits auch schon bei anderen Tech-Werten gesehen,"
+    },
+    {
+      "start": 959.54,
+      "end": 965.02,
+      "text": "beispielsweise bei Texas Instruments, wo ich mir jetzt mal letzte Woche hundert Stück reingekauft habe."
+    },
+    {
+      "start": 965.62,
+      "end": 966.14,
+      "text": "Geil."
+    },
+    {
+      "start": 966.14,
+      "end": 971.42,
+      "text": "Da waren die earnings eigentlich supergeil, glaube ich, um drei, vier Prozent die Erwartungen gebietet."
+    },
+    {
+      "start": 972.26,
+      "end": 977.98,
+      "text": "Die wurden aber tatsächlich mit minus 12 Prozent abgestraft, all der Markt halt mehr erwartet haben."
+    },
+    {
+      "start": 978.26,
+      "end": 984.34,
+      "text": "Könnte durchaus sein, dass es bei Microsoft ähnlich läuft, dass man die Erwartungen bietet,"
+    },
+    {
+      "start": 984.66,
+      "end": 989.86,
+      "text": "auch aufgrund von dem schwachen Dollar und dem Effekt, den ich zuvor genannt haben."
+    },
+    {
+      "start": 990.42,
+      "end": 994.7,
+      "text": "Aber dass man so kann jetzt bei Microsoft werden sicher keine 11 Prozent sein,"
+    },
+    {
+      "start": 995.06,
+      "end": 999.46,
+      "text": "aber dass man, wenn man im earnings-Call auch nochmal sagt, genau wie Google,"
+    },
+    {
+      "start": 999.46,
+      "end": 1004.66,
+      "text": "dass man nochmal in mehr Serverleistung und mehr CapEx fahren will,"
+    },
+    {
+      "start": 1005.06,
+      "end": 1009.5,
+      "text": "dass man da vielleicht auch drei, vier Prozent abverkauft wird,"
+    },
+    {
+      "start": 1009.9,
+      "end": 1011.94,
+      "text": "einfach aufgrund des hohen Multibus halt."
+    },
+    {
+      "start": 1014.7,
+      "end": 1017.54,
+      "text": "Wie seht ihr das, oder seid ihr da aktuell gar nicht drin?"
+    },
+    {
+      "start": 1018.3,
+      "end": 1022.38,
+      "text": "Mai, also Apple und Microsoft, keine Ahnung."
+    },
+    {
+      "start": 1022.78,
+      "end": 1029.74,
+      "text": "Selbst wenn sich da irgendwo mal das ausgespielt hat mit irgendwelchen Neuerungen,"
+    },
+    {
+      "start": 1029.98,
+      "end": 1032.06,
+      "text": "dann wären das irgendwie Dividendentitel."
+    },
+    {
+      "start": 1032.06,
+      "end": 1039.38,
+      "text": "Man hat einer gesagt, wir müssten ein Disclaimer einführen, wenn wir das D-Wort fallen lassen."
+    },
+    {
+      "start": 1039.38,
+      "end": 1042.06,
+      "text": "Also hier der Disclaimer, D-Wort ist gefallen."
+    },
+    {
+      "start": 1042.06,
+      "end": 1045.82,
+      "text": "Warum darf man das jetzt in Kontext wissen?"
+    },
+    {
+      "start": 1045.82,
+      "end": 1048.46,
+      "text": "Ja, genau, weil Dividenden sind Abfall."
+    },
+    {
+      "start": 1048.46,
+      "end": 1054.62,
+      "text": "Ne, also die Leute auf der Mauerstraße mögen Dividenden-Aristokraten tatsächlich nicht."
+    },
+    {
+      "start": 1055.14,
+      "end": 1065.78,
+      "text": "Das ist ein uraltes Meme auf jeden Fall, und das hat letztens eine letzte Woche jemand gepostet."
+    },
+    {
+      "start": 1065.78,
+      "end": 1068.98,
+      "text": "Er hat gesagt, wenn wir wieder über die Dividenden reden wollen,"
+    },
+    {
+      "start": 1068.98,
+      "end": 1072.98,
+      "text": "er will ein Disclaimer haben, weil er will damit nichts zu tun haben, ist so gesehen."
+    },
+    {
+      "start": 1074.98,
+      "end": 1078.78,
+      "text": "Das D-Wort ist ein Bullisch-Debbits-Call-Spread, oder?"
+    },
+    {
+      "start": 1078.78,
+      "end": 1080.78,
+      "text": "Was du meintest?"
+    },
+    {
+      "start": 1080.78,
+      "end": 1084.78,
+      "text": "Was das ist, soweit bin ich neulich in meinem Buch."
+    },
+    {
+      "start": 1084.78,
+      "end": 1087.78,
+      "text": "Ja, es ist ein Bull-Call-Spread."
+    },
+    {
+      "start": 1087.78,
+      "end": 1089.78,
+      "text": "Okay, okay."
+    },
+    {
+      "start": 1089.78,
+      "end": 1091.78,
+      "text": "Wollen wir dann über Elferbed sprechen?"
+    },
+    {
+      "start": 1091.78,
+      "end": 1093.78,
+      "text": "Weil die Zahlen sind schon gedroppt."
+    },
+    {
+      "start": 1093.78,
+      "end": 1096.78,
+      "text": "Also die Zahlen waren auch stark, haben echt überzeugt."
+    },
+    {
+      "start": 1096.78,
+      "end": 1099.78,
+      "text": "Vor allem dank der YouTube-Werbung, du hast ja schon angesprochen,"
+    },
+    {
+      "start": 1099.78,
+      "end": 1102.78,
+      "text": "Cloud und KI natürlich, ist das jetzt keine Ahnung."
+    },
+    {
+      "start": 1102.78,
+      "end": 1106.78,
+      "text": "Ich weine von so großem Aktiv, wenn man da von Turner round spricht, finde ich immer ein bisschen komisch."
+    },
+    {
+      "start": 1107.78,
+      "end": 1111.78,
+      "text": "Aber hättet ihr damit gerechnet und würdet ihr in Google investieren oder lieber abwarten?"
+    },
+    {
+      "start": 1111.78,
+      "end": 1113.78,
+      "text": "Ja, ich bin investiert."
+    },
+    {
+      "start": 1113.78,
+      "end": 1118.78,
+      "text": "Deshalb lasse ich vielleicht euch mal das Wort ergreifen und dann fülle ich auf,"
+    },
+    {
+      "start": 1118.78,
+      "end": 1121.78,
+      "text": "dass ich jetzt nicht wieder den ganzen Podcast fülle."
+    },
+    {
+      "start": 1121.78,
+      "end": 1126.78,
+      "text": "Ja, also ich wäre schon grundsätzlich an YouTube allein interessiert."
+    },
+    {
+      "start": 1126.78,
+      "end": 1128.78,
+      "text": "Der ganze Amt fährt erst interessiert mir nicht."
+    },
+    {
+      "start": 1128.78,
+      "end": 1131.78,
+      "text": "Aber YouTube finde ich schon ziemlich spannend."
+    },
+    {
+      "start": 1132.78,
+      "end": 1135.78,
+      "text": "Also ja, zerschlagt euch endlich Google."
+    },
+    {
+      "start": 1135.78,
+      "end": 1137.78,
+      "text": "Komm, geht jetzt."
+    },
+    {
+      "start": 1138.78,
+      "end": 1141.78,
+      "text": "Da muss ich tatsächlich genau mitgehen, mit genau dieser Perspektive."
+    },
+    {
+      "start": 1141.78,
+      "end": 1144.78,
+      "text": "Ich hatte in letzter Zeit tatsächlich auch mal interessiert,"
+    },
+    {
+      "start": 1144.78,
+      "end": 1150.78,
+      "text": "wie man sich als Privatanleger möglichst direkt an YouTube-Kanälen beteiligen kann,"
+    },
+    {
+      "start": 1150.78,
+      "end": 1152.78,
+      "text": "anstelle über Google an YouTube."
+    },
+    {
+      "start": 1152.78,
+      "end": 1154.78,
+      "text": "Oh, das geht tatsächlich, da habe ich Google News für dich."
+    },
+    {
+      "start": 1154.78,
+      "end": 1156.78,
+      "text": "Das geht, aber es ist ziemlich schwierig."
+    },
+    {
+      "start": 1156.78,
+      "end": 1159.78,
+      "text": "Da musst du entweder über Umwege rein,"
+    },
+    {
+      "start": 1159.78,
+      "end": 1161.78,
+      "text": "über, ich weiß nicht mehr, wie die heißen,"
+    },
+    {
+      "start": 1161.78,
+      "end": 1165.78,
+      "text": "aber also Plattformen, die sich entsprechend auf Media Marketing fokussieren"
+    },
+    {
+      "start": 1165.78,
+      "end": 1168.78,
+      "text": "oder über welche komischen Private Equity Forms."
+    },
+    {
+      "start": 1168.78,
+      "end": 1171.78,
+      "text": "Wichtig, also wenn ich dir jetzt erzählen würde,"
+    },
+    {
+      "start": 1171.78,
+      "end": 1174.78,
+      "text": "du kannst dir Anteile von MrBeast fern"
+    },
+    {
+      "start": 1174.78,
+      "end": 1177.78,
+      "text": "und anderen YouTube-Top-Channels kaufen, würdest du reinhebeln?"
+    },
+    {
+      "start": 1177.78,
+      "end": 1179.78,
+      "text": "Nein."
+    },
+    {
+      "start": 1179.78,
+      "end": 1183.78,
+      "text": "Weil tatsächlich sind Channels wie MrBeast und andere"
+    },
+    {
+      "start": 1183.78,
+      "end": 1186.78,
+      "text": "wurden durch Private Equity aufgekauft."
+    },
+    {
+      "start": 1186.78,
+      "end": 1190.78,
+      "text": "Die Perspektive haben eine Verwässerung stattgefunden"
+    },
+    {
+      "start": 1190.78,
+      "end": 1195.78,
+      "text": "und neues Capital für Videos und andere Infrastruktur-Projekte,"
+    },
+    {
+      "start": 1195.78,
+      "end": 1197.78,
+      "text": "neue Hiringes und ähnliches gerät."
+    },
+    {
+      "start": 1197.78,
+      "end": 1202.78,
+      "text": "Und Private Equity hat tatsächlich ein YouTube-Exposure,"
+    },
+    {
+      "start": 1202.78,
+      "end": 1205.78,
+      "text": "aber halt das Exposure in YouTube-Channels"
+    },
+    {
+      "start": 1205.78,
+      "end": 1211.78,
+      "text": "und nicht YouTube-Selbs, was ich selber für das wesentlich bessere Geschäftsmodell befinde."
+    },
+    {
+      "start": 1212.78,
+      "end": 1216.78,
+      "text": "Das ist halt alles ziemlich stark intransparent,"
+    },
+    {
+      "start": 1216.78,
+      "end": 1218.78,
+      "text": "also genauso wie du es gerade sagst,"
+    },
+    {
+      "start": 1218.78,
+      "end": 1220.78,
+      "text": "die meisten Kanäle, die die Leute schauen,"
+    },
+    {
+      "start": 1220.78,
+      "end": 1222.78,
+      "text": "man ist sich das in Tag ein Tag aus gar nicht bewusst,"
+    },
+    {
+      "start": 1222.78,
+      "end": 1224.78,
+      "text": "aber die meisten größeren Kanäle, die Leute schauen,"
+    },
+    {
+      "start": 1224.78,
+      "end": 1227.78,
+      "text": "die sind wirklich teils oder gar ganz von Private Equity aufgekauft."
+    },
+    {
+      "start": 1227.78,
+      "end": 1229.78,
+      "text": "Ja, heftig, heftig."
+    },
+    {
+      "start": 1229.78,
+      "end": 1233.78,
+      "text": "Das heißt, ich kann mich bei Finanzfluss beteiligen?"
+    },
+    {
+      "start": 1233.78,
+      "end": 1237.78,
+      "text": "Musst du mal beim nächsten AMA fragen, ne?"
+    },
+    {
+      "start": 1237.78,
+      "end": 1239.78,
+      "text": "Ja, genau."
+    },
+    {
+      "start": 1239.78,
+      "end": 1241.78,
+      "text": "Warum ist die Frage nicht gekommen bei euch, Alfa?"
+    },
+    {
+      "start": 1241.78,
+      "end": 1243.78,
+      "text": "Da hätte ich mich gefreut."
+    },
+    {
+      "start": 1243.78,
+      "end": 1245.78,
+      "text": "Ja, aber da musst du anders fahren."
+    },
+    {
+      "start": 1245.78,
+      "end": 1247.78,
+      "text": "Das kommt ja nicht durch PI."
+    },
+    {
+      "start": 1247.78,
+      "end": 1252.78,
+      "text": "Wir wissen alle, der gute Thomas ist eine Erfindung von Blackrock und Wendlert."
+    },
+    {
+      "start": 1252.78,
+      "end": 1254.78,
+      "text": "Da musst du einfach Blackrock kaufen."
+    },
+    {
+      "start": 1254.78,
+      "end": 1256.78,
+      "text": "Genau."
+    },
+    {
+      "start": 1256.78,
+      "end": 1258.78,
+      "text": "Geil."
+    },
+    {
+      "start": 1258.78,
+      "end": 1260.78,
+      "text": "Wie war das damals?"
+    },
+    {
+      "start": 1260.78,
+      "end": 1262.78,
+      "text": "Da kannst du tatsächlich über den Aktienmarkt rein."
+    },
+    {
+      "start": 1262.78,
+      "end": 1265.78,
+      "text": "Da musst du nicht mal auf so graue Kapitalmärkte gehen,"
+    },
+    {
+      "start": 1265.78,
+      "end": 1268.78,
+      "text": "um den guten Thomas selbst zu zitieren."
+    },
+    {
+      "start": 1269.78,
+      "end": 1271.78,
+      "text": "Sehr geiles Ding."
+    },
+    {
+      "start": 1271.78,
+      "end": 1273.78,
+      "text": "Okay, interessant."
+    },
+    {
+      "start": 1273.78,
+      "end": 1275.78,
+      "text": "Da müsste man eigentlich was machen, weil das interessiert mich irgendwie gerade."
+    },
+    {
+      "start": 1275.78,
+      "end": 1277.78,
+      "text": "Diese YouTube-Channels und so weiter."
+    },
+    {
+      "start": 1277.78,
+      "end": 1279.78,
+      "text": "Ich habe da auch so ein paar im Auge,"
+    },
+    {
+      "start": 1279.78,
+      "end": 1281.78,
+      "text": "wo ich mir denke, die könnten echt durch die Decke gehen."
+    },
+    {
+      "start": 1281.78,
+      "end": 1283.78,
+      "text": "Wenn man sich daran beteiligen könnte, das wäre schon was Geiles."
+    },
+    {
+      "start": 1283.78,
+      "end": 1285.78,
+      "text": "Ich dachte, jetzt kommt irgendwas so kryptomäßiges,"
+    },
+    {
+      "start": 1285.78,
+      "end": 1287.78,
+      "text": "irgendwelche Tokens oder sowas."
+    },
+    {
+      "start": 1287.78,
+      "end": 1289.78,
+      "text": "Das habe ich erwartet."
+    },
+    {
+      "start": 1289.78,
+      "end": 1291.78,
+      "text": "Ich habe gar nicht erwartet, dass wir hier über PI sprechen."
+    },
+    {
+      "start": 1291.78,
+      "end": 1293.78,
+      "text": "Ja, so ähnlich."
+    },
+    {
+      "start": 1293.78,
+      "end": 1297.78,
+      "text": "Ich habe mal gesehen, man kann so keine Ahnung, wie der Channel hieß."
+    },
+    {
+      "start": 1297.78,
+      "end": 1299.78,
+      "text": "Die Videos waren auf jeden Fall nicht schlecht."
+    },
+    {
+      "start": 1299.78,
+      "end": 1301.78,
+      "text": "Ich weiß nicht mehr, worum es ging."
+    },
+    {
+      "start": 1301.78,
+      "end": 1303.78,
+      "text": "Aber egal."
+    },
+    {
+      "start": 1303.78,
+      "end": 1305.78,
+      "text": "Jedenfalls hat er drunter geworben."
+    },
+    {
+      "start": 1305.78,
+      "end": 1308.78,
+      "text": "Man kann da irgendwie Kraut finden machen."
+    },
+    {
+      "start": 1308.78,
+      "end": 1313.78,
+      "text": "Und kann da sich beteiligen und so Scherz kaufen."
+    },
+    {
+      "start": 1313.78,
+      "end": 1316.78,
+      "text": "Aber das sind halt null Transparenz."
+    },
+    {
+      "start": 1316.78,
+      "end": 1318.78,
+      "text": "Keine Ahnung, wo das dann hingeht."
+    },
+    {
+      "start": 1318.78,
+      "end": 1320.78,
+      "text": "Wahrscheinlich sammelt das alles ein."
+    },
+    {
+      "start": 1320.78,
+      "end": 1322.78,
+      "text": "Wenn er Knuck hat, dann geht er einfach."
+    },
+    {
+      "start": 1322.78,
+      "end": 1327.78,
+      "text": "Ein Business-Anteile, wie er Cloud-Funding anbietet."
+    },
+    {
+      "start": 1327.78,
+      "end": 1329.78,
+      "text": "Na na, Cloud-Funding."
+    },
+    {
+      "start": 1329.78,
+      "end": 1331.78,
+      "text": "Ja, noch besser."
+    },
+    {
+      "start": 1331.78,
+      "end": 1334.78,
+      "text": "Das ist meistens ein sehr großes Ding,"
+    },
+    {
+      "start": 1334.78,
+      "end": 1337.78,
+      "text": "dass selbst wenn man Capital-Raisen würde,"
+    },
+    {
+      "start": 1337.78,
+      "end": 1342.78,
+      "text": "dass alle nahmhaften Investoren, die halbwegs DD-Betrieben haben,"
+    },
+    {
+      "start": 1342.78,
+      "end": 1346.78,
+      "text": "gesagt haben, nein, machen wir nicht."
+    },
+    {
+      "start": 1346.78,
+      "end": 1349.78,
+      "text": "Und es ist dann an, ich zitiere die Wall Street,"
+    },
+    {
+      "start": 1349.78,
+      "end": 1353.78,
+      "text": "stupid German Money gedammt wird."
+    },
+    {
+      "start": 1353.78,
+      "end": 1358.78,
+      "text": "Ja, das habe ich mir auch gedacht."
+    },
+    {
+      "start": 1358.78,
+      "end": 1362.78,
+      "text": "Das gab beispielsweise bei mir so in der Nähe,"
+    },
+    {
+      "start": 1362.78,
+      "end": 1366.78,
+      "text": "gibt es einen Kleidungshersteller, der in der Schweiz relativ big ist."
+    },
+    {
+      "start": 1366.78,
+      "end": 1370.78,
+      "text": "Und der hat jetzt auch so Vorzugsachsen ausgegeben,"
+    },
+    {
+      "start": 1370.78,
+      "end": 1373.78,
+      "text": "aber die nicht an der Börse gelistet beispielsweise."
+    },
+    {
+      "start": 1373.78,
+      "end": 1376.78,
+      "text": "Und da bekommt es so Sockendividende und so."
+    },
+    {
+      "start": 1377.78,
+      "end": 1382.78,
+      "text": "Aber das Problem ist, die Aktie ist tatsächlich keine Aktie,"
+    },
+    {
+      "start": 1382.78,
+      "end": 1387.78,
+      "text": "weil du hast weder Stimmrechten noch Recht auf Unternehmensgewinne."
+    },
+    {
+      "start": 1387.78,
+      "end": 1391.78,
+      "text": "Und das ist auch nicht mal Unternehmensbeteiligung geregelt."
+    },
+    {
+      "start": 1391.78,
+      "end": 1395.78,
+      "text": "Also es ist ein ganz weirdes, graues Kapitalmarkt zwischen Bing."
+    },
+    {
+      "start": 1395.78,
+      "end": 1400.78,
+      "text": "Du bist basically einfach gönner und bekommst dafür Socken einmal im Jahr."
+    },
+    {
+      "start": 1400.78,
+      "end": 1403.78,
+      "text": "Du bist ein Schukot Daddy von dieser Firma, oder?"
+    },
+    {
+      "start": 1403.78,
+      "end": 1405.78,
+      "text": "Ja, was du natürlich auch machen könntest,"
+    },
+    {
+      "start": 1405.78,
+      "end": 1408.78,
+      "text": "ist Schukot Daddy vom US Government zu sein"
+    },
+    {
+      "start": 1408.78,
+      "end": 1412.78,
+      "text": "und denen einfach dein Geld per Paypal zu schicken, weil das geht jetzt."
+    },
+    {
+      "start": 1412.78,
+      "end": 1414.78,
+      "text": "Stimmt, die haben auch so..."
+    },
+    {
+      "start": 1414.78,
+      "end": 1416.78,
+      "text": "Das geht jetzt ja den Spenden jetzt."
+    },
+    {
+      "start": 1416.78,
+      "end": 1419.78,
+      "text": "Kleine Spende, bitte!"
+    },
+    {
+      "start": 1419.78,
+      "end": 1422.78,
+      "text": "Aber genau dasselbe gab es ja auch vor einigen Jahren mit Deutschland."
+    },
+    {
+      "start": 1422.78,
+      "end": 1425.78,
+      "text": "Es gab es vor einigen Jahren ja auch so ein bisschen kurz Aufschreiher."
+    },
+    {
+      "start": 1425.78,
+      "end": 1428.78,
+      "text": "Wahrscheinlich gibt es die Bank noch mal sowieso schon, Ewigkeiten."
+    },
+    {
+      "start": 1428.78,
+      "end": 1431.78,
+      "text": "Aber vor ein paar Jahren wurde sich ja auch darüber lustig gemacht,"
+    },
+    {
+      "start": 1431.78,
+      "end": 1436.78,
+      "text": "dass man den deutschen Staat Geld zu schicken kann, um die Schulden nachzubezahlen."
+    },
+    {
+      "start": 1436.78,
+      "end": 1440.78,
+      "text": "Wir könnten eigentlich für die nächste MSW-Gönner-Aktion"
+    },
+    {
+      "start": 1440.78,
+      "end": 1444.78,
+      "text": "einfach den deutschen Staat spenden, oder den Amis."
+    },
+    {
+      "start": 1444.78,
+      "end": 1446.78,
+      "text": "Anstatt dass wir da irgendwie..."
+    },
+    {
+      "start": 1446.78,
+      "end": 1449.78,
+      "text": "Ja, anstatt dass wir Ende Jahr so ins Teeheim geben,"
+    },
+    {
+      "start": 1449.78,
+      "end": 1453.78,
+      "text": "spenden wir einen armen amerikanischen Staat."
+    },
+    {
+      "start": 1453.78,
+      "end": 1455.78,
+      "text": "Können wir dann auch einen BoFox spenden?"
+    },
+    {
+      "start": 1455.78,
+      "end": 1457.78,
+      "text": "Folgendes, folgendes."
+    },
+    {
+      "start": 1457.78,
+      "end": 1460.78,
+      "text": "Okay, wir machen unsere eigene Kryptomönze, ballern die bis zum Mond."
+    },
+    {
+      "start": 1460.78,
+      "end": 1466.78,
+      "text": "Dann machen wir ein Wash-Sail, um entsprechende Steuerschulden zu kennenlernen."
+    },
+    {
+      "start": 1466.78,
+      "end": 1469.78,
+      "text": "Und haben dann entsprechende Steuerschulden,"
+    },
+    {
+      "start": 1469.78,
+      "end": 1472.78,
+      "text": "mit denen sich die amerikanischen Schulden direkt abbezahlen können."
+    },
+    {
+      "start": 1472.78,
+      "end": 1474.78,
+      "text": "Ich habe dazu mal einen ewig langen Text geschrieben."
+    },
+    {
+      "start": 1474.78,
+      "end": 1476.78,
+      "text": "Es hört sich an wie Chizofreni."
+    },
+    {
+      "start": 1476.78,
+      "end": 1479.78,
+      "text": "Dann kann ich euch vielleicht im Nachgang nochmal zukommen lassen."
+    },
+    {
+      "start": 1479.78,
+      "end": 1481.78,
+      "text": "Ja, macht das auf jeden Fall, das hört sich geil an."
+    },
+    {
+      "start": 1481.78,
+      "end": 1484.78,
+      "text": "Aber bitte posten das als DD auf MSW."
+    },
+    {
+      "start": 1484.78,
+      "end": 1486.78,
+      "text": "Ja, mach ich."
+    },
+    {
+      "start": 1486.78,
+      "end": 1488.78,
+      "text": "Als Lieblings-DD."
+    },
+    {
+      "start": 1488.78,
+      "end": 1490.78,
+      "text": "Geiles Ding."
+    },
+    {
+      "start": 1490.78,
+      "end": 1494.78,
+      "text": "Jungs, lass uns über den EU-Handels, über das EU-Handelsabkommen sprechen."
+    },
+    {
+      "start": 1494.78,
+      "end": 1497.78,
+      "text": "Das große EU-Handelsabkommen."
+    },
+    {
+      "start": 1497.78,
+      "end": 1500.78,
+      "text": "Gibt es da Branchen aus eurer Sicht, die davon profitieren?"
+    },
+    {
+      "start": 1500.78,
+      "end": 1502.78,
+      "text": "Ernsthaft, weil, also so wie ich das verstanden habe,"
+    },
+    {
+      "start": 1502.78,
+      "end": 1504.78,
+      "text": "teilen die Amis weiterhin 0% an uns,"
+    },
+    {
+      "start": 1504.78,
+      "end": 1507.78,
+      "text": "aber wir zahlen jetzt 15%, wenn wir irgendwie was exportieren."
+    },
+    {
+      "start": 1507.78,
+      "end": 1509.78,
+      "text": "Zeitweise."
+    },
+    {
+      "start": 1509.78,
+      "end": 1512.78,
+      "text": "Wenn man die Automobilbranche angeschaut hat,"
+    },
+    {
+      "start": 1512.78,
+      "end": 1514.78,
+      "text": "die, wann war das am 27."
+    },
+    {
+      "start": 1514.78,
+      "end": 1516.78,
+      "text": "kam das raus,"
+    },
+    {
+      "start": 1516.78,
+      "end": 1518.78,
+      "text": "VW, BMW, alle hoch."
+    },
+    {
+      "start": 1518.78,
+      "end": 1520.78,
+      "text": "Und heute haben sie nachgerechnet,"
+    },
+    {
+      "start": 1520.78,
+      "end": 1522.78,
+      "text": "wieder runter."
+    },
+    {
+      "start": 1522.78,
+      "end": 1524.78,
+      "text": "Oh nein."
+    },
+    {
+      "start": 1524.78,
+      "end": 1526.78,
+      "text": "Ja, das hat Faktig 0 gebracht."
+    },
+    {
+      "start": 1526.78,
+      "end": 1528.78,
+      "text": "Der Porsche trifft es relativ hart."
+    },
+    {
+      "start": 1528.78,
+      "end": 1530.78,
+      "text": "Und,"
+    },
+    {
+      "start": 1530.78,
+      "end": 1532.78,
+      "text": "nee,"
+    },
+    {
+      "start": 1532.78,
+      "end": 1534.78,
+      "text": "also nein, ich bin keinem."
+    },
+    {
+      "start": 1534.78,
+      "end": 1537.78,
+      "text": "Na gut, Porsche hat halt keine Ahnung."
+    },
+    {
+      "start": 1537.78,
+      "end": 1539.78,
+      "text": "Einzige Manufaktur in den USA trifft"
+    },
+    {
+      "start": 1539.78,
+      "end": 1541.78,
+      "text": "auch mit einem härtesten..."
+    },
+    {
+      "start": 1541.78,
+      "end": 1543.78,
+      "text": "Ja, warum wohl?"
+    },
+    {
+      "start": 1543.78,
+      "end": 1545.78,
+      "text": "Das funktioniert halt nicht da drüben."
+    },
+    {
+      "start": 1545.78,
+      "end": 1547.78,
+      "text": "Punkt."
+    },
+    {
+      "start": 1547.78,
+      "end": 1549.78,
+      "text": "Ich find's ja geil, dass es 750 Milliarden"
+    },
+    {
+      "start": 1549.78,
+      "end": 1551.78,
+      "text": "für US-Energie gab, weil ich in US-Energie drinnen."
+    },
+    {
+      "start": 1551.78,
+      "end": 1553.78,
+      "text": "Da kommen wir, da kommen wir übrigens"
+    },
+    {
+      "start": 1553.78,
+      "end": 1555.78,
+      "text": "auch wieder in Richtung Öl, Margarinemeyer."
+    },
+    {
+      "start": 1555.78,
+      "end": 1557.78,
+      "text": "Oh."
+    },
+    {
+      "start": 1557.78,
+      "end": 1559.78,
+      "text": "Das freut, das freut uns."
+    },
+    {
+      "start": 1559.78,
+      "end": 1561.78,
+      "text": "Ja, und Barrage von keinem zahlen, oder?"
+    },
+    {
+      "start": 1561.78,
+      "end": 1563.78,
+      "text": "Das auch."
+    },
+    {
+      "start": 1563.78,
+      "end": 1565.78,
+      "text": "600 Milliarden US-Dollar in zusätzlich"
+    },
+    {
+      "start": 1565.78,
+      "end": 1567.78,
+      "text": "Investitionen in den USA,"
+    },
+    {
+      "start": 1567.78,
+      "end": 1569.78,
+      "text": "Ankauf von US-Militärausrüstung,"
+    },
+    {
+      "start": 1569.78,
+      "end": 1571.78,
+      "text": "das klingt nicht so bullisch"
+    },
+    {
+      "start": 1571.78,
+      "end": 1573.78,
+      "text": "für deutsche Kriegsmaschinerie."
+    },
+    {
+      "start": 1573.78,
+      "end": 1575.78,
+      "text": "Ja, aber das muss man ein bisschen"
+    },
+    {
+      "start": 1575.78,
+      "end": 1577.78,
+      "text": "getrennt sehen, weil die Lockheed Martin"
+    },
+    {
+      "start": 1577.78,
+      "end": 1579.78,
+      "text": "etc., die können ja gar nicht alles"
+    },
+    {
+      "start": 1579.78,
+      "end": 1581.78,
+      "text": "abbilden, was Reinmetall"
+    },
+    {
+      "start": 1581.78,
+      "end": 1583.78,
+      "text": "oder, also es gibt"
+    },
+    {
+      "start": 1583.78,
+      "end": 1585.78,
+      "text": "Überschneidung, aber es gibt auch"
+    },
+    {
+      "start": 1585.78,
+      "end": 1587.78,
+      "text": "Sachen, die nur Reinmetall macht"
+    },
+    {
+      "start": 1587.78,
+      "end": 1589.78,
+      "text": "oder die nur Boeing macht"
+    },
+    {
+      "start": 1589.78,
+      "end": 1591.78,
+      "text": "oder Lockheed Martin."
+    },
+    {
+      "start": 1591.78,
+      "end": 1593.78,
+      "text": "Also da gibt's schon Sachen, die"
+    },
+    {
+      "start": 1593.78,
+      "end": 1595.78,
+      "text": "müssen einfach da weiter gekauft werden."
+    },
+    {
+      "start": 1595.78,
+      "end": 1597.78,
+      "text": "Ich hab davon gar kein Plan, ich hab das nur"
+    },
+    {
+      "start": 1597.78,
+      "end": 1599.78,
+      "text": "am Rande mitgekriegt, irgendwie, aber"
+    },
+    {
+      "start": 1599.78,
+      "end": 1601.78,
+      "text": "gefühlt war's halt mal wieder klassischer"
+    },
+    {
+      "start": 1601.78,
+      "end": 1603.78,
+      "text": "Tacko."
+    },
+    {
+      "start": 1603.78,
+      "end": 1605.78,
+      "text": "Ja, also die BWL-Jungs, die ich kenne, die haben"
+    },
+    {
+      "start": 1605.78,
+      "end": 1607.78,
+      "text": "eigentlich einfach gesagt, es war ein"
+    },
+    {
+      "start": 1607.78,
+      "end": 1609.78,
+      "text": "verdammt beschissen Audil für die EU,"
+    },
+    {
+      "start": 1609.78,
+      "end": 1611.78,
+      "text": "aber den hat man einfach gemacht"
+    },
+    {
+      "start": 1611.78,
+      "end": 1613.78,
+      "text": "um die USA zufriedenzustellen."
+    },
+    {
+      "start": 1613.78,
+      "end": 1615.78,
+      "text": "Ja, aber für die Börse gibt's ja"
+    },
+    {
+      "start": 1615.78,
+      "end": 1617.78,
+      "text": "nichts Schlimmeres, als in der Luft"
+    },
+    {
+      "start": 1617.78,
+      "end": 1619.78,
+      "text": "zu hängen und keine Ahnung."
+    },
+    {
+      "start": 1619.78,
+      "end": 1621.78,
+      "text": "Wenn man weiß, dass es beschissen ist"
+    },
+    {
+      "start": 1621.78,
+      "end": 1623.78,
+      "text": "und man kann sich einstellen auf"
+    },
+    {
+      "start": 1623.78,
+      "end": 1625.78,
+      "text": "das Kunde, das läuft's ja auch, aber"
+    },
+    {
+      "start": 1625.78,
+      "end": 1627.78,
+      "text": "wenn man nicht weiß, wie man reagiert,"
+    },
+    {
+      "start": 1627.78,
+      "end": 1629.78,
+      "text": "dann ist es das Problem."
+    },
+    {
+      "start": 1629.78,
+      "end": 1631.78,
+      "text": "Es geht nur um die Planungssicherheit, genau."
+    },
+    {
+      "start": 1631.78,
+      "end": 1633.78,
+      "text": "Ja, das ist das Einpreisung"
+    },
+    {
+      "start": 1633.78,
+      "end": 1635.78,
+      "text": "oder nicht Einpreisung."
+    },
+    {
+      "start": 1635.78,
+      "end": 1637.78,
+      "text": "Ja, alles eingepreist."
+    },
+    {
+      "start": 1637.78,
+      "end": 1639.78,
+      "text": "Das kann man nicht eingepreisen."
+    },
+    {
+      "start": 1639.78,
+      "end": 1641.78,
+      "text": "Geil."
+    },
+    {
+      "start": 1641.78,
+      "end": 1643.78,
+      "text": "Kommen wir mal zu einem ganz anderen Thema."
+    },
+    {
+      "start": 1643.78,
+      "end": 1645.78,
+      "text": "Morphys, so hast du was auf die Agenda gepackt."
+    },
+    {
+      "start": 1645.78,
+      "end": 1647.78,
+      "text": "Eisenbahnsektor, ich bin so was"
+    },
+    {
+      "start": 1647.78,
+      "end": 1649.78,
+      "text": "von raus, anscheinend"
+    },
+    {
+      "start": 1649.78,
+      "end": 1651.78,
+      "text": "gibt es in den USA"
+    },
+    {
+      "start": 1651.78,
+      "end": 1653.78,
+      "text": "eine Konsolidierung des Eisenbahnsektors,"
+    },
+    {
+      "start": 1653.78,
+      "end": 1655.78,
+      "text": "die jetzt weitergeht."
+    },
+    {
+      "start": 1655.78,
+      "end": 1657.78,
+      "text": "Weniger Wettbewerb, mehr Effizienz."
+    },
+    {
+      "start": 1657.78,
+      "end": 1659.78,
+      "text": "Ja, das ist halt"
+    },
+    {
+      "start": 1659.78,
+      "end": 1661.78,
+      "text": "schon so ganze zwei Stunden alt."
+    },
+    {
+      "start": 1661.78,
+      "end": 1663.78,
+      "text": "Also Union Pacific"
+    },
+    {
+      "start": 1663.78,
+      "end": 1665.78,
+      "text": "ist eigentlich so die größte"
+    },
+    {
+      "start": 1665.78,
+      "end": 1667.78,
+      "text": "Eisenbahnanbieter"
+    },
+    {
+      "start": 1667.78,
+      "end": 1669.78,
+      "text": "neben der privaten"
+    },
+    {
+      "start": 1669.78,
+      "end": 1671.78,
+      "text": "vom Berkshire Hetherway"
+    },
+    {
+      "start": 1671.78,
+      "end": 1673.78,
+      "text": "kauft Norfolk Saturn auf"
+    },
+    {
+      "start": 1673.78,
+      "end": 1675.78,
+      "text": "und zwar für"
+    },
+    {
+      "start": 1675.78,
+      "end": 1677.78,
+      "text": "ungefähr 85 Milliarden US-Dollar."
+    },
+    {
+      "start": 1677.78,
+      "end": 1679.78,
+      "text": "Teil wird in Cash gesettelt"
+    },
+    {
+      "start": 1679.78,
+      "end": 1681.78,
+      "text": "und der kombinierte Wert"
+    },
+    {
+      "start": 1681.78,
+      "end": 1683.78,
+      "text": "des Enterprises"
+    },
+    {
+      "start": 1683.78,
+      "end": 1685.78,
+      "text": "läuft sich jetzt neu auf"
+    },
+    {
+      "start": 1685.78,
+      "end": 1687.78,
+      "text": "ca. 250 Milliarden US-Dollar."
+    },
+    {
+      "start": 1687.78,
+      "end": 1689.78,
+      "text": "Okay, da geht es um echtes Geld?"
+    },
+    {
+      "start": 1689.78,
+      "end": 1691.78,
+      "text": "Ja, also die"
+    },
+    {
+      "start": 1691.78,
+      "end": 1693.78,
+      "text": "Norfolk Saturn-Aktionäre"
+    },
+    {
+      "start": 1693.78,
+      "end": 1695.78,
+      "text": "bekommen wie $88"
+    },
+    {
+      "start": 1695.78,
+      "end": 1697.78,
+      "text": "$82 in Cash"
+    },
+    {
+      "start": 1697.78,
+      "end": 1699.78,
+      "text": "und eine Union Pacific-Aktie."
+    },
+    {
+      "start": 1699.78,
+      "end": 1701.78,
+      "text": "Okay, das ist schon geil."
+    },
+    {
+      "start": 1701.78,
+      "end": 1703.78,
+      "text": "Ich sehe jemand von euch drin."
+    },
+    {
+      "start": 1703.78,
+      "end": 1705.78,
+      "text": "Morphys, bist du da drin?"
+    },
+    {
+      "start": 1705.78,
+      "end": 1707.78,
+      "text": "Nein."
+    },
+    {
+      "start": 1707.78,
+      "end": 1709.78,
+      "text": "Ich bin mit einem Eisenbahnunternehmen"
+    },
+    {
+      "start": 1709.78,
+      "end": 1711.78,
+      "text": "in den US, da gibt es doch gefühlt"
+    },
+    {
+      "start": 1711.78,
+      "end": 1713.78,
+      "text": "zwei Eisenbahnlinien."
+    },
+    {
+      "start": 1713.78,
+      "end": 1715.78,
+      "text": "Es gibt tatsächlich drei."
+    },
+    {
+      "start": 1715.78,
+      "end": 1717.78,
+      "text": "Weil die wollen eine neue Bauen"
+    },
+    {
+      "start": 1717.78,
+      "end": 1719.78,
+      "text": "von Los Angeles nach Las Vegas"
+    },
+    {
+      "start": 1719.78,
+      "end": 1721.78,
+      "text": "seit ca. 35 Jahren"
+    },
+    {
+      "start": 1721.78,
+      "end": 1723.78,
+      "text": "und die haben bereits einen Bahnhof gebaut."
+    },
+    {
+      "start": 1723.78,
+      "end": 1725.78,
+      "text": "Aber ich bin tatsächlich"
+    },
+    {
+      "start": 1725.78,
+      "end": 1727.78,
+      "text": "selbstverständlich nicht in"
+    },
+    {
+      "start": 1727.78,
+      "end": 1729.78,
+      "text": "amerikanischen Eisenbahnen drin"
+    },
+    {
+      "start": 1729.78,
+      "end": 1731.78,
+      "text": "mit meiner guten alten Berkshire Hetherway"
+    },
+    {
+      "start": 1731.78,
+      "end": 1733.78,
+      "text": "Typ A-Aktie."
+    },
+    {
+      "start": 1733.78,
+      "end": 1735.78,
+      "text": "Okay."
+    },
+    {
+      "start": 1735.78,
+      "end": 1737.78,
+      "text": "Ich finde das, wisst ihr was"
+    },
+    {
+      "start": 1737.78,
+      "end": 1739.78,
+      "text": "das Interessante an dem Deal ist?"
+    },
+    {
+      "start": 1739.78,
+      "end": 1741.78,
+      "text": "Und zwar kostet es ein Haufen Geld,"
+    },
+    {
+      "start": 1741.78,
+      "end": 1743.78,
+      "text": "immer diese Übergabe."
+    },
+    {
+      "start": 1743.78,
+      "end": 1745.78,
+      "text": "Weil Union Pacific und die andere Firma"
+    },
+    {
+      "start": 1745.78,
+      "end": 1747.78,
+      "text": "fahren halt ungefähr bis zur Hälfte."
+    },
+    {
+      "start": 1747.78,
+      "end": 1749.78,
+      "text": "Da müssen sie die Vagons übergeben"
+    },
+    {
+      "start": 1749.78,
+      "end": 1751.78,
+      "text": "und das kostet Zeit"
+    },
+    {
+      "start": 1751.78,
+      "end": 1753.78,
+      "text": "und Geld."
+    },
+    {
+      "start": 1753.78,
+      "end": 1755.78,
+      "text": "Okay."
+    },
+    {
+      "start": 1755.78,
+      "end": 1757.78,
+      "text": "Und so kann man sich das alles sparen"
+    },
+    {
+      "start": 1757.78,
+      "end": 1759.78,
+      "text": "und jetzt gibt es halt wirklich"
+    },
+    {
+      "start": 1759.78,
+      "end": 1761.78,
+      "text": "eine Verbindung quer durchs Land."
+    },
+    {
+      "start": 1761.78,
+      "end": 1763.78,
+      "text": "Und das ist auch einfacher"
+    },
+    {
+      "start": 1763.78,
+      "end": 1765.78,
+      "text": "nämlich profitabel"
+    },
+    {
+      "start": 1765.78,
+      "end": 1767.78,
+      "text": "Stahlhersteller in den USA."
+    },
+    {
+      "start": 1767.78,
+      "end": 1769.78,
+      "text": "Nippon Steel, oder?"
+    },
+    {
+      "start": 1769.78,
+      "end": 1771.78,
+      "text": "Japaner."
+    },
+    {
+      "start": 1771.78,
+      "end": 1773.78,
+      "text": "Ja, das weiß ich."
+    },
+    {
+      "start": 1773.78,
+      "end": 1775.78,
+      "text": "Aber US Steel gehört also Nippon Steel, oder?"
+    },
+    {
+      "start": 1775.78,
+      "end": 1777.78,
+      "text": "Ja, das ist eine Grauzone"
+    },
+    {
+      "start": 1777.78,
+      "end": 1779.78,
+      "text": "weil Trump das nicht so unbedingt wollte."
+    },
+    {
+      "start": 1779.78,
+      "end": 1781.78,
+      "text": "Ja."
+    },
+    {
+      "start": 1781.78,
+      "end": 1783.78,
+      "text": "Offiziell nicht,"
+    },
+    {
+      "start": 1783.78,
+      "end": 1785.78,
+      "text": "aber man kann schon sagen,"
+    },
+    {
+      "start": 1785.78,
+      "end": 1787.78,
+      "text": "dass den US Steel gehört."
+    },
+    {
+      "start": 1787.78,
+      "end": 1789.78,
+      "text": "Ja, genau."
+    },
+    {
+      "start": 1789.78,
+      "end": 1791.78,
+      "text": "Also, die haben dort halt"
+    },
+    {
+      "start": 1791.78,
+      "end": 1793.78,
+      "text": "ein weiterer und wahrscheinlich auch günstiger"
+    },
+    {
+      "start": 1793.78,
+      "end": 1795.78,
+      "text": "effizienter, weil sie es in einer"
+    },
+    {
+      "start": 1795.78,
+      "end": 1797.78,
+      "text": "Sache verschicken können."
+    },
+    {
+      "start": 1797.78,
+      "end": 1799.78,
+      "text": "Na ja, eigentlich"
+    },
+    {
+      "start": 1799.78,
+      "end": 1801.78,
+      "text": "der Grund, wieso ich das Eisenbahn-"
+    },
+    {
+      "start": 1801.78,
+      "end": 1803.78,
+      "text": "Ding mit reingenommen hab, ist halt,"
+    },
+    {
+      "start": 1803.78,
+      "end": 1805.78,
+      "text": "weil seit Anfang Trump"
+    },
+    {
+      "start": 1805.78,
+      "end": 1807.78,
+      "text": "die gute Lina Kahle nicht mehr"
+    },
+    {
+      "start": 1807.78,
+      "end": 1809.78,
+      "text": "in ihrem Amt ist,"
+    },
+    {
+      "start": 1809.78,
+      "end": 1811.78,
+      "text": "die dafür zuständig war,"
+    },
+    {
+      "start": 1811.78,
+      "end": 1813.78,
+      "text": "die ganzen Mergers und"
+    },
+    {
+      "start": 1813.78,
+      "end": 1815.78,
+      "text": "Arbitrars und so ein Niederzuschlagen"
+    },
+    {
+      "start": 1815.78,
+      "end": 1817.78,
+      "text": "und man,"
+    },
+    {
+      "start": 1817.78,
+      "end": 1819.78,
+      "text": "ich glaube Union Pacific"
+    },
+    {
+      "start": 1819.78,
+      "end": 1821.78,
+      "text": "noch Volkssadern wollten schon 2-3"
+    },
+    {
+      "start": 1821.78,
+      "end": 1823.78,
+      "text": "mal merken und das wurde halt"
+    },
+    {
+      "start": 1823.78,
+      "end": 1825.78,
+      "text": "jedes Mal niedergeschmittert."
+    },
+    {
+      "start": 1825.78,
+      "end": 1827.78,
+      "text": "Und seit Trump da ist,"
+    },
+    {
+      "start": 1827.78,
+      "end": 1829.78,
+      "text": "ist halt durch auch ein Umfeld"
+    },
+    {
+      "start": 1829.78,
+      "end": 1831.78,
+      "text": "gegeben, wo beispielsweise"
+    },
+    {
+      "start": 1831.78,
+      "end": 1833.78,
+      "text": "mittlerweile Goldman Sachs gerummert wird,"
+    },
+    {
+      "start": 1833.78,
+      "end": 1835.78,
+      "text": "dass man beispielsweise in New York"
+    },
+    {
+      "start": 1835.78,
+      "end": 1837.78,
+      "text": "Mellen aufkaufen könnte"
+    },
+    {
+      "start": 1837.78,
+      "end": 1839.78,
+      "text": "und es halt wieder große Mergers geben"
+    },
+    {
+      "start": 1839.78,
+      "end": 1841.78,
+      "text": "kann, ohne dass die direkt"
+    },
+    {
+      "start": 1841.78,
+      "end": 1843.78,
+      "text": "Tuggeschlagen werden."
+    },
+    {
+      "start": 1843.78,
+      "end": 1845.78,
+      "text": "Also man kann durchaus damit rechnen,"
+    },
+    {
+      "start": 1845.78,
+      "end": 1847.78,
+      "text": "dass je nächsten 2,5 Jahre oder so"
+    },
+    {
+      "start": 1847.78,
+      "end": 1849.78,
+      "text": "der ein oder andere Deal kommt"
+    },
+    {
+      "start": 1849.78,
+      "end": 1851.78,
+      "text": "und man dementsprechend auch"
+    },
+    {
+      "start": 1851.78,
+      "end": 1853.78,
+      "text": "im Magena Maya-Sportfolio"
+    },
+    {
+      "start": 1853.78,
+      "end": 1855.78,
+      "text": "auch das ein oder andere"
+    },
+    {
+      "start": 1855.78,
+      "end": 1857.78,
+      "text": "Arbitrage-Play wiederfinden könnte."
+    },
+    {
+      "start": 1857.78,
+      "end": 1859.78,
+      "text": "Jetzt sprechen wir."
+    },
+    {
+      "start": 1859.78,
+      "end": 1861.78,
+      "text": "Jetzt kochen wir."
+    },
+    {
+      "start": 1861.78,
+      "end": 1863.78,
+      "text": "Mal schauen, was ich mach."
+    },
+    {
+      "start": 1863.78,
+      "end": 1865.78,
+      "text": "Geil."
+    },
+    {
+      "start": 1865.78,
+      "end": 1867.78,
+      "text": "Okay."
+    },
+    {
+      "start": 1867.78,
+      "end": 1869.78,
+      "text": "Kommen wir zu den Merger-"
+    },
+    {
+      "start": 1869.78,
+      "end": 1871.78,
+      "text": "Gerüchten."
+    },
+    {
+      "start": 1871.78,
+      "end": 1873.78,
+      "text": "Goldman Sachs, der Goldman Sachs"
+    },
+    {
+      "start": 1873.78,
+      "end": 1875.78,
+      "text": "steht wieder im Zentrum von irgendwelchen"
+    },
+    {
+      "start": 1875.78,
+      "end": 1877.78,
+      "text": "Unternehmen, was wäre"
+    },
+    {
+      "start": 1877.78,
+      "end": 1879.78,
+      "text": "wenn Fahrradkette, dann wie geht das?"
+    },
+    {
+      "start": 1879.78,
+      "end": 1881.78,
+      "text": "Hätte, hätte Fahrradkette."
+    },
+    {
+      "start": 1881.78,
+      "end": 1883.78,
+      "text": "Was meint ihr, ist es"
+    },
+    {
+      "start": 1883.78,
+      "end": 1885.78,
+      "text": "wieder nur irgendwelche Lärm oder"
+    },
+    {
+      "start": 1885.78,
+      "end": 1887.78,
+      "text": "ist das jetzt ein Game-Changer?"
+    },
+    {
+      "start": 1887.78,
+      "end": 1889.78,
+      "text": "Könnte durchaus sein, dass man"
+    },
+    {
+      "start": 1889.78,
+      "end": 1891.78,
+      "text": "vor allem David Solomon ist ja bekannt,"
+    },
+    {
+      "start": 1891.78,
+      "end": 1893.78,
+      "text": "dass er durchaus"
+    },
+    {
+      "start": 1893.78,
+      "end": 1895.78,
+      "text": "Akkuisation und Needle-Move-Deals"
+    },
+    {
+      "start": 1895.78,
+      "end": 1897.78,
+      "text": "macht, der CEO."
+    },
+    {
+      "start": 1897.78,
+      "end": 1899.78,
+      "text": "Nebenberuflich übrigens auch DJ ist,"
+    },
+    {
+      "start": 1899.78,
+      "end": 1901.78,
+      "text": "dass man wirklich"
+    },
+    {
+      "start": 1901.78,
+      "end": 1903.78,
+      "text": "so ins Retail-Geschäft"
+    },
+    {
+      "start": 1903.78,
+      "end": 1905.78,
+      "text": "von J.P. Morgan aufsteigen will."
+    },
+    {
+      "start": 1905.78,
+      "end": 1907.78,
+      "text": "Da wäre selbstverständlich"
+    },
+    {
+      "start": 1907.78,
+      "end": 1909.78,
+      "text": "als Top-Gericht definitiv die Bank"
+    },
+    {
+      "start": 1909.78,
+      "end": 1911.78,
+      "text": "of New York melden,"
+    },
+    {
+      "start": 1911.78,
+      "end": 1913.78,
+      "text": "die die größte Verwahrbank"
+    },
+    {
+      "start": 1913.78,
+      "end": 1915.78,
+      "text": "der Welt ist."
+    },
+    {
+      "start": 1915.78,
+      "end": 1917.78,
+      "text": "Neben der chinesischen Bauernbank,"
+    },
+    {
+      "start": 1917.78,
+      "end": 1919.78,
+      "text": "ich weiß nicht mehr genau, wie die heißt,"
+    },
+    {
+      "start": 1919.78,
+      "end": 1921.78,
+      "text": "aber die haben so das größte"
+    },
+    {
+      "start": 1921.78,
+      "end": 1923.78,
+      "text": "Privatvermögen-Einlagen"
+    },
+    {
+      "start": 1923.78,
+      "end": 1925.78,
+      "text": "sogar noch mehr als"
+    },
+    {
+      "start": 1925.78,
+      "end": 1927.78,
+      "text": "J.P. Morgan drin,"
+    },
+    {
+      "start": 1927.78,
+      "end": 1929.78,
+      "text": "dass da ein Merger vielleicht durchaus"
+    },
+    {
+      "start": 1929.78,
+      "end": 1931.78,
+      "text": "auch sein geben könnte."
+    },
+    {
+      "start": 1931.78,
+      "end": 1933.78,
+      "text": "Vor allem wegen dem halt"
+    },
+    {
+      "start": 1933.78,
+      "end": 1935.78,
+      "text": "riesigen Kundenvermögen,"
+    },
+    {
+      "start": 1935.78,
+      "end": 1937.78,
+      "text": "dass dann 1,3 Billionen Dollar"
+    },
+    {
+      "start": 1937.78,
+      "end": 1939.78,
+      "text": "zusätzlich wäre."
+    },
+    {
+      "start": 1939.78,
+      "end": 1943.02,
+      "text": "Liegen bei der"
+    },
+    {
+      "start": 1943.02,
+      "end": 1945.02,
+      "text": "Bank of New York"
+    },
+    {
+      "start": 1945.02,
+      "end": 1947.02,
+      "text": "Mellon nicht die ganzen ATRs?"
+    },
+    {
+      "start": 1947.02,
+      "end": 1949.02,
+      "text": "Wüsste ich gerade nicht,"
+    },
+    {
+      "start": 1949.02,
+      "end": 1951.02,
+      "text": "tatsächlich."
+    },
+    {
+      "start": 1951.02,
+      "end": 1953.02,
+      "text": "Weil die müssen ja"
+    },
+    {
+      "start": 1953.02,
+      "end": 1955.02,
+      "text": "irgendwo"
+    },
+    {
+      "start": 1955.02,
+      "end": 1957.02,
+      "text": "verwahrt werden, diese ganzen"
+    },
+    {
+      "start": 1957.02,
+      "end": 1959.02,
+      "text": "Dinger."
+    },
+    {
+      "start": 1959.02,
+      "end": 1961.02,
+      "text": "Die liegen bei der Bank, aber"
+    },
+    {
+      "start": 1961.02,
+      "end": 1963.02,
+      "text": "können wir mal nachschauen?"
+    },
+    {
+      "start": 1963.02,
+      "end": 1965.02,
+      "text": "Können wir auch noch, ich schaue mal gerne nach."
+    },
+    {
+      "start": 1965.02,
+      "end": 1967.02,
+      "text": "Nicht, dass wir hier"
+    },
+    {
+      "start": 1967.02,
+      "end": 1969.02,
+      "text": "Halbwissen verbreiten."
+    },
+    {
+      "start": 1969.02,
+      "end": 1971.02,
+      "text": "Wir haben ein Bildungsauftrag hier."
+    },
+    {
+      "start": 1971.02,
+      "end": 1973.02,
+      "text": "Wenn ich es einfach irgendwelche Sachen sagen."
+    },
+    {
+      "start": 1973.02,
+      "end": 1975.02,
+      "text": "Tatsächlich haben die Bank"
+    },
+    {
+      "start": 1975.02,
+      "end": 1977.02,
+      "text": "of New York melden"
+    },
+    {
+      "start": 1977.02,
+      "end": 1979.02,
+      "text": "und Goldman jetzt letzte Woche"
+    },
+    {
+      "start": 1979.02,
+      "end": 1981.02,
+      "text": "am 23. Juli"
+    },
+    {
+      "start": 1981.02,
+      "end": 1983.02,
+      "text": "bereits eine Partnerschaft"
+    },
+    {
+      "start": 1983.02,
+      "end": 1985.02,
+      "text": "gelonscht, und zwar"
+    },
+    {
+      "start": 1985.02,
+      "end": 1987.02,
+      "text": "für das wahrscheinlich wichtigste"
+    },
+    {
+      "start": 1987.02,
+      "end": 1989.02,
+      "text": "Ding"
+    },
+    {
+      "start": 1989.02,
+      "end": 1991.02,
+      "text": "ganz amerikanischem Bankensektor."
+    },
+    {
+      "start": 1991.02,
+      "end": 1994.56,
+      "text": "Was denkt ihr?"
+    },
+    {
+      "start": 1994.56,
+      "end": 1996.56,
+      "text": "Was ist das wichtigste Ding"
+    },
+    {
+      "start": 1996.56,
+      "end": 1998.56,
+      "text": "für amerikanische Banken momentan?"
+    },
+    {
+      "start": 1998.56,
+      "end": 2000.56,
+      "text": "Guck's."
+    },
+    {
+      "start": 2000.56,
+      "end": 2002.56,
+      "text": "Fast."
+    },
+    {
+      "start": 2002.56,
+      "end": 2004.56,
+      "text": "Nee, die Zukonisierung"
+    },
+    {
+      "start": 2004.56,
+      "end": 2006.56,
+      "text": "von 24, 7 Geldmarktfonds."
+    },
+    {
+      "start": 2006.56,
+      "end": 2008.56,
+      "text": "Oh."
+    },
+    {
+      "start": 2008.56,
+      "end": 2010.56,
+      "text": "Wenn das nicht bulisch ist, weiß ich auch nicht."
+    },
+    {
+      "start": 2010.56,
+      "end": 2012.56,
+      "text": "Das ist saubulisch."
+    },
+    {
+      "start": 2012.56,
+      "end": 2014.56,
+      "text": "Das ist aber richtig bulisch."
+    },
+    {
+      "start": 2014.56,
+      "end": 2016.56,
+      "text": "Hat's jemand?"
+    },
+    {
+      "start": 2016.56,
+      "end": 2018.56,
+      "text": "Egal."
+    },
+    {
+      "start": 2018.56,
+      "end": 2020.56,
+      "text": "Andere Übernahmeziele"
+    },
+    {
+      "start": 2020.56,
+      "end": 2022.56,
+      "text": "werden beispielsweise the Northern Trust."
+    },
+    {
+      "start": 2022.56,
+      "end": 2024.56,
+      "text": "Da gab es anfang des Jahres bereits"
+    },
+    {
+      "start": 2024.56,
+      "end": 2026.56,
+      "text": "Gespräche, die"
+    },
+    {
+      "start": 2026.56,
+      "end": 2028.56,
+      "text": "nicht so gut verliefen, aber die könnten"
+    },
+    {
+      "start": 2028.56,
+      "end": 2030.56,
+      "text": "mittlerweile wieder aufgenommen werden."
+    },
+    {
+      "start": 2030.56,
+      "end": 2032.56,
+      "text": "Cliffwater"
+    },
+    {
+      "start": 2032.56,
+      "end": 2034.56,
+      "text": "da ist momentan geplant,"
+    },
+    {
+      "start": 2034.56,
+      "end": 2036.56,
+      "text": "dass"
+    },
+    {
+      "start": 2036.56,
+      "end": 2038.56,
+      "text": "ein Deal für die Übernahme für 6 Milliarden"
+    },
+    {
+      "start": 2038.56,
+      "end": 2040.56,
+      "text": "für die Privates"
+    },
+    {
+      "start": 2040.56,
+      "end": 2042.56,
+      "text": "und Markets Innovation"
+    },
+    {
+      "start": 2042.56,
+      "end": 2044.56,
+      "text": "zustande kommen könnte, der zuvor"
+    },
+    {
+      "start": 2044.56,
+      "end": 2046.56,
+      "text": "gescheitert ist."
+    },
+    {
+      "start": 2046.56,
+      "end": 2048.56,
+      "text": "Interessant."
+    },
+    {
+      "start": 2048.56,
+      "end": 2050.56,
+      "text": "Die liegen tatsächlich"
+    },
+    {
+      "start": 2050.56,
+      "end": 2052.56,
+      "text": "bei der Bank of New York Mellon"
+    },
+    {
+      "start": 2052.56,
+      "end": 2054.56,
+      "text": "und bei der Citibank"
+    },
+    {
+      "start": 2054.56,
+      "end": 2056.56,
+      "text": "und bei Chippi Morgan."
+    },
+    {
+      "start": 2056.56,
+      "end": 2058.56,
+      "text": "Du bist gut."
+    },
+    {
+      "start": 2058.56,
+      "end": 2060.56,
+      "text": "Die heilige Dreifalte."
+    },
+    {
+      "start": 2060.56,
+      "end": 2062.56,
+      "text": "Und es liegt noch was"
+    },
+    {
+      "start": 2062.56,
+      "end": 2064.56,
+      "text": "bei Deutsche Bank Trust Company Americans."
+    },
+    {
+      "start": 2064.56,
+      "end": 2066.56,
+      "text": "Da reden wir"
+    },
+    {
+      "start": 2066.56,
+      "end": 2068.56,
+      "text": "wieder über das See-Tier von Banken."
+    },
+    {
+      "start": 2068.56,
+      "end": 2070.56,
+      "text": "Keine Ahnung,"
+    },
+    {
+      "start": 2070.56,
+      "end": 2072.56,
+      "text": "was das sein soll,"
+    },
+    {
+      "start": 2072.56,
+      "end": 2074.56,
+      "text": "aber das steht mir immer als Quelle."
+    },
+    {
+      "start": 2074.56,
+      "end": 2076.56,
+      "text": "Das ist ein blödsinn."
+    },
+    {
+      "start": 2076.56,
+      "end": 2078.56,
+      "text": "Okay, wild."
+    },
+    {
+      "start": 2078.56,
+      "end": 2080.56,
+      "text": "Dann lagst du echt gut eigentlich."
+    },
+    {
+      "start": 2080.56,
+      "end": 2082.56,
+      "text": "Krass."
+    },
+    {
+      "start": 2082.56,
+      "end": 2084.56,
+      "text": "Nicht schlecht."
+    },
+    {
+      "start": 2084.56,
+      "end": 2086.56,
+      "text": "Wollen wir direkt zu uns am Special kommen?"
+    },
+    {
+      "start": 2086.56,
+      "end": 2088.56,
+      "text": "Piu Piu Piu."
+    },
+    {
+      "start": 2088.56,
+      "end": 2090.56,
+      "text": "Habt ihr Lust?"
+    },
+    {
+      "start": 2090.56,
+      "end": 2092.56,
+      "text": "Und zwar der gute Margarinemeyer wollte"
+    },
+    {
+      "start": 2092.56,
+      "end": 2094.56,
+      "text": "über Grab-Agan sprechen."
+    },
+    {
+      "start": 2094.56,
+      "end": 2096.56,
+      "text": "Wenn ihr davon noch nicht gehört habt,"
+    },
+    {
+      "start": 2096.56,
+      "end": 2098.56,
+      "text": "ist es nicht so verkehrt,"
+    },
+    {
+      "start": 2098.56,
+      "end": 2100.56,
+      "text": "weil das Ganze ist erst am Markt seit 2 Wochen."
+    },
+    {
+      "start": 2100.56,
+      "end": 2102.56,
+      "text": "So, wie ich das verstanden habe."
+    },
+    {
+      "start": 2102.56,
+      "end": 2108.08,
+      "text": "über diese Aktie sprechen. Bre, lass uns direkt anfangen. Wann genau ging das Listing über"
+    },
+    {
+      "start": 2108.08,
+      "end": 2111.84,
+      "text": "die Bühne und warum sagt man, dass die Aktie erst seit kurzem wirklich am Markt ist?"
+    },
+    {
+      "start": 2111.84,
+      "end": 2120.56,
+      "text": "Ja, genau. Also eigentlich gibt es die schon seit einem Jahr, weil die über einen Spack"
+    },
+    {
+      "start": 2120.56,
+      "end": 2126.44,
+      "text": "an die Börse gegangen ist. Also es war eine private Firma und die fusionieren wir"
+    },
+    {
+      "start": 2126.44,
+      "end": 2132.76,
+      "text": "miteinander. Genau. Aber als ich mir den Chart verlimmte, weil ich bin da drauf gestoßen,"
+    },
+    {
+      "start": 2132.76,
+      "end": 2140.92,
+      "text": "denkt mir, hey, in manchen Foren oder sieht man halt genau, also diesen Chart, der ist"
+    },
+    {
+      "start": 2140.92,
+      "end": 2146.2,
+      "text": "zwei Wochen alt oder in dem Fall einen Tag, als ich es rausgesucht habe. Oder man sieht halt"
+    },
+    {
+      "start": 2146.2,
+      "end": 2151.52,
+      "text": "über ein Jahr die Performance. Jetzt ist die Frage, ist es nicht grundsätzlich, weil man weiß ja"
+    },
+    {
+      "start": 2151.52,
+      "end": 2160.92,
+      "text": "nicht, was mit dem Spack passiert. Ob man da nicht sich reinkauft, zum Zeitpunkt der Fusion"
+    },
+    {
+      "start": 2160.92,
+      "end": 2169.68,
+      "text": "steigt ja das am meisten, weil alle denken, wow, toll, alles genial und dann haut man das raus."
+    },
+    {
+      "start": 2169.68,
+      "end": 2178.26,
+      "text": "Was denken die Profis? Ich bin befreit, weil in der Regel dieser Deal trotzdem nicht"
+    },
+    {
+      "start": 2178.3,
+      "end": 2186.26,
+      "text": "zustande kommen wird. Ja, ja. Und vor allem mit Spacks, meistens schwierig, weil man kauft sich ja"
+    },
+    {
+      "start": 2186.26,
+      "end": 2194.7,
+      "text": "damit in einen Money Pool ein, der von einem, meistens einem Foremanager verwahrt wird oder"
+    },
+    {
+      "start": 2194.7,
+      "end": 2202.94,
+      "text": "einem Private Equity Typen, den man da eigentlich einfach das Geld gibt und dem damit den Auftrag"
+    },
+    {
+      "start": 2202.98,
+      "end": 2209.62,
+      "text": "gibt. Ja, mach mit dem Geld was Sinnvolles, kaufst irgendwas, womit wir danach mehr Rendite haben."
+    },
+    {
+      "start": 2209.62,
+      "end": 2215.9,
+      "text": "Es gab ja schon vor vier, fünf Jahren so ein Spack-Weller und ich glaube davon sind gefühlt"
+    },
+    {
+      "start": 2215.9,
+      "end": 2223.3,
+      "text": "noch zwei Stück am Markt. Also die sind jetzt relativ historisch schlecht gelaufen, das Investment"
+    },
+    {
+      "start": 2223.3,
+      "end": 2230.78,
+      "text": "Vehicle Spack und es gab auch diverse Studien, das meistens ins Spack gelonscht wird, wenn der"
+    },
+    {
+      "start": 2230.78,
+      "end": 2240.38,
+      "text": "Markt so ein bisschen geüberhyped ist und dass man dann viel einfacher Money raising kann. Aber ich"
+    },
+    {
+      "start": 2240.38,
+      "end": 2246.66,
+      "text": "weiß jetzt nicht, ob jetzt Grab-A-Gun profitabel ist und ob das jetzt wirklich ein gutes Investment"
+    },
+    {
+      "start": 2246.66,
+      "end": 2255.74,
+      "text": "ist, weil ich bin da gar nicht drin. Nein, das ist das Amazoner Waffen. Nein, also ich würde"
+    },
+    {
+      "start": 2255.74,
+      "end": 2262.94,
+      "text": "dann hier investieren. Das ist echt ein bisschen jämmerlich, was die da für einen Auftritt gemacht"
+    },
+    {
+      "start": 2262.94,
+      "end": 2268.26,
+      "text": "haben. Jedenfalls am ersten Tag ist die, am 16. Juli ist dann halt die Fusion, also war der erste"
+    },
+    {
+      "start": 2268.26,
+      "end": 2277.46,
+      "text": "Handelstag und die Aktie ist tatsächlich mit 17 Dollar gestartet und hat einen Höchststand von 21"
+    },
+    {
+      "start": 2277.46,
+      "end": 2284.54,
+      "text": "US Dollar. Und genau, am 16, am Abend war es schon bei 13 Dollar und heute habe ich vor"
+    },
+    {
+      "start": 2284.54,
+      "end": 2294.7,
+      "text": "der noch mal nachgeschaut bei 6,7 US Dollar. Also, ja, auf jeden Fall, das kann ja nur noch"
+    },
+    {
+      "start": 2294.7,
+      "end": 2303.9,
+      "text": "steigen, oder? Das ist so ein Aufwärtspotenzial. Das ist eine ziemlich lustige Sache. Die Markkapitalisierung"
+    },
+    {
+      "start": 2303.9,
+      "end": 2313.14,
+      "text": "von dem Laden? 300 Millionen. Davon hält übrigens Donald Trump 6,4 Millionen."
+    },
+    {
+      "start": 2313.74,
+      "end": 2322.02,
+      "text": "Donald Trump Junior. Entschuldige 209 Millionen, Sophia. Donald Trump Junior. Und jetzt,"
+    },
+    {
+      "start": 2322.02,
+      "end": 2329.3,
+      "text": "gut, ziehen wir es kurz vor. Der eine oder andere hat vielleicht das eine oder andere rote Loch"
+    },
+    {
+      "start": 2329.3,
+      "end": 2335.14,
+      "text": "an seinem Depot. Und das haben wir jemandem verdanken, der im Weißen Haus sitzt. Und man"
+    },
+    {
+      "start": 2335.14,
+      "end": 2345.7,
+      "text": "könnte jetzt indirekt sich rechen, indem man die Aktie leer verkauft und könnte dann quasi"
+    },
+    {
+      "start": 2345.7,
+      "end": 2354.22,
+      "text": "ein bisschen was wieder gut machen und hätte mal einen Sieg über jemanden, über einen"
+    },
+    {
+      "start": 2354.22,
+      "end": 2362.26,
+      "text": "Orangenmann oder einen Nachkommen legen davon. Denn tatsächlich hält Donald Trump Junior große"
+    },
+    {
+      "start": 2362.26,
+      "end": 2373.98,
+      "text": "Anteile an dem Unternehmen. Ich finde es schon sehr, sehr witzig, dass das Börsenkürzel ist"
+    },
+    {
+      "start": 2373.98,
+      "end": 2382.7,
+      "text": "piu, piu. Das wird wie ein Titel auf dem Alpha. Machen wir. Und die haben ja, es gibt ja"
+    },
+    {
+      "start": 2382.7,
+      "end": 2391.7,
+      "text": "Beinau, Pay Later. Und die haben einen viel, viel besseren Button. Und er heißt Shoot Now, Pay Later."
+    },
+    {
+      "start": 2391.7,
+      "end": 2404.02,
+      "text": "Alter. Aber warte mal, Maja, Maja, weißt du für dich mehr oder weniger wie hoch die, ja, ich"
+    },
+    {
+      "start": 2404.02,
+      "end": 2409.82,
+      "text": "nenn es jetzt mal, auch wenn es keine Insiders sind, so Käufer aus Präsidentschaftskreisen. Wie"
+    },
+    {
+      "start": 2409.82,
+      "end": 2413.98,
+      "text": "viel die da betragen, weil ich meine, der Laden, der Laden ist schon mal besser als drei Viertel"
+    },
+    {
+      "start": 2413.98,
+      "end": 2418.1,
+      "text": "der Post, die wir entweder auf Mauerstraßen wetten oder auf R-Aktien sehen. Also so viel"
+    },
+    {
+      "start": 2418.1,
+      "end": 2424.58,
+      "text": "kann man schon mal unterstreichen. Ja, ja, noch, noch, noch, weil Donald Trump Junior ist noch nicht"
+    },
+    {
+      "start": 2424.58,
+      "end": 2430.9,
+      "text": "lang dabei. Noch. Also der hat 300.000 Aktien, sehe ich, ein Prozent des Kapitals. Und"
+    },
+    {
+      "start": 2430.9,
+      "end": 2438.5,
+      "text": "der Anfangswert war 6,4 Millionen. Genau. Aber wenn man sich jetzt, also den Kurs"
+    },
+    {
+      "start": 2438.54,
+      "end": 2445.58,
+      "text": "sicher, das ist jetzt nicht wirklich Aussage, Aussage kräftig, was man da sieht. Aber auf"
+    },
+    {
+      "start": 2445.58,
+      "end": 2449.78,
+      "text": "der anderen Seite, man könnte es vielleicht tatsächlich als Chance nutzen, weil ich glaube"
+    },
+    {
+      "start": 2449.78,
+      "end": 2456.98,
+      "text": "nicht, dass eine Firma, wo der Sohn vom Präsidenten so stark bei ist, dass die Haupts geht."
+    },
+    {
+      "start": 2456.98,
+      "end": 2464.38,
+      "text": "Eben. Du hast ja auch gesagt, die Aktie ist von 10 auf 21 hoch geschossen und dann wieder"
+    },
+    {
+      "start": 2464.5,
+      "end": 2468.86,
+      "text": "zurückgefallen. So, das ist der noch die Achtermannfahrt. Auch wie viel auf Sex sind"
+    },
+    {
+      "start": 2468.86,
+      "end": 2474.94,
+      "text": "die jetzt? Jetzt ist auf Sex, ja. Ah, ja, ja, ja, ja. 6,68. Da ist noch Platz. Also der"
+    },
+    {
+      "start": 2474.94,
+      "end": 2478.5,
+      "text": "hat sich quasi halbiert erst mal. Also wir müssen jetzt, ja, 3 Millionen irgendwas."
+    },
+    {
+      "start": 2478.5,
+      "end": 2486.06,
+      "text": "Okay. Ja, ja. Also grundsätzlich, ja, ich find's schon nicht schlecht. Man kann"
+    },
+    {
+      "start": 2486.06,
+      "end": 2492.9,
+      "text": "quasi seiner Waffen online kaufen, ein bisschen über eine modernere Plattform. Und"
+    },
+    {
+      "start": 2493.5,
+      "end": 2499.26,
+      "text": "das ist auf einmal so bestellt. Ja. Ja, finanzlos meint er letztens, ich muss meinen"
+    },
+    {
+      "start": 2499.26,
+      "end": 2504.06,
+      "text": "Panzerkonsum etwas reduzieren. Da hab ich auch gefragt, wie, mein Leben hat doch"
+    },
+    {
+      "start": 2504.06,
+      "end": 2509.18,
+      "text": "keinen Sinn mehr, wenn ich meinen wöchentlichen Panzerkonsum reduzieren muss. Ja, ja."
+    },
+    {
+      "start": 2510.46,
+      "end": 2514.14,
+      "text": "Ich hab's nicht gecheckt, ich hab's nicht gecheckt. Geht's um Panzerschokolade?"
+    },
+    {
+      "start": 2514.46,
+      "end": 2518.86,
+      "text": "Nee, es geht um literarische Panzer. Literarische Panzer, ich verstehe,"
+    },
+    {
+      "start": 2518.86,
+      "end": 2523.74,
+      "text": "okay. Also, oh. Ja, da gab's eine Antwort von Finanzbus auf irgendeine Frage, dass"
+    },
+    {
+      "start": 2523.74,
+      "end": 2527.62,
+      "text": "man seine Panzerkonsum reduzieren muss, irgendwas in die Richtung. Da hab ich"
+    },
+    {
+      "start": 2527.62,
+      "end": 2530.34,
+      "text": "gefragt, wie, wie, wie, wie man das anstellen soll. Mein Leben hat doch keinen"
+    },
+    {
+      "start": 2530.34,
+      "end": 2535.69,
+      "text": "Sinn mehr, wenn ich meine Panzer nicht richtig übernehmen kann. Okay. Aber gut"
+    },
+    {
+      "start": 2535.69,
+      "end": 2539.05,
+      "text": "verstehe, kommt nicht an. Nein, alles gut, Bre. Brea, lass doch mal kurz bei"
+    },
+    {
+      "start": 2539.05,
+      "end": 2542.69,
+      "text": "Pew bleiben, Margarine Meyer. Was dies du da als größte Chancen und Risiken?"
+    },
+    {
+      "start": 2543.29,
+      "end": 2545.41,
+      "text": "Worauf sollten wir jetzt gucken?"
+    },
+    {
+      "start": 2546.41,
+      "end": 2551.97,
+      "text": "Ja, also ich freu mich, solange wie Donald Trump im Amt ist, ist es sehr, sehr günstig."
+    },
+    {
+      "start": 2551.97,
+      "end": 2558.85,
+      "text": "Man könnte vielleicht jetzt sich in der Position aufbauen, aber das ist, sollte"
+    },
+    {
+      "start": 2558.85,
+      "end": 2563.09,
+      "text": "man vielleicht echt mit Spielgeld machen, weil ob sich das wirklich durchsetzt, keine"
+    },
+    {
+      "start": 2563.09,
+      "end": 2569.89,
+      "text": "Ahnung. Genau. Was ich ja aber jetzt noch mal danach gesehen hab, habe ich mir gedacht,"
+    },
+    {
+      "start": 2569.89,
+      "end": 2574.61,
+      "text": "ja, was sind denn die größten Waffenhersteller in den USA? Weißt"
+    },
+    {
+      "start": 2574.61,
+      "end": 2580.29,
+      "text": "einer von euch? Miffin Wesson. Ja, aber jetzt auch mal Tipp gewesen. Ja. Und die"
+    },
+    {
+      "start": 2580.29,
+      "end": 2588.17,
+      "text": "andere ist mit dem Kürzel RNGR Sound Rucker Company. Und ja, die ist ungefähr, die ist"
+    },
+    {
+      "start": 2588.17,
+      "end": 2592.37,
+      "text": "so ein bisschen größer als Miffin Wesson. Aber... Die Waffen sind aber scheiße."
+    },
+    {
+      "start": 2592.37,
+      "end": 2599.93,
+      "text": "Die Rosten, Alter. Also wenn mich du prüft. Ja, tatsächlich halt wirklich."
+    },
+    {
+      "start": 2599.93,
+      "end": 2609.33,
+      "text": "Ja, Mai. Egal. Ja, gut, passiert. Jetzt steckt man nicht drin. Jungs, das war schon durch."
+    },
+    {
+      "start": 2609.33,
+      "end": 2618.25,
+      "text": "Hast du noch was, Margarine Meyer? Ja, komm. Ja, jetzt, ich hab doch erst den"
+    },
+    {
+      "start": 2618.57,
+      "end": 2626.81,
+      "text": "Topf auf der halben Flamme jetzt... Jetzt kocht. Jetzt kocht ich. Jetzt schaut euch mal die"
+    },
+    {
+      "start": 2626.81,
+      "end": 2632.89,
+      "text": "Kurse zu den jeweiligen Präsidenten an. Also wenn das ein demokratischer oder"
+    },
+    {
+      "start": 2632.89,
+      "end": 2639.49,
+      "text": "eine republikanischer Präsident ist. Und zwar kann man dann sehen, dass wenn vor den"
+    },
+    {
+      "start": 2639.49,
+      "end": 2644.65,
+      "text": "Wahlen eines demokratischen Präsidenten, weil die sind ja meistens ein bisschen"
+    },
+    {
+      "start": 2644.77,
+      "end": 2649.93,
+      "text": "strenger mit regulieren, Waffensetzen, bla bla. Und da sieht man tatsächlich, dass vor"
+    },
+    {
+      "start": 2649.93,
+      "end": 2655.45,
+      "text": "diesen Wahlen aus Angst mehr Waffen gekauft werden, weil und dadurch auch die"
+    },
+    {
+      "start": 2655.45,
+      "end": 2661.17,
+      "text": "Kurse sich stützen, weil es könnten ja dann bald vorbei sein und man kann keine"
+    },
+    {
+      "start": 2661.17,
+      "end": 2672.21,
+      "text": "Waffen mehr kaufen. Man braucht ja die zehnte, keine Ahnung. Genau. Also schaut man auf"
+    },
+    {
+      "start": 2672.21,
+      "end": 2677.73,
+      "text": "die jeweiligen, legt man diesen Chart dieser demokraten und republikaner über"
+    },
+    {
+      "start": 2677.73,
+      "end": 2688.25,
+      "text": "die Aktien-Charts von Swiff und Wessen. Das ist mal wirklich interessant. Das ist"
+    },
+    {
+      "start": 2688.25,
+      "end": 2692.33,
+      "text": "die Abitrage. Das gibt es tatsächlich Studien rüber. Den Effekt gibt es, glaube ich, seit"
+    },
+    {
+      "start": 2692.33,
+      "end": 2698.17,
+      "text": "über 20 Jahren. Ja, ja. Zumindest ist er bekannt. Gut, mir ist er neulich. Also mit"
+    },
+    {
+      "start": 2698.33,
+      "end": 2704.41,
+      "text": "Hebel rein, ins Wissen. Geil. War mir auch komplett neu. Ja, ich freue mich schon an dem"
+    },
+    {
+      "start": 2704.41,
+      "end": 2710.41,
+      "text": "Tag, an dem Greta Thunberg oder so für den US-Präsident kandidiert. Dann geht das"
+    },
+    {
+      "start": 2710.41,
+      "end": 2718.13,
+      "text": "Ding richtig durch die Decke. Oder an dem Tag, wo Trump den Friedensner Weltpreis"
+    },
+    {
+      "start": 2718.13,
+      "end": 2722.37,
+      "text": "bekommt, dann weiß ich auch nicht, ob das Polish oder Barish ist."
+    },
+    {
+      "start": 2722.69,
+      "end": 2730.45,
+      "text": "Wulich auf jeden Fall. So, ich habe fertig. Du hast fertig. Sehr geil. Jungs,"
+    },
+    {
+      "start": 2730.45,
+      "end": 2735.53,
+      "text": "danke, dass ihr wieder dabei wart. Danke für heute an alle, die zugehört haben. Danke,"
+    },
+    {
+      "start": 2735.53,
+      "end": 2739.41,
+      "text": "dass ihr bisher zugehört habt. Ich hoffe, die Folge hat euch gefallen. Lasst uns gerne ein"
+    },
+    {
+      "start": 2739.41,
+      "end": 2744.29,
+      "text": "Abo da und teilt den Podcast mit eurem besten Freund. Ja, ich weiß nicht. Letzte Worte,"
+    },
+    {
+      "start": 2745.21,
+      "end": 2753.69,
+      "text": "kurz auf Optionen. Lange auf Waffen. Letzte Worte, Alpha. Lange auf Panzerkonsum."
+    },
+    {
+      "start": 2753.69,
+      "end": 2758.17,
+      "text": "Eigentlich nicht. Ich bin nicht in Rüstung investiert, aber ja, irgendwas wird schon"
+    },
+    {
+      "start": 2758.17,
+      "end": 2763.97,
+      "text": "laufen. Sehr geil. Margarine Meyer, von dir letzte Worte. Ja, jetzt wollte ich natürlich auch"
+    },
+    {
+      "start": 2763.97,
+      "end": 2771.65,
+      "text": "ein Tipp. Also lang auf YouTube-Channels und keine Ahnung, kurz auf chinesischen Reis."
+    },
+    {
+      "start": 2772.61,
+      "end": 2779.93,
+      "text": "Warum chinesischen Reis? Ja, da gibt es Futures zu, die kann man handeln. Ja, aber das habe ich"
+    },
+    {
+      "start": 2779.93,
+      "end": 2787.25,
+      "text": "erfahren von den Freunden. Okay, na gut, macht, okay. Wo mir gibt es wie immer nur,"
+    },
+    {
+      "start": 2787.25,
+      "end": 2790.25,
+      "text": "ich weiß gar nicht mehr, was ich darauf sagen soll, wo mir gibt es wie immer nur"
+    },
+    {
+      "start": 2790.25,
+      "end": 2793.41,
+      "text": "inebiger Liebe, euer Montsella und bis zum nächsten Mal, ciao."
+    },
+    {
+      "start": 2801.65,
+      "end": 2806.69,
+      "text": "Faus drin, Mark, da holt sich schnell ein Grün bei Schließung, mein Matra, alles wird gut,"
+    },
+    {
+      "start": 2806.69,
+      "end": 2814.45,
+      "text": "ist es bestehend. Börse so simpel, lang auf Gleck, die Formel stehen. Grün bei Schließung, mein Kredon"
+    },
+    {
+      "start": 2814.45,
+      "end": 2821.01,
+      "text": "Angst und Zweifel verweht. Schatz, tanzen und Tapp, Kurse fliegen, gewinne im Ent,"
+    },
+    {
+      "start": 2821.01,
+      "end": 2831.38,
+      "text": "vergiss die Bedenken, Vertrauen im Trenn. Liesel, Schnick, Schmerk, alles egal, nur lang auf Deck."
+    },
+    {
+      "start": 2831.7,
+      "end": 2839.38,
+      "text": "24, 7, 3, vom A65 Tage gewinn, nastags immer lang, Freitag immer grün, so ist es bekannt."
+    },
+    {
+      "start": 2839.38,
+      "end": 2844.74,
+      "text": "Grün bei Schließung, mein Matten zeichend Diamanten in der Hand. Börse so simpel,"
+    },
+    {
+      "start": 2844.74,
+      "end": 2851.38,
+      "text": "Antomaten zeichend Diamanten in der Hand. Börse so simpel, lang auf Gleck, die Formel stehen."
+    },
+    {
+      "start": 2851.38,
+      "end": 2858.18,
+      "text": "Grün bei Schließung, mein Kredon Angst und Zweifel verweht. Schatz, tanzen und Tapp,"
+    },
+    {
+      "start": 2858.34,
+      "end": 2863.86,
+      "text": "Kurse fliegen, gewinne im Ent, vergiss die Bedenken, Vertrauen im Trenn."
+    },
+    {
+      "start": 2863.86,
+      "end": 2873.78,
+      "text": "Liesel, Schnick, Schmerk, alles egal, nur lang auf Deck. 24, 7, 3, vom Trenn."
+    },
+    {
+      "start": 2873.78,
+      "end": 2925.32,
+      "text": "Schnick, Schmerk, alles egal, nur lang auf. Matten im Anlauf, auch kommt bald nastags immer lang."
+    },
+    {
+      "start": 2925.32,
+      "end": 2932.44,
+      "text": "Freitag, Grün bei Schließung, Börse so simpel, lang auf Deck."
+    },
+    {
+      "start": 2932.52,
+      "end": 2938.84,
+      "text": "Die Formel stehen, Grün bei Schließung, mein Kredon Angst und Zweifel verweht."
+    },
+    {
+      "start": 2938.84,
+      "end": 2946.04,
+      "text": "Schatz, tanzen und Tapp, Kurse fliegen, gewinne im Ent, vergiss die Bedenken, Vertrauen im Trenn."
+    }
+  ]
+}
