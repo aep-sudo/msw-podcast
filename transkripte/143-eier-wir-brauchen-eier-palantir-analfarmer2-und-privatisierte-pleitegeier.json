@@ -1,0 +1,3222 @@
+{
+  "slug": "143-eier-wir-brauchen-eier-palantir-analfarmer2-und-privatisierte-pleitegeier",
+  "title": "#143 Eier, wir brauchen Eier - Palantir, Analfarmer2 und privatisierte Pleitegeier",
+  "language": "de",
+  "model": "small",
+  "compute_type": "int8",
+  "vad": true,
+  "audio_seconds": 4040.2,
+  "transcribe_seconds": 523.0,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 23.19,
+      "text": "Herzlich willkommen zum Maastrasenwetten-Podcast. Eine weitere Runde mit den lahmen Enden. Ich"
+    },
+    {
+      "start": 23.19,
+      "end": 29.59,
+      "text": "bin's, euer Bär und es ist natürlich wieder mal der gute Molf dabei. Wie geht's dir,"
+    },
+    {
+      "start": 29.59,
+      "end": 35.71,
+      "text": "Molf? Guten Abend. Und später kommt wahrscheinlich noch Rahmet dazu. Heute füllen wir mal wieder"
+    },
+    {
+      "start": 35.71,
+      "end": 42.31,
+      "text": "eine Woche auf, aber es gibt Dank Molf jede Menge zu besprechen. Er hat einige Themen mitgebracht,"
+    },
+    {
+      "start": 42.31,
+      "end": 47.91,
+      "text": "unter anderem geht's wieder um große Verluste und ich habe ein paar Themen über Palantien mitgebracht."
+    },
+    {
+      "start": 47.91,
+      "end": 55.15,
+      "text": "Mir geht's dir so mal, werst du den Markt erlebt? Also ich finde, ist das eingetreten,"
+    },
+    {
+      "start": 55.15,
+      "end": 58.71,
+      "text": "worüber wir die letzten zwei Wochen gesprochen haben? Es kommt erst mal wieder so ein bisschen die"
+    },
+    {
+      "start": 58.71,
+      "end": 63.59,
+      "text": "Erholung, wenn sich das erst mal so hält, dann war das ja die letzten Wochen eher eine"
+    },
+    {
+      "start": 63.59,
+      "end": 68.95,
+      "text": "Einstiegsgelegenheit. Wie stehst du dazu? Ja, also mein Portfolios hier,"
+    },
+    {
+      "start": 69.11,
+      "end": 74.43,
+      "text": "immer noch grün, so ein bisschen antizyklisch unterwegs zu sein, wie gesagt, hat sich jetzt,"
+    },
+    {
+      "start": 74.43,
+      "end": 80.67,
+      "text": "finde ich zumindest gelohnt. Der Markt ist gerade recht überverkauft, also kann durchaus sein,"
+    },
+    {
+      "start": 80.67,
+      "end": 85.83,
+      "text": "dass wir jetzt auch technisch wieder einen Gegnerspekt haben, vor allem unter anderem,"
+    },
+    {
+      "start": 85.83,
+      "end": 91.55,
+      "text": "weil das Quartal halt endet und die Pensionskassen dann auch wieder neuen in Flow liefern. Wir"
+    },
+    {
+      "start": 91.55,
+      "end": 97.23,
+      "text": "werden sehen, bis jetzt die letzten zwei Tage waren jetzt mit grünen Tendenzen, die Futures"
+    },
+    {
+      "start": 97.23,
+      "end": 102.15,
+      "text": "waren immer am Anfang rot, haben dann aber ins Grüne gedreht und bei Öffnung waren wir eigentlich"
+    },
+    {
+      "start": 102.15,
+      "end": 108.51,
+      "text": "immer grün. Mal sehen, wie sich die Woche noch so weiterentwickelt. Ja, stimmt. Was war jetzt"
+    },
+    {
+      "start": 108.51,
+      "end": 113.91,
+      "text": "eigentlich im Endeffekt so der Incentiv dafür? Also die FOMC kann es ja nicht gewesen sein,"
+    },
+    {
+      "start": 113.91,
+      "end": 118.31,
+      "text": "das war im Endeffekt eine Nullnummer, so wie die Leute das auch oder die Analysten das"
+    },
+    {
+      "start": 118.31,
+      "end": 124.71,
+      "text": "erwartet haben oder auch der Markt das eingepreist hat. Ja, weiß ich nicht. Das hat"
+    },
+    {
+      "start": 124.71,
+      "end": 131.07,
+      "text": "auch so ein bisschen dazu getragen, weil er halt nicht so bärisch unterwegs war und weil es"
+    },
+    {
+      "start": 131.07,
+      "end": 137.59,
+      "text": "eigentlich nur von den Dottplots eigentlich nur zwei Leute ging, hat die komplett Gegensin-Senkungen"
+    },
+    {
+      "start": 137.59,
+      "end": 144.67,
+      "text": "gestimmt haben, was der Markt natürlich auch wieder dafürwortet. Aber meines Wissens nach ist"
+    },
+    {
+      "start": 144.67,
+      "end": 153.47,
+      "text": "einfach, weil die allumgehenden Zölle vom 2. April oder so, die Trump eigentlich implementieren will"
+    },
+    {
+      "start": 153.47,
+      "end": 160.11,
+      "text": "jetzt vielleicht doch nicht so allumfassend sind und sich nur auf gewisse Länder bezieht und das"
+    },
+    {
+      "start": 160.11,
+      "end": 167.71,
+      "text": "Festermarkt halt zumindest das Bullisch auf. Ja, und was mich natürlich überrascht hat ist,"
+    },
+    {
+      "start": 167.71,
+      "end": 175.51,
+      "text": "es war ja kürzlich Hexensabbat, wo die, ja was fällt da alles zusammen, viele Optionen laufen"
+    },
+    {
+      "start": 175.51,
+      "end": 180.07,
+      "text": "da aus. Also du hast die, zum einen hast du die Viglis, dann hast du natürlich die"
+    },
+    {
+      "start": 180.11,
+      "end": 187.95,
+      "text": "Indice-Optionen zumindest auf QQQ und Spy, die, Spy fällt ja alle zwei Tage aus, glaube ich,"
+    },
+    {
+      "start": 187.95,
+      "end": 195.43,
+      "text": "und Freitag, also dreimal die Woche, ebenfalls QQQ und du hast halt die monatlichen, die wöchentlichen"
+    },
+    {
+      "start": 195.43,
+      "end": 204.31,
+      "text": "und die Quartalsweisen, die halt zusammenfassen. Das heißt, du hattest viele Trendfolger, die"
+    },
+    {
+      "start": 205.07,
+      "end": 213.03,
+      "text": "Netto-Seller waren, weil sie halt dem Marketrend hinterher gerannt sind, sogenannte CTAs und"
+    },
+    {
+      "start": 213.03,
+      "end": 218.83,
+      "text": "dadurch hattest du ein negatives Dealer gar nicht mehr. Das heißt, du hattest eigentlich zumindest auf"
+    },
+    {
+      "start": 218.83,
+      "end": 224.03,
+      "text": "der Kahlseite, weil die so günstig waren, die Banken, die sich nicht mehr absichern mussten,"
+    },
+    {
+      "start": 224.03,
+      "end": 229.83,
+      "text": "zumindest nicht in Optionen, die halt vor zwei, drei Monaten noch gerade so in der Money"
+    },
+    {
+      "start": 229.83,
+      "end": 236.11,
+      "text": "waren, weil sie mussten sich halt nicht auf die Option reinkaufen, weil halt der Markdown ging"
+    },
+    {
+      "start": 236.11,
+      "end": 241.63,
+      "text": "und deshalb hattest du noch ein bisschen mehr Self-Prescher und wenn es dann halt ein Rebound"
+    },
+    {
+      "start": 241.63,
+      "end": 246.03,
+      "text": "gegeben hätte, hätten die sich halt wieder einkaufen müssen und das Gamma wäre wieder"
+    },
+    {
+      "start": 246.03,
+      "end": 253.91,
+      "text": "positiv gewesen, weil es dann ein höheres Volumen gehabt hätte. Ja, und klassischerweise ist"
+    },
+    {
+      "start": 253.99,
+      "end": 260.59,
+      "text": "dieser Termin klassischerweise, würde ich sagen, bärisch. Also ich habe jetzt schon letztes Jahr"
+    },
+    {
+      "start": 260.59,
+      "end": 265.63,
+      "text": "habe ich mal aufgepasst, als der war und da ging es ja erst mal runter. Jetzt ist halt die Frage,"
+    },
+    {
+      "start": 265.63,
+      "end": 270.43,
+      "text": "also der Markt, der scheint aktuell sehr positiv gestimmt zu sein. Das ist jetzt die Frage,"
+    },
+    {
+      "start": 270.43,
+      "end": 276.39,
+      "text": "gibt es eine Erholungs-Rallye oder ist das der Tote Katze Hüpfer? Was sagst du dazu?"
+    },
+    {
+      "start": 276.39,
+      "end": 280.95,
+      "text": "Ja, das ist tatsächlich eine Frage, die ich dir wahrscheinlich nicht beantworten kann,"
+    },
+    {
+      "start": 281.87,
+      "end": 288.15,
+      "text": "aber Fakt ist zumindest, dass die Trendfolger, wir haben ja zum Beispiel den guten Zahlkraft,"
+    },
+    {
+      "start": 288.15,
+      "end": 295.67,
+      "text": "der diese Strategie mit dem, was war es, zweifachen oder dreifachengehebelten Nesteck und"
+    },
+    {
+      "start": 295.67,
+      "end": 301.71,
+      "text": "den Staatsalarm hatte, der auf die 200-Tage-Linie schaut. Wir waren jetzt letzte Woche unter"
+    },
+    {
+      "start": 301.71,
+      "end": 307.59,
+      "text": "dieser besagten 200-Tage-Linie und sind jetzt heute seit dem Opening etwas drüber,"
+    },
+    {
+      "start": 308.19,
+      "end": 314.71,
+      "text": "zumindest bei dem S&P 500, beim S&P 100 sind wir noch so 100 Punkte drunter. Das heißt,"
+    },
+    {
+      "start": 314.71,
+      "end": 322.35,
+      "text": "die Trendfolger, den wir vorhin gesprochen haben, die würden sich dann ab gewissen Metriken dann"
+    },
+    {
+      "start": 322.35,
+      "end": 327.67,
+      "text": "halt auch wieder einkaufen, muss jetzt nicht unbedingt die 200-Tage-Linie sein, aber da halt der"
+    },
+    {
+      "start": 327.67,
+      "end": 332.75,
+      "text": "Markt die letzten Woche so ein bisschen verpügelt wurde, sind wir halt generell technisch verkauft"
+    },
+    {
+      "start": 332.75,
+      "end": 339.19,
+      "text": "und das könnte sehr gut mal zu einer Gegenbewegung kommen. Die Frage ist, wenn es jetzt noch ein"
+    },
+    {
+      "start": 339.19,
+      "end": 344.71,
+      "text": "bisschen abgeht, dass die Wahrscheinlichkeit halt, halt höher Linse ist, dass, dass die"
+    },
+    {
+      "start": 344.71,
+      "end": 351.39,
+      "text": "Gegenbewegung auch etwas stärker ausfallen kann. Klar, da gab es auch bei uns auf MSW ein nettes"
+    },
+    {
+      "start": 351.39,
+      "end": 355.07,
+      "text": "Meme dazu, ich weiß gar nicht, wer hat das gepostet, war das der gute Mein Name auf"
+    },
+    {
+      "start": 355.07,
+      "end": 363.19,
+      "text": "LSD vielleicht, dieses eine Meme, wo so sage ich jetzt mal Astrologie-Sternzeichen"
+    },
+    {
+      "start": 363.19,
+      "end": 367.87,
+      "text": "abgebildet sind, dann steht so drunter, wer glaubt bitte an so einen Schman und dann steht da drunter,"
+    },
+    {
+      "start": 367.87,
+      "end": 374.11,
+      "text": "sind so eingezeichnete Trendlinien und so, ah, ich sollte jetzt all in gehen, also so. Aber also"
+    },
+    {
+      "start": 374.11,
+      "end": 379.27,
+      "text": "ich will damit jetzt nicht... Das war Bernd. Ja, Bernd kann es auch sein, grüße gehen"
+    },
+    {
+      "start": 379.27,
+      "end": 383.27,
+      "text": "heraus, der macht immer sehr gute Memes. Auf jeden Fall, ich will damit nicht die"
+    },
+    {
+      "start": 383.31,
+      "end": 387.91,
+      "text": "Strategie von Zahlgraf irgendwie irgendwie das klarzustellen, die will ich da nicht lächerlich"
+    },
+    {
+      "start": 387.91,
+      "end": 394.95,
+      "text": "machen, sondern einfach nur so an die grundsätzliche Korrelation zwischen technischer Analyse und"
+    },
+    {
+      "start": 394.95,
+      "end": 400.31,
+      "text": "Markt, das ist halt immer so ein bisschen fraglich. Aber die Strategie vom Zahlgraf, glaube ich,"
+    },
+    {
+      "start": 400.31,
+      "end": 405.75,
+      "text": "die hat er ja damals auch sehr erfolgreich backtesten können oder war er das dann auch,"
+    },
+    {
+      "start": 405.75,
+      "end": 410.39,
+      "text": "der das gebacktestet hat oder war das der Mein Name auf LSD? Ich weiß es jetzt nicht mehr."
+    },
+    {
+      "start": 410.63,
+      "end": 418.47,
+      "text": "Also Mein Name auf LSD hatte auch nochmal die Strategie von Trendfolgern gebacktestet, wenn ich"
+    },
+    {
+      "start": 418.47,
+      "end": 425.71,
+      "text": "mich richtig entsinne und es gab dann auch so einen Discord-Abend, wo man ihm Fragen stellen konnte"
+    },
+    {
+      "start": 425.71,
+      "end": 431.19,
+      "text": "darunter, ich weiß noch nicht, ich war dabei und war auf Mute irgendwie im Gym um 11 Uhr abends"
+    },
+    {
+      "start": 431.19,
+      "end": 435.87,
+      "text": "nach Arbeit noch kurz trainieren und Mein Name auf LSD irgendwelche bekloppten Fragen"
+    },
+    {
+      "start": 435.87,
+      "end": 445.15,
+      "text": "stellen, aber war ganz lustig. Aber ich glaube, die OG-Strategie wurde halt von Zahlgraf so"
+    },
+    {
+      "start": 445.15,
+      "end": 454.31,
+      "text": "populärisiert, zumindest was MSW betrifft. Genau. Ja, also ich persönlich bin auch erst mal"
+    },
+    {
+      "start": 454.31,
+      "end": 460.47,
+      "text": "polisch, das war ich allerdings schon immer, ob sie jetzt kurzfristig gleich wieder hochgeht,"
+    },
+    {
+      "start": 461.31,
+      "end": 466.79,
+      "text": "das weiß natürlich grundsätzlich keiner von uns, aber ich habe das allgemein so als"
+    },
+    {
+      "start": 466.79,
+      "end": 473.23,
+      "text": "Nachkaufgelegenheit gesehen. Jetzt die letzten Wochen persönlich bin da auch eher erst mal positiv."
+    },
+    {
+      "start": 473.23,
+      "end": 480.55,
+      "text": "Ich denke die Chance, dass wir jetzt in einer guten Woche sind, ist sehr gut. Wie gesagt,"
+    },
+    {
+      "start": 480.55,
+      "end": 486.79,
+      "text": "der Markt ist überverkauft, wir haben diese Woche keine Earnings, die jetzt da sind. Die"
+    },
+    {
+      "start": 486.83,
+      "end": 493.07,
+      "text": "CityEarths historisch Ende März haben auch wieder einen positiven Inflow, Anfang März sind die noch"
+    },
+    {
+      "start": 493.07,
+      "end": 497.91,
+      "text": "negativ. Wir haben jetzt das neue Quartal, das beginnt, das heißt gibt auch wieder neuen Inflow"
+    },
+    {
+      "start": 497.91,
+      "end": 507.95,
+      "text": "von Pensionskassen und gestern die Zahlen waren eigentlich auch gut. Die Marktzahl, auch wieder"
+    },
+    {
+      "start": 507.95,
+      "end": 513.15,
+      "text": "positives Wachstum, was überrascht hat. Also ich denke, wenn es einen Ausbruch gibt,"
+    },
+    {
+      "start": 513.47,
+      "end": 519.43,
+      "text": "wird es wahrscheinlich vermutlich diese Woche geben, aber ich handele den nicht. Also generell so"
+    },
+    {
+      "start": 519.43,
+      "end": 524.23,
+      "text": "Tchad Sachen, schaue ich, dass ich die nicht handle, sondern dass ich mich halt wirklich"
+    },
+    {
+      "start": 524.23,
+      "end": 528.35,
+      "text": "eigentlich auf Einzelunternehmen fokussiere. Nur kurz um das klarzustellen, du hast"
+    },
+    {
+      "start": 528.35,
+      "end": 535.83,
+      "text": "vorher CTA getropped, damit meinst du diese Common Equity Advisor, wie heißt das nochmal?"
+    },
+    {
+      "start": 536.83,
+      "end": 543.47,
+      "text": "Comodity Trading Advises, genau. Eigentlich auf Deutsch die Instis."
+    },
+    {
+      "start": 543.47,
+      "end": 552.27,
+      "text": "Okay, Einkaufsmanagerindex vom Montag hast du reingebracht. Was gibt es da denn?"
+    },
+    {
+      "start": 553.27,
+      "end": 565.71,
+      "text": "Ich glaube, der war bei so 52, ich gucke mal kurz den PMI an, der war auf 52,7 und"
+    },
+    {
+      "start": 565.71,
+      "end": 572.91,
+      "text": "letzten Monat war er noch bei 49,8. Da wird immer ein Monat höher gegeitet und das ist"
+    },
+    {
+      "start": 572.91,
+      "end": 577.99,
+      "text": "eigentlich so der Grund, wieso das die Futures gestern vorbörselig noch gedreht haben,"
+    },
+    {
+      "start": 577.99,
+      "end": 583.15,
+      "text": "weil die waren unsprünglich eigentlich nach dem Wochenende auch negativ und als der rausgekommen"
+    },
+    {
+      "start": 583.15,
+      "end": 589.47,
+      "text": "ist, normalerweise kommt der nach einer halben Stunde nach Opening raus für uns, aber da die"
+    },
+    {
+      "start": 589.47,
+      "end": 594.63,
+      "text": "Zeitverschiebung ist und New York eine andere Zeitverschiebung hat, wie Washington meinte ich,"
+    },
+    {
+      "start": 594.63,
+      "end": 600.55,
+      "text": "wo der PMI rauskommt, kam der halbe Stunde vor dem Opening raus. Deswegen gab es die"
+    },
+    {
+      "start": 600.55,
+      "end": 606.63,
+      "text": "zufreundliche Öffnung. Genau, kannst du das kurz klarstellen, also von welchem Index"
+    },
+    {
+      "start": 606.63,
+      "end": 613.11,
+      "text": "sprichst du, also Einkaufsmanagerindex Deutschland oder USA? USA Manufacturing Index, das ist der PMI."
+    },
+    {
+      "start": 613.11,
+      "end": 621.59,
+      "text": "Genau, ja, okay. Und da gibt es eben auch wohl positive Einblicke, das heißt es gibt"
+    },
+    {
+      "start": 621.59,
+      "end": 627.35,
+      "text": "eigentlich keine Gegenwinde, oder? Also was für eine Zahl kann man jetzt irgendwie rausnehmen,"
+    },
+    {
+      "start": 627.35,
+      "end": 635.86,
+      "text": "wo man sagt, das ist jetzt aktuell beirisch? Ja, vielleicht, dass die Trendfolger immer noch"
+    },
+    {
+      "start": 635.94,
+      "end": 643.78,
+      "text": "negativ sind, würde ich jetzt sagen. Du hast natürlich auch die Cashquote, die ich ja letzte"
+    },
+    {
+      "start": 643.78,
+      "end": 649.5,
+      "text": "Woche angesprochen habe, die ist, glaube ich, das hatten wir da, 4,7 Prozent oder so, die ist jetzt"
+    },
+    {
+      "start": 649.5,
+      "end": 658.22,
+      "text": "noch nicht historisch hoch, du hast auch den Vient Greed Index, mal kurz kauen, wo der gerade"
+    },
+    {
+      "start": 659.1,
+      "end": 668.42,
+      "text": "liegt, der ist bei 39 oder so, ne, der ist bei 29, bei 4, also noch nicht bei extrem 4. Letzte Woche"
+    },
+    {
+      "start": 668.42,
+      "end": 677.9,
+      "text": "war es noch extrem 4 mit 22 und von einem Monat auch mit 24. Also wir sind jetzt noch nicht ultra"
+    },
+    {
+      "start": 677.9,
+      "end": 683.74,
+      "text": "bearish, was so das breite Sentiment anbelangt, weil dann gibt es eigentlich die meisten"
+    },
+    {
+      "start": 684.7,
+      "end": 689.54,
+      "text": "Gegenbewegungen. Immer so, wenn der breite Markt bearish ist, dann wird es langsam Zeit,"
+    },
+    {
+      "start": 689.54,
+      "end": 695.86,
+      "text": "etwas bullish zu werden und vielleicht ein, zweimal weniger Auswärtsessen zu gehen und das ganze"
+    },
+    {
+      "start": 695.86,
+      "end": 702.58,
+      "text": "Ding in Aktien zu kloppen. Und dann, wenn alle wieder greedy sind, dann halt vielleicht mal wieder"
+    },
+    {
+      "start": 702.58,
+      "end": 710.22,
+      "text": "ein 100er, 200er rauszunehmen und dann vielleicht mal Essen zu gehen. Genau, anti-zügliches"
+    },
+    {
+      "start": 710.3,
+      "end": 715.62,
+      "text": "Essen, die neue Strategie, kannst du mal eine DD dazuschreiben, bitte. Genau, wir simplieren"
+    },
+    {
+      "start": 715.62,
+      "end": 722.78,
+      "text": "Greed auf 29 richtig, genau. Weil du musst denken, wenn alle greedy sind, dann ist das Eis noch günstiger,"
+    },
+    {
+      "start": 722.78,
+      "end": 727.78,
+      "text": "oder? Ja, stimmt richtig. Wobei, also da muss ich den Podcast jetzt abholen, also der liebe"
+    },
+    {
+      "start": 727.78,
+      "end": 733.58,
+      "text": "Molf, der geht ja gerne mal hin und wieder für 800 Euro Frühstücken. Also da lohnt sich dann"
+    },
+    {
+      "start": 733.58,
+      "end": 738.86,
+      "text": "schon nicht. Das war nur einmal, ne? Ja, natürlich, natürlich. Das war nicht hin und wieder."
+    },
+    {
+      "start": 739.82,
+      "end": 746.46,
+      "text": "Aber kann durchaus vorkommen. Der Champagner ist nicht günstig, ne? Ja, ja, genau. Aber in der"
+    },
+    {
+      "start": 746.46,
+      "end": 750.26,
+      "text": "Schweiz ist das ja ein Taschengeld von daher. Das war tatsächlich nicht mal in der Schweiz,"
+    },
+    {
+      "start": 750.26,
+      "end": 759.3,
+      "text": "das war in Spanien, glaube ich, damals. Ja, ja, okay. Ja, was man sich halt so gönnt. Okay,"
+    },
+    {
+      "start": 759.3,
+      "end": 766.66,
+      "text": "dann hast du noch reingebracht in die Agenda, dass Bayer wohl eine Strafe zahlen soll. Mal"
+    },
+    {
+      "start": 766.7,
+      "end": 773.34,
+      "text": "wieder. Mal wieder? Du, ich bin da gar nicht so auf dem Laufenden, passiert das häufiger? Ja, die"
+    },
+    {
+      "start": 773.34,
+      "end": 781.06,
+      "text": "hatten 2018 oder so die Übernahme von Monsanto. Ich glaube, der gute Mo könnte direkt aus dem"
+    },
+    {
+      "start": 781.06,
+      "end": 786.62,
+      "text": "Spannstand etwas besser berichten. Ich glaube, die Übernahme damals, wenn ich mich richtig"
+    },
+    {
+      "start": 786.62,
+      "end": 796.34,
+      "text": "empfinde, war so 65 Milliarden schwer und es gab damals so auf dem Floor in New York"
+    },
+    {
+      "start": 796.34,
+      "end": 802.86,
+      "text": "gab es so das Sprich von Stupid German Money. Also, wer ist dumm genug, Monsanto zu dieser"
+    },
+    {
+      "start": 802.86,
+      "end": 810.26,
+      "text": "Bewertung zu kaufen? Und dann gab es noch all die ganzen Klagen. Und ich glaube, seit 2018 hat Bayer"
+    },
+    {
+      "start": 810.26,
+      "end": 816.14,
+      "text": "so solide 20 Milliarden an Strafzahlungen in die USA gejobt. Also ist es schon nicht günstig."
+    },
+    {
+      "start": 816.14,
+      "end": 823.94,
+      "text": "Letzte Woche gab es jetzt noch mal einen Urteil für knappe, ja, sagen wir leppische 2,1 Milliarden"
+    },
+    {
+      "start": 823.98,
+      "end": 836.18,
+      "text": "US-Dollar. Wegen Glufosatshaltigem Unkrautvernichter, der wohl zu Krebserkrankungen führen soll. Der"
+    },
+    {
+      "start": 836.18,
+      "end": 842.5,
+      "text": "Aktienkurs fiel gerade mal 5,4 Prozent. Also gar nicht mal so schlimm, wenn man das auf den"
+    },
+    {
+      "start": 842.5,
+      "end": 849.98,
+      "text": "Marketscap erachtet. Mein Bayer ist jetzt auch schon fast 60 Prozent down oder so. Also der"
+    },
+    {
+      "start": 850.02,
+      "end": 857.06,
+      "text": "Markt impliziert eigentlich, dass die 2,1 Milliarden entweder schon durch Free Cash Flow beiseite geschafft"
+    },
+    {
+      "start": 857.06,
+      "end": 863.94,
+      "text": "wurden oder dass die Strafe halt geringer ausfällt, weil sie wollen das jetzt auch noch von weiteres"
+    },
+    {
+      "start": 863.94,
+      "end": 870.5,
+      "text": "Gericht bringen. Wo du halt den Vorteil hast, dass du dort keine geschworenen Schüri hast."
+    },
+    {
+      "start": 870.5,
+      "end": 876.42,
+      "text": "Die haben bis jetzt eigentlich alle Klagen von weiteres Gericht gebracht und konnten,"
+    },
+    {
+      "start": 876.46,
+      "end": 882.1,
+      "text": "glaube ich, so 70 Prozent der ursprünglichen Klage einspannen damit."
+    },
+    {
+      "start": 882.1,
+      "end": 889.66,
+      "text": "Na ja, okay. Das klingt ja schon mal interessant. Genauso interessant ist unser neuer Gast,"
+    },
+    {
+      "start": 889.66,
+      "end": 895.42,
+      "text": "der so eben dazugestoßen ist. Der liebe Ramit hat sich in den Podcast reingeschlichen. Ramit,"
+    },
+    {
+      "start": 895.42,
+      "end": 902.86,
+      "text": "wie geht es dir denn? Noch ist er gemutet. So, ja, er ist gerade nochmal genrobt. Er"
+    },
+    {
+      "start": 902.9,
+      "end": 910.42,
+      "text": "fixt wohl etwas. Dann würde ich sagen, fangen wir erst mal ein neues Thema an. Fanny May und"
+    },
+    {
+      "start": 910.42,
+      "end": 919.58,
+      "text": "Freddie Mac, das sind diese 2, wie sagt man, die auch die Online bewerten. Wie sagt man dazu,"
+    },
+    {
+      "start": 919.58,
+      "end": 928.38,
+      "text": "diese Rating-Agenturen, oder? Nee, ich glaube nicht. Also Freddie May und Freddie Mac,"
+    },
+    {
+      "start": 928.38,
+      "end": 935.66,
+      "text": "die waren auch 2008 so in der Schlagzeilen. Aber ich meine ursprünglich, die waren nicht"
+    },
+    {
+      "start": 935.66,
+      "end": 941.46,
+      "text": "für Anleihen, sondern die waren für Bewertung und Finanzierung vom Hypothekenmarkt zuständig."
+    },
+    {
+      "start": 941.46,
+      "end": 946.82,
+      "text": "Ah, okay. Also Sie haben gerated, aber jetzt beispielsweise nicht Staatsanleihen,"
+    },
+    {
+      "start": 946.82,
+      "end": 953.22,
+      "text": "beispielsweise. Auch finanziert ja eigentlich für mir Hypotheken und halt diese ganzen"
+    },
+    {
+      "start": 953.22,
+      "end": 962.46,
+      "text": "CTAs und CBCs. Da muss man auch dann gebailoutet werden. Das heißt, sie sind jetzt eigentlich"
+    },
+    {
+      "start": 962.46,
+      "end": 969.18,
+      "text": "mehr oder weniger verstaatlicht. Das Ding ist, die Traden aber immer noch. Also die sind verstaatlicht,"
+    },
+    {
+      "start": 969.18,
+      "end": 976.82,
+      "text": "das ganze Risiko liegt beim Staat, der Finanzierung. Aber da immer noch getradet werden kannst du"
+    },
+    {
+      "start": 976.82,
+      "end": 982.94,
+      "text": "die ganzen Financial Statements und so eigentlich auch einsehen. Es gibt paar Leute, die halt"
+    },
+    {
+      "start": 983.38,
+      "end": 992.14,
+      "text": "die Dinger seit 2008 und wollen halt unbedingt so ein bisschen diese aktivistische Investor-Strategie"
+    },
+    {
+      "start": 992.14,
+      "end": 998.42,
+      "text": "fahren und fordern seit Jahren, dass sie wieder privatisiert werden, weil dann werden halt die"
+    },
+    {
+      "start": 998.42,
+      "end": 1004.14,
+      "text": "ganzen Gewinner, die, glaube ich, 12% Free Cash Flow oder so, also die machen durchaus ordentlich"
+    },
+    {
+      "start": 1004.14,
+      "end": 1010.62,
+      "text": "Arscher, können dann wieder an den Shareholder ausgezahlt werden und weil jetzt halt kein"
+    },
+    {
+      "start": 1010.74,
+      "end": 1015.18,
+      "text": "einzigen Dollar Shareholder Value generieren sind, die halt verdammt günstig."
+    },
+    {
+      "start": 1015.18,
+      "end": 1022.18,
+      "text": "Mir fällt auch gerade auf, weil du ja sagst, die sind ja damals im Endeffekt gebaailoutet worden. Das"
+    },
+    {
+      "start": 1022.18,
+      "end": 1026.98,
+      "text": "heißt, wenn ich das richtig verstehe, der Staat, also die USA haben da wohl dann auch Anteile,"
+    },
+    {
+      "start": 1026.98,
+      "end": 1031.74,
+      "text": "da macht es ja auch gar keinen Sinn, dass die Staatsanleihen bewerten, weil die wären ja"
+    },
+    {
+      "start": 1031.82,
+      "end": 1042.62,
+      "text": "dann im Endeffekt indirekt beies. Also ich meinte, die haben 98% oder so von den Profits geht über die"
+    },
+    {
+      "start": 1042.62,
+      "end": 1050.58,
+      "text": "Vorzugsaktien, die damals der Staat von Freddie May und Freddie Mac nicht gekauft, sondern"
+    },
+    {
+      "start": 1050.58,
+      "end": 1057.42,
+      "text": "ein Gebuch bekommen hat, weil er Liquidfinanzierung und Liquidmittel zur Verfügung gestellt hat,"
+    },
+    {
+      "start": 1057.42,
+      "end": 1066.34,
+      "text": "geht halt der ganze Free Cash Flow, der auch mittlerweile positiv ist an den Start. Donald"
+    },
+    {
+      "start": 1066.34,
+      "end": 1075.02,
+      "text": "Trump hat wohl den Vorschlag gebracht, die mit einem IPO mehr oder weniger, obwohl die eigentlich"
+    },
+    {
+      "start": 1075.02,
+      "end": 1082.9,
+      "text": "schon an der Börse sind, wieder zu endprivatisieren und da gibt es einige Player, zum Beispiel"
+    },
+    {
+      "start": 1082.9,
+      "end": 1092.02,
+      "text": "Bill Eggman, der CEO von Pershing Square, der ist seit 2013 da drin und seine Investitionen basiert"
+    },
+    {
+      "start": 1092.02,
+      "end": 1098.86,
+      "text": "eigentlich auf der Annahme, dass die beiden staatlich unterstützenden Hypothekfinanzierer aus"
+    },
+    {
+      "start": 1098.86,
+      "end": 1104.3,
+      "text": "der staatlichen Aufsicht, also aus der Conservatory Ship entlassen und privatisiert"
+    },
+    {
+      "start": 1104.3,
+      "end": 1112.5,
+      "text": "werden. Und das würde eigentlich den Staatshaushalt auch so ein bisschen zumindest auf der Sicherheitsseite"
+    },
+    {
+      "start": 1112.5,
+      "end": 1120.54,
+      "text": "verbessern, weil du halt nicht das Hypothekenausfallrisiko hast und das wieder an die Shareholder"
+    },
+    {
+      "start": 1120.54,
+      "end": 1129.62,
+      "text": "zurückgegeben wird. Interesting. Und jetzt ist auch wieder der Rahmet hier drin. Servus, hörte"
+    },
+    {
+      "start": 1129.94,
+      "end": 1136.14,
+      "text": "mich. Wunderbar, das ist ja eine Erleichterung deine Stimme zu hören. Wie geht es dir?"
+    },
+    {
+      "start": 1136.14,
+      "end": 1139.66,
+      "text": "Auch mir geht es gut so, dass ich zu spät bin. Ich hatte jetzt gerade noch einen Termin"
+    },
+    {
+      "start": 1139.66,
+      "end": 1145.5,
+      "text": "und Berufsrisiko, manchmal dauert es einfach ein bisschen länger bei so einer Inbetriebnahme"
+    },
+    {
+      "start": 1145.5,
+      "end": 1150.14,
+      "text": "und deswegen, ja, weiter ist schön und ich freue mich, dass ich mal wieder mit euch"
+    },
+    {
+      "start": 1150.14,
+      "end": 1153.98,
+      "text": "schnanken kann. Ja, darüber müssen wir im Nachgang natürlich ein bisschen sprechen,"
+    },
+    {
+      "start": 1153.98,
+      "end": 1160.22,
+      "text": "dass dein Nebenjob natürlich deine Haupttätigkeit als Maustrasen mit dem Podcast-Moderator dein"
+    },
+    {
+      "start": 1160.22,
+      "end": 1163.9,
+      "text": "Weg steht. Das können wir natürlich so erstmal nicht stehen lassen. Müssen wir im Nachhinein"
+    },
+    {
+      "start": 1163.9,
+      "end": 1175.22,
+      "text": "da mal besprechen. Aber gut, wir haben gerade über Fanny May und Freddie Mac gesprochen."
+    },
+    {
+      "start": 1175.22,
+      "end": 1180.02,
+      "text": "Also ich nenn es jetzt einfach noch mal Rating-Argenturn-Molf, aber auch wenn es so"
+    },
+    {
+      "start": 1180.14,
+      "end": 1188.42,
+      "text": "sicher ist. Ich weiß nicht, was da der richtige Fachbegriff dazu ist. Aber dann gehen wir doch"
+    },
+    {
+      "start": 1188.42,
+      "end": 1195.66,
+      "text": "eventuell ins nächste und zwar, der liebe Mauf hat es schon angebracht und zwar sind Eier das"
+    },
+    {
+      "start": 1195.66,
+      "end": 1201.54,
+      "text": "neue Klubapier und zwar insbesondere geht es dabei um die türkischen Eier-Exporte in die USA. Die"
+    },
+    {
+      "start": 1201.86,
+      "end": 1208.26,
+      "text": "USA haben ja wohl aufgrund der Vogelgrippe, wenn ich das... Was, noch mal? Ja, es geht um Eier,"
+    },
+    {
+      "start": 1208.26,
+      "end": 1217.02,
+      "text": "Ramit. Genau, richtig, kaum kommt Ramit rein, geht zum Eier. Ich will nur sagen,"
+    },
+    {
+      "start": 1217.02,
+      "end": 1222.74,
+      "text": "bevor Ramit da war, haben wir die 200-Tage-Linie analysiert und haben über die aktuelle"
+    },
+    {
+      "start": 1222.74,
+      "end": 1226.9,
+      "text": "Wirtschaftsdaten, die gestern viel liest, gesprochen und kaum bis so da geht es über Eier."
+    },
+    {
+      "start": 1227.74,
+      "end": 1233.66,
+      "text": "Also die reale Identität, sorry Ramit, dass wir dich gedoxed haben als Oliver Kahn, also jetzt"
+    },
+    {
+      "start": 1233.66,
+      "end": 1241.94,
+      "text": "ist es raus, es kann man jetzt nicht mehr rückgängig machen. Genau, ja, dann er erzählt doch mal. Also"
+    },
+    {
+      "start": 1241.94,
+      "end": 1247.7,
+      "text": "ich, wenn ich das richtig verstanden habe, geht es darum, dass wegen dieser Vogelgrippe,"
+    },
+    {
+      "start": 1247.7,
+      "end": 1251.42,
+      "text": "das ist wohl nicht H5N1, was damals bei uns in Deutschland beispielsweise auch"
+    },
+    {
+      "start": 1251.42,
+      "end": 1255.26,
+      "text": "grassiert ist, sondern es ist irgendeine andere Variante, dass die deswegen Probleme"
+    },
+    {
+      "start": 1255.26,
+      "end": 1259.5,
+      "text": "haben, ihren inländischen Bedarf an Eiern zu decken und jetzt kommt natürlich die Türkei"
+    },
+    {
+      "start": 1259.5,
+      "end": 1264.86,
+      "text": "ins Spiel. Hat da jemand mehr Daten dazu, Wolf, weißt du? Naja, das finde ich erstmal super,"
+    },
+    {
+      "start": 1264.86,
+      "end": 1272.14,
+      "text": "dass ich das von dir gebrachte Thema erklären muss. Also ich weiß nicht, kennst du noch den"
+    },
+    {
+      "start": 1272.14,
+      "end": 1280.62,
+      "text": "Legenden umwogen ein Eiermann von MSW? Nee. Du kennst den Eiermann von MSW nicht? Nee,"
+    },
+    {
+      "start": 1280.62,
+      "end": 1287.5,
+      "text": "ich kenn nur Ramit. Okay, das war ungefähr zur gleichen Zeit wie die Butter-DD, kennst du die"
+    },
+    {
+      "start": 1287.5,
+      "end": 1294.54,
+      "text": "vielleicht noch? Butter-DD, da hab ich mal was gehört, aber ich hab die definitiv nicht gelesen,"
+    },
+    {
+      "start": 1294.54,
+      "end": 1300.86,
+      "text": "nein, ich kenn nur Orochensaft. Das Ursprungsplay war eigentlich der Typ sitze in der Bar,"
+    },
+    {
+      "start": 1300.86,
+      "end": 1306.98,
+      "text": "merkt, ich bin betrunken, ich will irgendwas handeln, es noch nicht hätte hochgegangen,"
+    },
+    {
+      "start": 1307.66,
+      "end": 1315.42,
+      "text": "man kennt es. Problemstellung, New York Stock Exchange ist geschlossen. Naja, was kann man"
+    },
+    {
+      "start": 1315.42,
+      "end": 1324.1,
+      "text": "handeln? Naja, Hongkong hat ja noch offen. Was gibt's Lustiges zu handeln in Hongkong, denkt der"
+    },
+    {
+      "start": 1324.1,
+      "end": 1332.98,
+      "text": "gute Präsig und ja, sieht dann, ja, Aktien, ja, muss nicht sein, die haben zu wenig Hebel,"
+    },
+    {
+      "start": 1332.98,
+      "end": 1341.58,
+      "text": "ne. Wer vielleicht so die Aufsicht entkennt, Hongkong, Hebel, schwierig. Aber bei Futures ist ja"
+    },
+    {
+      "start": 1341.58,
+      "end": 1348.78,
+      "text": "schon so ein bisschen Hebel drin und erdroppt eine signifikante Summe dann auf kinesische"
+    },
+    {
+      "start": 1348.78,
+      "end": 1357.1,
+      "text": "Hühner-Eier Futures. Geht dann schlafen, nächster Tag ist Samstag, mag das so, scheißegal. Auf jeden"
+    },
+    {
+      "start": 1357.1,
+      "end": 1363.1,
+      "text": "Fall ist dann das Problem, dass in China dann meint ich die Vogelgrippe ausgebrochen ist,"
+    },
+    {
+      "start": 1363.1,
+      "end": 1367.98,
+      "text": "also das selbe Szenario wie jetzt in der USA und die Kinesen müssen, glaube ich,"
+    },
+    {
+      "start": 1367.98,
+      "end": 1374.22,
+      "text": "irgendwie so ein Drittler ihrer Hühner-Eier schießen und weil in Futures Contract eigentlich"
+    },
+    {
+      "start": 1374.22,
+      "end": 1381.9,
+      "text": "eine Absicherung für den Produzenten ist, also es geht darum eigentlich, dass der Produzent"
+    },
+    {
+      "start": 1381.9,
+      "end": 1390.1,
+      "text": "die Nachfrage von den Eiern zum immerselgen Preis gewährleisten kann, verkauft er so ein"
+    },
+    {
+      "start": 1390.1,
+      "end": 1397.18,
+      "text": "Future, das heißt er gibt eine gewisse Prämie ab an den Käufer vom Future und der Käufer"
+    },
+    {
+      "start": 1397.3,
+      "end": 1405.78,
+      "text": "vom Future muss im Exercizing-Fall dann bereitstellen, dass er die Hühner-Eier zum vorher abgemachten"
+    },
+    {
+      "start": 1405.78,
+      "end": 1414.1,
+      "text": "Preis an den Produzent, respektive den Herausgeber liefern kann. Problemstellung, der Typ hat"
+    },
+    {
+      "start": 1414.1,
+      "end": 1421.86,
+      "text": "die Futures ja gekauft und nicht verkauft zu dem Zeitpunkt und da die ganzen Hühner dann halt"
+    },
+    {
+      "start": 1421.86,
+      "end": 1430.66,
+      "text": "tot sind, weil Vogelgrippe und für Sphite-Spreading muss man halt weitere Hühner leiden. Weniger"
+    },
+    {
+      "start": 1430.66,
+      "end": 1439.3,
+      "text": "Hühner, Eierpreis geht Stonks, gibt der gute Mann einen Mail und ich glaube, er hat also 300 Kontrakte."
+    },
+    {
+      "start": 1439.3,
+      "end": 1449.42,
+      "text": "Jeder Kontakt geht über 10 m Tonnen an Hühner-Eiern, kriegt eine Mail, ja, Exercizing vom"
+    },
+    {
+      "start": 1449.42,
+      "end": 1456.02,
+      "text": "Futures-Contract, wir werden bereit, dass die Hühner-Eier geliefert werden. Problemstellung, der Typ"
+    },
+    {
+      "start": 1456.02,
+      "end": 1464.14,
+      "text": "sitzt in Deutschland und hat halt keine chinesischen Hühner-Eier, let alone 60 m Tonnen davon. Ja, der"
+    },
+    {
+      "start": 1464.14,
+      "end": 1469.14,
+      "text": "muss dann halt irgendwie 60 m Tonnen chinesischen Hühner-Eier nach China bringen und die organisieren."
+    },
+    {
+      "start": 1469.14,
+      "end": 1474.62,
+      "text": "Er hat dann eigentlich, glaube ich, einfach die Futures gedammt mit Profit, weil halt die"
+    },
+    {
+      "start": 1474.62,
+      "end": 1482.78,
+      "text": "Nachfrage über war und deshalb der Futures-Contract auch gestiegen ist. Das war so ein kleines"
+    },
+    {
+      "start": 1482.78,
+      "end": 1490.46,
+      "text": "Vergleichs-Szenario. Krass, ja. Also du hast jetzt im Endeffekt die Story vom Eiermann erzählt."
+    },
+    {
+      "start": 1490.46,
+      "end": 1497.62,
+      "text": "Jetzt nochmal zur heutigen Situation. Also, Molf, ich habe mich natürlich schon vorbereitet,"
+    },
+    {
+      "start": 1497.62,
+      "end": 1503.18,
+      "text": "ja, aber ich weiß nämlich ganz genau, dass du immer so coole Geschichten bringst. Die"
+    },
+    {
+      "start": 1503.18,
+      "end": 1510.82,
+      "text": "heutige Situation ist ja so, dass jetzt der liebe Donald Trump, unsere Orangenhaut, möchte"
+    },
+    {
+      "start": 1510.82,
+      "end": 1517.98,
+      "text": "natürlich den ausgefallenen, ja, inländischen, das inländische Angebot möchte er irgendwie ersetzen."
+    },
+    {
+      "start": 1517.98,
+      "end": 1522.42,
+      "text": "Da kommt jetzt die Türkei ins Spiel und die haben jetzt in den ersten zwei Monaten dieses"
+    },
+    {
+      "start": 1522.42,
+      "end": 1528.22,
+      "text": "Jahres alleine bereits rund 70 Mio. Eier nach Amerika exportiert. Zur Orientierung, das waren"
+    },
+    {
+      "start": 1528.22,
+      "end": 1534.54,
+      "text": "fast genauso viele wie im gesamten vergangenen Jahr. Also wir reden da jetzt schon über eine"
+    },
+    {
+      "start": 1534.54,
+      "end": 1539.62,
+      "text": "Situation, die so an sich bereits im Gange ist. Das ist nicht etwas, wo Sie jetzt gerade erst"
+    },
+    {
+      "start": 1539.62,
+      "end": 1547.82,
+      "text": "drüber sprechen, sondern Eier von der Türkei nach USA gehen bereits Stonks. Die Problemstellung"
+    },
+    {
+      "start": 1547.82,
+      "end": 1552.46,
+      "text": "aus dem Inland, also in der Türkei beschweren sich da jetzt schon Verbraucherschützer drüber,"
+    },
+    {
+      "start": 1552.46,
+      "end": 1556.9,
+      "text": "dass das ja indirekt dazu führen könnte, dass in der Türkei dann die Eierpreise"
+    },
+    {
+      "start": 1556.9,
+      "end": 1564.14,
+      "text": "enorm steigen. Und deswegen steht das aktuell in der Türkei selbst sehr stark unter Druck. Ich"
+    },
+    {
+      "start": 1564.14,
+      "end": 1569.26,
+      "text": "möchte das jetzt so erstmal nicht bewerten. Allerdings ist es an sich erstmal nichts Ungewöhnliches,"
+    },
+    {
+      "start": 1569.26,
+      "end": 1576.38,
+      "text": "dass die Türkei Eier in die USA exportiert. Im vergangenen Jahr, also nicht nur in die USA,"
+    },
+    {
+      "start": 1576.38,
+      "end": 1583.38,
+      "text": "sondern in über 55 Länder exportiert die Türkei Eier rund 200.000 Tonnen. Allein letztes"
+    },
+    {
+      "start": 1583.38,
+      "end": 1589.42,
+      "text": "Jahr, also es an sich erstmal nichts Ungewöhnliches. Weiß ich jetzt nicht, jetzt haben wir den"
+    },
+    {
+      "start": 1589.42,
+      "end": 1594.62,
+      "text": "Rahmet lange übersprungen. Hast du dazu irgendwie eine Meinung, Rahmet, über Eier-Exporte oder?"
+    },
+    {
+      "start": 1594.62,
+      "end": 1600.66,
+      "text": "Eier-Exporte sind wieder ein sehr hochkarätes Thema, wo ich mich natürlich massiv zuvorbereitet"
+    },
+    {
+      "start": 1600.66,
+      "end": 1603.94,
+      "text": "habe. Aber ich glaube, deswegen geht doch da gerade die ganze Istanbul auf die Straße,"
+    },
+    {
+      "start": 1603.94,
+      "end": 1609.42,
+      "text": "oder? Ist das nicht deswegen? Ist die Eier direkt mit den Eiern wahrscheinlich gelingt,"
+    },
+    {
+      "start": 1609.42,
+      "end": 1619.5,
+      "text": "oder? Was ist das Play, Lira Shorten oder was? Nee, also du hast tatsächlich so ein Basket"
+    },
+    {
+      "start": 1619.5,
+      "end": 1626.66,
+      "text": "von Eiernstocks, das Eier Small Cap Produzenten in den USA. Ist ein ETF, ist ein ETF, ja. Nee,"
+    },
+    {
+      "start": 1626.66,
+      "end": 1632.1,
+      "text": "aber das gibt tatsächlich ein Basket. Also es sind alles so Eier Small Caps. Also du hast"
+    },
+    {
+      "start": 1632.7,
+      "end": 1639.02,
+      "text": "zum Beispiel Weitelfarms. Ich schaue mir den Chart jetzt gerade an, sechs Monate hier to date,"
+    },
+    {
+      "start": 1639.02,
+      "end": 1645.3,
+      "text": "minus 17%. Ich weiß jetzt nicht, wie viele von Hühnern, respektive Versorgen, nicht Hühnern,"
+    },
+    {
+      "start": 1645.3,
+      "end": 1653.82,
+      "text": "von ihren Mitarbeitern unter diesen Vogelgripperleiten. Calmain ist auch noch ein Eierstock und ich"
+    },
+    {
+      "start": 1653.82,
+      "end": 1661.14,
+      "text": "weiß nicht, Tyson Food machen die nur chicken, Fleisch oder auch Eier. Auf jeden Fall"
+    },
+    {
+      "start": 1661.14,
+      "end": 1668.02,
+      "text": "könnte das tatsächlich ein handelbares Play sein, soweit ich das sehe. KGV 20, die werden"
+    },
+    {
+      "start": 1668.02,
+      "end": 1674.82,
+      "text": "Rendite vor 3% bei Tyson. Man kann nicht mal so schlecht. Ja, KGV 20, ja, ich sehe schon,"
+    },
+    {
+      "start": 1674.82,
+      "end": 1678.9,
+      "text": "ich sehe schon die nächste Bande kommen. Also Banten, die sich im Podcast... Die Eier-Bande."
+    },
+    {
+      "start": 1678.9,
+      "end": 1684.62,
+      "text": "Ja, die Eier-Bande, genau. Nein, bitte keine Bannenmeldung im Podcast, ich will nicht"
+    },
+    {
+      "start": 1684.78,
+      "end": 1691.1,
+      "text": "schon wieder Geld verlieren. Aber du bist investiert jetzt seit gestern, oder was? In Eier? Ja,"
+    },
+    {
+      "start": 1691.1,
+      "end": 1697.74,
+      "text": "ich habe mir ein ganzes Dutzend bei Lidl geholt, also ich bin gehetscht für die Eierpreisentfugel."
+    },
+    {
+      "start": 1697.74,
+      "end": 1703.34,
+      "text": "Wo hast du die Vogelgrippe ausgelöst, oder was? Das ist eine Unterstellung,"
+    },
+    {
+      "start": 1703.34,
+      "end": 1711.06,
+      "text": "die ich mit meinem Investment in amerikanischen türkische Eieraktien so offiziell nicht"
+    },
+    {
+      "start": 1711.1,
+      "end": 1719.3,
+      "text": "bestätigen kann. Ich fechte das ganze an. Also, dass die Pricing macht von meinem türkischen Eier-Monopol,"
+    },
+    {
+      "start": 1719.3,
+      "end": 1724.9,
+      "text": "die ist bestimmt nicht entstanden, weil ich Vogelgrippe ausgelöst habe in der USA. Wollen"
+    },
+    {
+      "start": 1724.9,
+      "end": 1729.9,
+      "text": "wir mal, wollen wir Mode zum Podcast einladen, ob wir uns was zur BioNTech-Pipeline zu..."
+    },
+    {
+      "start": 1729.9,
+      "end": 1736.38,
+      "text": "Gibt es, glaube ich, ein Impfstoff von BioNTech in der Pipeline? Für Hühner? Ja,"
+    },
+    {
+      "start": 1736.38,
+      "end": 1744.14,
+      "text": "es ist bestimmt in der Pipeline. Wir haben auch vorher schon über BioNTech gesprochen,"
+    },
+    {
+      "start": 1744.14,
+      "end": 1753.14,
+      "text": "also eine Mo-Sonderfolge muss es auf jeden Fall geben. Dann haben wir quasi über Eier-Ausrufe"
+    },
+    {
+      "start": 1753.14,
+      "end": 1762.38,
+      "text": "gesprochen, dann kommt jetzt ein Thema von mir, der Palantir-Contract. Also, da möchte ich kurz"
+    },
+    {
+      "start": 1762.38,
+      "end": 1767.82,
+      "text": "einführen. Und zwar, also, dass Palantir sehr krass bewertet ist, das ist ja, glaube ich, kein"
+    },
+    {
+      "start": 1767.82,
+      "end": 1774.46,
+      "text": "Geheimnis mehr. Also, ich weiß noch, ich war irgendwie bei Mo im Podcast Ende 2023, damals war"
+    },
+    {
+      "start": 1774.46,
+      "end": 1779.58,
+      "text": "das KGV schon bei über 230. Und jetzt weiß ich nicht, wo sind wir aktuell, ich glaube,"
+    },
+    {
+      "start": 1779.58,
+      "end": 1789.98,
+      "text": "über 300 oder so. Und also, das KGV bei Palantir hat sich lange nicht erholt. Und die jetzt"
+    },
+    {
+      "start": 1790.1,
+      "end": 1796.14,
+      "text": "gab es natürlich in letzter Zeit, gab es einen ordentlichen Rücksetzer und zwar, also, was heißt"
+    },
+    {
+      "start": 1796.14,
+      "end": 1800.62,
+      "text": "einen ordentlichen Rücksetzer? 20 Prozent, das ist ja bei Palantir-Tag ist Geschäft mehr oder"
+    },
+    {
+      "start": 1800.62,
+      "end": 1807.1,
+      "text": "minder. Und zwar auch KGV über 500, wenn ich das jetzt richtig sehe. Krass. Ja, so 200 mehr oder"
+    },
+    {
+      "start": 1807.1,
+      "end": 1811.46,
+      "text": "weniger spielt auch keine Rolle mehr. Genau, ja, richtig. Also, irgendwann sind das halt"
+    },
+    {
+      "start": 1811.78,
+      "end": 1820.7,
+      "text": "bürgerliche Kategorien. Und worum es im Endeffekt ging, sind die Budgetkürzungen im Verteidigungshaushalt"
+    },
+    {
+      "start": 1820.7,
+      "end": 1828.74,
+      "text": "der USA. Nach wie vor ist ja der staatliche Sektor bei Palantir immer noch ein sehr großer. Also,"
+    },
+    {
+      "start": 1828.74,
+      "end": 1834.62,
+      "text": "immer noch mehr als die Hälfte des Umsatzes geht aus dem Governmentssektor. Der Private Sektor"
+    },
+    {
+      "start": 1834.62,
+      "end": 1839.94,
+      "text": "holt zwar relativ stark auf, aber Government ist halt immer noch ein nicht zu vernachlässigender"
+    },
+    {
+      "start": 1840.62,
+      "end": 1847.62,
+      "text": "Anteil des Umsatzes. Und da gab es jetzt eben einen Rücksetzer, wo eben berechtigte Angst da war,"
+    },
+    {
+      "start": 1847.62,
+      "end": 1854.5,
+      "text": "dass eben das Budget von Palantir gekürzt wird. So wie ich das jetzt sehe, tritt das so allerdings"
+    },
+    {
+      "start": 1854.5,
+      "end": 1860.18,
+      "text": "erst mal nicht ein. Vorsicht, keine Anlageberatung ist jetzt nur meine Interpretation. Es wurden"
+    },
+    {
+      "start": 1860.18,
+      "end": 1865.94,
+      "text": "nämlich Budgetkürzungen jetzt durchgeführt im Pentagon. Und zwar geht es unter anderem um"
+    },
+    {
+      "start": 1865.94,
+      "end": 1873.06,
+      "text": "Folgendes. Es geht einmal um ein HR-Software-Projekt, das ursprünglich ein Jahr dauern sollte und"
+    },
+    {
+      "start": 1873.06,
+      "end": 1879.86,
+      "text": "36 Millionen kosten sollte. Jetzt mittlerweile läuft dieses Projekt über acht Jahre und ist"
+    },
+    {
+      "start": 1879.86,
+      "end": 1887.1,
+      "text": "bereits 280 Millionen Dollar in den Miesen, ohne bisher zu liefern, was ursprünglich vorgesehen"
+    },
+    {
+      "start": 1887.1,
+      "end": 1891.54,
+      "text": "war. Das klingt so, also kleiner Seitenhieb von meiner Seite, das klingt so nach dem"
+    },
+    {
+      "start": 1891.54,
+      "end": 1899.14,
+      "text": "typischen SAP S4HANA-Einführungsprojekt, sage ich jetzt mal, kleiner, kleine Seitenstatistik."
+    },
+    {
+      "start": 1899.14,
+      "end": 1909.1,
+      "text": "Aber wahr? Ja, auch kurzer Seitenhieb, da wollen wir jetzt nicht zu lange darüber sprechen, aber da"
+    },
+    {
+      "start": 1909.1,
+      "end": 1914.42,
+      "text": "gab es auch einen Artikel vom 19.3. von der Wirtschaftswoche 60 Prozent aller Projekte"
+    },
+    {
+      "start": 1914.5,
+      "end": 1923.22,
+      "text": "zur Einführung von SAP S4HANA Reisen, Budget und Zeitplan. Also das klingt ähnlich wie dieses"
+    },
+    {
+      "start": 1923.22,
+      "end": 1930.1,
+      "text": "HR-Software-Projekt vom Pentagon. Außerdem betroffen sind Förderungen im Wert von über 360"
+    },
+    {
+      "start": 1930.1,
+      "end": 1936.9,
+      "text": "Millionen Dollar, die gestrichen werden, darunter beispielsweise sechs Millionen zur Decarbonisierung"
+    },
+    {
+      "start": 1936.9,
+      "end": 1943.42,
+      "text": "der Emissionen aus Marieneschiffen, das ist noch Teil aus der Obama-Beiden-Umweltergender"
+    },
+    {
+      "start": 1943.9,
+      "end": 1952.06,
+      "text": "und 5,2 Millionen für ein Projekt, das die Einbindung unterrepräsentierter Studierender und"
+    },
+    {
+      "start": 1952.06,
+      "end": 1958.54,
+      "text": "Wissenschaftler in der Marine fördern sollte. Und weitere 9 Millionen an eine Universität"
+    },
+    {
+      "start": 1958.54,
+      "end": 1965.54,
+      "text": "zur Entwicklung gerechter KI- und Maschinenlearning-Modelle, der sehr viral gegangene Kommentar"
+    },
+    {
+      "start": 1965.54,
+      "end": 1971.82,
+      "text": "von Verteidigungsminister Hecksäf dazu, ich brauche tödliche Maschinenlearning-Modelle,"
+    },
+    {
+      "start": 1971.82,
+      "end": 1978.74,
+      "text": "keine gerechten Maschinenlearning-Modelle. Also ist natürlich eine sehr brezlige Aussage,"
+    },
+    {
+      "start": 1978.74,
+      "end": 1983.58,
+      "text": "aber so an sich im Verteidigungssektor, vielleicht hat er dann Punkt, möchte ich jetzt nicht bewerten,"
+    },
+    {
+      "start": 1983.58,
+      "end": 1990.82,
+      "text": "aber das sind so die Dinge, die jetzt bekannt geworden sind und da lese ich jetzt erst mal so"
+    },
+    {
+      "start": 1990.82,
+      "end": 1996.78,
+      "text": "raus, dass Palantir da jetzt scheinbar erst mal nicht so betroffen ist, weil Palantir"
+    },
+    {
+      "start": 1996.78,
+      "end": 2002.1,
+      "text": "ist ja vor allen Dingen mit zwei Software-Segmenten betroffen. Einmal ist das Gotham, das ist so"
+    },
+    {
+      "start": 2002.1,
+      "end": 2008.7,
+      "text": "Predictive Analytics, das klingt jetzt nicht nach Human Resources-Software-Projekt und das andere ist"
+    },
+    {
+      "start": 2008.7,
+      "end": 2015.82,
+      "text": "ihre Artificial Intelligence-Plattform. Das klingt eher, um sie jetzt mal polemisch zu sagen,"
+    },
+    {
+      "start": 2015.82,
+      "end": 2023.42,
+      "text": "nach tödlichem KI-Projekt statt nach gerechten KI-Projekt. Und das war jetzt meine Einleitung."
+    },
+    {
+      "start": 2023.42,
+      "end": 2028.46,
+      "text": "Also ich bleibe weiter bullish, ich kaufe jetzt zwar erst mal nicht nach bei KGV 500,"
+    },
+    {
+      "start": 2028.46,
+      "end": 2032.54,
+      "text": "da habe ich verkaufe jetzt auch nicht. Jetzt ist die Frage, was denkt ihr dazu? Mit wem fang"
+    },
+    {
+      "start": 2032.54,
+      "end": 2041.14,
+      "text": "mal an? MOLF, was sagst du denn dazu? Es gab ja diesen Handelsblattartikel darüber, ich"
+    },
+    {
+      "start": 2041.14,
+      "end": 2047.86,
+      "text": "weiß nicht, ob du dich auf den beziehst, Bär? Nee. Okay, da gab es den Artikel über diese"
+    },
+    {
+      "start": 2047.86,
+      "end": 2056.14,
+      "text": "Budget-Kürzung im US-Militär. Es gibt ja immer wieder so paar Leaks über die Buchführung vom"
+    },
+    {
+      "start": 2056.14,
+      "end": 2063.86,
+      "text": "US-Militär, wo hier und da mal einfach so 100 Milliarden wegfallen. Kürzungen von Budget"
+    },
+    {
+      "start": 2063.86,
+      "end": 2072.18,
+      "text": "in Militär immer schwierig, weil die Buchhaltung da immer so ein bisschen, waah, entweder optimistisch"
+    },
+    {
+      "start": 2072.18,
+      "end": 2076.46,
+      "text": "geführt wird, wenn sie geführt wird. Also ich kenne das nur aus der Schweiz-Armee,"
+    },
+    {
+      "start": 2076.5,
+      "end": 2083.58,
+      "text": "weil ich da auch so ein bisschen zuständig war dafür. Generell so Budgetierung, also ich weiß"
+    },
+    {
+      "start": 2083.58,
+      "end": 2088.5,
+      "text": "nicht, wenn ich da irgendwie mit Adyock oder so rüber spreche, der auf irgendwelchen US-Militär"
+    },
+    {
+      "start": 2088.5,
+      "end": 2094.14,
+      "text": "Stützpunkten aufgewachsen ist. Dessen Vater war, glaube ich, auch general. Also da hast du einfach"
+    },
+    {
+      "start": 2094.14,
+      "end": 2099.02,
+      "text": "mal so angefragt und hast immer so 3, 4, 5 Millionen mehr draufgeschrieben, damit du einen"
+    },
+    {
+      "start": 2099.02,
+      "end": 2104.3,
+      "text": "Notfall einfach das Budget hast und bewirkt, wurde es scheinbar eigentlich immer. Also ich"
+    },
+    {
+      "start": 2104.3,
+      "end": 2111.82,
+      "text": "weiß nicht, da ist ordentlich zu kürzen. Die Frage ist halt, ob da Börsen gehandelte"
+    },
+    {
+      "start": 2111.82,
+      "end": 2119.22,
+      "text": "Firmen danach auch betroffen sind. Nicht nur Palantir, natürlich auch sowas wie Nordshop"
+    },
+    {
+      "start": 2119.22,
+      "end": 2125.58,
+      "text": "Grafton, Smith & Weston, Lockheed Martin und die ganzen Rüstungsplayer, ob die da eventuell auch"
+    },
+    {
+      "start": 2125.58,
+      "end": 2133.18,
+      "text": "drunter leiden, weil es weniger Neuanschaffung oder sowas gibt. Ja, aber ich denke,"
+    },
+    {
+      "start": 2133.22,
+      "end": 2140.78,
+      "text": "das Ganze ist sehr schwierig, weil auch sehr, sehr viel Politik in den USA da dran hängt, weil"
+    },
+    {
+      "start": 2140.78,
+      "end": 2148.5,
+      "text": "generell eine Partei halt Kürzungen im Militär für sehr sinnfrei erraten, weil das ja dieses große"
+    },
+    {
+      "start": 2148.5,
+      "end": 2156.06,
+      "text": "wir haben Freedom Ding ist. Mal schauen, ob die da überhaupt Kürzungen durchkriegen und wie sich"
+    },
+    {
+      "start": 2156.06,
+      "end": 2162.38,
+      "text": "das halt dann auch auf die Börse ausspült. Ja, interessant. Natürlich, das ist ein sehr"
+    },
+    {
+      "start": 2162.38,
+      "end": 2166.5,
+      "text": "interessantes Back, den du angesprochen hast, dass da natürlich nicht nur Palantir davon betroffen"
+    },
+    {
+      "start": 2166.5,
+      "end": 2171.34,
+      "text": "sein kann, sondern auch eben andere Börsen notierte Unternehmen, Lockheed Martin, Boeing würde"
+    },
+    {
+      "start": 2171.34,
+      "end": 2175.06,
+      "text": "ich jetzt auch sagen, zum Beispiel. Also das ist natürlich auch eine Sache. Ich habe mich jetzt"
+    },
+    {
+      "start": 2175.06,
+      "end": 2180.06,
+      "text": "natürlich größer als auf Palantir bezogen. Ramit, hast du dazu eine Meinung? Bist du da irgendwie"
+    },
+    {
+      "start": 2180.06,
+      "end": 2184.5,
+      "text": "drin in dem Sektor? Also Palantir, ich habe so ein bisschen den Zug verpasst, glaube ich. Ich"
+    },
+    {
+      "start": 2184.5,
+      "end": 2189.06,
+      "text": "bin damals einmal eingestiegen, als das Papier bei 18 Dollar war. Das ist ja einmal auf 28"
+    },
+    {
+      "start": 2189.1,
+      "end": 2195.34,
+      "text": "hoch gerannt. Dann bin ich bei 23 einmal eingestiegen vor, weil ich nicht eineinhalb, zwei Jahren dachte"
+    },
+    {
+      "start": 2195.34,
+      "end": 2197.94,
+      "text": "mir, hey, jetzt habe ich einen guten Einstieg gefahren, dann ist das einmal runtergerauscht,"
+    },
+    {
+      "start": 2197.94,
+      "end": 2204.62,
+      "text": "habe gehalten bis auf 25 wieder hoch und dann habe ich gesagt, komm, leider habe ich den"
+    },
+    {
+      "start": 2204.62,
+      "end": 2209.78,
+      "text": "Run größer als verpasst. Aber ich meine, auf der einen Seite ist natürlich das US-Militär,"
+    },
+    {
+      "start": 2209.78,
+      "end": 2212.94,
+      "text": "aber ich meine in Europa werden ja aktuell auch die Stimmen lauter, dass man irgendwie"
+    },
+    {
+      "start": 2212.94,
+      "end": 2215.9,
+      "text": "versucht von amerikanischer Software irgendwie wieder unabhängig zu werden, vor allem"
+    },
+    {
+      "start": 2215.9,
+      "end": 2219.26,
+      "text": "im Verteidigungssektor. Und ich habe jetzt gerade gestern erst ein Artikel gelesen. Ich meine,"
+    },
+    {
+      "start": 2219.26,
+      "end": 2225.42,
+      "text": "das Bayerische Innenministerium nutzt ja, glaube ich, Palantir seit einiger Zeit. Die sind ja"
+    },
+    {
+      "start": 2225.42,
+      "end": 2229.1,
+      "text": "gerade überlegen, ob sie das jetzt wieder rausschmeißen wollen, weil ich nicht, aber"
+    },
+    {
+      "start": 2229.1,
+      "end": 2233.78,
+      "text": "ob sie zumindest die Zusammenarbeit nicht ausweiten, weil ja anscheinend, was man so mitbekommen"
+    },
+    {
+      "start": 2233.78,
+      "end": 2240.5,
+      "text": "hat, Palantir, zum Beispiel die Stadt New York, hat ja auch Palantir seit einigen"
+    },
+    {
+      "start": 2240.5,
+      "end": 2244.02,
+      "text": "Jahren, die haben jetzt über den Vertrag neu verhandeln wollen und Palantir hat sich"
+    },
+    {
+      "start": 2244.02,
+      "end": 2249.18,
+      "text": "wohl so quergestellt, dass sie quasi nicht mal die Daten, die quasi aus New York kommen,"
+    },
+    {
+      "start": 2249.18,
+      "end": 2255.54,
+      "text": "die da rausgerückt hat in einem vernünftigen Format und das quasi in geiselhaft halten."
+    },
+    {
+      "start": 2255.54,
+      "end": 2258.14,
+      "text": "Und ich sage, das ist auch jetzt, sagen wir mal, aus der kapitalmarkttechnischen Sicht,"
+    },
+    {
+      "start": 2258.14,
+      "end": 2261.62,
+      "text": "das ist natürlich schön, dass eine Firma wie Palantir dann einen gewissen Mode hat,"
+    },
+    {
+      "start": 2261.62,
+      "end": 2267.86,
+      "text": "auch ihren Kunden gegenüber. Aber die Frage ist, wie viel Kundschaft hat Palantir"
+    },
+    {
+      "start": 2267.86,
+      "end": 2271.1,
+      "text": "rein US-amerikanisch? Und da mache ich mir eigentlich überhaupt keine Gedanken"
+    },
+    {
+      "start": 2271.1,
+      "end": 2273.86,
+      "text": "drinnen, dass die das weiter halten und wahrscheinlich sogar vergrößern werden."
+    },
+    {
+      "start": 2273.86,
+      "end": 2279.9,
+      "text": "Aber wird es in der Zukunft, in der aktuellen politischen Lage für die Firma möglich sein,"
+    },
+    {
+      "start": 2279.9,
+      "end": 2285.9,
+      "text": "auch in Europa und anderen Ländern diesen Markt weiter auszubauen oder stagniert das eher?"
+    },
+    {
+      "start": 2285.9,
+      "end": 2294.38,
+      "text": "Und ja, also ich denke 500er KGB kann gar nicht so lange so gut gehen, aber auf"
+    },
+    {
+      "start": 2294.38,
+      "end": 2296.98,
+      "text": "der anderen Seite habe ich schon so oft die Fresse bekommen mit Palantir, dass"
+    },
+    {
+      "start": 2297.02,
+      "end": 2301.62,
+      "text": "ich mir jetzt keine weitere Einschätzung erlauben möchte. Also ich bin da glaube ich"
+    },
+    {
+      "start": 2301.62,
+      "end": 2305.5,
+      "text": "eher ein gebrannt marktes Kind. Ja, also es ist definitiv heiß gelaufen,"
+    },
+    {
+      "start": 2305.5,
+      "end": 2310.94,
+      "text": "die Aktie. Ich würde jetzt aktuell auch erst mal so nicht nachkaufen, was da natürlich"
+    },
+    {
+      "start": 2310.94,
+      "end": 2315.82,
+      "text": "so ein bisschen mitschwingt, ist ihr krasses Kundenwachstum. Wenn ich mich jetzt richtig"
+    },
+    {
+      "start": 2315.82,
+      "end": 2320.94,
+      "text": "entzinne, glaube ich, letztes, letzten Earnings-Call hat der Alex Karp gesagt,"
+    },
+    {
+      "start": 2320.94,
+      "end": 2324.58,
+      "text": "irgendwie, sie haben die Anzahl der Kunden um 39 Prozent erhöht. Da schwingt"
+    },
+    {
+      "start": 2324.58,
+      "end": 2328.78,
+      "text": "so ein bisschen die Erwartung mit, dass jeder dieser Kunden eben diese Palantir-Journey"
+    },
+    {
+      "start": 2328.78,
+      "end": 2333.82,
+      "text": "durchmacht mit diesem krassen Umsatzwachstum und wie du eben sagst, dass da auch ein gewisser"
+    },
+    {
+      "start": 2333.82,
+      "end": 2339.5,
+      "text": "Lock-in-Effekt da ist. Ob die Erwartung jetzt so erfüllt wird, das würde im Endeffekt entscheiden,"
+    },
+    {
+      "start": 2339.5,
+      "end": 2346.26,
+      "text": "ob ja dieses KGB sich gerechtfertigen lässt oder nicht. Und darauf wird es im Endeffekt"
+    },
+    {
+      "start": 2346.26,
+      "end": 2353.5,
+      "text": "ankommen, glaube ich. Also bei Palantir bleibt es definitiv spannend. Dann haben wir"
+    },
+    {
+      "start": 2353.54,
+      "end": 2359.94,
+      "text": "natürlich unsere allseits beliebte Kategorie, nämlich die großen Gewinne und Verluste."
+    },
+    {
+      "start": 2359.94,
+      "end": 2365.98,
+      "text": "MOLF hat wieder eine interessante Geschichte für uns. Willst du uns da kurz einführen, MOLF?"
+    },
+    {
+      "start": 2365.98,
+      "end": 2372.54,
+      "text": "Ja, kann ich machen. Also ich habe ja eigentlich schon vom guten Eiermann berichtet. Ich weiß,"
+    },
+    {
+      "start": 2372.54,
+      "end": 2377.1,
+      "text": "dass du zumindest früher lieber auch viel auf Wallstreet Pets unterwegs warst."
+    },
+    {
+      "start": 2377.38,
+      "end": 2385.14,
+      "text": "Genau. Und MSW ist zwar schon groß, aber wenn es so um einen Riesen-Place geht, sind die Amis"
+    },
+    {
+      "start": 2385.14,
+      "end": 2391.02,
+      "text": "halt doch noch ein bisschen bekloppter wie wir. Also die handeln dann nicht nur mit geniesleren"
+    },
+    {
+      "start": 2391.02,
+      "end": 2397.38,
+      "text": "Einer auf Future, sondern noch exotischen Dingen, namentlich Zero Day Still Expiry Options."
+    },
+    {
+      "start": 2397.38,
+      "end": 2401.38,
+      "text": "Ich weiß nicht, habt ihr schon mal Zero DTIs gehandelt?"
+    },
+    {
+      "start": 2402.14,
+      "end": 2410.26,
+      "text": "Nee, selber nicht. Es gibt ja auf Wallstreet Pets einen bestimmten Namen dafür. Das sind ja"
+    },
+    {
+      "start": 2410.26,
+      "end": 2415.62,
+      "text": "die sogenannten FDs. Was das jetzt ausgeschrieben bedeutet, weiß ich nicht, will ich jetzt"
+    },
+    {
+      "start": 2415.62,
+      "end": 2421.02,
+      "text": "vielleicht erst mal so im Podcast nicht heraushauen, wen es interessiert. Der kann"
+    },
+    {
+      "start": 2421.02,
+      "end": 2424.82,
+      "text": "das natürlich selber recherchieren. Aber der Name kommt nicht umsonst."
+    },
+    {
+      "start": 2425.26,
+      "end": 2431.54,
+      "text": "Ich meine, im Deutschen sind die Dinger auch als Lottoscheine bekannt. Gewinnt schon aus 50-50,"
+    },
+    {
+      "start": 2431.54,
+      "end": 2441.34,
+      "text": "entweder Knockout oder Haus. Es gibt einige Benutzer, die die Dinger damals noch erwachsen,"
+    },
+    {
+      "start": 2441.34,
+      "end": 2447.7,
+      "text": "Wallstreet Pets geprägt haben und halt auch Kultstatus da hatten. Beispielsweise Ironyman,"
+    },
+    {
+      "start": 2447.7,
+      "end": 2453.86,
+      "text": "von dem hast du ja schon berichtet und ich würde euch gerne heute eigentlich die großen"
+    },
+    {
+      "start": 2453.86,
+      "end": 2460.66,
+      "text": "Abenteuer vom, ja also großen Abenteuer, das war so eine drei Wochenstrecke vom guten"
+    },
+    {
+      "start": 2460.66,
+      "end": 2472.22,
+      "text": "Anal Farmer vorstellen. Kennst du den Tüten, Ramit? Kennst du den Hintergrund von Anal Farmer, Ramit?"
+    },
+    {
+      "start": 2472.22,
+      "end": 2476.9,
+      "text": "Ja, der ist auch das nicht der, der sich die Flügel ein bisschen zu sehr verbrannt hat."
+    },
+    {
+      "start": 2476.94,
+      "end": 2481.22,
+      "text": "War das nicht sehr geil, der Cruise Lines geschortet hat oder so?"
+    },
+    {
+      "start": 2481.22,
+      "end": 2488.66,
+      "text": "Nee, also mit dem Flügel verbrannt bist du richtig. Da bringst du nämlich die Referenz von Benjamin,"
+    },
+    {
+      "start": 2488.66,
+      "end": 2495.26,
+      "text": "vom Benjamin Video, also auch von Kamikaze Cash. Also liebe Grüße an der Stelle. Wenn ihr mehr"
+    },
+    {
+      "start": 2495.26,
+      "end": 2500.74,
+      "text": "von dem Zeug wollt, vielleicht ein bisschen besser produziert, wie hier einfach eine Aufnahme,"
+    },
+    {
+      "start": 2500.74,
+      "end": 2508.38,
+      "text": "wo ich das Ding runter ratere, gebt euch die Videos von den Jungs und zwar ist Anal Farmer"
+    },
+    {
+      "start": 2508.38,
+      "end": 2518.5,
+      "text": "ein 19-Jähriger, der jetzt dann gerade aufs College kommt und der hat 100k. Ja, mit 19 100k"
+    },
+    {
+      "start": 2518.5,
+      "end": 2525.22,
+      "text": "ist schon eine Wucht. Er wird dann auch in einem Reddit-Kommentar gefragt von wo,"
+    },
+    {
+      "start": 2525.22,
+      "end": 2529.62,
+      "text": "dass er eigentlich die 100k hat. Ich weiß nicht, habt ihr irgendwelche Gasses mit was,"
+    },
+    {
+      "start": 2529.7,
+      "end": 2536.9,
+      "text": "dass er antwortet? War das nicht so, dass er sich da im Endeffekt Margin irgendwie erschummelt hat?"
+    },
+    {
+      "start": 2536.9,
+      "end": 2542.26,
+      "text": "Nee, das war aber anders. Das war der, wie heißt der, das war der Control the Narrative."
+    },
+    {
+      "start": 2542.26,
+      "end": 2545.94,
+      "text": "Ja, Control the Narrative, Robin Hotek. Nee, der Anal Farmer hat doch,"
+    },
+    {
+      "start": 2545.94,
+      "end": 2550.82,
+      "text": "scheint das sich irgendwas Internet-Business beschrieben, weil er wieder Onlyfans oder"
+    },
+    {
+      "start": 2550.82,
+      "end": 2555.58,
+      "text": "wahrscheinlich hatte er einfach klassische Erfinanzler, Kollegen, der irgendwie seit der"
+    },
+    {
+      "start": 2555.58,
+      "end": 2559.58,
+      "text": "Kindespersonen einmal Wund- und Sparrate hat, weil er nebenbei Arbeiten geht oder so."
+    },
+    {
+      "start": 2560.06,
+      "end": 2568.74,
+      "text": "Ja, also er hat gar nicht mit Online-Business und a lot, I repeat a lot of Margin. Die Kommentare"
+    },
+    {
+      "start": 2568.74,
+      "end": 2577.66,
+      "text": "haben dann implementet, dass sich Online-Business auf den Lokalmatrador vom Drogenverkauf bezieht."
+    },
+    {
+      "start": 2577.66,
+      "end": 2585.42,
+      "text": "Ja, er hat halt so diese 100k, merkt ihr noch eine Kreditkarte aus und hat 110k in"
+    },
+    {
+      "start": 2585.46,
+      "end": 2591.42,
+      "text": "Byingpower. Also es sind keine 100k, sondern nur die Margin, die ihm zur Verfügung steht."
+    },
+    {
+      "start": 2591.42,
+      "end": 2599.74,
+      "text": "Und geht danach all in Text-Docs. Was kann Potential-Titen hochgehen? Er geht in"
+    },
+    {
+      "start": 2599.74,
+      "end": 2605.74,
+      "text": "allein Technologies und er handelt das Ganze tatsächlich für seine Verhältnisse,"
+    },
+    {
+      "start": 2605.74,
+      "end": 2611.38,
+      "text": "wie wir noch sehen werden, sehr konservativ. Er geht zwar all in, auch mit seinem ganzen"
+    },
+    {
+      "start": 2611.38,
+      "end": 2618.46,
+      "text": "Portfolio mit 110k. Er kauft ja gut, er kauft auch Optionen. Also ist auch durchaus verdammt,"
+    },
+    {
+      "start": 2618.46,
+      "end": 2624.78,
+      "text": "verdammt bis in die Titten gehäbelt unterwegs. Aber er hat einen langen Zeithorizont bei diesem"
+    },
+    {
+      "start": 2624.78,
+      "end": 2630.46,
+      "text": "ersten Play. Und zwar ist das kein Zero-DT, sondern es handelt sich um Optionen,"
+    },
+    {
+      "start": 2630.46,
+      "end": 2637.62,
+      "text": "die erst in zwei Tage fällig sind. Also schon sehr konservativ. Er wird daraufhin nach"
+    },
+    {
+      "start": 2637.62,
+      "end": 2643.14,
+      "text": "seinen Screenshots in Kommentaren in Grund und Boden beleidigt, ob er eigentlich dumm sei und"
+    },
+    {
+      "start": 2643.14,
+      "end": 2651.74,
+      "text": "ob er das ganze Erben von seinen Eltern verzocken will. Der Markt closed. Er ist, glaube ich, so 40k"
+    },
+    {
+      "start": 2651.74,
+      "end": 2659.26,
+      "text": "down. Halt alleine wegen der Theta-Variable, die ihm halt so ein bisschen das Genick bricht,"
+    },
+    {
+      "start": 2659.38,
+      "end": 2668.62,
+      "text": "langsam, aber schmerzhaft. Aber nachbörselig allein Technologies veröffnet ein neues Stockbuy"
+    },
+    {
+      "start": 2668.62,
+      "end": 2675.74,
+      "text": "wegprogramm und das Ding ralliedt, glaube ich, so 13-14% hoch nachbörselig. Nächsten Tag,"
+    },
+    {
+      "start": 2675.74,
+      "end": 2684.26,
+      "text": "vor dem Opening, er verkauft seine Optionen für 343.000 US-Dollar an Reingewinn innerhalb"
+    },
+    {
+      "start": 2684.26,
+      "end": 2693.74,
+      "text": "von zwölf Stunden. Also so Glück muss man schon mal haben. Gut, dass er so passend fangegangen ist,"
+    },
+    {
+      "start": 2693.74,
+      "end": 2701.78,
+      "text": "mit two days till expired, oder? Ja, sonst ist er passiv. Schon ein bisschen eher finanzend,"
+    },
+    {
+      "start": 2701.78,
+      "end": 2709.94,
+      "text": "bin ich schon ein bisschen erfeuchtet. Kompletter Finanzler. Also man muss sehen, der letzte"
+    },
+    {
+      "start": 2709.94,
+      "end": 2719.46,
+      "text": "Tag ist spy-gerallied. Also was macht man mit seinen 343.000 auf der Seite mit 19? Man"
+    },
+    {
+      "start": 2719.46,
+      "end": 2724.42,
+      "text": "ist noch nicht im College, man könnte sich damit das College finanzieren. Den Median Home"
+    },
+    {
+      "start": 2724.42,
+      "end": 2730.22,
+      "text": "Price bei beispielsweise in Wyoming ist so 350k, also man könnte sich straight up einfach ein Haus"
+    },
+    {
+      "start": 2730.22,
+      "end": 2738.02,
+      "text": "kaufen, nur mit einem Gewinn. Was würdet ihr machen, Jungs? Ich würd mir kein Haus kaufen,"
+    },
+    {
+      "start": 2738.06,
+      "end": 2744.46,
+      "text": "sondern ich würd's dann einfach Feuer machen und würde mich dann vielleicht zur Miete irgendwo"
+    },
+    {
+      "start": 2744.46,
+      "end": 2757.38,
+      "text": "in Südeuropa niederlassen. Klingt geil. Ramitz, deine Antwort? Eier. Eier, perfekt. Ramitz ist gerade"
+    },
+    {
+      "start": 2757.38,
+      "end": 2763.9,
+      "text": "gedroppt. Er macht richtig geile DD, also er schaut sich den Schad von Spy vom letzten Tag an,"
+    },
+    {
+      "start": 2764.66,
+      "end": 2770.38,
+      "text": "zieht nach 5 Minuten a, das Ding ist hoch, also logische Schlussfolgerung, es werden morgen fallen."
+    },
+    {
+      "start": 2770.38,
+      "end": 2778.26,
+      "text": "Also was macht man an der Stelle mit 5 Minuten DD? Man kauft für 170k Spy Puts mit Zero Day"
+    },
+    {
+      "start": 2778.26,
+      "end": 2784.06,
+      "text": "Till Expiry. Das nicht mal für den nächsten Tag, weil der Handelstag ist schon um die Hälfte"
+    },
+    {
+      "start": 2784.06,
+      "end": 2790.7,
+      "text": "rund. Ja, also er wirklich dümmer geht's eigentlich nicht, also das ist an der Stelle"
+    },
+    {
+      "start": 2790.7,
+      "end": 2797.58,
+      "text": "wirklich so Lotto Schein. Und das Ganze war in der ersten Amtsperiode von Trump und aus dem"
+    },
+    {
+      "start": 2797.58,
+      "end": 2805.62,
+      "text": "Nix um 18 Uhr announced Trump Zölle, die allerersten Zölle, jemals gegen China und eine blutige"
+    },
+    {
+      "start": 2805.62,
+      "end": 2816.14,
+      "text": "Wall Street-Härsch vor, der Spy fällt so glaube ich 2,2 Prozent und er beendet den Tag mit 227.000"
+    },
+    {
+      "start": 2816.14,
+      "end": 2823.42,
+      "text": "US Dollar an Reingewinn, alleine vom zweiten Play dieses Tags, also rund 500k ab, alleine an diesem"
+    },
+    {
+      "start": 2823.42,
+      "end": 2834.86,
+      "text": "Tag. Sein Portfolio steht jetzt bei 67.040.800 Dollar. Nice. Und das Ganze in weniger als 48"
+    },
+    {
+      "start": 2834.86,
+      "end": 2844.78,
+      "text": "Stunden. Das sind knapp 16 noch 50k Reingewinn. Psychologie spielt so, wenn man so Sachen"
+    },
+    {
+      "start": 2844.78,
+      "end": 2852.38,
+      "text": "handelt wie das Zero DTE ist eine wirklich große Rolle, wenn man so ja eigentlich wirklich"
+    },
+    {
+      "start": 2852.38,
+      "end": 2859.02,
+      "text": "schwarze Schwaner hat, wie er sie zweimal in Folge hatte und dann noch mit Zero DTEs. Er ist"
+    },
+    {
+      "start": 2859.02,
+      "end": 2864.42,
+      "text": "konvinzt, dass er eigentlich der nächste Warren Buffett ist und droppt am nächsten Morgen 600k"
+    },
+    {
+      "start": 2864.42,
+      "end": 2874.98,
+      "text": "in Spy Calls. Natürlich Zero DTE ist einer der schlechtesten Trades, die es hier gibt, denn die Wall"
+    },
+    {
+      "start": 2874.98,
+      "end": 2880.98,
+      "text": "Street ist nach der Einführung der Zölle von Donald Trump für die einzigen vier Monate"
+    },
+    {
+      "start": 2880.98,
+      "end": 2891.54,
+      "text": "in Folge vom ganzen Trump Pump Negativ. Die Dinger verfallen komplett wertlos und er hat am"
+    },
+    {
+      "start": 2891.62,
+      "end": 2898.74,
+      "text": "Ende am Tag schließt er die Dinger mit einem 500k los. Die nächste Woche ist er inaktiv,"
+    },
+    {
+      "start": 2898.74,
+      "end": 2904.18,
+      "text": "geht ihm nicht so gut, er hat eben eine halbe Million verloren, meldet sich dann aber zurück mit"
+    },
+    {
+      "start": 2904.18,
+      "end": 2914.1,
+      "text": "einem Portfolio, das nochmals 200k niedriger liegt. Also der ist jetzt von 57k auf 640k"
+    },
+    {
+      "start": 2914.82,
+      "end": 2922.1,
+      "text": "und will mit einem 640k unbedingt sein ganzes Geld zurückgewinnen, weil er unbedingt"
+    },
+    {
+      "start": 2922.1,
+      "end": 2934.18,
+      "text": "ein siebenstelliges Portfolio mit 19 haben. Er ist wieder sehr convertiert und holt sich 14-tägige"
+    },
+    {
+      "start": 2934.18,
+      "end": 2939.94,
+      "text": "Optionen. Ach komm jetzt, also er muss man jetzt wirklich sagen, also langsam kommen wir echt in"
+    },
+    {
+      "start": 2940.02,
+      "end": 2945.54,
+      "text": "Schmannereien, also 14-tägige Optionen. Aber wenigstens nicht auf so einen komischen"
+    },
+    {
+      "start": 2945.54,
+      "end": 2954.34,
+      "text": "R-Finanzler ETF wie Spy oder QQQ, sondern auf eine gute alte Einzelaktie. Namentlich so einen großen"
+    },
+    {
+      "start": 2954.34,
+      "end": 2961.46,
+      "text": "Blue Chip Stocks, man kennt die Blue Chip Stocks vielleicht so Google, Amazon, 3M, er entscheidet"
+    },
+    {
+      "start": 2961.54,
+      "end": 2969.3,
+      "text": "sich für Canopy Grove, ein Cannabis-Unternehmen mit 300 Millionen Cash-Burn pro Quartal,"
+    },
+    {
+      "start": 2969.94,
+      "end": 2975.7,
+      "text": "am Peak von der Cannabis-Bubble. Die ganzen haben earnings nächste Woche und er hat wieder Glück."
+    },
+    {
+      "start": 2976.9,
+      "end": 2982.5,
+      "text": "Ohne irgendeinen Grund rallied das Ding so 6% Interday und da die Implified Waller auf"
+    },
+    {
+      "start": 2982.5,
+      "end": 2990.34,
+      "text": "die earnings irgendwie so 34% ist, hat am Ende vom Tag 8k gewinnen. In Kommentaren sagt er aber,"
+    },
+    {
+      "start": 2990.42,
+      "end": 2996.9,
+      "text": "dass er das Ding nie schließen will und dass Cannabis das nächste große Grovefeld ist"
+    },
+    {
+      "start": 2997.54,
+      "end": 3004.74,
+      "text": "und Diamond-Handet die Dinger bis ins Xperia auf absoluten Null Dollar und lässt sie dann exercizen"
+    },
+    {
+      "start": 3004.74,
+      "end": 3011.46,
+      "text": "am Samstag nach dem Closing und sein Portfolio ist, glaube ich, noch 112 Dollar wert oder so,"
+    },
+    {
+      "start": 3011.46,
+      "end": 3018.34,
+      "text": "weil er sich mit den 112 Dollar keine Chaos mehr kaufen konnte. So macht man 650k und"
+    },
+    {
+      "start": 3019.14,
+      "end": 3024.82,
+      "text": "verliert anschließend 57k innerhalb von drei Wochen mit dem zarten Alter von 19."
+    },
+    {
+      "start": 3026.1,
+      "end": 3033.54,
+      "text": "Ja, sehr, sehr schön. Wall Street Bats wie immer absolute Gold-Geschichten an der Stelle."
+    },
+    {
+      "start": 3034.18,
+      "end": 3042.82,
+      "text": "Und ich muss dazu, ich muss da immer so dermaßen schmunzeln, weil das ist einfach Wall Street Bats"
+    },
+    {
+      "start": 3042.82,
+      "end": 3047.46,
+      "text": "wie es im Bügel steht. Anders kenne ich es nicht. Und Wall Street Bats würde ich dann immer"
+    },
+    {
+      "start": 3047.46,
+      "end": 3051.94,
+      "text": "so zusammenfassen, dass im Endeffekt Mauer-Strasse-Wetten-Gespeed-Runt immer,"
+    },
+    {
+      "start": 3052.5,
+      "end": 3059.22,
+      "text": "vor allem mit dem Zero Day to Xperia, das ist eine schöne Einschlaf-Geschichte finde ich. Also"
+    },
+    {
+      "start": 3059.22,
+      "end": 3062.98,
+      "text": "ich finde, dass es sehr beruhigend ist, dazuzuhören. Du hast eine tolle Erzählerstimme"
+    },
+    {
+      "start": 3062.98,
+      "end": 3067.3,
+      "text": "machen. Danke schön. Ich muss echt sagen, dass es ist wunderbar, deiner Stimme dazu"
+    },
+    {
+      "start": 3067.3,
+      "end": 3071.06,
+      "text": "zu lauschen in dieser sehr erhältenden Geschichte. Da kann man sich ein T-Shirt"
+    },
+    {
+      "start": 3071.14,
+      "end": 3074.02,
+      "text": "zu kaufen, das heißt nicht realisiert. Obwohl, der hat ja realisiert, der Brecher."
+    },
+    {
+      "start": 3074.02,
+      "end": 3077.22,
+      "text": "Ja, er hat den auf null."
+    },
+    {
+      "start": 3079.86,
+      "end": 3083.62,
+      "text": "Genau. Und was lernen wir aus der Geschichte? Barfuß oder Lachschuh?"
+    },
+    {
+      "start": 3083.62,
+      "end": 3091.86,
+      "text": "Ja, man muss sagen, was vielleicht für den autonormal deutschen Verbraucher RTL2 ist,"
+    },
+    {
+      "start": 3091.86,
+      "end": 3096.5,
+      "text": "mit ACTV und so, um sich ein bisschen besser zu fühlen. Wenn ich mal so ein bisschen"
+    },
+    {
+      "start": 3096.58,
+      "end": 3100.9,
+      "text": "ein Drawdown habe, gehe ich einfach auf Wall Street Pets und dann fühle ich mich"
+    },
+    {
+      "start": 3100.9,
+      "end": 3105.54,
+      "text": "wesentlich besser. Also falls ihr momentan gerade ein bisschen struggled, weil ich"
+    },
+    {
+      "start": 3105.54,
+      "end": 3111.94,
+      "text": "vielleicht so 500 Dollar oder so an unrealisierten Verlusten habt von den letzten 2-3 Wochen,"
+    },
+    {
+      "start": 3111.94,
+      "end": 3118.58,
+      "text": "geht auf Wall Street Pets, geht auf Verlustpornografie und es geht euerst wieder blendend."
+    },
+    {
+      "start": 3118.58,
+      "end": 3121.62,
+      "text": "Ich habe eigentlich ein schönes Leben. Richtig."
+    },
+    {
+      "start": 3121.62,
+      "end": 3129.22,
+      "text": "So, jetzt möchte ich vielleicht noch, wir sind jetzt fast eine Stunde unterwegs,"
+    },
+    {
+      "start": 3129.22,
+      "end": 3133.38,
+      "text": "aber was ich gerne noch hören würde, weil wir den Rahmen so lange ausgelassen haben,"
+    },
+    {
+      "start": 3133.38,
+      "end": 3136.66,
+      "text": "Rahmen am Anfang vom Podcast haben wir uns so ein bisschen darüber unterhalten,"
+    },
+    {
+      "start": 3136.66,
+      "end": 3140.66,
+      "text": "was wir aktuell so vom Markt denken. Da würde ich dich jetzt vielleicht nochmal zum Abschluss"
+    },
+    {
+      "start": 3140.66,
+      "end": 3145.86,
+      "text": "kurz fragen. Siehst du das jetzt als Nachkaufgelegenheit oder als kurze Katze,"
+    },
+    {
+      "start": 3145.86,
+      "end": 3150.5,
+      "text": "tote Katze, Hüpfer? Bei uns war so das Fazit Nachkaufgelegenheit. Ich glaube,"
+    },
+    {
+      "start": 3150.5,
+      "end": 3154.9,
+      "text": "Molf, das ist eine faire Aussage oder wir sind beide bolisch. Was macht ein Ramit aktuell so"
+    },
+    {
+      "start": 3155.78,
+      "end": 3160.18,
+      "text": "im Markt? Das macht ein Ramit aktuell. Ich gucke im Moment, dass ich irgendwie,"
+    },
+    {
+      "start": 3160.74,
+      "end": 3166.9,
+      "text": "ich habe relativ glücklicherweise einen Teil vorviel, also zu Covid habe ich irgendwie mal,"
+    },
+    {
+      "start": 3166.9,
+      "end": 3171.62,
+      "text": "keine Ahnung, für ein paar 100 Euro oder so, ich weiß nicht, 900 oder 800 Euro war anders."
+    },
+    {
+      "start": 3172.58,
+      "end": 3176.82,
+      "text": "Rolls Royce Aktien damals gekauft, ich glaube für 1 Euro 25. Und zwar in einem"
+    },
+    {
+      "start": 3176.9,
+      "end": 3182.18,
+      "text": "Portfolie in der Deponie von der Handelsrepublik, auf die ich jetzt seit lang kein Zugriff hatte,"
+    },
+    {
+      "start": 3182.18,
+      "end": 3187.62,
+      "text": "Grüße gehen raus an den Handelsrepublik Support, aber jetzt nach irgendwie mehreren Anschreiben"
+    },
+    {
+      "start": 3187.62,
+      "end": 3192.18,
+      "text": "Richtung Barfin und so weiter, habe ich jetzt wieder Zugriff drauf und oh Wunder, oh Wunder,"
+    },
+    {
+      "start": 3192.18,
+      "end": 3197.14,
+      "text": "wir haben ja fast, ich glaube ehrlich, jetzt fast bei 10 Euro, das hat auf jeden Fall Spaß gemacht."
+    },
+    {
+      "start": 3197.14,
+      "end": 3203.94,
+      "text": "Das heißt, ich habe dieses freie Kapital jetzt genutzt und 2-fach gehäppelten Nastax nachgekauft"
+    },
+    {
+      "start": 3204.66,
+      "end": 3208.98,
+      "text": "letzte Woche lecker. Also ich gucke im Moment, dass ich wieder, dass ich Tech gehe, aber ich"
+    },
+    {
+      "start": 3208.98,
+      "end": 3214.5,
+      "text": "selektiere tatsächlich fast keine Einzelaktien, weil es mir zu riskant ist. Ich weiß echt nicht,"
+    },
+    {
+      "start": 3214.5,
+      "end": 3220.66,
+      "text": "wie man es einschätzen soll. Also auf der einen Seite, dass Mathematik Gehirn sagt, es kann"
+    },
+    {
+      "start": 3220.66,
+      "end": 3225.94,
+      "text": "eigentlich langfristig nur nach oben gehen, aber irgendwie schwebt ja dieses Schreckgespenst"
+    },
+    {
+      "start": 3225.94,
+      "end": 3231.22,
+      "text": "im Raum, dass Donald Trump erst mal jetzt nicht nur einen Mandat macht, sondern wahrscheinlich"
+    },
+    {
+      "start": 3231.7,
+      "end": 3238.34,
+      "text": "bis das der Tod umscheilt, das könnte natürlich passieren. Und dass sein Verhalten nachhaltigt,"
+    },
+    {
+      "start": 3238.34,
+      "end": 3242.66,
+      "text": "die Handelsbeziehungen mit Europa und China so kaputt macht, dass wir uns einfach in Europa"
+    },
+    {
+      "start": 3242.66,
+      "end": 3248.74,
+      "text": "selber Gedanken machen über eine Suchmaschine und so ein Kram und dann vielleicht diese jahrelange"
+    },
+    {
+      "start": 3248.74,
+      "end": 3256.18,
+      "text": "Hegemonie der Vereinigten Staaten, vor allem im Tech-Bereich, einfach zu Arschützer fällt."
+    },
+    {
+      "start": 3256.18,
+      "end": 3260.82,
+      "text": "Und das ist so ein bisschen ambivalent gerade bei mir. Also ich bin total froh,"
+    },
+    {
+      "start": 3260.82,
+      "end": 3264.02,
+      "text": "es gab ja mal eine Podcastfolge, da habe ich ein bisschen über französische Verteidigungsstöcker"
+    },
+    {
+      "start": 3264.02,
+      "end": 3268.98,
+      "text": "gesprochen und da muss ich echt sagen, wenn einige bin ich mit rein, viele war ich dann,"
+    },
+    {
+      "start": 3268.98,
+      "end": 3273.22,
+      "text": "habe ich viele erzählt, aber habe mich investiert. Das ist im Moment wirklich ein Play,"
+    },
+    {
+      "start": 3273.22,
+      "end": 3278.82,
+      "text": "was ich weiterführe, weil ich sage, Verteidigung und vor allem diversifiziert. In Europa gibt es"
+    },
+    {
+      "start": 3278.82,
+      "end": 3284.5,
+      "text": "aktuell nur einen Weg und zwar nach oben. Was amerikanische Aktien betrifft, sage ich,"
+    },
+    {
+      "start": 3284.58,
+      "end": 3290.18,
+      "text": "Tech, jetzt kurzfristig der Drop war hart, es geht jetzt die nächste Morte wieder aufwärts,"
+    },
+    {
+      "start": 3290.18,
+      "end": 3295.7,
+      "text": "aber ich kann mir vorstellen, dass wir am, das ist langfristig eher, also sagen wir mal,"
+    },
+    {
+      "start": 3295.7,
+      "end": 3302.74,
+      "text": "dass das nächste Jahr gesehen eher rot schließen wird im S&P. Ich kann mir nicht vorstellen,"
+    },
+    {
+      "start": 3302.74,
+      "end": 3306.1,
+      "text": "dass das, was aktuell abgeht, den Markt weiterbeflügelt. Ich weiß es nicht, also ich"
+    },
+    {
+      "start": 3306.1,
+      "end": 3310.1,
+      "text": "habe eure Diskussion mehr vorher noch nicht lauschen können. Aber ein bärischer Call im"
+    },
+    {
+      "start": 3310.18,
+      "end": 3315.7,
+      "text": "Mauerstrasse-Wetten-Podcast, das heißt es kann nur grün werden. Ich wollte gerade sagen,"
+    },
+    {
+      "start": 3315.7,
+      "end": 3319.86,
+      "text": "eigentlich, ich eigentlich beschwöre ich gerade unser aller Reichtum wieder hier. Also sorry,"
+    },
+    {
+      "start": 3319.86,
+      "end": 3324.02,
+      "text": "dass ich jetzt gerade so vulgär werde, aber Rami dich findet deine Meinung einfach scheiße"
+    },
+    {
+      "start": 3324.02,
+      "end": 3331.54,
+      "text": "jetzt gerade. Also du hast gerade gesagt, dass Europa jetzt vielleicht so auch ein bisschen"
+    },
+    {
+      "start": 3331.54,
+      "end": 3336.9,
+      "text": "ihr eigenes Ding launchen soll, was vor allem Search angeht. Das macht die S&P? Ja,"
+    },
+    {
+      "start": 3337.14,
+      "end": 3342.98,
+      "text": "erstens darfst du und zweitens, wenn du den MSV-Podcast verfolgen würdest, hättest du gewusst,"
+    },
+    {
+      "start": 3342.98,
+      "end": 3348.82,
+      "text": "dass ich vor zwei Wochen oder so den Dip gekauft habe, mit so einem halben Jahresgehalt in Google,"
+    },
+    {
+      "start": 3348.82,
+      "end": 3356.74,
+      "text": "also fick dich, Rami. Ich habe natürlich den Podcast gehört, aber ich muss natürlich sagen,"
+    },
+    {
+      "start": 3357.78,
+      "end": 3361.38,
+      "text": "also ich meine, ich habe, ich habe einfach mit abgestoßen für Eigenkapital von dem Haus"
+    },
+    {
+      "start": 3361.38,
+      "end": 3366.58,
+      "text": "185 Euro pro Aktie. Und das war, glaube ich, das ist das erste Mal, dass es mir passiert ist,"
+    },
+    {
+      "start": 3366.58,
+      "end": 3371.38,
+      "text": "also außer bei der Safari natürlich, dass ich wirklich das Top getimt habe, quasi auf drei,"
+    },
+    {
+      "start": 3371.38,
+      "end": 3378.66,
+      "text": "vier Tage hin. Aber ja, ich weiß es nicht. Es ist im Moment echt schwierig, sich dann ein und"
+    },
+    {
+      "start": 3378.66,
+      "end": 3382.74,
+      "text": "zwei Verscheinungen. Ich bin, ich bleibe langfristig bulle, aber jetzt kurzfristig."
+    },
+    {
+      "start": 3384.1,
+      "end": 3387.54,
+      "text": "Ich weiß nicht, warum es aktuell bulle sein sollte, ehrlich gesagt. Aber meistens ist"
+    },
+    {
+      "start": 3387.54,
+      "end": 3391.22,
+      "text": "es allerdings ein guter Grund, dass es weiter hochgeht, oder? Ich finde es auch geil, wie du vorhin"
+    },
+    {
+      "start": 3391.22,
+      "end": 3396.26,
+      "text": "gesagt hast, dass du die nächsten zwei, drei Jahre rot siehst und danach drops, dass du eigentlich"
+    },
+    {
+      "start": 3396.26,
+      "end": 3400.74,
+      "text": "langfristig bullest. Also ich glaube, du hast einen MSV-Zeit-Horizont immer noch nicht so ganz"
+    },
+    {
+      "start": 3400.74,
+      "end": 3407.46,
+      "text": "verstanden. Nein, ich bin, also ich, du ey, ich werde vielleicht jetzt durch den Immobilienkauf"
+    },
+    {
+      "start": 3407.46,
+      "end": 3410.82,
+      "text": "zum Finanzler, obwohl die kaufen ja auch keine Immobilien, die finden ja Immobilienkauf,"
+    },
+    {
+      "start": 3410.82,
+      "end": 3413.94,
+      "text": "man kann ja viel günstiger zur Miete bei einer mal wohnen, da bezahlt man gar nichts."
+    },
+    {
+      "start": 3414.34,
+      "end": 3421.54,
+      "text": "Nee, also ich sage, ich sage völlig über Histetag-Werte, werden es jetzt schwierig"
+    },
+    {
+      "start": 3421.54,
+      "end": 3428.42,
+      "text": "haben in den nächsten Monaten. Ich denke definitiv, Tesla wird aktuell vom Kongress bezahlt."
+    },
+    {
+      "start": 3428.42,
+      "end": 3437.06,
+      "text": "Wie? Ich ziehe jetzt alle Hut auf, ne? Und ich sage, dass der Mittelstand in Amerika"
+    },
+    {
+      "start": 3438.1,
+      "end": 3443.54,
+      "text": "wieder etwas besser bewertet wird in den nächsten Monaten, also etwas mehr Zulauf bekommt."
+    },
+    {
+      "start": 3443.94,
+      "end": 3451.54,
+      "text": "Als die sehr heißen Tech-Werte. Also ich denke Russell 2000 mittelfristig lang, S&P 500"
+    },
+    {
+      "start": 3453.3,
+      "end": 3459.5,
+      "text": "stabil, aber auch kein großes Wachstum. Ich denke, dass Frankreich von dem ganzen"
+    },
+    {
+      "start": 3459.5,
+      "end": 3462.94,
+      "text": "Verteidigungsthema profitieren wird. Drei Meter müssen wir nicht darüber reden."
+    },
+    {
+      "start": 3463.74,
+      "end": 3470.7,
+      "text": "Und da, wo ich meine Schäbchen aktuell drin habe, ist 3,5 Prozent Rendite für,"
+    },
+    {
+      "start": 3470.78,
+      "end": 3476.3,
+      "text": "sagen wir mal, Rachehebel auf der Seite. Ich habe mein Geld aktuell in Sanofi-Aktien drin."
+    },
+    {
+      "start": 3478.46,
+      "end": 3485.02,
+      "text": "Ich habe mein Geld aktuell noch in Rolls-Royce-Aktien ein bisschen drin. Und ich bin gerade überlegen..."
+    },
+    {
+      "start": 3486.06,
+      "end": 3486.86,
+      "text": "Ach, du gelaufen."
+    },
+    {
+      "start": 3488.22,
+      "end": 3494.78,
+      "text": "Ja, ja tatsächlich. Jetzt nicht so krass wie andere Sachen, aber es ist tatsächlich besser. Und ich"
+    },
+    {
+      "start": 3494.86,
+      "end": 3501.66,
+      "text": "habe jetzt natürlich erst nachdem die Dividende ausgezahlt wurde, oder sagen wir mal angekündigt"
+    },
+    {
+      "start": 3501.66,
+      "end": 3509.1,
+      "text": "wurde, unseren lieben Sir Karl Heinz nachgetan und meine OMV-Position wieder etwas ausgebaut,"
+    },
+    {
+      "start": 3509.1,
+      "end": 3517.1,
+      "text": "weil ich sage, Öl geht immer, alles wird aus Öl gemacht. Und ja, das waren glaube ich 38 Euro"
+    },
+    {
+      "start": 3517.1,
+      "end": 3521.66,
+      "text": "oder so. Und der hat mir im Podcast mal gesagt, alles, was unter 40 Euro ist, ist ein Hügel,"
+    },
+    {
+      "start": 3521.74,
+      "end": 3524.46,
+      "text": "auf dem man sterben kann. Und ich vertraue uns am Lieblingsösterreicher."
+    },
+    {
+      "start": 3524.46,
+      "end": 3527.02,
+      "text": "Grüß raus an die Österreich-Bande."
+    },
+    {
+      "start": 3527.02,
+      "end": 3533.18,
+      "text": "Auf jeden Fall, auf jeden Fall. Das ist im Moment so total voll das Boomer-Portfolio,"
+    },
+    {
+      "start": 3533.18,
+      "end": 3536.62,
+      "text": "was ich gerade im Moment habe. So langweilige Medizin und auch nicht irgendwie die,"
+    },
+    {
+      "start": 3536.62,
+      "end": 3539.74,
+      "text": "die wahnsinnig spiked. Das Einzige, was wirklich Rendite gemacht hat,"
+    },
+    {
+      "start": 3539.74,
+      "end": 3544.46,
+      "text": "die jetzt im Monat war, also Rolls-Royce, war geil. Aber ich habe tatsächlich Google"
+    },
+    {
+      "start": 3544.78,
+      "end": 3550.7,
+      "text": "jetzt wieder auf dem Schirm, weil ich sage 155 Euro. Was soll es gehen? Was hast du denn,"
+    },
+    {
+      "start": 3550.7,
+      "end": 3552.38,
+      "text": "zu welchem Kurs hast du gekauft, Wolf?"
+    },
+    {
+      "start": 3552.38,
+      "end": 3563.5,
+      "text": "Ich wurde ausgeübt zu 182,5 Dollar. Ich öffne kurz meinen Schied. Aber habe auch so insgesamt"
+    },
+    {
+      "start": 3563.5,
+      "end": 3567.82,
+      "text": "1400 Dollar an Premium kassiert oder so, um das zu sein, das war so aus dem Kopf."
+    },
+    {
+      "start": 3567.9,
+      "end": 3576.86,
+      "text": "Ich kann es dir gerade sagen. Ein Stiegskurs ist abzüglich der Premiere 169,36 Dollar."
+    },
+    {
+      "start": 3576.86,
+      "end": 3579.5,
+      "text": "Und ich habe noch 10 Dollar Dividende bekommen, lecker."
+    },
+    {
+      "start": 3581.42,
+      "end": 3583.9,
+      "text": "Das ist geil. Hallo, kannst du dir direkt in Dünnen rein?"
+    },
+    {
+      "start": 3583.9,
+      "end": 3590.06,
+      "text": "Nein, da wurden automatisch reinvestiert und ich habe jetzt 100,103 oder so Google Shares."
+    },
+    {
+      "start": 3590.06,
+      "end": 3594.62,
+      "text": "Also der Schneeball vom Zinsistenz läuft."
+    },
+    {
+      "start": 3594.62,
+      "end": 3600.38,
+      "text": "Alles geil, du bist hier zukünftiger Warren Buffett. Was sagt ihr denn,"
+    },
+    {
+      "start": 3600.38,
+      "end": 3604.3,
+      "text": "das weiß ich jetzt nicht auf der Agenda, aber Warren Buffett hat ja die Füße momentan auch"
+    },
+    {
+      "start": 3604.3,
+      "end": 3612.22,
+      "text": "eher stehen. Nicht nur im Moment, in den letzten 3 Jahren. Aber man muss sagen, man kann sich"
+    },
+    {
+      "start": 3612.22,
+      "end": 3618.3,
+      "text": "eigentlich nur das 13f anschauen und seine Shareholder Letters. Und wenn man die Shareholder Letters"
+    },
+    {
+      "start": 3618.3,
+      "end": 3623.98,
+      "text": "seit 10 plus Jahren verfolgt, dann weiß man, dass er schon seit 6, 7, 8 Jahren findet,"
+    },
+    {
+      "start": 3624.06,
+      "end": 3630.78,
+      "text": "dass der Markt extrem teuer ist zum ersten. Das 13f Filing ist ein Filing, das du abgeben"
+    },
+    {
+      "start": 3630.78,
+      "end": 3639.58,
+      "text": "musst auf 100 Millionen Dollar Long Exposure im US-Markt. Er hatte schon immer Exposure auf"
+    },
+    {
+      "start": 3639.58,
+      "end": 3643.66,
+      "text": "japanischer Aktien, weil ihm die gefallen, weil die günstiger waren und auch für andere"
+    },
+    {
+      "start": 3643.66,
+      "end": 3649.5,
+      "text": "ausländischen Aktien und die sind dann nicht gelistet. Und zweitens muss er einen"
+    },
+    {
+      "start": 3649.5,
+      "end": 3655.1,
+      "text": "relativ hohen Cashbestand auch halten für sein Versicherungs-Business, dass er mit den"
+    },
+    {
+      "start": 3655.1,
+      "end": 3661.66,
+      "text": "Berkshire Versicherungen hat. Und drittens hat er natürlich dieses Riesenproblem, dass Berkshire"
+    },
+    {
+      "start": 3661.66,
+      "end": 3668.7,
+      "text": "halt fast eine Trillion US Dollar schwer ist und dass es, ich glaube, er hat mal gesagt, in den"
+    },
+    {
+      "start": 3668.7,
+      "end": 3675.74,
+      "text": "USA nur noch 60, 70 Companies gibt, bei denen er sich einkaufen könnte. Nach Market Cap,"
+    },
+    {
+      "start": 3675.82,
+      "end": 3681.5,
+      "text": "die überhaupt noch die Niedlmoven würden im Portfolium von Berkshire. Also es würde ihm"
+    },
+    {
+      "start": 3681.5,
+      "end": 3686.7,
+      "text": "jetzt nicht bringen, wenn er bei Kaspi für eine Milliarde reingibt, dass das wird"
+    },
+    {
+      "start": 3686.7,
+      "end": 3694.38,
+      "text": "es ein Portfolio halt gar nicht jucken. Und die analysiert er halt. Und wenn er nichts kauft,"
+    },
+    {
+      "start": 3694.38,
+      "end": 3699.5,
+      "text": "kann es die eigentlich nicht sicher gehen. So nach Market Cap, die größten 60, 70 Companies"
+    },
+    {
+      "start": 3699.5,
+      "end": 3702.86,
+      "text": "sind zumindest für ihn aktuell nicht attraktiv bewertet."
+    },
+    {
+      "start": 3703.18,
+      "end": 3707.42,
+      "text": "Der Bre hat einfach Kapitalismus durchgespielt. Ja, kann man schon so sagen."
+    },
+    {
+      "start": 3707.42,
+      "end": 3711.74,
+      "text": "So wenn du mit WoW Level 80 damals warst und wieder dann zurück ins Anfänger-Camp gegangen"
+    },
+    {
+      "start": 3711.74,
+      "end": 3716.06,
+      "text": "ist und Wildschweine geschlafen hast, da war einfach, ist einfach dann fertig."
+    },
+    {
+      "start": 3716.06,
+      "end": 3722.46,
+      "text": "Er hat den Kapitalismus so fest durchgespielt, dass er sein ganzes Vermögen noch verschenken will."
+    },
+    {
+      "start": 3722.46,
+      "end": 3729.67,
+      "text": "Also auf diesem Level ist der gute Mann. Richtig geil. Du, Bre, komm in den Podcast und"
+    },
+    {
+      "start": 3729.67,
+      "end": 3733.35,
+      "text": "schenk uns ein bisschen Geld für ihn. Warren Buffett im Podcast vor geht ja 6."
+    },
+    {
+      "start": 3734.07,
+      "end": 3734.95,
+      "text": "Oh, das ist wirklich geil."
+    },
+    {
+      "start": 3738.55,
+      "end": 3741.11,
+      "text": "Das ist ein guter Call für dieses Jahr. Das macht noch mal gut."
+    },
+    {
+      "start": 3741.11,
+      "end": 3744.47,
+      "text": "Ist gut. Ich möchte es mal nach Omaha und fragen kurz, ob er kommt."
+    },
+    {
+      "start": 3748.15,
+      "end": 3752.23,
+      "text": "Charlie already told me about the podcast. Yeah, of course I'm gonna join."
+    },
+    {
+      "start": 3753.59,
+      "end": 3760.95,
+      "text": "Charlie war ja ein großer Alibaba Shareholder. Vielleicht hat er den MSV Podcast noch mitbekommen"
+    },
+    {
+      "start": 3760.95,
+      "end": 3765.11,
+      "text": "so ein bisschen. Im Matchen, das ist der letzte große Interview, was Warren Buffett gibt."
+    },
+    {
+      "start": 3765.11,
+      "end": 3768.87,
+      "text": "Das einfach mit dem MSV Podcast. Ich darf es hier ein bisschen oder so."
+    },
+    {
+      "start": 3770.31,
+      "end": 3773.83,
+      "text": "Oh mein. Sehr gut. Ja, vor allem darf man ja noch. Genau."
+    },
+    {
+      "start": 3775.51,
+      "end": 3778.71,
+      "text": "Wir sind jetzt über die Stunde drüber. Dann würde ich sagen,"
+    },
+    {
+      "start": 3778.71,
+      "end": 3783.35,
+      "text": "machen wir doch noch eine kleine Verabschiedung. Dann würde ich euch zum Abschluss einfach"
+    },
+    {
+      "start": 3783.35,
+      "end": 3786.95,
+      "text": "nochmal fragen, was sind denn eure letzten Worte? Wollt ihr noch jemanden grüßen?"
+    },
+    {
+      "start": 3787.03,
+      "end": 3788.23,
+      "text": "Fahren wir mal mit Molf an."
+    },
+    {
+      "start": 3789.27,
+      "end": 3793.99,
+      "text": "Ja, treibt ein Alphabet groß hoch, bitte. Ich will wieder Covered Calls verkaufen können. Danke."
+    },
+    {
+      "start": 3795.27,
+      "end": 3799.35,
+      "text": "Ramit, wie sieht es bei dir aus? Würdest du dazuschimmen?"
+    },
+    {
+      "start": 3800.71,
+      "end": 3806.71,
+      "text": "Keine Anlageberatung. Komm in die Alphabetruppe. Molf muss reich werden. Nein,"
+    },
+    {
+      "start": 3808.15,
+      "end": 3810.87,
+      "text": "weiß ich nicht. Ich war jetzt länger nicht dabei. Hat mir Spaß gemacht,"
+    },
+    {
+      "start": 3810.87,
+      "end": 3812.87,
+      "text": "dass ich mal wieder durchschnacken konnte. Ich versuche jetzt wieder"
+    },
+    {
+      "start": 3812.95,
+      "end": 3818.31,
+      "text": "ein bisschen regulärer dabei zu sein. Ruf aus an euch beide, dass ihr den Podcast"
+    },
+    {
+      "start": 3818.31,
+      "end": 3820.31,
+      "text": "die letzten Woche sogar gemacht habt. Da habe ich mich noch gar nicht"
+    },
+    {
+      "start": 3820.87,
+      "end": 3824.71,
+      "text": "in Stimme und Form für bedankt. Das Coolste ist, dass es trotzdem weiterläuft. Und"
+    },
+    {
+      "start": 3825.67,
+      "end": 3829.11,
+      "text": "mein Ruf aus an unsere ganzen Kollegen aus der Mauerstraße, dass wir vielleicht mal"
+    },
+    {
+      "start": 3829.11,
+      "end": 3832.15,
+      "text": "wieder ein paar Folgen mit euch aufnehmen können. Ich denke da an den guten MDMX."
+    },
+    {
+      "start": 3832.15,
+      "end": 3836.31,
+      "text": "Ich denke da an Routenier. Ich denke auch mal wieder an Bonchella, dass man vielleicht einfach"
+    },
+    {
+      "start": 3836.31,
+      "end": 3838.95,
+      "text": "die Thesen, die man vor ein paar Jahren mal aufgestellt hat, wo man mal drüber"
+    },
+    {
+      "start": 3839.91,
+      "end": 3843.43,
+      "text": "geschnackt hat. Vielleicht einfach nochmal, wie man das so heißt, kritisch da fragen"
+    },
+    {
+      "start": 3843.43,
+      "end": 3847.43,
+      "text": "kann und eine Zukunftsaussicht geben könnte. Würde ich mich freuen, wenn man da wieder"
+    },
+    {
+      "start": 3847.43,
+      "end": 3850.71,
+      "text": "mal ein Update zu bekommen zu den Stories. So wie bei Fresh Environment. Das fand"
+    },
+    {
+      "start": 3850.71,
+      "end": 3853.59,
+      "text": "ich auch wieder eine sehr coole Folge. Und das würde ich ganz gerne auch"
+    },
+    {
+      "start": 3853.59,
+      "end": 3857.35,
+      "text": "vor anderen Usern mal wieder hören, wie die Investment-Story die letzten"
+    },
+    {
+      "start": 3857.35,
+      "end": 3859.91,
+      "text": "Monate und Jahre so weitergegangen ist nachdem die im Podcast waren. Das"
+    },
+    {
+      "start": 3859.91,
+      "end": 3864.79,
+      "text": "fände ich geil. Ja, so wie bei mir zum Beispiel mit in Mode. Okay,"
+    },
+    {
+      "start": 3864.87,
+      "end": 3871.11,
+      "text": "also Brees, alles Gute, schaltet auch nächste Woche wieder ein, jede Woche"
+    },
+    {
+      "start": 3871.11,
+      "end": 3874.47,
+      "text": "Mauerstraße mit dem Podcast. Und dann hören wir uns beim nächsten Mal wieder"
+    },
+    {
+      "start": 3874.47,
+      "end": 3876.95,
+      "text": "bis dahin. Macht's gut und ciao ciao."
+    },
+    {
+      "start": 3876.95,
+      "end": 3878.47,
+      "text": "Bär wo ist mein Inmold-Geld?"
+    },
+    {
+      "start": 3880.15,
+      "end": 3880.63,
+      "text": "Tschüss."
+    },
+    {
+      "start": 3894.95,
+      "end": 3898.15,
+      "text": "So simple, lang auf Geld, die Formel stehen"
+    },
+    {
+      "start": 3898.95,
+      "end": 3903.19,
+      "text": "Grün bei Schließung, mein Credo Angst und Zweifel verweht"
+    },
+    {
+      "start": 3903.91,
+      "end": 3907.83,
+      "text": "Schatz, tanzen und Tapp, Kurse fliegen, gewinne immens"
+    },
+    {
+      "start": 3907.83,
+      "end": 3910.71,
+      "text": "Vergiss die Bedenken, vertraue den Trend"
+    },
+    {
+      "start": 3911.27,
+      "end": 3918.28,
+      "text": "Lese, Schnick, Schnack, alles egal, nur lang auf Deck"
+    },
+    {
+      "start": 3918.28,
+      "end": 3922.44,
+      "text": "24, 7, 3, vom A65 Tage Gewinn"
+    },
+    {
+      "start": 3922.44,
+      "end": 3926.12,
+      "text": "Nass, Dachs, immer Land, Freitag, immer Grün, so ist es bekannt"
+    },
+    {
+      "start": 3926.12,
+      "end": 3930.36,
+      "text": "Grün bei Schließung, mein Matten zeichnen Diamanten in der Hand"
+    },
+    {
+      "start": 3930.36,
+      "end": 3933.56,
+      "text": "Börse, so sanft und Matten zeichnen Diamanten"
+    },
+    {
+      "start": 3933.56,
+      "end": 3937.56,
+      "text": "Börse, so simple, lang auf Deck, die Formel stehen"
+    },
+    {
+      "start": 3938.36,
+      "end": 3942.68,
+      "text": "Grün bei Schließung, mein Credo Angst und Zweifel verweht"
+    },
+    {
+      "start": 3943.32,
+      "end": 3947.24,
+      "text": "Schatz, tanzen und Tapp, Kurse fliegen, gewinne immens"
+    },
+    {
+      "start": 3947.24,
+      "end": 3950.12,
+      "text": "Vergiss die Bedenken, vertraue den Trend"
+    },
+    {
+      "start": 3953.46,
+      "end": 3957.7,
+      "text": "Analyse, Schnick, Schnack, alles egal, nur lang auf Deck"
+    },
+    {
+      "start": 3957.78,
+      "end": 3960.34,
+      "text": "24, 7, 3, vor dem Trend"
+    },
+    {
+      "start": 4002.12,
+      "end": 4006.12,
+      "text": "Analyse, Schnick, Schnack, alles egal, nur lang auf"
+    },
+    {
+      "start": 4007.72,
+      "end": 4012.76,
+      "text": "Mark nennt Anlauf, VK, bald Nass, Dachs, immer Land, Freitag"
+    },
+    {
+      "start": 4012.76,
+      "end": 4019.0,
+      "text": "Grün bei Schließung, Börse, so simple, lang auf Deck"
+    },
+    {
+      "start": 4019.0,
+      "end": 4025.48,
+      "text": "Die Formel stehen, Grün bei Schließung, mein Credo Angst und Zweifel verweht"
+    },
+    {
+      "start": 4025.56,
+      "end": 4029.4,
+      "text": "Schatz, tanzen und Tapp, Kurse fliegen, gewinne immens"
+    },
+    {
+      "start": 4029.4,
+      "end": 4032.84,
+      "text": "Vergiss die Bedenken, vertraue den Trend"
+    }
+  ]
+}
