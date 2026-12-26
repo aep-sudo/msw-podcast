@@ -1,0 +1,4397 @@
+{
+  "slug": "171-notenbanken-an-der-boerse-ki-clips-drehen-am-rad-haarwuchspillen",
+  "title": "#171 | NOTENBANKEN AN DER BÖRSE, KI-CLIPS DREHEN AM RAD & HAARWUCHSPILLEN 🚀🚀📈",
+  "language": "de",
+  "model": "small",
+  "compute_type": "int8",
+  "vad": true,
+  "audio_seconds": 2510.9,
+  "transcribe_seconds": 643.3,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Ach, ich muss das ja machen, verdammt."
+    },
+    {
+      "start": 2.12,
+      "end": 21.23,
+      "text": "Herzlich willkommen zum Mauerstraßen-Wetten-Podcast."
+    },
+    {
+      "start": 21.35,
+      "end": 24.31,
+      "text": "Heute mit einer neuen Folge, mal wieder mit den lahmen Enden."
+    },
+    {
+      "start": 24.43,
+      "end": 27.31,
+      "text": "Aber wir sind wenige heute nur da, aufgrund von Urlaub,"
+    },
+    {
+      "start": 27.43,
+      "end": 30.43,
+      "text": "Umzug, Distas, Ananas ist bei vielem, was dazwischenkommt."
+    },
+    {
+      "start": 30.55,
+      "end": 34.03,
+      "text": "Ich hab aber trotzdem einen guten Fahr bei mir, wie geht's dir?"
+    },
+    {
+      "start": 34.15,
+      "end": 36.55,
+      "text": "Mir geht's super, ich hoffe auch gut."
+    },
+    {
+      "start": 36.67,
+      "end": 39.71,
+      "text": "Mir geht's auch gut, tatsächlich auch in kleiner Runde."
+    },
+    {
+      "start": 39.83,
+      "end": 42.31,
+      "text": "Freu ich mich immer sehr mit euch zu sprechen."
+    },
+    {
+      "start": 42.43,
+      "end": 45.19,
+      "text": "Der gute Bär ist natürlich auch wieder am Start."
+    },
+    {
+      "start": 45.23,
+      "end": 46.87,
+      "text": "Alter Frische, let's go."
+    },
+    {
+      "start": 46.99,
+      "end": 51.03,
+      "text": "Zwischen im Urlaub, also nach dem Urlaub, vor dem Urlaub bei dir."
+    },
+    {
+      "start": 51.15,
+      "end": 52.15,
+      "text": "Genau."
+    },
+    {
+      "start": 52.27,
+      "end": 55.39,
+      "text": "Sehr geil, okay, über was sprechen wir heute?"
+    },
+    {
+      "start": 55.51,
+      "end": 57.79,
+      "text": "Wir sprechen heute über neue KI-Modelle."
+    },
+    {
+      "start": 57.91,
+      "end": 60.47,
+      "text": "Wir sprechen wieder über eine Reise ins Ausland."
+    },
+    {
+      "start": 60.59,
+      "end": 62.75,
+      "text": "Ich hab gehört, das geht heute nach Spanien"
+    },
+    {
+      "start": 62.87,
+      "end": 64.99,
+      "text": "und über Börsen gelistet Zentralbanken."
+    },
+    {
+      "start": 65.11,
+      "end": 67.67,
+      "text": "Mal gucken, was wir uns noch einfallen lassen."
+    },
+    {
+      "start": 67.79,
+      "end": 70.43,
+      "text": "Vielleicht sprechen wir über die Post heute auch mal."
+    },
+    {
+      "start": 70.55,
+      "end": 72.87,
+      "text": "Wir hatten ja so eine Röste, meine Deponie,"
+    },
+    {
+      "start": 72.95,
+      "end": 75.99,
+      "text": "da hab ich hier drei Rauspicke, dann sprechen wir auch darüber."
+    },
+    {
+      "start": 76.11,
+      "end": 78.79,
+      "text": "Ich hab Bock, seid ihr gut drauf? Yay, let's go."
+    },
+    {
+      "start": 78.91,
+      "end": 79.91,
+      "text": "Sehr gut."
+    },
+    {
+      "start": 80.03,
+      "end": 83.07,
+      "text": "Lasst uns direkt zum ersten Thema kommen, neue KI-Modelle."
+    },
+    {
+      "start": 83.19,
+      "end": 87.15,
+      "text": "Da hat sich jetzt einiges getan, wenn wir mal einen kurzen Abriss geben."
+    },
+    {
+      "start": 87.27,
+      "end": 88.79,
+      "text": "Sehr geil, ja."
+    },
+    {
+      "start": 88.91,
+      "end": 94.07,
+      "text": "Und zwar hat Anthropic Cloud Sonnet 4.5 vorgestellt"
+    },
+    {
+      "start": 94.19,
+      "end": 99.23,
+      "text": "und angepriesen mit dem besten Coding-KI-Modell der Welt."
+    },
+    {
+      "start": 99.35,
+      "end": 103.67,
+      "text": "Man merkt schon, das ist komplett auf Coding ausgelegt."
+    },
+    {
+      "start": 103.79,
+      "end": 106.91,
+      "text": "Und es schlägt sich auch bis dato echt gut."
+    },
+    {
+      "start": 107.03,
+      "end": 111.03,
+      "text": "Was die Benchmarks auf der Website zeigen, ist es eigentlich echt gut."
+    },
+    {
+      "start": 111.15,
+      "end": 112.55,
+      "text": "Vorgestern kam es raus."
+    },
+    {
+      "start": 112.67,
+      "end": 117.15,
+      "text": "Und was mir direkt aufgefallen ist, du hast ein Nutzungslimit."
+    },
+    {
+      "start": 117.27,
+      "end": 120.07,
+      "text": "Also, ich bezahle für dir das Zeug aktuell nix."
+    },
+    {
+      "start": 120.19,
+      "end": 123.15,
+      "text": "Du hast ein Nutzungslimit so extrem schnell aufgebraucht."
+    },
+    {
+      "start": 123.27,
+      "end": 124.27,
+      "text": "Das ist so crazy."
+    },
+    {
+      "start": 124.39,
+      "end": 127.11,
+      "text": "Also, wirklich, was diese Nutzungslimits angeht,"
+    },
+    {
+      "start": 127.19,
+      "end": 128.99,
+      "text": "das ist schon richtig scheiße."
+    },
+    {
+      "start": 129.11,
+      "end": 131.39,
+      "text": "Aber es ist halt wirklich verdammt gut im Coden."
+    },
+    {
+      "start": 131.51,
+      "end": 132.71,
+      "text": "Verdammt schnell."
+    },
+    {
+      "start": 132.83,
+      "end": 134.87,
+      "text": "Und ich kann mir gut vorstellen,"
+    },
+    {
+      "start": 134.99,
+      "end": 140.35,
+      "text": "dass es auch JetGBT Codecs den Rang ablaufen könnte."
+    },
+    {
+      "start": 140.47,
+      "end": 142.87,
+      "text": "Betonung auf könnte oder warum könnte."
+    },
+    {
+      "start": 142.99,
+      "end": 149.35,
+      "text": "Weil das Ganze mit den Nutzungslimits eben noch ein Thema ist."
+    },
+    {
+      "start": 149.47,
+      "end": 152.75,
+      "text": "Und vor allem, dass die Kosten im Vergleich zum Vorgängermodell"
+    },
+    {
+      "start": 152.87,
+      "end": 154.07,
+      "text": "gleichgeblieben sind."
+    },
+    {
+      "start": 154.19,
+      "end": 157.43,
+      "text": "Und auf Reddit ist auch schon so ein bisschen der,"
+    },
+    {
+      "start": 157.55,
+      "end": 161.15,
+      "text": "die Unruhe da, ob es dann wirklich so unfassbar viel besser ist"
+    },
+    {
+      "start": 161.27,
+      "end": 162.75,
+      "text": "als das Vorgängermodell."
+    },
+    {
+      "start": 162.87,
+      "end": 166.67,
+      "text": "Oder ob es nicht einfach nur um JetGBT wieder den Rang abzulaufen,"
+    },
+    {
+      "start": 166.79,
+      "end": 169.99,
+      "text": "um ein, zwei Prozentpunkte rausgebracht wurde."
+    },
+    {
+      "start": 170.11,
+      "end": 171.11,
+      "text": "Mhm."
+    },
+    {
+      "start": 171.23,
+      "end": 177.07,
+      "text": "Ansonsten wurde die Cloud Code, also was JetGBT5 Codecs ist,"
+    },
+    {
+      "start": 177.19,
+      "end": 181.07,
+      "text": "wie Cloud Code fürs Terminal entwickelt worden."
+    },
+    {
+      "start": 181.19,
+      "end": 184.99,
+      "text": "Oder auch per API, um halt für Entwickler oder generell,"
+    },
+    {
+      "start": 185.11,
+      "end": 188.39,
+      "text": "damit die halt Kontrolle über dein System haben können,"
+    },
+    {
+      "start": 188.51,
+      "end": 191.79,
+      "text": "entwickelt worden und dann halt auch direkt Dateien erstellen,"
+    },
+    {
+      "start": 191.91,
+      "end": 193.43,
+      "text": "errichten und so weiter."
+    },
+    {
+      "start": 193.55,
+      "end": 198.15,
+      "text": "Da ist auf deinem PC und sind halt da explizit fürs Coden erstellt worden."
+    },
+    {
+      "start": 198.27,
+      "end": 201.11,
+      "text": "Die Oberfläche wurde überarbeitet"
+    },
+    {
+      "start": 201.23,
+      "end": 204.11,
+      "text": "und es gibt jetzt so Checkpoints."
+    },
+    {
+      "start": 204.23,
+      "end": 206.07,
+      "text": "Also du kannst, wenn dir irgendwas nicht gefällt,"
+    },
+    {
+      "start": 206.19,
+      "end": 209.43,
+      "text": "kannst du halt wieder zum alten Checkpoint zurückspringen."
+    },
+    {
+      "start": 209.55,
+      "end": 213.19,
+      "text": "Genau. Ansonsten, es merkt sich die Sachen sehr viel besser,"
+    },
+    {
+      "start": 213.31,
+      "end": 214.31,
+      "text": "Cloud Code."
+    },
+    {
+      "start": 214.43,
+      "end": 217.91,
+      "text": "Ja, das ist so das, was ich jetzt in den letzten zwei Tagen"
+    },
+    {
+      "start": 218.03,
+      "end": 220.71,
+      "text": "gemerkt und gesehen hab, Off-Reddit auch."
+    },
+    {
+      "start": 221.23,
+      "end": 223.99,
+      "text": "Das Modell hat jetzt bis jetzt noch nicht versucht,"
+    },
+    {
+      "start": 224.11,
+      "end": 226.51,
+      "text": "irgendwelche Entwickler zu bestechen oder so,"
+    },
+    {
+      "start": 226.63,
+      "end": 228.83,
+      "text": "als das abgeschalten werden soll."
+    },
+    {
+      "start": 228.95,
+      "end": 232.27,
+      "text": "Mal schauen, was da jetzt die nächsten Tage noch rauskommt."
+    },
+    {
+      "start": 232.39,
+      "end": 236.91,
+      "text": "Ansonsten gab es gestern die große Ankündigung von"
+    },
+    {
+      "start": 237.03,
+      "end": 241.55,
+      "text": "JetGPT oder von OpenAI mit Sora2."
+    },
+    {
+      "start": 241.67,
+      "end": 245.23,
+      "text": "Sora2, für alle, die es nicht kennen, das ist eine Videokai."
+    },
+    {
+      "start": 245.35,
+      "end": 246.71,
+      "text": "Videomodelle, ja."
+    },
+    {
+      "start": 246.83,
+      "end": 249.39,
+      "text": "Da kannst du gerne ein bisschen mehr dazu sagen,"
+    },
+    {
+      "start": 249.51,
+      "end": 250.83,
+      "text": "wenn du mehr weißt."
+    },
+    {
+      "start": 250.95,
+      "end": 254.03,
+      "text": "Ich wollte eigentlich eher, also ich hätte dann eher noch an"
+    },
+    {
+      "start": 254.15,
+      "end": 258.07,
+      "text": "das Sonnet angeknüpft und den Vergleich mit den Coding-Modellen,"
+    },
+    {
+      "start": 258.19,
+      "end": 259.19,
+      "text": "eventuell."
+    },
+    {
+      "start": 259.31,
+      "end": 261.55,
+      "text": "Bei MindFact, wenn du halt drüber nachdenkst,"
+    },
+    {
+      "start": 261.67,
+      "end": 263.79,
+      "text": "was bedeutet das jetzt für den Kapitalmarkt?"
+    },
+    {
+      "start": 263.91,
+      "end": 266.87,
+      "text": "Also, was halt rausgekommen ist, ist es genauer,"
+    },
+    {
+      "start": 266.99,
+      "end": 269.75,
+      "text": "und es ist in gewissen Teilen auch schneller,"
+    },
+    {
+      "start": 269.87,
+      "end": 272.11,
+      "text": "dass mit dem Merken, was du gemeint hast,"
+    },
+    {
+      "start": 272.23,
+      "end": 275.23,
+      "text": "das ist der, ja, wie es den Kontext eben erhält,"
+    },
+    {
+      "start": 275.35,
+      "end": 278.59,
+      "text": "über die Sitzungen, die du da eben hast."
+    },
+    {
+      "start": 278.71,
+      "end": 280.47,
+      "text": "Das Ding ist aber, ich glaube,"
+    },
+    {
+      "start": 280.59,
+      "end": 282.63,
+      "text": "das ist gar nicht mal so viel bedeutet,"
+    },
+    {
+      "start": 282.75,
+      "end": 285.39,
+      "text": "weil, zum einen, du hast dir den Kostenpunkt schon"
+    },
+    {
+      "start": 285.51,
+      "end": 287.51,
+      "text": "ein bisschen angesprochen, ich glaube,"
+    },
+    {
+      "start": 287.63,
+      "end": 290.71,
+      "text": "von dem, was ich jetzt so sehe, wie du eben auch siehst,"
+    },
+    {
+      "start": 290.83,
+      "end": 293.83,
+      "text": "sagst du, du gehst da relativ schnell an deine Grenzen"
+    },
+    {
+      "start": 293.95,
+      "end": 296.83,
+      "text": "im Free-Modell, aber wenn du jetzt in die Bezahlwelt reingehst,"
+    },
+    {
+      "start": 296.95,
+      "end": 299.55,
+      "text": "ich sitze da nicht konkurrenzfähig, würde ich sagen,"
+    },
+    {
+      "start": 299.67,
+      "end": 301.79,
+      "text": "also zumindest von dem, was ich jetzt sehe."
+    },
+    {
+      "start": 301.91,
+      "end": 304.83,
+      "text": "Und das ist ja das, woraus im Endeffekt ankommt."
+    },
+    {
+      "start": 304.95,
+      "end": 307.23,
+      "text": "Die Leute wollen ja nicht, also die Unternehmen,"
+    },
+    {
+      "start": 307.35,
+      "end": 309.59,
+      "text": "beispielsweise die, die jetzt drüber nachdenken,"
+    },
+    {
+      "start": 309.71,
+      "end": 311.79,
+      "text": "nutze ich KI, um beispielsweise Vibe-Coding"
+    },
+    {
+      "start": 311.91,
+      "end": 313.59,
+      "text": "bei mir im Unternehmen einzuführen."
+    },
+    {
+      "start": 313.71,
+      "end": 317.19,
+      "text": "Die gucken ja nicht, was ist das genaueste KI-Modell,"
+    },
+    {
+      "start": 317.31,
+      "end": 319.35,
+      "text": "sondern mit welchem KI-Modell"
+    },
+    {
+      "start": 319.47,
+      "end": 322.47,
+      "text": "erziele ich ein vordefiniertes Ergebnis,"
+    },
+    {
+      "start": 322.59,
+      "end": 325.11,
+      "text": "also, was weiß ich, wir wollen so und so viele Zahlen"
+    },
+    {
+      "start": 325.11,
+      "end": 329.35,
+      "text": "im Code-Generion pro Monat, die wir brauchen können,"
+    },
+    {
+      "start": 329.47,
+      "end": 332.03,
+      "text": "also brauchbaren Code, das muss nicht der beste Code sein,"
+    },
+    {
+      "start": 332.15,
+      "end": 335.15,
+      "text": "sondern brauchbarer Code, und wie viel kostet mich das?"
+    },
+    {
+      "start": 335.27,
+      "end": 338.31,
+      "text": "Und da würde ich sagen, würde ich jetzt nicht sagen,"
+    },
+    {
+      "start": 338.43,
+      "end": 341.71,
+      "text": "dass sie weit vorne sind, ist jetzt nur meine persönliche Meinung."
+    },
+    {
+      "start": 341.83,
+      "end": 344.79,
+      "text": "Aber ich finde halt diese Benchmark-Ergebnisse,"
+    },
+    {
+      "start": 344.91,
+      "end": 346.43,
+      "text": "die werden immer viel zu hoch gepusht,"
+    },
+    {
+      "start": 346.55,
+      "end": 349.71,
+      "text": "weil sich das im Endeffekt auf Monatsbasis ändert."
+    },
+    {
+      "start": 349.83,
+      "end": 351.67,
+      "text": "Wenn wir jetzt drei Monate zurückgehen,"
+    },
+    {
+      "start": 351.79,
+      "end": 354.79,
+      "text": "dann wäre GROC das beste Modell gewesen. Ja, super."
+    },
+    {
+      "start": 354.79,
+      "end": 357.23,
+      "text": "In zwei Monaten ist wieder ein OpenAI-Modell"
+    },
+    {
+      "start": 357.35,
+      "end": 360.11,
+      "text": "oder vielleicht ein Gemini ganz vorne."
+    },
+    {
+      "start": 360.23,
+      "end": 362.75,
+      "text": "Also, welches Modell gerade vorne ist,"
+    },
+    {
+      "start": 362.87,
+      "end": 365.87,
+      "text": "darauf gebe ich mittlerweile überhaupt nichts mehr."
+    },
+    {
+      "start": 365.99,
+      "end": 369.71,
+      "text": "Also, das, was mich interessiert, sind die nacken Zahlen."
+    },
+    {
+      "start": 369.83,
+      "end": 371.31,
+      "text": "Was kostet das dann?"
+    },
+    {
+      "start": 371.43,
+      "end": 373.67,
+      "text": "Und ich würde jetzt nicht Panik schieben,"
+    },
+    {
+      "start": 373.79,
+      "end": 375.47,
+      "text": "und man sieht sie auch am Kapitalmarkt,"
+    },
+    {
+      "start": 375.59,
+      "end": 378.71,
+      "text": "die Börsen notierten Unternehmen, die da rummachen,"
+    },
+    {
+      "start": 378.83,
+      "end": 381.23,
+      "text": "in dem Segment, die sie jetzt nicht abverkauft wurden,"
+    },
+    {
+      "start": 381.35,
+      "end": 383.23,
+      "text": "nur weil dieses Sonnet angekündigt wurde."
+    },
+    {
+      "start": 383.55,
+      "end": 385.39,
+      "text": "Der weiß schon, dass das im Endeffekt"
+    },
+    {
+      "start": 385.51,
+      "end": 387.15,
+      "text": "kein Grund zur Panik ist."
+    },
+    {
+      "start": 387.79,
+      "end": 390.91,
+      "text": "Das heißt, wo gibt es nichts auf diesen digitalen Schwanzvergleich?"
+    },
+    {
+      "start": 391.03,
+      "end": 392.51,
+      "text": "Nee, überhaupt nicht."
+    },
+    {
+      "start": 393.83,
+      "end": 395.31,
+      "text": "Sehr gut, okay."
+    },
+    {
+      "start": 395.43,
+      "end": 399.15,
+      "text": "Was heißt das von Microsoft als OpenAI-Partner?"
+    },
+    {
+      "start": 399.27,
+      "end": 400.43,
+      "text": "Sind die noch?"
+    },
+    {
+      "start": 400.55,
+      "end": 402.07,
+      "text": "Ja, die sind noch, oder?"
+    },
+    {
+      "start": 402.19,
+      "end": 404.07,
+      "text": "Infrastruktur."
+    },
+    {
+      "start": 404.19,
+      "end": 405.23,
+      "text": "Ja."
+    },
+    {
+      "start": 405.35,
+      "end": 409.47,
+      "text": "Genau, die haben ja diesen Deal mit dem Samuel Altermann"
+    },
+    {
+      "start": 409.59,
+      "end": 411.23,
+      "text": "über die Infrastruktur."
+    },
+    {
+      "start": 411.35,
+      "end": 413.43,
+      "text": "Die laufen ja zum Großteil auf Azure."
+    },
+    {
+      "start": 413.55,
+      "end": 416.15,
+      "text": "Also, klar, mittlerweile gibt es auch andere Dienstleister."
+    },
+    {
+      "start": 416.27,
+      "end": 418.23,
+      "text": "Ja, da profitieren die ein bisschen davon."
+    },
+    {
+      "start": 418.35,
+      "end": 420.91,
+      "text": "Und natürlich haben sie den Deal mit der Integration"
+    },
+    {
+      "start": 421.03,
+      "end": 424.27,
+      "text": "mit dem, wie heißt das in der Microsoft, Assistant."
+    },
+    {
+      "start": 424.39,
+      "end": 425.59,
+      "text": "Co-Pilot."
+    },
+    {
+      "start": 425.71,
+      "end": 427.11,
+      "text": "Co-Pilot, genau."
+    },
+    {
+      "start": 427.23,
+      "end": 429.15,
+      "text": "Da sind sie natürlich integriert."
+    },
+    {
+      "start": 429.27,
+      "end": 432.75,
+      "text": "Da haben sie sich wahrscheinlich einen günstigen Deal ausgehandelt,"
+    },
+    {
+      "start": 432.87,
+      "end": 434.75,
+      "text": "wo sie gut wegkommen dabei."
+    },
+    {
+      "start": 434.87,
+      "end": 438.19,
+      "text": "Ja, ich denke aber, das ist dann auch alles."
+    },
+    {
+      "start": 438.23,
+      "end": 441.43,
+      "text": "Also, sieht man auch so ein bisschen an der Microsoft-Aktie,"
+    },
+    {
+      "start": 441.55,
+      "end": 444.35,
+      "text": "die macht jetzt nicht so wahnsinnige Höhenflüge, ne?"
+    },
+    {
+      "start": 444.47,
+      "end": 445.47,
+      "text": "Ja."
+    },
+    {
+      "start": 445.59,
+      "end": 446.59,
+      "text": "Stimmt."
+    },
+    {
+      "start": 446.71,
+      "end": 450.75,
+      "text": "Aber dann könnte sich das mit dem Modell von gestern,"
+    },
+    {
+      "start": 450.87,
+      "end": 454.31,
+      "text": "mit Sora 2 ja vielleicht bei Alphabet ein bisschen wandeln"
+    },
+    {
+      "start": 454.43,
+      "end": 455.83,
+      "text": "die nächsten Tage,"
+    },
+    {
+      "start": 455.95,
+      "end": 460.67,
+      "text": "weil Sora 2 kommt jetzt mit Ton, Musik"
+    },
+    {
+      "start": 460.79,
+      "end": 465.79,
+      "text": "und wohl extrem guter physikalischer Verständnis."
+    },
+    {
+      "start": 465.91,
+      "end": 471.11,
+      "text": "Also, die Videogenerierung gestern, das ist schon krass gewesen."
+    },
+    {
+      "start": 471.23,
+      "end": 473.83,
+      "text": "Die Vorstellungen, die ersten zwei Minuten"
+    },
+    {
+      "start": 473.95,
+      "end": 476.55,
+      "text": "waren komplett Sora generiert."
+    },
+    {
+      "start": 476.67,
+      "end": 477.95,
+      "text": "Und das war schon crazy."
+    },
+    {
+      "start": 478.07,
+      "end": 480.51,
+      "text": "Also, ich hab die letzten Tage gelesen,"
+    },
+    {
+      "start": 480.63,
+      "end": 483.59,
+      "text": "dass Open May Eye auf jede berühmte"
+    },
+    {
+      "start": 483.71,
+      "end": 486.63,
+      "text": "und in der Öffentlichkeit stehende Person zugegangen ist"
+    },
+    {
+      "start": 486.75,
+      "end": 490.19,
+      "text": "und gesagt hat, hey, in unserem neuen Modell darfst du generiert werden."
+    },
+    {
+      "start": 490.31,
+      "end": 491.99,
+      "text": "Möchtest du das ja oder nein?"
+    },
+    {
+      "start": 492.11,
+      "end": 493.11,
+      "text": "Mhm."
+    },
+    {
+      "start": 493.11,
+      "end": 497.35,
+      "text": "Und, na ja, gestern hat man Sam natürlich"
+    },
+    {
+      "start": 497.47,
+      "end": 501.75,
+      "text": "als Vorstandsmitglied oder Chef quasi nach außen hin,"
+    },
+    {
+      "start": 501.87,
+      "end": 503.55,
+      "text": "halt die ganze Zeit gesehen."
+    },
+    {
+      "start": 503.67,
+      "end": 506.95,
+      "text": "Man hat schon noch gemerkt, dass er nicht echt war,"
+    },
+    {
+      "start": 507.07,
+      "end": 508.95,
+      "text": "aber es war schon wirklich verdammt gut."
+    },
+    {
+      "start": 509.07,
+      "end": 511.63,
+      "text": "Also, das war schon crazy."
+    },
+    {
+      "start": 511.75,
+      "end": 514.95,
+      "text": "Ich hab mir gestern die zwei Minuten dann nochmal angeschaut."
+    },
+    {
+      "start": 515.07,
+      "end": 517.71,
+      "text": "Das ist schon brachial gewesen."
+    },
+    {
+      "start": 517.83,
+      "end": 520.55,
+      "text": "Was vor allem immer besser wird, ist,"
+    },
+    {
+      "start": 520.67,
+      "end": 523.07,
+      "text": "wie die Modelle mittlerweile dazu in der Lage sind,"
+    },
+    {
+      "start": 523.15,
+      "end": 527.11,
+      "text": "die Charakter aus mehreren Perspektiven konsistent zu generieren."
+    },
+    {
+      "start": 527.23,
+      "end": 530.43,
+      "text": "Was ja am Anfang ein Riesenproblem war, ist es auch immer noch."
+    },
+    {
+      "start": 530.55,
+      "end": 532.55,
+      "text": "Aber wird mittlerweile immer besser."
+    },
+    {
+      "start": 532.67,
+      "end": 535.55,
+      "text": "Und ich glaub, wir sind echt nicht weit davon entfernt,"
+    },
+    {
+      "start": 535.67,
+      "end": 538.99,
+      "text": "dass man irgendwann komplette Filme, also wirklich mal 45 Minuten,"
+    },
+    {
+      "start": 539.11,
+      "end": 541.95,
+      "text": "mehr oder mehr in der Spielfilme, sag ich jetzt mal,"
+    },
+    {
+      "start": 542.07,
+      "end": 544.87,
+      "text": "demnächst in komplette EYE generiert sehen könnte."
+    },
+    {
+      "start": 544.99,
+      "end": 547.95,
+      "text": "Ich glaub, ich sind mir gar nicht so weit weg davon."
+    },
+    {
+      "start": 548.07,
+      "end": 552.95,
+      "text": "Ich hab auch von einer digitalen Avatar gehört,"
+    },
+    {
+      "start": 552.95,
+      "end": 554.75,
+      "text": "irgendwie so eine Schauspielerin,"
+    },
+    {
+      "start": 554.87,
+      "end": 557.39,
+      "text": "die anscheinend schon die ersten Aufträge bekommen hat,"
+    },
+    {
+      "start": 557.51,
+      "end": 559.51,
+      "text": "dass sie da irgendwie mitarbeiten sollte."
+    },
+    {
+      "start": 559.63,
+      "end": 561.63,
+      "text": "Die ganzen, also echten Schauspieler,"
+    },
+    {
+      "start": 561.75,
+      "end": 564.19,
+      "text": "sind jetzt natürlich richtig sauer auf den Scheiß,"
+    },
+    {
+      "start": 564.31,
+      "end": 568.07,
+      "text": "weil die denken sich halt, fuck halt, so eine KI fabrizierte Figur,"
+    },
+    {
+      "start": 568.19,
+      "end": 571.39,
+      "text": "die ist halt einfach für immer in ihrer besten Form."
+    },
+    {
+      "start": 571.51,
+      "end": 574.43,
+      "text": "Ja, und vor allem ist das auch deutlich günstiger."
+    },
+    {
+      "start": 574.55,
+      "end": 580.31,
+      "text": "Der Schauspieler hat ja gerne mal direkt ein 7, 8-stelliges Gehalt,"
+    },
+    {
+      "start": 580.31,
+      "end": 583.83,
+      "text": "die ganz top verdienen dann wahrscheinlich sogar Richtung Neuenstellig."
+    },
+    {
+      "start": 583.95,
+      "end": 587.83,
+      "text": "Ja, das ist schon, also, ich kann mir, also,"
+    },
+    {
+      "start": 587.95,
+      "end": 593.23,
+      "text": "Vio 3 und Sora 2, das sind schon starke Konkurrenten jetzt."
+    },
+    {
+      "start": 593.35,
+      "end": 596.39,
+      "text": "Ich bin gespannt, was jetzt hier Alphabet"
+    },
+    {
+      "start": 596.51,
+      "end": 600.39,
+      "text": "wahrscheinlich die nächsten Monate ausbringen wird."
+    },
+    {
+      "start": 600.51,
+      "end": 604.07,
+      "text": "Wobei bei Sora 2 gab es keine Obergrenze"
+    },
+    {
+      "start": 604.19,
+      "end": 607.55,
+      "text": "oder wurde keine Obergrenze von der Länge her genannt,"
+    },
+    {
+      "start": 607.63,
+      "end": 610.19,
+      "text": "auch wenn die veröffentlichten Proms"
+    },
+    {
+      "start": 610.31,
+      "end": 613.35,
+      "text": "so fünf bis zehn Sekunden Videos erstellen lassen,"
+    },
+    {
+      "start": 613.47,
+      "end": 615.47,
+      "text": "war schon krass gestern."
+    },
+    {
+      "start": 615.59,
+      "end": 619.15,
+      "text": "Was ich mir halt immer denke bei den Kapitalgelistenunternehmen,"
+    },
+    {
+      "start": 619.27,
+      "end": 621.71,
+      "text": "da irgendwie, ich finde, Apple ist relativ ruhig,"
+    },
+    {
+      "start": 621.83,
+      "end": 623.79,
+      "text": "was das ganze AI-Thema angeht."
+    },
+    {
+      "start": 623.91,
+      "end": 625.91,
+      "text": "Also, klar, Apple Intelligence dies, das,"
+    },
+    {
+      "start": 626.03,
+      "end": 629.07,
+      "text": "aber irgendwie entweder kommt da nichts, gescheites bei rum,"
+    },
+    {
+      "start": 629.19,
+      "end": 631.63,
+      "text": "was irgendwie auch ein Mehrwert irgendwie bietet,"
+    },
+    {
+      "start": 631.75,
+      "end": 635.07,
+      "text": "aber vielleicht bin ich auch einfach nur zu sehr Apple-Fanboy,"
+    },
+    {
+      "start": 635.39,
+      "end": 637.35,
+      "text": "aber gefühlt alle großen Tech-Konzerne"
+    },
+    {
+      "start": 637.47,
+      "end": 640.35,
+      "text": "machen irgendwas im Bereich AI und haben da auch was vorzuweisen."
+    },
+    {
+      "start": 640.47,
+      "end": 642.47,
+      "text": "Und Apple ist irgendwie so ein bisschen hinterher,"
+    },
+    {
+      "start": 642.59,
+      "end": 643.59,
+      "text": "habe ich das Gefühl?"
+    },
+    {
+      "start": 643.71,
+      "end": 645.19,
+      "text": "Ja, das habe ich auch."
+    },
+    {
+      "start": 645.31,
+      "end": 648.47,
+      "text": "Also, ich hätte ja gedacht, dass die sagen, hey, wir kaufen uns."
+    },
+    {
+      "start": 648.59,
+      "end": 650.99,
+      "text": "Also, die haben ja, glaube ich, dieses Apple Intelligence,"
+    },
+    {
+      "start": 651.11,
+      "end": 652.55,
+      "text": "basiert ja auf JetGPT."
+    },
+    {
+      "start": 652.67,
+      "end": 653.67,
+      "text": "Ja, genau."
+    },
+    {
+      "start": 653.79,
+      "end": 655.87,
+      "text": "Ich hätte gedacht, dass diese,"
+    },
+    {
+      "start": 655.99,
+      "end": 660.51,
+      "text": "entweder die Firma aufkaufen relativ schnell am Anfang,"
+    },
+    {
+      "start": 660.63,
+      "end": 664.31,
+      "text": "weil die ja auch Cash bis zu Umwerfen eigentlich rumliegen haben."
+    },
+    {
+      "start": 664.43,
+      "end": 666.63,
+      "text": "Aber wir haben wahrscheinlich dann nicht mit Nvidia gegangen"
+    },
+    {
+      "start": 666.75,
+      "end": 668.23,
+      "text": "oder mit Microsoft."
+    },
+    {
+      "start": 668.35,
+      "end": 671.67,
+      "text": "Und entweder hat sich da ja auch für 100 Milliarden,"
+    },
+    {
+      "start": 671.79,
+      "end": 673.39,
+      "text": "glaube ich, wieder eingekauft."
+    },
+    {
+      "start": 673.51,
+      "end": 675.71,
+      "text": "Das war auch das, was einmal die Runde gemacht hat,"
+    },
+    {
+      "start": 675.83,
+      "end": 676.83,
+      "text": "oder war das das?"
+    },
+    {
+      "start": 676.95,
+      "end": 677.95,
+      "text": "Ja, genau."
+    },
+    {
+      "start": 680.07,
+      "end": 681.83,
+      "text": "Entweder 100 Milliarden in Open AI,"
+    },
+    {
+      "start": 681.95,
+      "end": 685.59,
+      "text": "damit Open AI für 100 Milliarden bei Nvidia einkauft."
+    },
+    {
+      "start": 685.71,
+      "end": 687.91,
+      "text": "Ich glaube, Oracle war noch dazwischen."
+    },
+    {
+      "start": 688.03,
+      "end": 689.03,
+      "text": "Kann das sein, Bär?"
+    },
+    {
+      "start": 689.15,
+      "end": 690.15,
+      "text": "Oder bin ich gerade nicht?"
+    },
+    {
+      "start": 690.27,
+      "end": 691.55,
+      "text": "Ja, Oracle war noch dazwischen."
+    },
+    {
+      "start": 691.67,
+      "end": 692.67,
+      "text": "Oracle war noch dazwischen."
+    },
+    {
+      "start": 692.67,
+      "end": 694.67,
+      "text": "Das war eine Rechenleistung, glaube ich."
+    },
+    {
+      "start": 694.79,
+      "end": 695.79,
+      "text": "Ja."
+    },
+    {
+      "start": 695.91,
+      "end": 699.23,
+      "text": "Ich spreche mal Bär an, weil Bär ist unser Tech-Experte."
+    },
+    {
+      "start": 699.35,
+      "end": 702.35,
+      "text": "Das Microsoft hat natürlich auch die Finger im Spiel,"
+    },
+    {
+      "start": 702.47,
+      "end": 708.27,
+      "text": "die wollten ja diese Konstrukte ändern"
+    },
+    {
+      "start": 708.39,
+      "end": 710.59,
+      "text": "zwischen der Public Foundation bei Open AI"
+    },
+    {
+      "start": 710.71,
+      "end": 714.27,
+      "text": "und dem privaten Segment,"
+    },
+    {
+      "start": 714.39,
+      "end": 717.59,
+      "text": "dass sie mehr Kapital reinstecken können."
+    },
+    {
+      "start": 717.71,
+      "end": 720.27,
+      "text": "Und die sind natürlich auch noch mit drin."
+    },
+    {
+      "start": 720.39,
+      "end": 722.19,
+      "text": "Das darf man natürlich auch nicht vergessen."
+    },
+    {
+      "start": 722.23,
+      "end": 724.31,
+      "text": "Wir haben vorhin darüber gesprochen,"
+    },
+    {
+      "start": 724.43,
+      "end": 726.23,
+      "text": "dass sie die Infrastruktur stellen,"
+    },
+    {
+      "start": 726.35,
+      "end": 729.83,
+      "text": "aber die wollen natürlich auch als Investor mit rein in Open AI."
+    },
+    {
+      "start": 729.95,
+      "end": 731.95,
+      "text": "Stimmt, das muss man auch noch dazusagen."
+    },
+    {
+      "start": 732.07,
+      "end": 734.27,
+      "text": "Das haben wir vorhin ein bisschen verschwitzt."
+    },
+    {
+      "start": 734.39,
+      "end": 735.39,
+      "text": "Ja, genau."
+    },
+    {
+      "start": 737.51,
+      "end": 740.31,
+      "text": "Ja, also, ich weiß nicht,"
+    },
+    {
+      "start": 740.43,
+      "end": 743.07,
+      "text": "diese Text-to-Video-Modelle,"
+    },
+    {
+      "start": 743.19,
+      "end": 746.39,
+      "text": "ich glaube, da wird sich in der nächsten Zeit auch noch viel tun."
+    },
+    {
+      "start": 746.51,
+      "end": 748.87,
+      "text": "Es hat ja schon einen langen Einfluss auf,"
+    },
+    {
+      "start": 748.99,
+      "end": 751.23,
+      "text": "ich sage mal, diesen Multimedia-Bereich."
+    },
+    {
+      "start": 751.27,
+      "end": 753.47,
+      "text": "Wer lässt sich heutzutage noch auf Pfeiffer,"
+    },
+    {
+      "start": 753.59,
+      "end": 756.27,
+      "text": "beispielsweise irgendein Werbevideo, zusammenschneiden?"
+    },
+    {
+      "start": 756.39,
+      "end": 758.87,
+      "text": "Also, das hat sich ja dann quasi fast erledigt."
+    },
+    {
+      "start": 758.99,
+      "end": 761.11,
+      "text": "Das ist komplett tot, genau so wie Essays."
+    },
+    {
+      "start": 761.23,
+      "end": 763.39,
+      "text": "Wenn du so kurze Essays schreiben willst,"
+    },
+    {
+      "start": 763.51,
+      "end": 766.47,
+      "text": "oder irgendwie so etwas gab es ja auch früher auf Pfeiffer,"
+    },
+    {
+      "start": 766.59,
+      "end": 768.79,
+      "text": "Ghost-Wighting, Geisterschreiber-Services."
+    },
+    {
+      "start": 768.91,
+      "end": 771.67,
+      "text": "Ich glaube, das ist komplett tot jetzt mittlerweile."
+    },
+    {
+      "start": 771.79,
+      "end": 774.59,
+      "text": "Ja, der Pfeiffer-Akt hier geht es auch nicht so gut, ne?"
+    },
+    {
+      "start": 774.71,
+      "end": 777.55,
+      "text": "Glaube ich, ja, aber wo stehen die? Lass mich mal gucken."
+    },
+    {
+      "start": 777.67,
+      "end": 782.03,
+      "text": "Ja, das wird tiefroper, wenn du da reinguckst."
+    },
+    {
+      "start": 782.15,
+      "end": 783.99,
+      "text": "Du bist immer auf fünf Jahre oder so."
+    },
+    {
+      "start": 784.11,
+      "end": 785.95,
+      "text": "Wow, okay, ich mach mal fünf Jahre."
+    },
+    {
+      "start": 786.07,
+      "end": 789.67,
+      "text": "Aber die sind schon vor der großen Chat-GPT-Ankönigung"
+    },
+    {
+      "start": 789.79,
+      "end": 793.19,
+      "text": "sind die schon abgeraucht, also, wenn ich so eine Erinnerung hab,"
+    },
+    {
+      "start": 793.31,
+      "end": 795.47,
+      "text": "der große Turn-Around war so 2023 bei Chat-GPT."
+    },
+    {
+      "start": 795.59,
+      "end": 801.35,
+      "text": "Ja, die waren mal auf über 300, der Wahnsinn, 2021."
+    },
+    {
+      "start": 801.47,
+      "end": 802.47,
+      "text": "Ja, der."
+    },
+    {
+      "start": 802.59,
+      "end": 804.99,
+      "text": "Die auf über 300 sind mittlerweile auf 23."
+    },
+    {
+      "start": 805.11,
+      "end": 806.11,
+      "text": "Alter."
+    },
+    {
+      "start": 806.35,
+      "end": 807.35,
+      "text": "Wow."
+    },
+    {
+      "start": 808.99,
+      "end": 811.47,
+      "text": "Aber du hast echt tatsächlich recht, die sind schon,"
+    },
+    {
+      "start": 811.59,
+      "end": 814.83,
+      "text": "also, es ging schon 2020, 2022 ging es schon runter"
+    },
+    {
+      "start": 814.95,
+      "end": 817.07,
+      "text": "und dann so 2023 weiter Boden."
+    },
+    {
+      "start": 817.19,
+      "end": 820.35,
+      "text": "Und ich glaube, Chat-GPT kam so Ende 2023 raus, oder?"
+    },
+    {
+      "start": 820.99,
+      "end": 824.51,
+      "text": "Ja, also, das Dreier-Modell, was dann so eingeschlagen hat,"
+    },
+    {
+      "start": 824.63,
+      "end": 826.71,
+      "text": "das war 2023, genau."
+    },
+    {
+      "start": 826.83,
+      "end": 828.63,
+      "text": "Ja, da waren die schon gut unten."
+    },
+    {
+      "start": 829.27,
+      "end": 831.75,
+      "text": "Dafür halten sie sich gar nicht mal so schlecht."
+    },
+    {
+      "start": 831.87,
+      "end": 832.87,
+      "text": "Aber gut."
+    },
+    {
+      "start": 833.75,
+      "end": 837.63,
+      "text": "Na ja, interessant, interessante Geschichte, was da alles abgeht."
+    },
+    {
+      "start": 838.03,
+      "end": 843.75,
+      "text": "Als Konkurrent für Meta, TikTok, beziehungsweise Insta,"
+    },
+    {
+      "start": 843.87,
+      "end": 848.47,
+      "text": "hat OpenAI natürlich auch noch eine neue App angekündigt."
+    },
+    {
+      "start": 848.91,
+      "end": 849.91,
+      "text": "Mhm."
+    },
+    {
+      "start": 850.03,
+      "end": 853.35,
+      "text": "Er nur KI-generierte Videos zu sehen sein sollen,"
+    },
+    {
+      "start": 853.47,
+      "end": 856.79,
+      "text": "also, ja, Doomscrolling, sein Vater."
+    },
+    {
+      "start": 856.91,
+      "end": 857.91,
+      "text": "Oh nein."
+    },
+    {
+      "start": 859.63,
+      "end": 861.35,
+      "text": "Das hört sich schon so ekelhaft an."
+    },
+    {
+      "start": 861.35,
+      "end": 864.71,
+      "text": "Ich finde ein normales Doom-Score, ich machs natürlich auch halt,"
+    },
+    {
+      "start": 864.83,
+      "end": 867.79,
+      "text": "aber ich finde schon so energieraubend und zeitraubend,"
+    },
+    {
+      "start": 867.91,
+      "end": 869.63,
+      "text": "ich will mir das gar nicht mit AI,"
+    },
+    {
+      "start": 869.75,
+      "end": 871.79,
+      "text": "also nur mit AI-Content vorstellen."
+    },
+    {
+      "start": 871.91,
+      "end": 877.03,
+      "text": "Ja, das wird halt, ich glaub, die Nutzerzahlen bei Insta,"
+    },
+    {
+      "start": 877.15,
+      "end": 880.15,
+      "text": "merken es wahrscheinlich ganz wenig,"
+    },
+    {
+      "start": 880.27,
+      "end": 882.07,
+      "text": "genauso wahrscheinlich bei TikTok."
+    },
+    {
+      "start": 882.19,
+      "end": 885.43,
+      "text": "Aber ich glaub, der mischt ganz gut mit, glaub ich."
+    },
+    {
+      "start": 885.55,
+      "end": 886.55,
+      "text": "Mhm."
+    },
+    {
+      "start": 886.67,
+      "end": 888.15,
+      "text": "Aber das Geile ist,"
+    },
+    {
+      "start": 888.19,
+      "end": 891.59,
+      "text": "aktuell kann man es nur als Einladung erhalten"
+    },
+    {
+      "start": 891.71,
+      "end": 894.51,
+      "text": "und dann auch nur aufhaltig fest Apple gerätten."
+    },
+    {
+      "start": 894.63,
+      "end": 895.63,
+      "text": "Ach was?"
+    },
+    {
+      "start": 895.75,
+      "end": 896.75,
+      "text": "Ja."
+    },
+    {
+      "start": 896.87,
+      "end": 897.87,
+      "text": "Okay."
+    },
+    {
+      "start": 897.99,
+      "end": 899.59,
+      "text": "Hey, wie kommt denn da zu?"
+    },
+    {
+      "start": 899.71,
+      "end": 901.99,
+      "text": "Hab ich ja kompletten Gespann erzählt vorhin."
+    },
+    {
+      "start": 902.11,
+      "end": 904.07,
+      "text": "Aber das war doch ganz, ganz früher,"
+    },
+    {
+      "start": 904.19,
+      "end": 907.63,
+      "text": "der jetzt sprechen die Alten mal von der Vergangenheit, die Opas."
+    },
+    {
+      "start": 907.75,
+      "end": 911.19,
+      "text": "Als Instagram das erste Mal kam, ging das auch nur auf iPhones."
+    },
+    {
+      "start": 911.31,
+      "end": 912.71,
+      "text": "Boah, das weiß ich nicht."
+    },
+    {
+      "start": 912.83,
+      "end": 914.47,
+      "text": "Das weiß ich sogar noch, ja."
+    },
+    {
+      "start": 914.59,
+      "end": 916.47,
+      "text": "Ja, ich weiß auf jeden Fall noch,"
+    },
+    {
+      "start": 916.47,
+      "end": 919.91,
+      "text": "dass es ein uncool war, ein Facebook-Contour noch zu bespielen."
+    },
+    {
+      "start": 920.03,
+      "end": 922.03,
+      "text": "Meist seit Ewigkeiten auch nicht mehr."
+    },
+    {
+      "start": 922.15,
+      "end": 924.27,
+      "text": "Facebook ist auch boah, wenn du da noch mal,"
+    },
+    {
+      "start": 924.39,
+      "end": 926.51,
+      "text": "schau bitte nicht mehr in Facebook rein,"
+    },
+    {
+      "start": 926.63,
+      "end": 929.43,
+      "text": "das ist absoluter Brainrod, der da abgeht."
+    },
+    {
+      "start": 929.55,
+      "end": 931.79,
+      "text": "Ich sag es wirklich vom ganzen Herzen."
+    },
+    {
+      "start": 931.91,
+      "end": 934.11,
+      "text": "Wenn du da reingehst in dein Feed"
+    },
+    {
+      "start": 934.23,
+      "end": 937.51,
+      "text": "und du warst früher bei so lustigen Facebook-Gruppen drin,"
+    },
+    {
+      "start": 937.63,
+      "end": 940.67,
+      "text": "so keine Ahnung, Fußballer drehen den Swag auf oder so,"
+    },
+    {
+      "start": 940.79,
+      "end": 943.35,
+      "text": "und was da heutzutage für ein Müll läuft,"
+    },
+    {
+      "start": 943.47,
+      "end": 945.35,
+      "text": "es ist nicht mehr feierlich."
+    },
+    {
+      "start": 945.35,
+      "end": 948.23,
+      "text": "Dass das Zuckerberg damit noch Geld verdient,"
+    },
+    {
+      "start": 948.35,
+      "end": 951.51,
+      "text": "es läuft nur KI-generierte Grütze drauf."
+    },
+    {
+      "start": 951.63,
+      "end": 953.43,
+      "text": "Ich muss sofort wieder ausmachen."
+    },
+    {
+      "start": 953.55,
+      "end": 954.95,
+      "text": "Wahnsinn, ey."
+    },
+    {
+      "start": 955.07,
+      "end": 958.11,
+      "text": "Das sind die ganzen Boomer, die noch drauf sind, glaub ich."
+    },
+    {
+      "start": 958.23,
+      "end": 961.95,
+      "text": "Ja, die checken es nicht und klicken drauf und generieren Fuse drauf."
+    },
+    {
+      "start": 962.07,
+      "end": 963.27,
+      "text": "Ja, das wird sein."
+    },
+    {
+      "start": 963.39,
+      "end": 965.83,
+      "text": "Das wird sein und die generieren auch Werbung."
+    },
+    {
+      "start": 965.95,
+      "end": 968.07,
+      "text": "Ich glaub, das sind auch gute Kunden,"
+    },
+    {
+      "start": 968.19,
+      "end": 970.99,
+      "text": "weil die sehen die Werbung, die kauft noch was."
+    },
+    {
+      "start": 971.11,
+      "end": 975.11,
+      "text": "Es war schon seit Ewigkeiten eine Boomer-Bespaßungsplattform"
+    },
+    {
+      "start": 975.11,
+      "end": 978.55,
+      "text": "in den 2010en an, diese ganzen Games,"
+    },
+    {
+      "start": 978.67,
+      "end": 981.27,
+      "text": "die da immer gelaufen sind, Farmwild und so."
+    },
+    {
+      "start": 981.39,
+      "end": 983.43,
+      "text": "Meine Marbe hat das auch immer gespielt."
+    },
+    {
+      "start": 983.55,
+      "end": 984.55,
+      "text": "Ja."
+    },
+    {
+      "start": 984.67,
+      "end": 987.59,
+      "text": "Und das war so eine Beschäftigungstherapie für Boomer."
+    },
+    {
+      "start": 987.71,
+      "end": 990.67,
+      "text": "Darauf gehen, guck mal, der Enkel, was macht er jetzt"
+    },
+    {
+      "start": 990.79,
+      "end": 992.95,
+      "text": "und dabei ein bisschen Farmwild zocken?"
+    },
+    {
+      "start": 993.07,
+      "end": 995.63,
+      "text": "Das war schon immer das Konzept vom Facebook."
+    },
+    {
+      "start": 995.75,
+      "end": 997.67,
+      "text": "Zumindest im europäischen Raum."
+    },
+    {
+      "start": 997.79,
+      "end": 1000.11,
+      "text": "Ich kenne das auch, diese Spiele drauf."
+    },
+    {
+      "start": 1000.23,
+      "end": 1003.75,
+      "text": "Da gab es auch mal ein Fußballmanager, der war so schlecht."
+    },
+    {
+      "start": 1003.79,
+      "end": 1006.67,
+      "text": "Ich hab damals alle gespielt, hab ich auch mitgespielt."
+    },
+    {
+      "start": 1006.79,
+      "end": 1009.07,
+      "text": "Ich bin ein älteres Semester von daher,"
+    },
+    {
+      "start": 1009.19,
+      "end": 1011.79,
+      "text": "vielleicht bin ich auch die Zielgruppe von Marc."
+    },
+    {
+      "start": 1011.91,
+      "end": 1014.71,
+      "text": "Vielleicht mach ich mir wieder ein Facebook-Account."
+    },
+    {
+      "start": 1014.83,
+      "end": 1018.99,
+      "text": "Dafür muss ich aber sagen, der Instagram-Algo ist On-Point."
+    },
+    {
+      "start": 1019.11,
+      "end": 1021.51,
+      "text": "Also der, der kekt wirklich."
+    },
+    {
+      "start": 1021.63,
+      "end": 1024.95,
+      "text": "Da muss ich im Lob aussprechen, dem Marksager-Berge."
+    },
+    {
+      "start": 1025.07,
+      "end": 1028.51,
+      "text": "Also der Instagram-Algo ist Bombe."
+    },
+    {
+      "start": 1028.63,
+      "end": 1029.63,
+      "text": "Ja."
+    },
+    {
+      "start": 1029.75,
+      "end": 1030.75,
+      "text": "Kurze Frage."
+    },
+    {
+      "start": 1030.87,
+      "end": 1033.43,
+      "text": "Ja, ich glaub, MSW eigentlich auf Facebook."
+    },
+    {
+      "start": 1033.51,
+      "end": 1034.51,
+      "text": "Nee, nee."
+    },
+    {
+      "start": 1034.63,
+      "end": 1036.87,
+      "text": "Aber wahrscheinlich nach dieser Folge."
+    },
+    {
+      "start": 1036.99,
+      "end": 1039.59,
+      "text": "Nee, uns gibt es tatsächlich nirgendwo."
+    },
+    {
+      "start": 1039.71,
+      "end": 1041.71,
+      "text": "Also außer den Podcast halt."
+    },
+    {
+      "start": 1041.83,
+      "end": 1044.59,
+      "text": "Und halt auch Freude natürlich, klar."
+    },
+    {
+      "start": 1044.71,
+      "end": 1047.79,
+      "text": "Es gab mal vor langer Zeit so ein Fake-Instagram-Account."
+    },
+    {
+      "start": 1047.91,
+      "end": 1048.91,
+      "text": "Der lief nicht gut."
+    },
+    {
+      "start": 1049.03,
+      "end": 1052.83,
+      "text": "Von daher, die ganzen Freude, die mögen keine anderen Plattformen."
+    },
+    {
+      "start": 1052.95,
+      "end": 1055.91,
+      "text": "Von daher haben wir es irgendwann mal aufgegeben."
+    },
+    {
+      "start": 1056.03,
+      "end": 1058.95,
+      "text": "Ich wollte mal so ein Instagram-Account machen."
+    },
+    {
+      "start": 1059.07,
+      "end": 1062.71,
+      "text": "Da einmal so Memes posten, aber das ist zu Grinch einfach."
+    },
+    {
+      "start": 1062.71,
+      "end": 1066.15,
+      "text": "Was ich auch verstehen kann, weil ich auch ein bisschen so bin."
+    },
+    {
+      "start": 1066.27,
+      "end": 1069.39,
+      "text": "Also ich hab auch meine Reals, die ich auf Instagram angucke."
+    },
+    {
+      "start": 1069.51,
+      "end": 1072.23,
+      "text": "Aber außer von dem, wenn es um Finanznachrichten geht"
+    },
+    {
+      "start": 1072.35,
+      "end": 1076.35,
+      "text": "oder so was, dann ist es echt so Reddit oder X meiner Anlaufstelle."
+    },
+    {
+      "start": 1076.47,
+      "end": 1079.03,
+      "text": "Reddit ist halt sehr community-orientiert."
+    },
+    {
+      "start": 1079.15,
+      "end": 1081.07,
+      "text": "Und wir sind halt eine Community."
+    },
+    {
+      "start": 1081.19,
+      "end": 1084.59,
+      "text": "Und deswegen passt das einfach Instagram und TikTok auch."
+    },
+    {
+      "start": 1084.71,
+      "end": 1087.55,
+      "text": "Es ist so ein bisschen passiv, so bespaßen lassen."
+    },
+    {
+      "start": 1087.67,
+      "end": 1088.67,
+      "text": "Ja, genau, genau."
+    },
+    {
+      "start": 1088.79,
+      "end": 1091.67,
+      "text": "Es ist auch mehr, da brauchst du eine Person halt."
+    },
+    {
+      "start": 1091.71,
+      "end": 1095.07,
+      "text": "Du bist in die Influencer-Schiene, wo du da reingehst."
+    },
+    {
+      "start": 1095.19,
+      "end": 1097.83,
+      "text": "Und ich glaub, da will keiner von uns landen."
+    },
+    {
+      "start": 1097.95,
+      "end": 1098.95,
+      "text": "Nee."
+    },
+    {
+      "start": 1099.07,
+      "end": 1101.87,
+      "text": "Daher passt das schon gut, dass wir nirgendwo sind."
+    },
+    {
+      "start": 1101.99,
+      "end": 1105.59,
+      "text": "Okay, wir machen weiter mit dem nächsten Thema, oder?"
+    },
+    {
+      "start": 1105.71,
+      "end": 1106.71,
+      "text": "Ja, gerne."
+    },
+    {
+      "start": 1106.83,
+      "end": 1108.63,
+      "text": "Lass uns über Spanien sprechen."
+    },
+    {
+      "start": 1108.75,
+      "end": 1111.07,
+      "text": "Nein, ich spreche nicht über Spanien."
+    },
+    {
+      "start": 1111.19,
+      "end": 1114.75,
+      "text": "Ich spreche zuerst über an der Börsen notierte Nationalbanken."
+    },
+    {
+      "start": 1114.87,
+      "end": 1116.71,
+      "text": "Oh, das geilere Thema gleich."
+    },
+    {
+      "start": 1116.83,
+      "end": 1118.87,
+      "text": "Darf ich mich richtig gespannt drauf?"
+    },
+    {
+      "start": 1118.99,
+      "end": 1120.71,
+      "text": "Was hast du für uns vorbereitet?"
+    },
+    {
+      "start": 1120.75,
+      "end": 1124.15,
+      "text": "Es gibt mindestens drei an der Börse notierte Nationalbanken."
+    },
+    {
+      "start": 1124.27,
+      "end": 1127.91,
+      "text": "Ich hab noch ein paar mehr gefunden, aber hab jetzt mal drei mitgebracht."
+    },
+    {
+      "start": 1128.03,
+      "end": 1130.63,
+      "text": "Das leistigen Zuhörer kennt zumindest eine davon."
+    },
+    {
+      "start": 1130.75,
+      "end": 1133.03,
+      "text": "Richtig, und zwar die von Belgien."
+    },
+    {
+      "start": 1133.15,
+      "end": 1135.43,
+      "text": "Okay, geil, okay."
+    },
+    {
+      "start": 1135.55,
+      "end": 1136.55,
+      "text": "Nein."
+    },
+    {
+      "start": 1136.67,
+      "end": 1140.79,
+      "text": "Die Nationalbank von Belgien ist in Brüssel notiert."
+    },
+    {
+      "start": 1140.91,
+      "end": 1143.79,
+      "text": "50 Prozent gehören den belgischen Staat."
+    },
+    {
+      "start": 1143.91,
+      "end": 1146.79,
+      "text": "50 Prozent sind Streubesitz."
+    },
+    {
+      "start": 1146.91,
+      "end": 1150.67,
+      "text": "Generell ist geil, aber ist halt auch scheiße."
+    },
+    {
+      "start": 1150.75,
+      "end": 1153.59,
+      "text": "Weil die Aktie ist extrem illiquide."
+    },
+    {
+      "start": 1153.71,
+      "end": 1156.07,
+      "text": "Weil die, wie jede Zentralbank,"
+    },
+    {
+      "start": 1156.19,
+      "end": 1160.55,
+      "text": "Aktie eigentlich quasi so als Art Sammlerstück behandelt wird."
+    },
+    {
+      "start": 1161.67,
+      "end": 1167.03,
+      "text": "Was die Dividende angeht, es ist extrem stark reguliert."
+    },
+    {
+      "start": 1167.15,
+      "end": 1169.03,
+      "text": "Zumindest in Belgien."
+    },
+    {
+      "start": 1169.63,
+      "end": 1171.83,
+      "text": "Und eher ..."
+    },
+    {
+      "start": 1172.43,
+      "end": 1177.23,
+      "text": "Ja, die haben nicht so krasse Dividendensteigerungen oder so."
+    },
+    {
+      "start": 1177.35,
+      "end": 1180.15,
+      "text": "Also, ja, die haben schon so bissl was."
+    },
+    {
+      "start": 1181.11,
+      "end": 1185.11,
+      "text": "Also, die haben letztes Jahr haben sie gut Verlust gemacht."
+    },
+    {
+      "start": 1185.79,
+      "end": 1190.87,
+      "text": "Ähm, wollen jetzt, haben 1,50 Euro hier Aktie ausgeschüttet."
+    },
+    {
+      "start": 1190.99,
+      "end": 1193.67,
+      "text": "Keine Ahnung, wo der Kurster aktuell steht."
+    },
+    {
+      "start": 1193.79,
+      "end": 1195.67,
+      "text": "Und, äh, genau."
+    },
+    {
+      "start": 1196.43,
+      "end": 1198.71,
+      "text": "Ich bin komplett lost."
+    },
+    {
+      "start": 1198.83,
+      "end": 1200.91,
+      "text": "Wirklich komplett lost."
+    },
+    {
+      "start": 1201.03,
+      "end": 1203.79,
+      "text": "Also, erst mal, kann mir das jemand erklären?"
+    },
+    {
+      "start": 1203.91,
+      "end": 1207.83,
+      "text": "Warum ist eine Nationalbank an der Böse?"
+    },
+    {
+      "start": 1207.83,
+      "end": 1209.75,
+      "text": "Also, Moment mal."
+    },
+    {
+      "start": 1209.87,
+      "end": 1213.23,
+      "text": "Ähm, Nationalbank, also ist das eine kommerzielle Bank,"
+    },
+    {
+      "start": 1213.35,
+      "end": 1215.23,
+      "text": "die Gewinnerzielungsabsicht hat?"
+    },
+    {
+      "start": 1215.35,
+      "end": 1217.31,
+      "text": "Oder ist das eine staatliche Bank?"
+    },
+    {
+      "start": 1217.43,
+      "end": 1219.71,
+      "text": "Also, da wollte ich nachher draufkommen."
+    },
+    {
+      "start": 1219.83,
+      "end": 1222.35,
+      "text": "Okay, du nimmst grad ein bisschen Thema vorweg."
+    },
+    {
+      "start": 1222.47,
+      "end": 1224.87,
+      "text": "Also, historische Gründe hat das Ganze."
+    },
+    {
+      "start": 1224.99,
+      "end": 1228.79,
+      "text": "Ähm, gerade die niederländische und die Schweizer Nationalbank,"
+    },
+    {
+      "start": 1228.91,
+      "end": 1231.47,
+      "text": "die waren früher Privatbanken."
+    },
+    {
+      "start": 1232.59,
+      "end": 1235.35,
+      "text": "Ähm, oder wurden, ja, wurden,"
+    },
+    {
+      "start": 1235.47,
+      "end": 1239.03,
+      "text": "und haben dann irgendwann ein staatlichen Auftrag bekommen."
+    },
+    {
+      "start": 1239.15,
+      "end": 1243.51,
+      "text": "Und, ähm, waren früher Privatbanken als AG quasi"
+    },
+    {
+      "start": 1243.63,
+      "end": 1248.99,
+      "text": "und wurden dann so in Richtung staatlicher Verstaatlicht quasi."
+    },
+    {
+      "start": 1249.11,
+      "end": 1250.91,
+      "text": "Ähm, und ..."
+    },
+    {
+      "start": 1251.03,
+      "end": 1252.51,
+      "text": "Hast du sie gut gerettet?"
+    },
+    {
+      "start": 1252.63,
+      "end": 1254.07,
+      "text": "Ja, genau."
+    },
+    {
+      "start": 1254.19,
+      "end": 1257.71,
+      "text": "Nee, war ein Späßchen. War ein Späßchen, ich weiß es nicht."
+    },
+    {
+      "start": 1257.83,
+      "end": 1260.59,
+      "text": "Ähm, also, generell, die die Aktionäre sind rechtlich"
+    },
+    {
+      "start": 1260.71,
+      "end": 1262.55,
+      "text": "extrem stark eingeschränkt."
+    },
+    {
+      "start": 1262.55,
+      "end": 1265.95,
+      "text": "Äh, kein Mitsprach, oder ganz, ganz wenig Mitspracherecht."
+    },
+    {
+      "start": 1266.07,
+      "end": 1269.39,
+      "text": "Null, also, zero Einfluss auf die Geldpolitik."
+    },
+    {
+      "start": 1269.51,
+      "end": 1271.59,
+      "text": "Und das ist halt einfach, ähm,"
+    },
+    {
+      "start": 1271.71,
+      "end": 1274.23,
+      "text": "weil es wahrscheinlich günstiger für den Staat war,"
+    },
+    {
+      "start": 1274.35,
+      "end": 1277.07,
+      "text": "einfach nur die Hälfte zu kaufen und nicht alles."
+    },
+    {
+      "start": 1277.19,
+      "end": 1280.11,
+      "text": "Ja, ich seh grad, im Beispiel der Schweizer Nationalbank"
+    },
+    {
+      "start": 1280.23,
+      "end": 1283.11,
+      "text": "ist 55 Prozent, ähm, eine öffentliche Körperschaft."
+    },
+    {
+      "start": 1283.23,
+      "end": 1285.79,
+      "text": "Und 45 Prozent freie eine Börsehandel bauen."
+    },
+    {
+      "start": 1285.91,
+      "end": 1288.23,
+      "text": "Das ist so, in Belgien scheint auch 50-50."
+    },
+    {
+      "start": 1288.35,
+      "end": 1289.55,
+      "text": "Ja, genau."
+    },
+    {
+      "start": 1289.67,
+      "end": 1292.11,
+      "text": "Aber wer kauft zu was?"
+    },
+    {
+      "start": 1292.35,
+      "end": 1295.51,
+      "text": "Also, haben die eine Gewinnerzielungsabsicht?"
+    },
+    {
+      "start": 1295.63,
+      "end": 1296.71,
+      "text": "Ich ..."
+    },
+    {
+      "start": 1296.83,
+      "end": 1299.31,
+      "text": "Jede Bank hat doch eine Gewinnerzielungsabsicht."
+    },
+    {
+      "start": 1299.43,
+      "end": 1301.07,
+      "text": "Also, ne, das ist ..."
+    },
+    {
+      "start": 1301.19,
+      "end": 1303.63,
+      "text": "Ja, also, ähm, das kommt jetzt drauf an."
+    },
+    {
+      "start": 1303.75,
+      "end": 1307.03,
+      "text": "Also, wenn du mir sagst, die haben jetzt ein staatlichen Auftrag."
+    },
+    {
+      "start": 1307.15,
+      "end": 1308.83,
+      "text": "Was ist denn der staatliche Auftrag?"
+    },
+    {
+      "start": 1308.95,
+      "end": 1311.59,
+      "text": "Der staatliche Auftrag ist doch nicht Gewinnerzielen."
+    },
+    {
+      "start": 1311.71,
+      "end": 1314.55,
+      "text": "Nein, das ist das Geldsystem, am Laufen zu halten"
+    },
+    {
+      "start": 1314.67,
+      "end": 1317.91,
+      "text": "und halt stabil, die Inflation und so stabil zu halten."
+    },
+    {
+      "start": 1318.03,
+      "end": 1320.75,
+      "text": "Also, halt einfach nur überwachen der Geldpolitik so."
+    },
+    {
+      "start": 1320.75,
+      "end": 1325.35,
+      "text": "Und mit den Hohenzinsen haben die ja auch Gewinner gemacht."
+    },
+    {
+      "start": 1326.11,
+      "end": 1327.19,
+      "text": "Richtig, genau."
+    },
+    {
+      "start": 1327.31,
+      "end": 1330.63,
+      "text": "Und wenn, genau, aber nachher machen sie dann wieder Verlust, ne?"
+    },
+    {
+      "start": 1330.75,
+      "end": 1333.47,
+      "text": "Das ist ja Quantitative-Easing, Quantitative-Titaning."
+    },
+    {
+      "start": 1333.59,
+      "end": 1337.23,
+      "text": "Je nachdem, ob die Bank quasi ihre Bilanz aufbaut"
+    },
+    {
+      "start": 1337.35,
+      "end": 1339.75,
+      "text": "oder ähm, ähm, schmälert,"
+    },
+    {
+      "start": 1339.87,
+      "end": 1341.67,
+      "text": "machen die Gewinner nur der Verlust."
+    },
+    {
+      "start": 1341.79,
+      "end": 1344.95,
+      "text": "Und das ist ja das, was in der Presse immer so breitgeschlagen wird."
+    },
+    {
+      "start": 1345.07,
+      "end": 1348.15,
+      "text": "Oh mein Gott, äh, die ICB hat Verlust gemacht oder so."
+    },
+    {
+      "start": 1348.15,
+      "end": 1350.87,
+      "text": "Aber es hat im Endeffekt überhaupt keinen Einfluss, ne?"
+    },
+    {
+      "start": 1350.99,
+      "end": 1353.75,
+      "text": "Und deswegen frage ich mich, warum ist das, also ..."
+    },
+    {
+      "start": 1353.87,
+      "end": 1357.55,
+      "text": "warum die an der Börse sind, okay, ähm,"
+    },
+    {
+      "start": 1357.67,
+      "end": 1360.11,
+      "text": "die wurden halt, die bräuchten, brauchen wahrscheinlich"
+    },
+    {
+      "start": 1360.23,
+      "end": 1362.63,
+      "text": "irgendein Vehikel, um diesen Aufkauf,"
+    },
+    {
+      "start": 1362.75,
+      "end": 1365.51,
+      "text": "diesen staatlichen Aufkauf, ähm, im Endeffekt, ähm,"
+    },
+    {
+      "start": 1365.63,
+      "end": 1367.11,
+      "text": "äh, einfach abzuwickeln."
+    },
+    {
+      "start": 1367.23,
+      "end": 1371.35,
+      "text": "Aber welcher, wer aus der Privatwirtschaft kauft so was dann?"
+    },
+    {
+      "start": 1371.47,
+      "end": 1374.35,
+      "text": "Also, das kann ja nicht den Markt outperformen."
+    },
+    {
+      "start": 1374.47,
+      "end": 1375.95,
+      "text": "Das geht ja gar nicht, oder?"
+    },
+    {
+      "start": 1376.07,
+      "end": 1377.27,
+      "text": "Nee, absolut nicht."
+    },
+    {
+      "start": 1377.27,
+      "end": 1381.19,
+      "text": "Also, die, die Schweizer Nationalbank,"
+    },
+    {
+      "start": 1381.31,
+      "end": 1383.83,
+      "text": "die ist halt extrem spekulativ."
+    },
+    {
+      "start": 1383.95,
+      "end": 1387.55,
+      "text": "Also, die hat von 2016 bis 2018"
+    },
+    {
+      "start": 1387.67,
+      "end": 1390.75,
+      "text": "hat sie halt über, bei einem Kurs, laut JGPT,"
+    },
+    {
+      "start": 1390.87,
+      "end": 1393.75,
+      "text": "über 6.000 Schweizer Franken notiert."
+    },
+    {
+      "start": 1393.87,
+      "end": 1395.95,
+      "text": "Aber die ist halt so illiquide,"
+    },
+    {
+      "start": 1396.07,
+      "end": 1399.27,
+      "text": "dass halt extrem starke Schwankungen möglich sind."
+    },
+    {
+      "start": 1399.39,
+      "end": 1403.39,
+      "text": "Und ähm, die Kursbewegungen sind da auch nicht wegen"
+    },
+    {
+      "start": 1403.51,
+      "end": 1406.07,
+      "text": "irgendwelchen krassen Nachrichten,"
+    },
+    {
+      "start": 1406.11,
+      "end": 1408.23,
+      "text": "sondern halt einfach wegen der Knappheit,"
+    },
+    {
+      "start": 1408.35,
+      "end": 1411.63,
+      "text": "wegen irgendwelchen Spekulationen und halt wegen diesem Sammlerwert."
+    },
+    {
+      "start": 1411.75,
+      "end": 1415.23,
+      "text": "Also, es sind dann halt, vermute ich mal,"
+    },
+    {
+      "start": 1415.35,
+      "end": 1418.75,
+      "text": "oft, ähm, Schweizer oder zumindest Leute,"
+    },
+    {
+      "start": 1418.87,
+      "end": 1421.63,
+      "text": "die es cool finden, eine Aktie aus der Schweiz zu besitzen"
+    },
+    {
+      "start": 1421.75,
+      "end": 1423.95,
+      "text": "und für die hier Linz zu teuer ist."
+    },
+    {
+      "start": 1424.07,
+      "end": 1427.35,
+      "text": "Ähm, genau, die wollen sich dann halt so ein Ding"
+    },
+    {
+      "start": 1427.47,
+      "end": 1429.15,
+      "text": "von der Nationalbank und sagen,"
+    },
+    {
+      "start": 1429.27,
+      "end": 1431.63,
+      "text": "hey, ich hab einen Anteil von 0,0 irgendwas prozent"
+    },
+    {
+      "start": 1431.75,
+      "end": 1433.39,
+      "text": "bei der Nationalbank von euch."
+    },
+    {
+      "start": 1433.51,
+      "end": 1434.71,
+      "text": "Also, es ist ein Flex."
+    },
+    {
+      "start": 1434.83,
+      "end": 1436.11,
+      "text": "Richtig, es ist nur ein Flex."
+    },
+    {
+      "start": 1436.23,
+      "end": 1438.95,
+      "text": "Und ein bisschen Dividend, ja, muss man fairerweise sagen."
+    },
+    {
+      "start": 1439.07,
+      "end": 1441.15,
+      "text": "Ja, man, du drehst den Swag auf,"
+    },
+    {
+      "start": 1441.27,
+      "end": 1443.59,
+      "text": "weil du eine Nationalbank beteiligt bist."
+    },
+    {
+      "start": 1443.71,
+      "end": 1445.19,
+      "text": "Also, das ist im Endeffekt."
+    },
+    {
+      "start": 1445.31,
+      "end": 1448.43,
+      "text": "Also, die Schweizer Nationalbank, bei den Schweizern ist das z.B."
+    },
+    {
+      "start": 1448.55,
+      "end": 1453.03,
+      "text": "auf maximal 6% Dividende auf den Nominalwert begrenzt."
+    },
+    {
+      "start": 1453.15,
+      "end": 1454.15,
+      "text": "Okay."
+    },
+    {
+      "start": 1454.27,
+      "end": 1457.07,
+      "text": "Der Großteil der Gewinne geht halt an Bund und an die Kantone."
+    },
+    {
+      "start": 1457.19,
+      "end": 1458.19,
+      "text": "Mhm."
+    },
+    {
+      "start": 1458.31,
+      "end": 1459.31,
+      "text": "Genau."
+    },
+    {
+      "start": 1459.43,
+      "end": 1460.91,
+      "text": "Ja, macht Sinn, macht Sinn."
+    },
+    {
+      "start": 1461.03,
+      "end": 1462.03,
+      "text": "Das wird."
+    },
+    {
+      "start": 1462.87,
+      "end": 1465.11,
+      "text": "Ansonsten, weil sie auch rausgefunden hat,"
+    },
+    {
+      "start": 1465.23,
+      "end": 1467.23,
+      "text": "die Griechen sind..."
+    },
+    {
+      "start": 1467.35,
+      "end": 1468.35,
+      "text": "Was?"
+    },
+    {
+      "start": 1468.47,
+      "end": 1472.59,
+      "text": "Die griechische und die japanische sind wohl auch gelistet."
+    },
+    {
+      "start": 1472.71,
+      "end": 1475.07,
+      "text": "Aber zu denen hab ich jetzt nichts rausgesucht."
+    },
+    {
+      "start": 1475.19,
+      "end": 1476.19,
+      "text": "Genau."
+    },
+    {
+      "start": 1476.31,
+      "end": 1479.99,
+      "text": "Ansonsten gibt's da, wurde, wurde ich noch gefragt,"
+    },
+    {
+      "start": 1480.11,
+      "end": 1482.07,
+      "text": "ob ich zu dem Kantillionen-Effekt"
+    },
+    {
+      "start": 1482.19,
+      "end": 1484.79,
+      "text": "und zur Spieltheorie noch ein bisschen was sagen kann."
+    },
+    {
+      "start": 1484.91,
+      "end": 1486.11,
+      "text": "Ja, gerne, Blib."
+    },
+    {
+      "start": 1486.23,
+      "end": 1491.71,
+      "text": "Also, der Kantilloneffekt ist quasi die Aktionäre profitieren,"
+    },
+    {
+      "start": 1491.71,
+      "end": 1493.71,
+      "text": "nicht direkt von der Geldschöpfung,"
+    },
+    {
+      "start": 1493.83,
+      "end": 1496.67,
+      "text": "weil eben die Gewinne Großteils an den Staat"
+    },
+    {
+      "start": 1496.79,
+      "end": 1499.39,
+      "text": "oder in der Schweizer dann die Kantone gehen,"
+    },
+    {
+      "start": 1499.51,
+      "end": 1501.99,
+      "text": "sondern sie haben mittelbare Vorteile,"
+    },
+    {
+      "start": 1502.11,
+      "end": 1504.19,
+      "text": "also staatliche Dividendenzahlungen."
+    },
+    {
+      "start": 1504.31,
+      "end": 1508.79,
+      "text": "Und die Rücklagenpolitik können halt die Kursfantasie auslösen."
+    },
+    {
+      "start": 1508.91,
+      "end": 1509.91,
+      "text": "Mhm."
+    },
+    {
+      "start": 1510.03,
+      "end": 1513.15,
+      "text": "Schreibt LGBT, was damit jetzt genau gemeint ist."
+    },
+    {
+      "start": 1513.27,
+      "end": 1516.47,
+      "text": "Also, VWL, irgendwas mit Rücklagenpolitik,"
+    },
+    {
+      "start": 1516.59,
+      "end": 1520.59,
+      "text": "dass die X-Prozent einlagern müssen oder in Gold da haben müssen."
+    },
+    {
+      "start": 1520.67,
+      "end": 1523.27,
+      "text": "Das könnte halt auch wieder für Stabilität sorgen."
+    },
+    {
+      "start": 1523.39,
+      "end": 1524.87,
+      "text": "Kann ich mir gut vorstellen."
+    },
+    {
+      "start": 1524.99,
+      "end": 1528.03,
+      "text": "Und die Spieltheorie, das ist halt quasi so ein,"
+    },
+    {
+      "start": 1528.15,
+      "end": 1531.15,
+      "text": "in dem Fall jetzt ein Triangelspiel bei den drei Sachen,"
+    },
+    {
+      "start": 1531.27,
+      "end": 1535.83,
+      "text": "weil die Zentralbank will eben geldpolitische Unabhängigkeit."
+    },
+    {
+      "start": 1535.95,
+      "end": 1539.43,
+      "text": "Gleichzeitig wollen die Aktionäre, also die Privataktionäre,"
+    },
+    {
+      "start": 1539.55,
+      "end": 1541.71,
+      "text": "wollen Dividende und Wertsteigerungen."
+    },
+    {
+      "start": 1541.83,
+      "end": 1545.87,
+      "text": "Aber der Staat will halt eine möglichst hohe Stabilität."
+    },
+    {
+      "start": 1545.99,
+      "end": 1549.11,
+      "text": "Und deswegen ist das halt ein extremer Spannungsverhältnis,"
+    },
+    {
+      "start": 1549.23,
+      "end": 1551.99,
+      "text": "bei den drei Parteien."
+    },
+    {
+      "start": 1553.79,
+      "end": 1554.79,
+      "text": "Ja, genau."
+    },
+    {
+      "start": 1554.91,
+      "end": 1555.91,
+      "text": "Okay."
+    },
+    {
+      "start": 1556.03,
+      "end": 1558.07,
+      "text": "Was heißt Spannungsverhältnis?"
+    },
+    {
+      "start": 1558.19,
+      "end": 1560.71,
+      "text": "Du hast dich da in eine staatliche Bank reingekauft,"
+    },
+    {
+      "start": 1560.83,
+      "end": 1564.51,
+      "text": "Brisaif Rodas überhaupt Dividende kriegst und halt Maul."
+    },
+    {
+      "start": 1564.63,
+      "end": 1568.51,
+      "text": "Weißt du, was erwartet man sich, wenn er so eine Aktie kauft?"
+    },
+    {
+      "start": 1568.63,
+      "end": 1569.63,
+      "text": "Wahnsinn."
+    },
+    {
+      "start": 1569.75,
+      "end": 1573.99,
+      "text": "Das ist vor allem für Stabilität sorgen soll und halt auch Flex."
+    },
+    {
+      "start": 1574.11,
+      "end": 1578.79,
+      "text": "Also, ich glaube, Flex ist der größte Punkt wahrscheinlich daran."
+    },
+    {
+      "start": 1578.79,
+      "end": 1579.79,
+      "text": "Ja, genau."
+    },
+    {
+      "start": 1579.91,
+      "end": 1582.07,
+      "text": "Keine Ahnung, mir gehört die Nationalbank."
+    },
+    {
+      "start": 1582.19,
+      "end": 1583.19,
+      "text": "Ja, richtig."
+    },
+    {
+      "start": 1583.31,
+      "end": 1584.31,
+      "text": "Zum Teil."
+    },
+    {
+      "start": 1584.43,
+      "end": 1587.27,
+      "text": "Du musst dann so machen, auf LinkedIn, wie die ganzen Leute,"
+    },
+    {
+      "start": 1587.39,
+      "end": 1589.99,
+      "text": "da gab es mal so einen geilen Post auf LinkedIn, Lunatics,"
+    },
+    {
+      "start": 1590.11,
+      "end": 1593.23,
+      "text": "ich weiß nicht, ob ihr das kennt, das ist irgendwie so abwertet"
+    },
+    {
+      "start": 1593.35,
+      "end": 1596.11,
+      "text": "über so LinkedIn Fails, kann man mal so ausdrücken."
+    },
+    {
+      "start": 1596.23,
+      "end": 1599.51,
+      "text": "Da gab es so ein Typ, der hat jede einzelne Aktie, die er hatte,"
+    },
+    {
+      "start": 1599.63,
+      "end": 1602.39,
+      "text": "hat er sich in LinkedIn als Investor reingeschrieben."
+    },
+    {
+      "start": 1602.51,
+      "end": 1605.95,
+      "text": "Also, hatte halt eine Apple-Aktie, war dann Investor by Apple,"
+    },
+    {
+      "start": 1606.07,
+      "end": 1608.27,
+      "text": "Investor by Alphabet und so weiter halt."
+    },
+    {
+      "start": 1608.27,
+      "end": 1609.95,
+      "text": "Aber krass, vier Stück gibt es."
+    },
+    {
+      "start": 1610.07,
+      "end": 1613.87,
+      "text": "Also, was war es Belgien, Schweiz, Griechenland und Japan?"
+    },
+    {
+      "start": 1613.99,
+      "end": 1616.15,
+      "text": "Japan, wohl noch, genau."
+    },
+    {
+      "start": 1616.27,
+      "end": 1617.27,
+      "text": "Okay."
+    },
+    {
+      "start": 1617.39,
+      "end": 1621.87,
+      "text": "Laut Jebity wohl gemerkt, ohne Tarantie und Gegencheck."
+    },
+    {
+      "start": 1621.99,
+      "end": 1625.79,
+      "text": "Er hat mir auch noch die holländische ausgespuckt,"
+    },
+    {
+      "start": 1625.91,
+      "end": 1628.63,
+      "text": "aber die ist doch nicht gelöstet."
+    },
+    {
+      "start": 1628.75,
+      "end": 1629.75,
+      "text": "Klar, okay."
+    },
+    {
+      "start": 1629.87,
+      "end": 1632.19,
+      "text": "Ja, genau, das wär es so."
+    },
+    {
+      "start": 1632.31,
+      "end": 1635.23,
+      "text": "Und dann können wir gerne weiter nach Spanien gehen."
+    },
+    {
+      "start": 1635.35,
+      "end": 1637.95,
+      "text": "Gehen wir mit der Reise weiter nach Spanien gerne."
+    },
+    {
+      "start": 1637.95,
+      "end": 1643.15,
+      "text": "Da habe ich euch eine wunderschöne Biotech-Unternehmen mitgebracht."
+    },
+    {
+      "start": 1643.27,
+      "end": 1652.11,
+      "text": "Die Vitrus Biotech SA hat eine Marketcap von knapp 45,5 Millionen."
+    },
+    {
+      "start": 1652.23,
+      "end": 1660.19,
+      "text": "Es ist Biotechnologie, Kosmetik, Forschung und Entwicklungssektor unterwegs."
+    },
+    {
+      "start": 1660.31,
+      "end": 1661.31,
+      "text": "Okay."
+    },
+    {
+      "start": 1661.43,
+      "end": 1665.63,
+      "text": "Es hat da tatsächlich ein bisschen was in Petto."
+    },
+    {
+      "start": 1665.75,
+      "end": 1672.31,
+      "text": "Die haben mindestens ein Patent, das zugelassen ist in Europa, Japan und in USA,"
+    },
+    {
+      "start": 1672.43,
+      "end": 1673.75,
+      "text": "gegen Haarausfall."
+    },
+    {
+      "start": 1673.87,
+      "end": 1675.83,
+      "text": "Also, Bär, vielleicht für dich was?"
+    },
+    {
+      "start": 1675.95,
+      "end": 1678.11,
+      "text": "Wie heißt die Vitrus?"
+    },
+    {
+      "start": 1678.23,
+      "end": 1681.23,
+      "text": "Du warst ja noch nicht mal auf dem Community treffen."
+    },
+    {
+      "start": 1681.35,
+      "end": 1683.03,
+      "text": "Ich hab volles Haar jetzt."
+    },
+    {
+      "start": 1683.15,
+      "end": 1686.95,
+      "text": "Ich kann dich dafür verbürgen, Bär hat wirklich volles Haar."
+    },
+    {
+      "start": 1687.07,
+      "end": 1690.27,
+      "text": "Generell sind die im Anti-Aging-Bereich unterwegs."
+    },
+    {
+      "start": 1690.39,
+      "end": 1694.03,
+      "text": "Wenn du volles Haar hast, dann vielleicht gegen die Falten im Gesicht."
+    },
+    {
+      "start": 1694.15,
+      "end": 1695.51,
+      "text": "Das brauche ich unbedingt."
+    },
+    {
+      "start": 1695.63,
+      "end": 1696.91,
+      "text": "Wie heißt die Vitrus?"
+    },
+    {
+      "start": 1697.03,
+      "end": 1698.03,
+      "text": "Vitrus Biotech."
+    },
+    {
+      "start": 1698.15,
+      "end": 1699.35,
+      "text": "Ja, genau, warte ich schicken."
+    },
+    {
+      "start": 1699.47,
+      "end": 1701.35,
+      "text": "Lass mal gucken, ich gucke auch mal an."
+    },
+    {
+      "start": 1701.47,
+      "end": 1702.47,
+      "text": "Ja."
+    },
+    {
+      "start": 1702.59,
+      "end": 1704.43,
+      "text": "Vitrus Biotech, geil."
+    },
+    {
+      "start": 1704.55,
+      "end": 1706.31,
+      "text": "Hört sich schon so geil an, finde ich."
+    },
+    {
+      "start": 1706.43,
+      "end": 1711.55,
+      "text": "Aber Sie haben den Umsatz vor drei, also Sie wollen von 2024 auf bis 27,"
+    },
+    {
+      "start": 1711.67,
+      "end": 1714.79,
+      "text": "wollen Sie den Umsatz vor dreifachen auf 12 Millionen."
+    },
+    {
+      "start": 1714.91,
+      "end": 1720.67,
+      "text": "Haben aktuell ungefähr 40 Mitarbeiter, also riesig."
+    },
+    {
+      "start": 1720.79,
+      "end": 1726.31,
+      "text": "Man haben sich halt auf Biotechnologie mit ausreinpflanzlicher Herstellung"
+    },
+    {
+      "start": 1726.43,
+      "end": 1728.43,
+      "text": "und Herkunft spezialisiert."
+    },
+    {
+      "start": 1728.55,
+      "end": 1732.43,
+      "text": "Das heißt, sie nehmen halt so Pflanzenstamm, Zellen für Hautpflege,"
+    },
+    {
+      "start": 1732.55,
+      "end": 1734.99,
+      "text": "Habpflege, Schutz, etc."
+    },
+    {
+      "start": 1735.11,
+      "end": 1741.23,
+      "text": "Und wollen da auch noch mal ein bisschen mehr haben."
+    },
+    {
+      "start": 1741.35,
+      "end": 1747.31,
+      "text": "Also, Sie haben für Wohnteilung Hautregeneration Produkte"
+    },
+    {
+      "start": 1747.43,
+      "end": 1753.43,
+      "text": "wie Clarivine und Centella reversa, haben aus Kokuma Stammzellen"
+    },
+    {
+      "start": 1753.55,
+      "end": 1758.19,
+      "text": "gegen Haarausfall, haben sie Kapilia Longa und haben für die Hautpflege"
+    },
+    {
+      "start": 1758.31,
+      "end": 1763.03,
+      "text": "und für die Hautheilung eben die Clarivine haben dann noch,"
+    },
+    {
+      "start": 1763.15,
+      "end": 1767.03,
+      "text": "die haben halt viel so Haut und Haarzeugs,"
+    },
+    {
+      "start": 1767.15,
+      "end": 1770.11,
+      "text": "was sich halt bei Frauen und älteren Männern oder älteren Menschen"
+    },
+    {
+      "start": 1770.23,
+      "end": 1775.59,
+      "text": "generell gut verkauft, die haben eine extreme internationale Präsenz."
+    },
+    {
+      "start": 1775.71,
+      "end": 1779.03,
+      "text": "Also, die haben so circa 50 Länder in den Indien verkauft wird,"
+    },
+    {
+      "start": 1779.15,
+      "end": 1786.15,
+      "text": "haben im ersten Halbjahr von 25 haben sie ihren Umsatz in Europa"
+    },
+    {
+      "start": 1786.27,
+      "end": 1790.07,
+      "text": "um 76 Prozent gesteigert, in den USA um 50 Prozent,"
+    },
+    {
+      "start": 1790.19,
+      "end": 1796.87,
+      "text": "in Asia Pacific um über 150 Prozent vor allem trieben durch Indien."
+    },
+    {
+      "start": 1796.99,
+      "end": 1799.87,
+      "text": "Also, das könnte tatsächlich so ein guter Longplay sein."
+    },
+    {
+      "start": 1799.99,
+      "end": 1803.67,
+      "text": "Also, ich bin noch nicht, noch nicht investiert."
+    },
+    {
+      "start": 1803.95,
+      "end": 1808.55,
+      "text": "Sie investieren aber halt den großen Teil von ihrem Umsatz"
+    },
+    {
+      "start": 1808.67,
+      "end": 1813.95,
+      "text": "und von ihrem, ja, von ihrem Umsatz in Forschung und Entwicklung wieder, genau."
+    },
+    {
+      "start": 1814.07,
+      "end": 1818.71,
+      "text": "Ich sehe, die machen noch etwas zu Long Covid, auch immer bullish."
+    },
+    {
+      "start": 1818.83,
+      "end": 1822.83,
+      "text": "Absolut, gerade jetzt hier mit dieser neuen Krankheit da in China,"
+    },
+    {
+      "start": 1822.95,
+      "end": 1826.87,
+      "text": "was da wieder los war, mit hier Vogelgrippe oder war das Vogelgrippe?"
+    },
+    {
+      "start": 1826.99,
+      "end": 1831.15,
+      "text": "Irgendwie sowas, da ist wieder etwas Neues in China entwickelt worden"
+    },
+    {
+      "start": 1831.15,
+      "end": 1835.15,
+      "text": "und ausgebrochen, also mal schauen, wie lange es dauert, bis es wieder hier ist."
+    },
+    {
+      "start": 1835.27,
+      "end": 1841.59,
+      "text": "Die sind relativ, sag mal, stabil, die haben nur eine 10-prozentige Wohler täglich."
+    },
+    {
+      "start": 1841.71,
+      "end": 1842.71,
+      "text": "Ähm?"
+    },
+    {
+      "start": 1842.83,
+      "end": 1844.35,
+      "text": "Ähm, genau."
+    },
+    {
+      "start": 1844.47,
+      "end": 1845.47,
+      "text": "Wild."
+    },
+    {
+      "start": 1845.59,
+      "end": 1850.99,
+      "text": "So, wie ist das jetzt mit diesen Stammzellen gegen Hausfall?"
+    },
+    {
+      "start": 1851.11,
+      "end": 1854.15,
+      "text": "Ist das so wie bei Alpizin, wo hier dieser Doktor da steht"
+    },
+    {
+      "start": 1854.27,
+      "end": 1857.15,
+      "text": "und sagt so, in der Tat, und dann zieht er so mit dem Aus,"
+    },
+    {
+      "start": 1857.15,
+      "end": 1860.75,
+      "text": "dieses Diagrammlänger ohne Achsenbeschriftung,"
+    },
+    {
+      "start": 1860.87,
+      "end": 1862.71,
+      "text": "was der Graf jetzt eigentlich bedeutet."
+    },
+    {
+      "start": 1862.83,
+      "end": 1866.31,
+      "text": "In der Tat, das Koffein trägt dazu bei, also ist das sowas"
+    },
+    {
+      "start": 1866.43,
+      "end": 1868.11,
+      "text": "oder wirkt das wirklich so?"
+    },
+    {
+      "start": 1868.23,
+      "end": 1869.91,
+      "text": "Ja, aber das hat Jan Inder getan."
+    },
+    {
+      "start": 1870.03,
+      "end": 1871.03,
+      "text": "Trage für ein Freund."
+    },
+    {
+      "start": 1871.15,
+      "end": 1874.19,
+      "text": "Inder Tat, also die Inder haben ja wohl irgendwas getan,"
+    },
+    {
+      "start": 1874.31,
+      "end": 1876.31,
+      "text": "die haben ja in den Umsatz hochgetrieben."
+    },
+    {
+      "start": 1876.43,
+      "end": 1877.43,
+      "text": "Mhm."
+    },
+    {
+      "start": 1877.55,
+      "end": 1878.55,
+      "text": "Keine Ahnung."
+    },
+    {
+      "start": 1878.67,
+      "end": 1880.55,
+      "text": "Also wirklich, ich lese hier gerade nur das vor,"
+    },
+    {
+      "start": 1880.67,
+      "end": 1882.27,
+      "text": "was Stachibitime rausgesucht hat."
+    },
+    {
+      "start": 1882.39,
+      "end": 1883.39,
+      "text": "Ja."
+    },
+    {
+      "start": 1883.39,
+      "end": 1886.03,
+      "text": "Also ich sehe halt, ähm, ich hab die jetzt mal"
+    },
+    {
+      "start": 1886.15,
+      "end": 1887.63,
+      "text": "einfach mal bei Google Finance offen,"
+    },
+    {
+      "start": 1887.75,
+      "end": 1889.95,
+      "text": "die Zahlen sehen jetzt gar nicht mal so schlecht aus."
+    },
+    {
+      "start": 1890.07,
+      "end": 1893.87,
+      "text": "Also, ähm, die hatten jetzt wohl auf Quartalssicht,"
+    },
+    {
+      "start": 1893.99,
+      "end": 1897.19,
+      "text": "also, ähm, je over je, also zwischen ähm,"
+    },
+    {
+      "start": 1897.31,
+      "end": 1901.27,
+      "text": "Q4, 23 und äh, also, nee, nicht Q4, 23,"
+    },
+    {
+      "start": 1901.39,
+      "end": 1904.03,
+      "text": "also zwischen dem Abschluss Dezember 23"
+    },
+    {
+      "start": 1904.15,
+      "end": 1906.07,
+      "text": "und dem Abschluss Dezember 24,"
+    },
+    {
+      "start": 1906.19,
+      "end": 1909.23,
+      "text": "haben sie 38% Umsatzwachstum."
+    },
+    {
+      "start": 1909.35,
+      "end": 1910.47,
+      "text": "Ich möchte das richtig sehen."
+    },
+    {
+      "start": 1910.55,
+      "end": 1912.75,
+      "text": "Und rein gewinnen um 174%."
+    },
+    {
+      "start": 1912.87,
+      "end": 1914.75,
+      "text": "Das sieht ja erst mal..."
+    },
+    {
+      "start": 1914.87,
+      "end": 1915.87,
+      "text": "Ziemlich bullisch aus."
+    },
+    {
+      "start": 1915.99,
+      "end": 1916.99,
+      "text": "Einzu von den Zahlen hier."
+    },
+    {
+      "start": 1917.11,
+      "end": 1921.39,
+      "text": "Sind wohl auch jetzt auf ein Jahr 180% Rendite, okay."
+    },
+    {
+      "start": 1921.51,
+      "end": 1924.23,
+      "text": "Ich schau mal kurz, wie sind die denn bewertet, warte mal."
+    },
+    {
+      "start": 1924.35,
+      "end": 1926.83,
+      "text": "Also ich hab, weil deren Website gerade angeschaut"
+    },
+    {
+      "start": 1926.95,
+      "end": 1929.95,
+      "text": "und die Website schaut echt professionell aus."
+    },
+    {
+      "start": 1930.07,
+      "end": 1931.99,
+      "text": "Oh, das ist natürlich wichtig."
+    },
+    {
+      "start": 1932.11,
+      "end": 1934.31,
+      "text": "Ja, extrem."
+    },
+    {
+      "start": 1934.43,
+      "end": 1935.59,
+      "text": "Schauen wir mal."
+    },
+    {
+      "start": 1935.71,
+      "end": 1937.47,
+      "text": "Na ja, okay, ähm, da sind sie jetzt..."
+    },
+    {
+      "start": 1937.59,
+      "end": 1939.71,
+      "text": "Äh, sind die schon gelesen, oder bin ich mal im Fall schon?"
+    },
+    {
+      "start": 1940.03,
+      "end": 1942.55,
+      "text": "Vitro-Bio-Farmaker, WTRO."
+    },
+    {
+      "start": 1942.67,
+      "end": 1945.87,
+      "text": "Nee, VyT ist bei Eddingview."
+    },
+    {
+      "start": 1945.99,
+      "end": 1947.99,
+      "text": "Ich bin die ganze Zeit bei den falschen."
+    },
+    {
+      "start": 1948.11,
+      "end": 1950.19,
+      "text": "Dann hab ich irgendwelche Scheißerzählvorräume"
+    },
+    {
+      "start": 1950.31,
+      "end": 1951.59,
+      "text": "mit Long Covid, okay."
+    },
+    {
+      "start": 1951.71,
+      "end": 1954.19,
+      "text": "Aber die haben auf der Website, haben die, ich glaub..."
+    },
+    {
+      "start": 1954.31,
+      "end": 1957.71,
+      "text": "Was hab ich jetzt gezählt? 2, 4, 6, 8, 10, 12, 14, 16"
+    },
+    {
+      "start": 1957.83,
+      "end": 1961.43,
+      "text": "oder 17, äh, Medikamente, die sie schon haben."
+    },
+    {
+      "start": 1961.55,
+      "end": 1964.95,
+      "text": "Was ist denn BME? Was ist das nochmal für eine Börse?"
+    },
+    {
+      "start": 1965.07,
+      "end": 1966.07,
+      "text": "Spanische."
+    },
+    {
+      "start": 1966.19,
+      "end": 1967.19,
+      "text": "Ah, okay, okay."
+    },
+    {
+      "start": 1967.31,
+      "end": 1969.27,
+      "text": "Ah, jetzt mit dem Schuh drauf, so kommst du drauf."
+    },
+    {
+      "start": 1969.35,
+      "end": 1970.35,
+      "text": "Okay."
+    },
+    {
+      "start": 1970.47,
+      "end": 1971.47,
+      "text": "Mhm."
+    },
+    {
+      "start": 1971.59,
+      "end": 1974.67,
+      "text": "Also, ich glaub, das könnte tatsächlich ein Ding sein, wo ich sag,"
+    },
+    {
+      "start": 1974.79,
+      "end": 1979.47,
+      "text": "Jo, einmal packen wir mal ein bisschen so 10 Riesen oder so was rein"
+    },
+    {
+      "start": 1979.59,
+      "end": 1980.59,
+      "text": "und dann Abfahrt."
+    },
+    {
+      "start": 1980.71,
+      "end": 1983.63,
+      "text": "Damit bewege ich wahrscheinlich das komplette Ding um 10 Prozent nach oben,"
+    },
+    {
+      "start": 1983.75,
+      "end": 1984.75,
+      "text": "aber mal..."
+    },
+    {
+      "start": 1984.87,
+      "end": 1985.87,
+      "text": "Mhm."
+    },
+    {
+      "start": 1985.99,
+      "end": 1987.99,
+      "text": "Ja, Markkapitalisierung 48 Millionen, ne?"
+    },
+    {
+      "start": 1988.11,
+      "end": 1989.83,
+      "text": "Also, ich glaub, du und deine Kumpel,"
+    },
+    {
+      "start": 1989.95,
+      "end": 1992.15,
+      "text": "sie habt da vorher Geld reingesteckt und jetzt schildst du das."
+    },
+    {
+      "start": 1992.27,
+      "end": 1994.55,
+      "text": "Wir waren so auf Podcasts, so läuft das nämlich."
+    },
+    {
+      "start": 1994.67,
+      "end": 1996.99,
+      "text": "Also, dann kommt der Podcastfluchbeer, das weiß ich nicht."
+    },
+    {
+      "start": 1997.11,
+      "end": 1998.11,
+      "text": "Ja, genau, genau, ja."
+    },
+    {
+      "start": 1998.15,
+      "end": 2000.55,
+      "text": "Also, ich war jetzt nicht rein, ich war bis es crashed."
+    },
+    {
+      "start": 2000.67,
+      "end": 2001.67,
+      "text": "Genau."
+    },
+    {
+      "start": 2001.79,
+      "end": 2003.79,
+      "text": "Bald, Einkaufskurse."
+    },
+    {
+      "start": 2003.91,
+      "end": 2007.87,
+      "text": "Nee, also, da ist Hymns für mich einfach so der sichere Replay."
+    },
+    {
+      "start": 2007.99,
+      "end": 2010.71,
+      "text": "Ähm, die haben schon eine ordentliche Markkapitalisierung,"
+    },
+    {
+      "start": 2010.83,
+      "end": 2012.71,
+      "text": "da weiß er einfach, das Zeug verkauft sich."
+    },
+    {
+      "start": 2012.83,
+      "end": 2016.11,
+      "text": "Aber haben die nicht nur irgendwie zwei Dinger in Petto?"
+    },
+    {
+      "start": 2016.23,
+      "end": 2018.83,
+      "text": "Oder in der Pipeline? Also, keine Ahnung, aber..."
+    },
+    {
+      "start": 2018.95,
+      "end": 2021.71,
+      "text": "Man hört ja jetzt nur von dem Abnehmding."
+    },
+    {
+      "start": 2022.51,
+      "end": 2023.51,
+      "text": "Diese Abnehmding."
+    },
+    {
+      "start": 2023.63,
+      "end": 2025.63,
+      "text": "Nee, nee, die jetzt dann pillen werden, oder?"
+    },
+    {
+      "start": 2026.23,
+      "end": 2029.31,
+      "text": "Also, da bist du jetzt bei mir genau beim richtigen."
+    },
+    {
+      "start": 2029.43,
+      "end": 2030.95,
+      "text": "Yes, hau raus."
+    },
+    {
+      "start": 2031.07,
+      "end": 2034.95,
+      "text": "Also, zum Einbauen, sie ist aktuell sehr stark auf das Menopause-Segment."
+    },
+    {
+      "start": 2035.07,
+      "end": 2040.11,
+      "text": "Also, für ältere Frauen ist das sehr wichtig."
+    },
+    {
+      "start": 2040.23,
+      "end": 2042.23,
+      "text": "Ein anderes großes Feld, das hast du angesprochen."
+    },
+    {
+      "start": 2042.35,
+      "end": 2043.63,
+      "text": "Das ist im Chill-P1-Bereich,"
+    },
+    {
+      "start": 2043.75,
+      "end": 2046.47,
+      "text": "aber nicht die klassischen Abnehmenspritzen, die gibt's ja schon."
+    },
+    {
+      "start": 2046.59,
+      "end": 2050.03,
+      "text": "Sondern, was jetzt neu kommt, ist quasi die Oralenpräparate,"
+    },
+    {
+      "start": 2050.15,
+      "end": 2052.63,
+      "text": "also die Pillen, die du im Endeffekt nehmen kannst,"
+    },
+    {
+      "start": 2052.63,
+      "end": 2055.63,
+      "text": "die dann im Endeffekt sehr viel günstiger sind"
+    },
+    {
+      "start": 2055.75,
+      "end": 2057.95,
+      "text": "und im Endeffekt ein neues Publikum ansprechen."
+    },
+    {
+      "start": 2058.07,
+      "end": 2061.51,
+      "text": "Dann haben sie eine Testing Facility aufgekauft,"
+    },
+    {
+      "start": 2061.63,
+      "end": 2068.75,
+      "text": "mit der sie jetzt quasi im Haus diese Testosteron-Wert-Tests machen lassen können."
+    },
+    {
+      "start": 2068.87,
+      "end": 2072.95,
+      "text": "Früher, wenn du TRT machen wolltest, also Testosteron Replacement Therapy,"
+    },
+    {
+      "start": 2073.07,
+      "end": 2077.51,
+      "text": "weil du beispielsweise als Mann jetzt einen niedrigen Testosteron-Aushalt hast,"
+    },
+    {
+      "start": 2077.63,
+      "end": 2080.15,
+      "text": "musstest du erst beim Drittanbietern Testmachen,"
+    },
+    {
+      "start": 2080.15,
+      "end": 2083.23,
+      "text": "der belegt, dass dein Testosteron-Spiegel niedrig ist"
+    },
+    {
+      "start": 2083.35,
+      "end": 2085.59,
+      "text": "und erst dann hast du die Verschreibung bekommen."
+    },
+    {
+      "start": 2085.71,
+      "end": 2089.43,
+      "text": "Das kannst du jetzt bei Hymns in Haus machen, das bauen sie auf."
+    },
+    {
+      "start": 2089.55,
+      "end": 2093.47,
+      "text": "Dann haben sie auch Herlos, allerdings bei denen eher ..."
+    },
+    {
+      "start": 2093.59,
+      "end": 2095.79,
+      "text": "Also, was ich jetzt bei Vitrus so mitbekomme,"
+    },
+    {
+      "start": 2095.91,
+      "end": 2098.91,
+      "text": "mit den Stammzellen und so, das ist ja eigentlich eher Prävention."
+    },
+    {
+      "start": 2099.03,
+      "end": 2102.15,
+      "text": "Das heißt, das ist im Endeffekt eine Verzögerung des Hausfalls."
+    },
+    {
+      "start": 2102.27,
+      "end": 2106.35,
+      "text": "Bei Hymns geht's dann eher so um das klassische Minoxidil- und Finasterid,"
+    },
+    {
+      "start": 2106.47,
+      "end": 2109.35,
+      "text": "also quasi, sag ich jetzt mal, Symptome-Kämpfung."
+    },
+    {
+      "start": 2109.59,
+      "end": 2113.39,
+      "text": "Also, sind jetzt nicht direkt in Konkurrenz, das eine ist Prävention."
+    },
+    {
+      "start": 2113.51,
+      "end": 2115.51,
+      "text": "Hymns ist halt im Endeffekt Behandlung."
+    },
+    {
+      "start": 2115.63,
+      "end": 2121.19,
+      "text": "Und dann haben sie natürlich so standardmäßig,"
+    },
+    {
+      "start": 2121.31,
+      "end": 2124.03,
+      "text": "auch so Standard-Skincare und so was."
+    },
+    {
+      "start": 2124.15,
+      "end": 2125.75,
+      "text": "Das hatten sie aber vorher schon."
+    },
+    {
+      "start": 2125.87,
+      "end": 2128.03,
+      "text": "Aber das, was ich gerade so erzählt hab,"
+    },
+    {
+      "start": 2128.15,
+      "end": 2129.83,
+      "text": "das sind sie so am Aufbauen."
+    },
+    {
+      "start": 2129.95,
+      "end": 2133.43,
+      "text": "Seit diesem Jahr bauen sie diese verschiedenen Geschäftszweige auf."
+    },
+    {
+      "start": 2133.55,
+      "end": 2135.95,
+      "text": "Also, da geht schon noch was, würde ich sagen."
+    },
+    {
+      "start": 2136.07,
+      "end": 2138.95,
+      "text": "Ich würde jetzt sagen, Hymns ist aktuell bei einem Wert,"
+    },
+    {
+      "start": 2139.03,
+      "end": 2141.39,
+      "text": "ich kauf jetzt ungern nach."
+    },
+    {
+      "start": 2141.51,
+      "end": 2143.63,
+      "text": "Also, wenn es jetzt noch mal so dippt, 20 Prozent,"
+    },
+    {
+      "start": 2143.75,
+      "end": 2145.23,
+      "text": "ich will noch ein bisschen was mit."
+    },
+    {
+      "start": 2145.35,
+      "end": 2147.95,
+      "text": "Aber sie sind mir aktuell eigentlich schon zu teuer."
+    },
+    {
+      "start": 2148.07,
+      "end": 2149.79,
+      "text": "So, das stimmt natürlich."
+    },
+    {
+      "start": 2150.91,
+      "end": 2151.91,
+      "text": "Genau."
+    },
+    {
+      "start": 2152.03,
+      "end": 2153.03,
+      "text": "Okay."
+    },
+    {
+      "start": 2153.67,
+      "end": 2154.67,
+      "text": "Bild."
+    },
+    {
+      "start": 2155.11,
+      "end": 2158.71,
+      "text": "Aber wie viel rauskommt, steht da schon eine Zeitlinie?"
+    },
+    {
+      "start": 2159.67,
+      "end": 2162.95,
+      "text": "Ähm, na ja, also, diese, äh..."
+    },
+    {
+      "start": 2163.07,
+      "end": 2164.07,
+      "text": "Agenfang vorhin."
+    },
+    {
+      "start": 2164.19,
+      "end": 2165.19,
+      "text": "Genau."
+    },
+    {
+      "start": 2165.31,
+      "end": 2168.19,
+      "text": "Also, diese Abhängpillen, die sind jetzt gerade am kommend,"
+    },
+    {
+      "start": 2168.23,
+      "end": 2172.71,
+      "text": "werden jetzt gerade großflächig ausgerollt, sage ich jetzt mal."
+    },
+    {
+      "start": 2172.83,
+      "end": 2176.15,
+      "text": "Sie haben ja auch Savar aufgekauft, Savamete im europäischen Raum."
+    },
+    {
+      "start": 2176.27,
+      "end": 2179.51,
+      "text": "Das heißt, was jetzt bei Hymns demnächst hoffentlich dazu kommt,"
+    },
+    {
+      "start": 2179.63,
+      "end": 2182.71,
+      "text": "ist, dass sie den kompletten europäischen Markt erschließen."
+    },
+    {
+      "start": 2182.83,
+      "end": 2183.83,
+      "text": "Mhm."
+    },
+    {
+      "start": 2183.95,
+      "end": 2187.51,
+      "text": "Die haben sich mit Savar im Endeffekt den Kundenstamm gekauft,"
+    },
+    {
+      "start": 2187.63,
+      "end": 2188.83,
+      "text": "den sie da haben."
+    },
+    {
+      "start": 2188.95,
+      "end": 2192.51,
+      "text": "Und dadurch hoffen die sich jetzt einen beschleunigten Eintritt"
+    },
+    {
+      "start": 2192.63,
+      "end": 2195.15,
+      "text": "in die EU, also in den europäischen Markt."
+    },
+    {
+      "start": 2195.63,
+      "end": 2198.07,
+      "text": "Ähm, ich glaub, wo waren sie aktiv, Savamete?"
+    },
+    {
+      "start": 2198.19,
+      "end": 2201.11,
+      "text": "Ich glaub, das waren nur, waren nur drei Staaten, glaub ich,"
+    },
+    {
+      "start": 2201.23,
+      "end": 2203.27,
+      "text": "also nur drei Nationen, ich glaub Deutschland."
+    },
+    {
+      "start": 2203.39,
+      "end": 2205.71,
+      "text": "Boah, Frankreich und noch irgendwas anderes,"
+    },
+    {
+      "start": 2205.83,
+      "end": 2207.63,
+      "text": "ich weiß es jetzt nicht mehr genau."
+    },
+    {
+      "start": 2207.75,
+      "end": 2209.87,
+      "text": "Aber es geht natürlich noch einiges mehr."
+    },
+    {
+      "start": 2209.99,
+      "end": 2211.99,
+      "text": "Ja, deswegen halt ich auf jeden Fall."
+    },
+    {
+      "start": 2212.11,
+      "end": 2214.43,
+      "text": "Also, ich bleibe erst mal drin bei Hymns."
+    },
+    {
+      "start": 2214.55,
+      "end": 2216.71,
+      "text": "Jetzt ist halt Vitrus ein ganz anderer Play, ne?"
+    },
+    {
+      "start": 2216.83,
+      "end": 2220.63,
+      "text": "Weil der 48 Millionen Market Cap, da ist natürlich jetzt noch nicht so,"
+    },
+    {
+      "start": 2220.75,
+      "end": 2222.15,
+      "text": "die Bombe explodiert."
+    },
+    {
+      "start": 2222.15,
+      "end": 2226.23,
+      "text": "Die Frage ist halt, ist das, was jetzt gerade losgetreten wird"
+    },
+    {
+      "start": 2226.35,
+      "end": 2229.63,
+      "text": "mit der Rendite und so weiter, ist das einfach nur Hype?"
+    },
+    {
+      "start": 2229.75,
+      "end": 2231.67,
+      "text": "Also, ist das im Endeffekt so,"
+    },
+    {
+      "start": 2231.79,
+      "end": 2233.95,
+      "text": "sind das so die Nachwähnen von einem Memestock"
+    },
+    {
+      "start": 2234.07,
+      "end": 2236.19,
+      "text": "oder ist da jetzt wirklich was dahinter so?"
+    },
+    {
+      "start": 2236.31,
+      "end": 2238.31,
+      "text": "Also, die Zahlen, die rein Finanzzahlen,"
+    },
+    {
+      "start": 2238.43,
+      "end": 2241.63,
+      "text": "schauen jetzt erst mal so auf Google Finance gar nicht mal so schlecht aus?"
+    },
+    {
+      "start": 2241.75,
+      "end": 2242.75,
+      "text": "Mhm."
+    },
+    {
+      "start": 2242.87,
+      "end": 2247.15,
+      "text": "Also, ich bin echt am überlegen, ob ich damit nach einer kleinen Position reingehe."
+    },
+    {
+      "start": 2247.27,
+      "end": 2249.15,
+      "text": "Meine Beobachtungsposition."
+    },
+    {
+      "start": 2249.27,
+      "end": 2250.27,
+      "text": "Richtig."
+    },
+    {
+      "start": 2251.03,
+      "end": 2253.43,
+      "text": "Genau, wer braucht noch Watchlisten?"
+    },
+    {
+      "start": 2253.55,
+      "end": 2254.55,
+      "text": "Eben."
+    },
+    {
+      "start": 2254.67,
+      "end": 2256.43,
+      "text": "Wenn man Geld verbrennen kann."
+    },
+    {
+      "start": 2259.55,
+      "end": 2260.55,
+      "text": "Ja, das ist geil."
+    },
+    {
+      "start": 2260.67,
+      "end": 2263.07,
+      "text": "Deswegen sind wir doch hier auf MSW, oder nicht?"
+    },
+    {
+      "start": 2263.19,
+      "end": 2265.19,
+      "text": "Natürlich, ansonsten werden wir nicht hier."
+    },
+    {
+      "start": 2265.31,
+      "end": 2266.31,
+      "text": "Ja, okay."
+    },
+    {
+      "start": 2266.43,
+      "end": 2268.43,
+      "text": "Hast du sonst noch was dabeifahren?"
+    },
+    {
+      "start": 2268.55,
+      "end": 2270.55,
+      "text": "Nein, ich hab halt sonst nichts."
+    },
+    {
+      "start": 2270.67,
+      "end": 2272.15,
+      "text": "Also, ich hätt schon noch,"
+    },
+    {
+      "start": 2272.27,
+      "end": 2275.11,
+      "text": "aber ich sehe, dass wir jetzt schon wieder fertig sind."
+    },
+    {
+      "start": 2275.23,
+      "end": 2277.23,
+      "text": "Wir sind schon wieder fertig, tatsächlich."
+    },
+    {
+      "start": 2277.35,
+      "end": 2278.35,
+      "text": "Deswegen frage ich."
+    },
+    {
+      "start": 2278.43,
+      "end": 2281.87,
+      "text": "Ich hatte noch Angst, dass wir zu früh fertig sind,"
+    },
+    {
+      "start": 2281.99,
+      "end": 2283.99,
+      "text": "dass wir zu wenig Themen haben."
+    },
+    {
+      "start": 2284.11,
+      "end": 2286.11,
+      "text": "Und du kennst uns einfach nicht genug."
+    },
+    {
+      "start": 2286.23,
+      "end": 2288.23,
+      "text": "Ich kenn euch nicht genug, daran liegt es halt."
+    },
+    {
+      "start": 2288.35,
+      "end": 2290.95,
+      "text": "Ich hab 170 Folgen, ich hab mich dazu gelernt."
+    },
+    {
+      "start": 2291.07,
+      "end": 2293.07,
+      "text": "Aber ja, ich hätte es wissen müssen."
+    },
+    {
+      "start": 2293.19,
+      "end": 2295.19,
+      "text": "Wir hatten echt gute Themen dabei,"
+    },
+    {
+      "start": 2295.31,
+      "end": 2297.31,
+      "text": "von daher kann man immer gut labern."
+    },
+    {
+      "start": 2297.43,
+      "end": 2299.43,
+      "text": "Ich hoffe, euch hat es auch gefallen,"
+    },
+    {
+      "start": 2299.55,
+      "end": 2301.55,
+      "text": "liebe Zuhörerinnen und Zuhörer."
+    },
+    {
+      "start": 2301.67,
+      "end": 2303.67,
+      "text": "Ich freue mich auf nächste Woche wieder."
+    },
+    {
+      "start": 2303.79,
+      "end": 2305.79,
+      "text": "Fa, letzte Worte von dir."
+    },
+    {
+      "start": 2305.87,
+      "end": 2307.87,
+      "text": "Ich bin Mies Oma, grüße raus an Molf."
+    },
+    {
+      "start": 2307.99,
+      "end": 2309.99,
+      "text": "Und einen schönen Abend."
+    },
+    {
+      "start": 2310.11,
+      "end": 2312.11,
+      "text": "Sehr geil."
+    },
+    {
+      "start": 2312.23,
+      "end": 2314.23,
+      "text": "Wer von dir letzte Worte?"
+    },
+    {
+      "start": 2314.35,
+      "end": 2317.35,
+      "text": "Ja, also, Fa hat jetzt sozusagen sich angemeldet,"
+    },
+    {
+      "start": 2317.47,
+      "end": 2319.47,
+      "text": "dass beim nächsten Community-Treffen dabei ist."
+    },
+    {
+      "start": 2319.59,
+      "end": 2321.59,
+      "text": "Und dann vergleichen wir mal,"
+    },
+    {
+      "start": 2321.71,
+      "end": 2323.71,
+      "text": "wer das dichtere Haar hat, so."
+    },
+    {
+      "start": 2323.83,
+      "end": 2325.83,
+      "text": "Scheiße, Alpezin."
+    },
+    {
+      "start": 2325.95,
+      "end": 2328.95,
+      "text": "Dem 21-jährigen Jungspunkt mal zeigen,"
+    },
+    {
+      "start": 2329.07,
+      "end": 2332.67,
+      "text": "was meine 20-Jahre Alpezin so gebracht haben."
+    },
+    {
+      "start": 2332.79,
+      "end": 2334.79,
+      "text": "Sehr, sehr geil."
+    },
+    {
+      "start": 2334.83,
+      "end": 2336.83,
+      "text": "Ja, in diesem Sinne, ciao."
+    },
+    {
+      "start": 2336.95,
+      "end": 2339.95,
+      "text": "Genau, in diesem Sinne vielleicht auch von mir einen Aufruf."
+    },
+    {
+      "start": 2340.07,
+      "end": 2342.07,
+      "text": "Lasst mal wieder Community-Treffen machen,"
+    },
+    {
+      "start": 2342.19,
+      "end": 2344.19,
+      "text": "am besten irgendwo im Süden des Landes."
+    },
+    {
+      "start": 2344.31,
+      "end": 2346.31,
+      "text": "Gewöhnlich kommen da die meisten Leute her."
+    },
+    {
+      "start": 2346.43,
+      "end": 2348.43,
+      "text": "Irgendwie vielleicht mal wieder München oder so."
+    },
+    {
+      "start": 2348.55,
+      "end": 2350.55,
+      "text": "Können wir mal gucken."
+    },
+    {
+      "start": 2350.67,
+      "end": 2352.67,
+      "text": "Ich hätte auf jeden Fall Bock drauf."
+    },
+    {
+      "start": 2352.79,
+      "end": 2354.79,
+      "text": "Ansonsten, eh nevige Liebe, euer Manchella."
+    },
+    {
+      "start": 2364.83,
+      "end": 2366.83,
+      "text": "Ja, alles wird gut, ist es bestimmt."
+    },
+    {
+      "start": 2366.95,
+      "end": 2368.95,
+      "text": "Versus, wo sind wir?"
+    },
+    {
+      "start": 2369.07,
+      "end": 2371.07,
+      "text": "Lang auf Klett, die Formel stehen."
+    },
+    {
+      "start": 2371.19,
+      "end": 2373.19,
+      "text": "Grün bei Schließung, mein Credo Angst."
+    },
+    {
+      "start": 2373.31,
+      "end": 2375.31,
+      "text": "Und Zweifel verwebt."
+    },
+    {
+      "start": 2375.43,
+      "end": 2377.43,
+      "text": "Schatz, tanzen im Tat."
+    },
+    {
+      "start": 2377.55,
+      "end": 2379.55,
+      "text": "Kurse fliegen, gewinne im Ent."
+    },
+    {
+      "start": 2379.67,
+      "end": 2382.67,
+      "text": "Vergiss die Bedenken, Vertrauen im Trett."
+    },
+    {
+      "start": 2382.79,
+      "end": 2388.15,
+      "text": "Liesel, Schnickschnack, alles egal."
+    },
+    {
+      "start": 2388.27,
+      "end": 2390.27,
+      "text": "Nur lang auf Deck."
+    },
+    {
+      "start": 2390.39,
+      "end": 2392.39,
+      "text": "24, 7, 3."
+    },
+    {
+      "start": 2392.51,
+      "end": 2394.51,
+      "text": "Forma, 65 Tage Gewinn."
+    },
+    {
+      "start": 2394.63,
+      "end": 2396.63,
+      "text": "Nasdax immer lang, Freitag immer grün."
+    },
+    {
+      "start": 2396.63,
+      "end": 2398.63,
+      "text": "So ist es bekannt."
+    },
+    {
+      "start": 2398.75,
+      "end": 2402.75,
+      "text": "Grün bei Schließung, mein Matten zeichnen Diamanten in der Hand."
+    },
+    {
+      "start": 2402.87,
+      "end": 2404.87,
+      "text": "Versus, wo sind wir?"
+    },
+    {
+      "start": 2404.99,
+      "end": 2406.99,
+      "text": "Matten zeichnen Diamanten in der Hand."
+    },
+    {
+      "start": 2407.11,
+      "end": 2409.11,
+      "text": "Versus, wo sind wir?"
+    },
+    {
+      "start": 2409.23,
+      "end": 2411.23,
+      "text": "Lang auf Klett, die Formel stehen."
+    },
+    {
+      "start": 2411.35,
+      "end": 2413.35,
+      "text": "Grün bei Schließung, mein Credo Angst."
+    },
+    {
+      "start": 2413.47,
+      "end": 2415.47,
+      "text": "Und Zweifel verwebt."
+    },
+    {
+      "start": 2415.59,
+      "end": 2417.59,
+      "text": "Schatz, tanzen im Tat."
+    },
+    {
+      "start": 2417.71,
+      "end": 2419.71,
+      "text": "Kurse fliegen, gewinne im Ent."
+    },
+    {
+      "start": 2419.83,
+      "end": 2422.83,
+      "text": "Vergiss die Bedenken, Vertrauen im Trett."
+    },
+    {
+      "start": 2422.95,
+      "end": 2428.41,
+      "text": "Liesel, Schnickschnack, alles egal."
+    },
+    {
+      "start": 2428.49,
+      "end": 2430.49,
+      "text": "Nur lang auf Deck."
+    },
+    {
+      "start": 2430.61,
+      "end": 2432.61,
+      "text": "24, 7, 3."
+    },
+    {
+      "start": 2432.73,
+      "end": 2476.65,
+      "text": "Forma, 65 Tage Gewinn."
+    },
+    {
+      "start": 2476.77,
+      "end": 2478.77,
+      "text": "Nasdax immer lang, Freitag immer grün."
+    },
+    {
+      "start": 2478.89,
+      "end": 2480.89,
+      "text": "Grün bei Schließung."
+    },
+    {
+      "start": 2481.01,
+      "end": 2483.01,
+      "text": "Versus, wo sind wir?"
+    },
+    {
+      "start": 2483.13,
+      "end": 2485.13,
+      "text": "Lang auf Deck, die Formel stehen."
+    },
+    {
+      "start": 2485.25,
+      "end": 2488.25,
+      "text": "Grün bei Schließung, mein Credo Angst."
+    },
+    {
+      "start": 2488.37,
+      "end": 2490.37,
+      "text": "Und Zweifel verwebt."
+    },
+    {
+      "start": 2490.49,
+      "end": 2492.49,
+      "text": "Schatz, tanzen im Tat."
+    },
+    {
+      "start": 2492.61,
+      "end": 2494.61,
+      "text": "Kurse fliegen, gewinne im Ent."
+    },
+    {
+      "start": 2494.73,
+      "end": 2496.73,
+      "text": "Versus, wo sind wir?"
+    },
+    {
+      "start": 2496.85,
+      "end": 2499.85,
+      "text": "Matten zeichnen Diamanten in der Hand."
+    },
+    {
+      "start": 2499.89,
+      "end": 2501.89,
+      "text": "Kurse fliegen, gewinne im Ent."
+    },
+    {
+      "start": 2502.01,
+      "end": 2505.01,
+      "text": "Vergiss die Bedenken, Vertrauen im Trett."
+    }
+  ]
+}

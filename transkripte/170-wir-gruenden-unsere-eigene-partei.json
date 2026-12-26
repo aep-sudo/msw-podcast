@@ -1,0 +1,2832 @@
+{
+  "slug": "170-wir-gruenden-unsere-eigene-partei",
+  "title": "#170 | WIR GRÜNDEN UNSERE EIGENE PARTEI! 🕴️🍻🥂🏛️🏛️🏛️🗳️🗳️🗳️🗳️🚀🚀🚀🚀🚀🧑‍🏫📈📈📈📈📈",
+  "language": "de",
+  "model": "small",
+  "compute_type": "int8",
+  "vad": true,
+  "audio_seconds": 3179.7,
+  "transcribe_seconds": 604.2,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 20.85,
+      "text": "Herzlich Willkommen zu Maurer Straßen wetten Podcast. Heute mit einer neuen Folge und wir"
+    },
+    {
+      "start": 20.85,
+      "end": 25.29,
+      "text": "haben richtig spannende Sachen zu euch dabei. Wir sprechen über eine KI-Überhitzung,"
+    },
+    {
+      "start": 25.29,
+      "end": 29.49,
+      "text": "über ein Kartellverfahren gegen SAP, bis hin zu geopolitischen Risiken wie"
+    },
+    {
+      "start": 29.49,
+      "end": 33.89,
+      "text": "Farmerzölln und einem möglichen US-Government-Shutdown. Außerdem werfen wir im"
+    },
+    {
+      "start": 33.89,
+      "end": 39.61,
+      "text": "Blick auf aktuelle PCI-Daten, ein TikTok-Deal-Update und ja es gibt die Rückkehr von Jan Maschalek."
+    },
+    {
+      "start": 39.61,
+      "end": 42.97,
+      "text": "Wir freuten uns auf die Themen auf jeden Fall. Es sind sehr wilde Sachen dabei,"
+    },
+    {
+      "start": 42.97,
+      "end": 45.69,
+      "text": "ich habe den guten Molf wieder dabei. Molf, wie geht's dir?"
+    },
+    {
+      "start": 45.69,
+      "end": 50.69,
+      "text": "War abgesehen davon, dass mich irgendwelche deutsche Journalisten vom Spiegel hier in Russland"
+    },
+    {
+      "start": 50.69,
+      "end": 57.41,
+      "text": "stressen, ist eigentlich alles in Ordnung. Genau, dann haben wir den guten Alpha wieder dabei. Alpha, wie geht's dir?"
+    },
+    {
+      "start": 57.41,
+      "end": 60.73,
+      "text": "Super, hi, ich freu mich. Long auf gute Laune."
+    },
+    {
+      "start": 60.73,
+      "end": 65.09,
+      "text": "Sehr gut, sehr gut. Und natürlich der Bär ist auch wieder zurück. Bär, wie geht's dir?"
+    },
+    {
+      "start": 65.09,
+      "end": 70.85,
+      "text": "Mir geht's super. Ich bin erholt vom Wanderuble-Up-Comic und hab jetzt wieder neue Energie. Hi."
+    },
+    {
+      "start": 71.45,
+      "end": 75.85,
+      "text": "Genau, wir freuen uns, wir sind echt in zahlreicher Runde erschienen heute. Auch wenn aktuell"
+    },
+    {
+      "start": 75.85,
+      "end": 81.41,
+      "text": "gerade Oktoberfest ist und wir gefühlt halb MSW verloren haben, lassen uns direkt zum ersten Thema kommen,"
+    },
+    {
+      "start": 81.41,
+      "end": 86.45,
+      "text": "und zwar Workslop von KI. Ich hab vorher nicht gewusst, was das bedeutet, Molf."
+    },
+    {
+      "start": 86.45,
+      "end": 92.25,
+      "text": "Perfekt, ja nicht, weil ich es nach drei Minuten Terminarei auch nicht. Könnte vielleicht damit"
+    },
+    {
+      "start": 92.25,
+      "end": 98.73,
+      "text": "zusammenhängen, dass ich wohl auch ein Workslop bin. Nee, es gab tatsächlich die Wochen eine"
+    },
+    {
+      "start": 98.77,
+      "end": 106.53,
+      "text": "Studie zusammen von Harvard Studies und von der Stanford, die analysiert haben, dass bei S&P"
+    },
+    {
+      "start": 106.53,
+      "end": 114.21,
+      "text": "500 Unternehmen schon relativ viel mit KI gemacht wird, was eigentlich noch händisch gemacht"
+    },
+    {
+      "start": 114.21,
+      "end": 120.77,
+      "text": "werden sollte und dass das zu, obwohl das man das Zeug schneller bearbeitet, dann halt zu"
+    },
+    {
+      "start": 120.77,
+      "end": 125.93,
+      "text": "einem Mehraufwand führt, weil man die ganzen Formulierungen, die halt wesentlich länger"
+    },
+    {
+      "start": 125.97,
+      "end": 131.53,
+      "text": "sind, dann erst mal wieder entziffern muss, weil fürs Fall sogar den KI geschriebenen Text"
+    },
+    {
+      "start": 131.53,
+      "end": 137.77,
+      "text": "wieder mit KI entziffern, damit es so schön formell wirkt, anstatt einfach kurz im Gang zu sagen,"
+    },
+    {
+      "start": 137.77,
+      "end": 144.93,
+      "text": "so, das sind Sachen und vor allem im Mittelmanagement werden dann teilweise Tasks erschaffen, die"
+    },
+    {
+      "start": 144.93,
+      "end": 151.41,
+      "text": "nicht erschaffen wurden, hätten wir müssen. Das könnte tatsächlich so ein bisschen Einfluss"
+    },
+    {
+      "start": 151.73,
+      "end": 158.53,
+      "text": "auf die Produktivität haben, weshalb es dann auch wieder für den Aktienmarkt relevant ist. KI kann"
+    },
+    {
+      "start": 158.53,
+      "end": 165.01,
+      "text": "vermutlich nicht nur bulische, sondern auch die ein oder andere bearische Seite mit sich führen,"
+    },
+    {
+      "start": 165.01,
+      "end": 169.49,
+      "text": "neben der ganzen Serverleistung, die gebraucht wird. Das ist dieses Meme oder, das kenne ich doch,"
+    },
+    {
+      "start": 169.49,
+      "end": 173.73,
+      "text": "da geht es irgendwie darum, ich habe hier zehn Stichpunkte, KI formulieren mir die aus und"
+    },
+    {
+      "start": 173.73,
+      "end": 177.29,
+      "text": "schick die dann per E-Mail, dann kommt ja bei irgendjemand, bekommt dann dieser E-Mail,"
+    },
+    {
+      "start": 177.61,
+      "end": 185.85,
+      "text": "das ist viel zu viel Text. KI fasst mit dieser E-Mail zusammen in zehn Stichpunkten. Gibt es"
+    },
+    {
+      "start": 185.85,
+      "end": 194.45,
+      "text": "dann irgendwie eine Szene in diesem einem Start-up-Serie, wo die zwei KI-Bots dann"
+    },
+    {
+      "start": 194.45,
+      "end": 199.13,
+      "text": "eigentlich nur noch untereinander unterschreiben und den ganzen Server irgendwann überlastet?"
+    },
+    {
+      "start": 199.13,
+      "end": 207.05,
+      "text": "Ja, genau, gute Szene. Ja, die machen das ja dann auch nicht mehr mit echter Sprache,"
+    },
+    {
+      "start": 207.05,
+      "end": 211.81,
+      "text": "sondern eben mit einer optimierten Sprache sozusagen, was dann wesentlich schneller geht."
+    },
+    {
+      "start": 211.81,
+      "end": 220.01,
+      "text": "Aber das wäre bulisch, weil es gibt größere Serverkosten und AI-Infrastruktur,"
+    },
+    {
+      "start": 220.01,
+      "end": 227.57,
+      "text": "let's go. Lang auf Iran. Mit dem Midler-Management meintest du mal auf,"
+    },
+    {
+      "start": 227.57,
+      "end": 231.93,
+      "text": "das Midler-Management hat dem obere Management versprochen, wir machen jetzt coolen Shit"
+    },
+    {
+      "start": 231.93,
+      "end": 237.57,
+      "text": "mit AI und dann fordern die von ihren Mitarbeitern, dass die AI machen und Tasks,"
+    },
+    {
+      "start": 237.57,
+      "end": 241.53,
+      "text": "die sie händisch viel schneller liegen können, müssen sie jetzt mit AI machen,"
+    },
+    {
+      "start": 241.53,
+      "end": 245.05,
+      "text": "damit danach das Midler-Management vorzeigen kann. Hier wir haben was mit AI gemacht."
+    },
+    {
+      "start": 245.05,
+      "end": 249.21,
+      "text": "Ja, also ich habe jetzt tatsächlich die Zahlen geöffnet, also ich habe es nicht nur von"
+    },
+    {
+      "start": 249.21,
+      "end": 256.59,
+      "text": "Gemini abgelesen, der Workslop trifft hauptsächlich zwischen Kollegen mit 40 Prozent und bei"
+    },
+    {
+      "start": 256.59,
+      "end": 262.43,
+      "text": "untergebenen und Führungskräfte mit 18 Prozent ein. Also es scheint nicht nur Midler-Management zu"
+    },
+    {
+      "start": 262.43,
+      "end": 268.55,
+      "text": "betreffen, sondern wahrscheinlich Leute, die es halt einfach machen wollen und dann AI benutzen,"
+    },
+    {
+      "start": 268.55,
+      "end": 274.95,
+      "text": "dann am Schluss hätte es das Ganze nicht gebraucht. Okay. Na gut, dann kommen wir zum nächsten"
+    },
+    {
+      "start": 274.95,
+      "end": 279.75,
+      "text": "Thema. Das hat es auf jeden Fall in sich und zwar ein Kartellverfahren gegen SAP ist,"
+    },
+    {
+      "start": 279.75,
+      "end": 283.71,
+      "text": "glaube ich, die Big News der Woche, kann man fast schon sagen, zumindest was den DAX betrifft."
+    },
+    {
+      "start": 283.71,
+      "end": 288.31,
+      "text": "Wer, ich weiß, du bist da mehr involviert, kannst du uns mehr verraten? Ja, also da geht es im"
+    },
+    {
+      "start": 288.31,
+      "end": 294.51,
+      "text": "Endeffekt darum, dass SAP vorgeworfen wird, dass sie gegen Wettbewerbsrecht verstoßen und zwar"
+    },
+    {
+      "start": 294.51,
+      "end": 300.15,
+      "text": "gibt es da verschiedene Punkte, die ihnen vorgeworfen werden. Das eine ist die automatische Bündelung"
+    },
+    {
+      "start": 300.15,
+      "end": 305.55,
+      "text": "von Services. Das heißt, da geht es im Endeffekt darum, dass jedes Mal, wenn du einen SAP-Produkt-Lizenz"
+    },
+    {
+      "start": 305.55,
+      "end": 311.55,
+      "text": "kaufst, dass du automatisch eine Wartungs- und Support-Lizenz dazu kaufst von SAP. Es ist"
+    },
+    {
+      "start": 311.55,
+      "end": 318.43,
+      "text": "dann quasi so ein Standardvertrag, der da mitläuft und der ist auch relativ unabhängig"
+    },
+    {
+      "start": 318.43,
+      "end": 325.59,
+      "text": "davon. In absolutismen Reden ist da immer schlecht, aber relativ unabhängig davon, wie viele Produkte"
+    },
+    {
+      "start": 325.59,
+      "end": 330.27,
+      "text": "von der SAP du jetzt gekauft hast. Also egal, ob du jetzt nur ein kleines Produkt von der SAP"
+    },
+    {
+      "start": 330.27,
+      "end": 334.99,
+      "text": "hast oder die gesamte, ich sage jetzt mal, eine Anführungszeichen Business Suite, du brauchst"
+    },
+    {
+      "start": 334.99,
+      "end": 338.47,
+      "text": "diesen Standard-Support-Vertrag. Und was da im Endeffekt so ein bisschen mit reingeht,"
+    },
+    {
+      "start": 339.39,
+      "end": 345.19,
+      "text": "dadurch fällt es dir schwerer, dadurch, dass du automatisch bei SAP sozusagen mit im Boot bist"
+    },
+    {
+      "start": 345.19,
+      "end": 350.91,
+      "text": "für Support, ist ein Incentiv da, dass du dir keinen Drittanbieter suchst dafür. Also eben auf"
+    },
+    {
+      "start": 350.91,
+      "end": 355.55,
+      "text": "dem Sekundärmarkt, andere Beratungsunternehmen oder Hostingunternehmen, weil du bist ja sowieso"
+    },
+    {
+      "start": 355.55,
+      "end": 360.39,
+      "text": "bei der SAP drin. Du zahlst ja sowieso Geld an die SAP. Warum solltest du dir also noch"
+    },
+    {
+      "start": 360.39,
+      "end": 365.55,
+      "text": "einen zweiten Mitdienstleister suchen? Und das ist im Endeffekt eines der Hauptprobleme,"
+    },
+    {
+      "start": 365.59,
+      "end": 370.95,
+      "text": "was die haben, dass dadurch eben der Wettbewerb verzehrt werden würde. Das andere, was ihnen"
+    },
+    {
+      "start": 370.95,
+      "end": 376.63,
+      "text": "vorgeworfen wird, sind hohe Kündigungsbarrieren. Da geht es im Endeffekt darum, dass wenn du diesen SAP"
+    },
+    {
+      "start": 376.63,
+      "end": 384.15,
+      "text": "Support-Vertrag kündigen möchtest, musst du entweder eventuell direkt Strafgebühren zahlen"
+    },
+    {
+      "start": 384.15,
+      "end": 391.31,
+      "text": "oder wenn du den Support-Vertrag dann wieder wieder aufnimmst, musst du sogenannte Wiederaufnahmegebühren"
+    },
+    {
+      "start": 391.71,
+      "end": 396.23,
+      "text": "zahlen. Also musst du im Endeffekt das, was du durch die Kündigung des Vertrags an Kosten"
+    },
+    {
+      "start": 396.23,
+      "end": 401.75,
+      "text": "eingespart hast, musst du im Endeffekt wieder nachzahlen. Also wie gesagt, ist jetzt vorsichtig"
+    },
+    {
+      "start": 401.75,
+      "end": 407.03,
+      "text": "formuliert, ob es jetzt genauso ist, möchte ich jetzt mal im Raum, aber das ist so grob der"
+    },
+    {
+      "start": 407.03,
+      "end": 417.63,
+      "text": "Vorwurf. Die SAP hat sich da im Endeffekt so geäußert, ihre Meinung ist halt, sie befolgen"
+    },
+    {
+      "start": 417.63,
+      "end": 423.91,
+      "text": "im Endeffekt Standards, also ihre Support-Verträge sind im Endeffekt Standard in der Softwarebranche."
+    },
+    {
+      "start": 423.91,
+      "end": 429.07,
+      "text": "Und wenn man auf andere Anbieter in den Bereich schaut, zum Beispiel Oracle, dann ist das im Endeffekt"
+    },
+    {
+      "start": 429.07,
+      "end": 435.63,
+      "text": "auch so. Also Oracle hat ja auch ein ERP-System, so ein Wirtschaftssystem und da ist die Vertragsbindung"
+    },
+    {
+      "start": 435.63,
+      "end": 443.51,
+      "text": "im Endeffekt ähnlich geregelt. Das heißt SAP geht davon aus, dass sie im Endeffekt ja eben"
+    },
+    {
+      "start": 443.83,
+      "end": 449.15,
+      "text": "konform sind mit geltendem Recht. Sie haben allerdings eingeräumt, dass sie dazu bereit sind,"
+    },
+    {
+      "start": 449.15,
+      "end": 455.95,
+      "text": "ein paar, ja wie soll ich sagen, Zugeständnisse zu machen, um wirklich alle Punkte zu erfüllen,"
+    },
+    {
+      "start": 455.95,
+      "end": 462.63,
+      "text": "die die EU-Kommission da aufstellt. Wenn ich jetzt so auf den Kurs schau, hat jetzt die Anleger das"
+    },
+    {
+      "start": 462.63,
+      "end": 467.91,
+      "text": "Ganze nicht so krass beeindruckt, dass jetzt diese Untersuchung losgeht. Ich glaube auf fünf"
+    },
+    {
+      "start": 467.91,
+      "end": 473.39,
+      "text": "Tage haben wir eine sehr niedrige Bewegung von SAP, warte mal. Ich glaube auch, ja vieler"
+    },
+    {
+      "start": 473.39,
+      "end": 478.27,
+      "text": "hat das nicht mitgenommen. Ja im Endeffekt so gut wie flat. Also ich glaube, das wird jetzt nicht"
+    },
+    {
+      "start": 478.27,
+      "end": 483.39,
+      "text": "wirklich ernst genommen. Ich persönlich muss auch sagen, also das wäre auch meiner Meinung nach"
+    },
+    {
+      "start": 483.39,
+      "end": 490.27,
+      "text": "sehr spät gewesen, weil diese Support-Verträge, so wie die SAP das macht, das gilt schon seit"
+    },
+    {
+      "start": 490.27,
+      "end": 495.15,
+      "text": "Ewigkeiten. Das einzige, was jetzt im Endeffekt neu ist, ist, dass die SAP anfängt, die Kunden"
+    },
+    {
+      "start": 495.19,
+      "end": 501.31,
+      "text": "mehr und mehr Richtung Cloud zu drängen, auch was den Support angeht. Also die stellen zum Beispiel"
+    },
+    {
+      "start": 501.31,
+      "end": 509.19,
+      "text": "Lösungen ein für das Monitoring, also die Überwachung von SAP System, die on-premise sind, also die der"
+    },
+    {
+      "start": 509.19,
+      "end": 514.15,
+      "text": "Kunde quasi im eigenen Rechenzentrum hosten kann. Da gibt es zum Beispiel einen SAP Solution Manager,"
+    },
+    {
+      "start": 514.15,
+      "end": 520.23,
+      "text": "der läuft Ende 2027 aus und dafür soll man dann eine andere Lösung nehmen, also zum"
+    },
+    {
+      "start": 520.35,
+      "end": 525.59,
+      "text": "Beispiel das Cloud Oil M, was ein SAP Cloud Service ist. Und dadurch bist du wieder so ein"
+    },
+    {
+      "start": 525.59,
+      "end": 530.67,
+      "text": "bisschen gezwungen, eben der SAP noch mehr Geld in den Rachen zu schieben, jetzt salopp gesagt,"
+    },
+    {
+      "start": 530.67,
+      "end": 534.99,
+      "text": "weil du halt diese Cloud-Lösung brauchst, statt on-premise auf eigene Kosten im"
+    },
+    {
+      "start": 534.99,
+      "end": 539.43,
+      "text": "eigenen Rechenzentrum das zu betreiben. Ich finde, das hört sich alles bulrisch an für mich."
+    },
+    {
+      "start": 539.43,
+      "end": 544.39,
+      "text": "Ja, ich wollte das auch gerade sagen. Also ich habe jetzt, Bert, du hast nicht eine Sache"
+    },
+    {
+      "start": 544.39,
+      "end": 548.75,
+      "text": "gesagt, wo ich mir gedacht hätte, oh, da würde ich jetzt SAP verkaufen. Ich finde ich"
+    },
+    {
+      "start": 548.79,
+      "end": 555.59,
+      "text": "auch nicht. Also ich finde auch, wenn man da jetzt der SAP ein Schnüppchen draus schlägt rechtlich,"
+    },
+    {
+      "start": 555.59,
+      "end": 561.59,
+      "text": "dann musst du aber auch bei Oracle ran. Ich finde das sowieso eine krasse Aktion von der EU-Kommission,"
+    },
+    {
+      "start": 561.59,
+      "end": 567.55,
+      "text": "dass sie eben bei der SAP anfangen und sich dann nicht auch mal eine Oracle anschauen. So die"
+    },
+    {
+      "start": 567.55,
+      "end": 572.55,
+      "text": "auch Software in dem Bereich hat sozusagen. Weil müsste man so konsequent sein und sich"
+    },
+    {
+      "start": 572.59,
+      "end": 578.63,
+      "text": "eigentlich beide anschauen. Ja, also ich bin jetzt auch nicht bärisch drauf."
+    },
+    {
+      "start": 578.63,
+      "end": 584.03,
+      "text": "Das klingt ja hyperbulisch. Also die haben KTL-Verfahren und da machen sie noch einen"
+    },
+    {
+      "start": 584.03,
+      "end": 590.99,
+      "text": "Abselling mit ihren neuen KI-Agenten. Ich habe es vorhin kurz nachgerechnet. Also die haben"
+    },
+    {
+      "start": 590.99,
+      "end": 600.03,
+      "text": "277 Milliarden Marketscap, die sind 2,6 Prozent runter, das sind 4,7 Milliarden oder so. Das"
+    },
+    {
+      "start": 601.03,
+      "end": 607.91,
+      "text": "sind nicht mal 10 Prozent vom Saarland-Pip. Also die Protonitätskosten sind nicht gegeben."
+    },
+    {
+      "start": 607.91,
+      "end": 612.31,
+      "text": "Also Bär, du sagst short Oracle, long SAP, ja?"
+    },
+    {
+      "start": 612.31,
+      "end": 617.31,
+      "text": "Nein, nicht unbedingt, weil ich glaube bei Oracle, da ist halt jetzt ein anderer Hype drin. Also"
+    },
+    {
+      "start": 617.31,
+      "end": 622.71,
+      "text": "würde ich jetzt nicht unbedingt short gehen. Naja, also der Mauf hat das auch angesprochen mit"
+    },
+    {
+      "start": 622.71,
+      "end": 627.59,
+      "text": "diesem KI-Assistenten, mit Jules. Ja, wie weit das jetzt ist oder wie weit vorgeschritten"
+    },
+    {
+      "start": 627.63,
+      "end": 632.15,
+      "text": "das ist, meiner Meinung nach ist immer da noch in den Kinderschuhen, würde ich jetzt mal behaupten."
+    },
+    {
+      "start": 632.15,
+      "end": 637.55,
+      "text": "Aber wenn du das nutzen möchtest, musst du auch mehr und mehr in die Klau gehen von SAP. Also zum"
+    },
+    {
+      "start": 637.55,
+      "end": 643.99,
+      "text": "Beispiel aktuell gibt es dieses Jules, diesen KI-Assistenten gibt es größtenteils nur für"
+    },
+    {
+      "start": 643.99,
+      "end": 649.11,
+      "text": "Software-Assert-Service-Cloud-Lösungen von der SAP. Also zum Beispiel Success Factors für"
+    },
+    {
+      "start": 649.11,
+      "end": 655.75,
+      "text": "Human Resources und wenn du Neon-Premies-Lösung hast, also das alte SAP HCM, Human Capital"
+    },
+    {
+      "start": 655.75,
+      "end": 660.99,
+      "text": "Management, dann gibt es das halt noch nicht und ist auch erstmal nicht in der Roadmap, also"
+    },
+    {
+      "start": 660.99,
+      "end": 665.83,
+      "text": "wird auch nicht dafür geplant. Also sollst im Endeffekt mehr und mehr in die Klau gehen bei SAP,"
+    },
+    {
+      "start": 665.83,
+      "end": 671.35,
+      "text": "wenn du Jules irgendwann, wenn es da mal konkret wird, wenn du das nutzen möchtest."
+    },
+    {
+      "start": 671.35,
+      "end": 677.91,
+      "text": "Okay, super. Dann lass uns mal direkt weiter kommen zum nächsten Thema, die Rückkehr von"
+    },
+    {
+      "start": 677.91,
+      "end": 682.03,
+      "text": "Jan Marschaleck. Aber, Mauf, du willst ja über Geresheimer sprechen, das ist ja komplett"
+    },
+    {
+      "start": 682.03,
+      "end": 685.55,
+      "text": "langweilig. Ich dachte, du meinst die neue Frontal-Doc über Jan Marschaleck in Moskau."
+    },
+    {
+      "start": 686.15,
+      "end": 691.23,
+      "text": "Ja, natürlich. Nehmen wir mit. Nehmen wir mit? Ja, also wie gesagt, ich wurde von so paar"
+    },
+    {
+      "start": 691.23,
+      "end": 696.11,
+      "text": "Journalisten belästigt, habe ich erst mal auf Russisch geantwortet, aber dann meinten die halt,"
+    },
+    {
+      "start": 696.11,
+      "end": 699.43,
+      "text": "die bringen mir eine Sachertorte und dann habe ich halt kurz mit denen geschrieben."
+    },
+    {
+      "start": 699.43,
+      "end": 706.63,
+      "text": "Ja, ich warte übrigens bis heute noch drauf, ne? Worauf? Auf die Sachertorte."
+    },
+    {
+      "start": 706.63,
+      "end": 711.87,
+      "text": "Auf die Sachertorte. Ich habe sie noch nicht bekommen. Ja, also für jeden,"
+    },
+    {
+      "start": 711.87,
+      "end": 715.51,
+      "text": "die es vielleicht jetzt nicht checken, es gab einen neuen Frontalbericht, kann man so sagen,"
+    },
+    {
+      "start": 715.51,
+      "end": 721.59,
+      "text": "über wo Jan Marschaleck aktuell ist und alles deutet auf Moskau hin. Also sie haben auch da"
+    },
+    {
+      "start": 721.59,
+      "end": 726.15,
+      "text": "irgendwie Bilder gemacht. Ich habe es mir auch angucken. 10 Minuten ist eigentlich ganz kurzweilig."
+    },
+    {
+      "start": 726.15,
+      "end": 731.35,
+      "text": "Und worüber wir aber eigentlich sprechen wollten, ist Geresheimer. Ich weiß nicht, wer möchte?"
+    },
+    {
+      "start": 731.35,
+      "end": 738.63,
+      "text": "Ja, kann ich machen, ne? Also es ist da, wo wir den Übergang halt haben. Bei Geresheimer"
+    },
+    {
+      "start": 738.63,
+      "end": 746.07,
+      "text": "hat halt die Buffen geklingelt, weil es da vielleicht inkorrekte Periodiengerechtigkeiten"
+    },
+    {
+      "start": 746.07,
+      "end": 757.07,
+      "text": "einklang gab in dem Quartal vor rund einem Jahr. Und zwar soll das im niedrigen Zwei-Stellen-Millionen-Betrag,"
+    },
+    {
+      "start": 757.07,
+      "end": 764.67,
+      "text": "also eigentlich peanut sein, aber Geresheimer halt nicht so groß. Da ist das halt trotzdem ordentlich"
+    },
+    {
+      "start": 764.67,
+      "end": 771.75,
+      "text": "was. Auf dem niedrigen Zwei-Stellen-Millionen-Betrag gab es dann auch einen massiven Kurzschutz von über"
+    },
+    {
+      "start": 771.75,
+      "end": 779.67,
+      "text": "30 Prozent. Ja, also da haben wir ein bisschen eine größere Reaktion gesehen als bei SAP. Und das"
+    },
+    {
+      "start": 779.67,
+      "end": 786.71,
+      "text": "eigentlich nur wegen potenziellen Mist-Shicing von Bill and Hold Sachen. Also eigentlich etwas,"
+    },
+    {
+      "start": 786.71,
+      "end": 792.99,
+      "text": "was ja nicht so ein großes Ding wäre. Aber das wird sich dann vermutlich erst zeigen,"
+    },
+    {
+      "start": 792.99,
+      "end": 801.19,
+      "text": "wenn die Barfin ihre Bericht fertiggestellt hat. Oh, da bin ich jetzt gespannt. Also die Barfin"
+    },
+    {
+      "start": 801.19,
+      "end": 805.63,
+      "text": "wird quasi wieder sagen, es ist alles in Ordnung und das Beste in Unternehmen wie bei Wirecard."
+    },
+    {
+      "start": 805.63,
+      "end": 810.23,
+      "text": "Und dann muss ein zweiter Wirtschaftsprühverein, der das dann richtig stellt, oder? So wird"
+    },
+    {
+      "start": 810.23,
+      "end": 818.43,
+      "text": "das dann laufen. Genau wie in 2020. Ernst und Jung, oder? Wenn heuert man da an? Übrigens,"
+    },
+    {
+      "start": 818.55,
+      "end": 822.51,
+      "text": "Bussi gehen raus an die Barfin. Wir sind der beste Podcast. Bussi, Bussi, bitte tun uns"
+    },
+    {
+      "start": 822.51,
+      "end": 830.19,
+      "text": "ich. Schöne Grüße. Genau. Ich habe gelesen, dass CFO ist auch schon draußen bei Geresheimer. Also"
+    },
+    {
+      "start": 830.19,
+      "end": 836.71,
+      "text": "das scheint echt ernst zu sein. Mal gucken, was da rauskommt. Weißt du, da darf man als CFO"
+    },
+    {
+      "start": 836.71,
+      "end": 841.47,
+      "text": "darf man seiner Kreativität nicht mal mal den Lauf lassen. Das ist doch schlimm. Dann"
+    },
+    {
+      "start": 841.47,
+      "end": 847.03,
+      "text": "wird in der Kreativität der Buch schon eingeschränkt. Das finde ich eigentlich schauer. Ja,"
+    },
+    {
+      "start": 847.99,
+      "end": 853.23,
+      "text": "sollten Kreativität fördern. Ja, ich finde ich immer auch. Naja, vielleicht bin ich deshalb im"
+    },
+    {
+      "start": 853.23,
+      "end": 860.31,
+      "text": "russischen Exil. Genau, deswegen bezeichne viele Leute das als Wirecard 2.0. Ich finde,"
+    },
+    {
+      "start": 860.31,
+      "end": 864.55,
+      "text": "es ist ein bisschen übertrieben. Aber mal gucken, was da rauskommt wahrscheinlich. Ja,"
+    },
+    {
+      "start": 864.55,
+      "end": 869.87,
+      "text": "es halt gefühlt, dass zweite Unternehmen seit Wirecard, bei dem die Barfin mal genauer"
+    },
+    {
+      "start": 870.47,
+      "end": 878.23,
+      "text": "drauf geschaut. Davor war es halt gefühlt 30 mal die Deutsche Bank dazwischen. Aber das ist halt,"
+    },
+    {
+      "start": 878.23,
+      "end": 883.07,
+      "text": "ja, also wie gesagt, die Deutsche Bank hat in Frankfurt ein separates Offiz für die Barfin,"
+    },
+    {
+      "start": 883.07,
+      "end": 891.03,
+      "text": "wo sie halt immer hingehen. Nein, wirklich. Ja, im deutschen Banktag, die Berater Offices,"
+    },
+    {
+      "start": 891.03,
+      "end": 899.47,
+      "text": "die bereitgestellt sind, die immer da sind für die Barfin. Natürlich. Macht ja auch Sinn"
+    },
+    {
+      "start": 899.47,
+      "end": 904.91,
+      "text": "irgendwann halt. Siehst du, dort wird die Kreativität des CFOs noch gefördert. Da wird"
+    },
+    {
+      "start": 904.91,
+      "end": 911.35,
+      "text": "sie noch wertgeschätzt, richtig. Ah, gut. Na gut, dann gucken wir mal, was dabei rauskommt"
+    },
+    {
+      "start": 911.35,
+      "end": 918.11,
+      "text": "bei Gehresheimer. Wie viel war jetzt der Dorf, 40%, 38? 30, aber knappe 30. Knappe 30 hatte"
+    },
+    {
+      "start": 918.11,
+      "end": 923.75,
+      "text": "innerhalb der ersten Stunden danach oder Minuten auch schon wieder einen ordentlichen Satz"
+    },
+    {
+      "start": 923.75,
+      "end": 929.75,
+      "text": "wieder zurückgeholt. Die haben halt alle nur gelesen, Gehresheimer und Barfin und dann haben"
+    },
+    {
+      "start": 929.75,
+      "end": 934.55,
+      "text": "alle gedacht, oh nein, das war ja damals bei Wirecard, bei meinen letzten Aktien so. Ich verkaufe"
+    },
+    {
+      "start": 934.55,
+      "end": 939.83,
+      "text": "jetzt noch. Nee, das wird wahrscheinlich wirklich gewesen sein, oder? Ja. Aber ich habe das Gefühl."
+    },
+    {
+      "start": 939.83,
+      "end": 945.87,
+      "text": "Du legst es ja auch gewissermaßen nahe. Man hört generell gar nicht so oft etwas von"
+    },
+    {
+      "start": 945.87,
+      "end": 950.23,
+      "text": "der Barfin in dem Sinne. Und wenn dann mal was kommt, dann könnte ich verstehen, dass es"
+    },
+    {
+      "start": 950.27,
+      "end": 955.35,
+      "text": "da durchaus ziemlich starke Reaktionen gibt. Aber das Erste, was ich mich halt gefragt habe,"
+    },
+    {
+      "start": 955.35,
+      "end": 959.03,
+      "text": "in dem Moment war halt entsprechend, okay, gibt es irgendwie Anhaltspunkte dafür,"
+    },
+    {
+      "start": 959.03,
+      "end": 966.15,
+      "text": "wie viele Umsätze denn nun falsch gepukt sein sollten? Vor allem war der Bericht auch eher"
+    },
+    {
+      "start": 966.15,
+      "end": 973.75,
+      "text": "darüber, dass Umsatzerlöse zu früh erfasst wurden, was zwar gerne einen hohen Unterschied"
+    },
+    {
+      "start": 973.75,
+      "end": 979.27,
+      "text": "ausmachen mag, aber zumindest war hier nicht von Umsatzerlösen die Rede, die nie existiert"
+    },
+    {
+      "start": 979.27,
+      "end": 983.03,
+      "text": "hätten. Und da dachte ich mir schon, ja, es wird wahrscheinlich eine Überreaktion sein."
+    },
+    {
+      "start": 983.03,
+      "end": 986.79,
+      "text": "Okay, das ist auch nochmal wichtig zu unterscheiden. Das geht hier nicht um irgendwelche"
+    },
+    {
+      "start": 986.79,
+      "end": 993.31,
+      "text": "Milliardenbeträgen, die nicht da sind. Ja, sondern halt ganz explizit um Umsatzerlöse,"
+    },
+    {
+      "start": 993.31,
+      "end": 999.03,
+      "text": "die zu früh erfasst wurden. Das ist dann schon ein Unterschied. Ja. Ich kenne mich nicht aus"
+    },
+    {
+      "start": 999.03,
+      "end": 1002.07,
+      "text": "als Buchhalter, aber von daher, ich würde mir auch sagen, das hört sich anders an."
+    },
+    {
+      "start": 1002.07,
+      "end": 1006.99,
+      "text": "Auf jeden Fall überhitzt die Reaktion. Mal gucken, wie es weitergeht. Wollen wir"
+    },
+    {
+      "start": 1006.99,
+      "end": 1014.19,
+      "text": "dann zum nächsten Thema kommen, Pharma-Zölle? Auf jeden Fall. War eingepreist. War eingepreist,"
+    },
+    {
+      "start": 1014.19,
+      "end": 1020.59,
+      "text": "hat am Rad gedreht. Ach Mann, wieso stelle ich mir den Trump mit so einem Jahrmarktrad vor,"
+    },
+    {
+      "start": 1020.59,
+      "end": 1026.23,
+      "text": "wo er sich erstmal rollt und dann sieht er, wie viel Prozent die Zölle ausfallen heute."
+    },
+    {
+      "start": 1026.23,
+      "end": 1034.51,
+      "text": "Wieso bekomme ich das nicht aus meinem Kopf? Legen wir das Meme von Maximus, wo es gibt"
+    },
+    {
+      "start": 1034.51,
+      "end": 1038.47,
+      "text": "ja dieses berühmte Bild, wo er mit dem Schild dasteht, wo zum ersten Mal die Zölle"
+    },
+    {
+      "start": 1038.47,
+      "end": 1042.51,
+      "text": "nicht wurden. Und Maximus macht so ein Meme daraus, wo so drauf steht, ihr werdet erst"
+    },
+    {
+      "start": 1042.51,
+      "end": 1048.43,
+      "text": "mal ordentlich gemolken, Freitag nie wieder grün und dann so die ganzen Prozente. Genau,"
+    },
+    {
+      "start": 1048.43,
+      "end": 1054.95,
+      "text": "Tesla minus 420 Prozent, Intel minus 69 Prozent und so weiter und so fort. Also bestes Meme."
+    },
+    {
+      "start": 1054.95,
+      "end": 1060.03,
+      "text": "Genau so läuft es wieder. Genau so. Aber naja, jetzt mal erst mal. Das hört sich"
+    },
+    {
+      "start": 1060.07,
+      "end": 1066.07,
+      "text": "teilweise richtig heftig an. Es gibt also 100 Prozent. War, wurde jetzt vorgeschlagen auf irgendwelchen"
+    },
+    {
+      "start": 1066.07,
+      "end": 1071.67,
+      "text": "Pharmazeutical Sachen? Das ist schon heftig. Grundsätzlich, ja Trump hat halt am Rad gedreht"
+    },
+    {
+      "start": 1071.67,
+      "end": 1078.47,
+      "text": "und gesagt, ab 1. Oktober wollen wir 100 Prozent Zölle auf Pharmaprodukte erheben mit dem Haken."
+    },
+    {
+      "start": 1078.47,
+      "end": 1084.67,
+      "text": "Und da habe ich geschrieben, erschiebt dadurch eigentlich ein Pre-Taco, dass diese Zölle"
+    },
+    {
+      "start": 1084.67,
+      "end": 1089.55,
+      "text": "ausgesetzt werden für jedes Unternehmen, welches auf US-amerikanischen Boden baut."
+    },
+    {
+      "start": 1089.55,
+      "end": 1095.19,
+      "text": "Baut, ok. Ja, baut und zwar. Es soll auch schon reichen, wenn du einen Bauplan"
+    },
+    {
+      "start": 1095.19,
+      "end": 1101.27,
+      "text": "eingereicht hast. Genau, wenn du einfach nur Plans zu bauen, Pharmacytico Manufacturing Plans,"
+    },
+    {
+      "start": 1101.27,
+      "end": 1105.79,
+      "text": "also wenn du generell auf US-amerikanischen Boden theoretisch vor hast etwas zu produzieren,"
+    },
+    {
+      "start": 1105.79,
+      "end": 1109.71,
+      "text": "dann bist du schon von diesen Zöllen ausgemacht. Also die deutschen Unternehmen sind"
+    },
+    {
+      "start": 1109.71,
+      "end": 1114.71,
+      "text": "eigentlich ausgenommen, weil da reichst du erst mal ein und dann passiert 4 Jahre nix und bis dann"
+    },
+    {
+      "start": 1114.71,
+      "end": 1122.39,
+      "text": "ist der Trump ewig. Das ist ja eigentlich Bulliff für die Deutschen. Ich schaue gerade"
+    },
+    {
+      "start": 1122.39,
+      "end": 1129.63,
+      "text": "Bayer an, ich glaube nicht, dass es Bulliff ist, aber egal. Also was machen die? Keine"
+    },
+    {
+      "start": 1129.63,
+      "end": 1137.51,
+      "text": "Dünge mit, apparently. Ja, also die schauen halt jetzt so nicht gut aus, so seit April."
+    },
+    {
+      "start": 1138.43,
+      "end": 1140.87,
+      "text": "Die Jungen, die schauen seit 3 Jahren nicht gut aus."
+    },
+    {
+      "start": 1140.87,
+      "end": 1148.19,
+      "text": "Ich kann nicht mehr sagen, was der Boden war im Januar. Aber gut, ja, ist egal."
+    },
+    {
+      "start": 1148.19,
+      "end": 1151.79,
+      "text": "Ja, ich weiß nicht, ob das überhaupt was mit den Zahlen zu tun hat."
+    },
+    {
+      "start": 1151.79,
+      "end": 1158.95,
+      "text": "Ja, es war ein kleiner, es war ein saloper Joke. Also ich glaube, wo das wirklich eine"
+    },
+    {
+      "start": 1158.95,
+      "end": 1167.87,
+      "text": "Relevanz hat, ist Eli Lilly vs. Novo Nordisk eventuell. Weil die wollen gerade beide orale"
+    },
+    {
+      "start": 1167.87,
+      "end": 1172.27,
+      "text": "GLP-Wagen-Medikamente auf dem Markt pushen. Die sind, glaube ich, so in den letzten Zügen beide,"
+    },
+    {
+      "start": 1172.27,
+      "end": 1176.71,
+      "text": "was die Studien anbelangt. Das heißt, im Endeffekt nicht mehr abnimmt Spritzen,"
+    },
+    {
+      "start": 1176.71,
+      "end": 1182.59,
+      "text": "sondern abnimmt Pillen zum Runterschlucken. Und da wollte Novo eben auch in die USA rein,"
+    },
+    {
+      "start": 1182.59,
+      "end": 1186.43,
+      "text": "ob sie das jetzt weiter so machen, ist jetzt die Frage, ob sich das noch lohnt,"
+    },
+    {
+      "start": 1186.47,
+      "end": 1189.39,
+      "text": "wenn die Zölle wirklich so kommen. Oder ob sie jetzt vielleicht sagen,"
+    },
+    {
+      "start": 1189.39,
+      "end": 1193.07,
+      "text": "hey, wir starten jetzt eine Produktion in den USA, weil wir wollen da rein."
+    },
+    {
+      "start": 1193.07,
+      "end": 1199.43,
+      "text": "Das ist auf jeden Fall wild. Wenn das von Spritzen zu Pillen gehen würde,"
+    },
+    {
+      "start": 1199.43,
+      "end": 1203.67,
+      "text": "ich glaube, das wäre echt ein Game-Changer. Es gibt es teilweise schon, ja. Ich glaube,"
+    },
+    {
+      "start": 1203.67,
+      "end": 1210.15,
+      "text": "die Hymns verkaufen zum Beispiel auch solche Tabletten. Und man sagt immer so Daumenregel,"
+    },
+    {
+      "start": 1210.15,
+      "end": 1214.27,
+      "text": "ob das jetzt so richtig ist. Sehen wir da hingestellt, aber so die Daumenregel,"
+    },
+    {
+      "start": 1214.27,
+      "end": 1220.99,
+      "text": "du kriegst zwei Drittel des Gewichtsverlustes für ein Drittel des Preises. Also so preisleitungsmäßig"
+    },
+    {
+      "start": 1220.99,
+      "end": 1229.99,
+      "text": "ist das schon ein guter Deal eigentlich. Das kannte ich gar nicht. Okay, krass. Wild, okay. Aber gut,"
+    },
+    {
+      "start": 1229.99,
+      "end": 1233.15,
+      "text": "wir kennen ja Taco. Von daher, ihr habt es ja schon angesprochen. Also von daher wird er"
+    },
+    {
+      "start": 1233.15,
+      "end": 1239.47,
+      "text": "wahrscheinlich auch wieder nichts bei rumkommen. Zumindest wenn jetzt die Kriterien so gering sind,"
+    },
+    {
+      "start": 1239.47,
+      "end": 1244.39,
+      "text": "dass wenn man da irgendwie vor hat, was zu bauen, dass man dann eh gleich ausgenommen wird,"
+    },
+    {
+      "start": 1244.39,
+      "end": 1251.71,
+      "text": "von daher mal gucken, ob das wirklich No-Nord-Disk und so beeinflusst. Aber ja. No-Nord-Disk hat es"
+    },
+    {
+      "start": 1251.71,
+      "end": 1257.11,
+      "text": "erst mal auf den Tag mit minus 2,5 Prozent beeinflusst, wenn man das da aufbinden möchte."
+    },
+    {
+      "start": 1257.11,
+      "end": 1262.95,
+      "text": "Ja gut, das war es ja normale Schwankung oder? Ja, das ist nicht viel, oder? Ja,"
+    },
+    {
+      "start": 1262.95,
+      "end": 1268.87,
+      "text": "was man natürlich auch sehen muss, wenn die ganzen Unternehmen Deutschland ist da auch so"
+    },
+    {
+      "start": 1268.87,
+      "end": 1276.27,
+      "text": "ein bisschen betroffen. Man exportiert letztes Jahr knapp 27 Milliarden Euro an Farmerprodukten"
+    },
+    {
+      "start": 1276.27,
+      "end": 1282.91,
+      "text": "in die USA. Wenn man natürlich angeben muss, dass man da was baut, ob man da jetzt was bauen will"
+    },
+    {
+      "start": 1282.91,
+      "end": 1291.39,
+      "text": "oder nicht, hat das natürlich immer zumal, wo man es baut oder nicht, Investitionskosten. Wenn"
+    },
+    {
+      "start": 1291.39,
+      "end": 1296.19,
+      "text": "man die halt in die USA klatscht, dann hat man die halt in Europa nicht. Das heißt, da wird"
+    },
+    {
+      "start": 1296.19,
+      "end": 1302.63,
+      "text": "auch wieder so ein bisschen was aus der europäischen Wirtschaft an Investitionskapital"
+    },
+    {
+      "start": 1302.63,
+      "end": 1310.07,
+      "text": "rausgenommen und halt in die USA gelegt. Ich denke, das kann man mit den 500 Milliarden zumindest in"
+    },
+    {
+      "start": 1310.07,
+      "end": 1315.23,
+      "text": "Deutschland relativ gut kaschieren. Aber ich weiß jetzt nicht, ob das bei allen Ländern so ist,"
+    },
+    {
+      "start": 1315.75,
+      "end": 1324.07,
+      "text": "weil bei den europäischen Staaten die halt nochmals mehr Farmer produzieren und halt schon so oder so"
+    },
+    {
+      "start": 1324.07,
+      "end": 1332.83,
+      "text": "Mühe haben, Investitionen zu bekommen, weil sie beispielsweise halt ein Defizit fahren und so"
+    },
+    {
+      "start": 1332.83,
+      "end": 1338.71,
+      "text": "auch schon relativ hohe Zinsen auf Staatsanleihen und ähnliches zahlen und Unternehmen, die es"
+    },
+    {
+      "start": 1338.71,
+      "end": 1345.47,
+      "text": "nicht von selbst stemmen können und da auch noch auf, ja, ich sage jetzt mal, gut will von der"
+    },
+    {
+      "start": 1345.47,
+      "end": 1350.31,
+      "text": "Regierung teilweise angesprochen sind für so große Investitionen, dann fällt das halt vielleicht"
+    },
+    {
+      "start": 1350.31,
+      "end": 1358.79,
+      "text": "sogar komplett weg. Okay. Dann kommen wir, oder wer gerne? Nein, tut nur noch eine finale Anmerkung"
+    },
+    {
+      "start": 1358.79,
+      "end": 1363.59,
+      "text": "vielleicht. Also da könnte man jetzt natürlich auch sagen, wo ist denn unsere Antwort drauf,"
+    },
+    {
+      "start": 1363.71,
+      "end": 1369.55,
+      "text": "weil du sagst zwar, okay, es wäre eine Investition aus Europa rausgezogen, aber ja, wir lassen es"
+    },
+    {
+      "start": 1369.55,
+      "end": 1375.71,
+      "text": "halt mit uns machen. So ist es halt einfach. Es kommt jetzt von uns keine Gegenwehr in dem Sinne,"
+    },
+    {
+      "start": 1375.71,
+      "end": 1382.03,
+      "text": "dass wir jetzt beispielsweise auch von US-amerikanischen Unternehmen wie beispielsweise Ila Lilly oder auch"
+    },
+    {
+      "start": 1382.03,
+      "end": 1387.63,
+      "text": "beispielsweise so Softwarekonzernen wie ja, Beispiel Oracle und so weiter irgendwie fordern, dass"
+    },
+    {
+      "start": 1387.67,
+      "end": 1396.59,
+      "text": "du da jetzt ja ähnlich bei uns anfangen zu investieren, etc. Ja, ich meine, was kannst du fahren, was"
+    },
+    {
+      "start": 1396.59,
+      "end": 1401.95,
+      "text": "halt am Anfang nach dem Liberation Day sicherlich so ein bisschen eingepreist wurde ist, dass du halt"
+    },
+    {
+      "start": 1401.95,
+      "end": 1408.91,
+      "text": "versuchst gegen die großen global agierenden Softwareunternehmen zu gehen, beispielsweise Apple,"
+    },
+    {
+      "start": 1408.91,
+      "end": 1414.11,
+      "text": "die europäischen Steuersitz halt immer noch in Irland haben und nicht ganz so viel Steuern"
+    },
+    {
+      "start": 1414.11,
+      "end": 1420.71,
+      "text": "bezahlen, dass man halt die versucht irgendwie zu attackieren und dann politischen Druck zu haben,"
+    },
+    {
+      "start": 1420.71,
+      "end": 1426.75,
+      "text": "um auch potenziell eine Verhandlung zu gehen und das ein bisschen so an wenig auszugleichen,"
+    },
+    {
+      "start": 1426.75,
+      "end": 1432.95,
+      "text": "aber bis jetzt, wenn man sich jetzt so zurückdenkt an Liberation Day, also gewährt hat sich"
+    },
+    {
+      "start": 1432.95,
+      "end": 1438.19,
+      "text": "groß niemand. Ich glaube, die einzigen, die so etwas dagegen gesagt haben, war eigentlich China,"
+    },
+    {
+      "start": 1439.19,
+      "end": 1442.67,
+      "text": "ja, wahrscheinlich auch die einzigen, die wirklich was machen können oder jetzt"
+    },
+    {
+      "start": 1442.67,
+      "end": 1448.31,
+      "text": "man wird gesprochen. Ja, ökonomisch zum einen das zum anderen, um mal gleich auf Bär zu kommen,"
+    },
+    {
+      "start": 1448.31,
+      "end": 1453.15,
+      "text": "das Problem ist ja, es gab ja diese Bewegung buy from you und dergleichen, da haben wir"
+    },
+    {
+      "start": 1453.15,
+      "end": 1459.67,
+      "text": "schon mal drüber gesprochen und der kurze Schluss war im Grunde, ja, also man kann sich zwar"
+    },
+    {
+      "start": 1459.67,
+      "end": 1464.87,
+      "text": "versuchen gegen diese Unternehmen zu wehren, das Problem ist aber, wenn das Produkt halt nicht"
+    },
+    {
+      "start": 1464.91,
+      "end": 1470.23,
+      "text": "von einem Unternehmen aus der EU, aus Deutschland, wie auch immer gestellt werden kann, dann hat"
+    },
+    {
+      "start": 1470.23,
+      "end": 1476.43,
+      "text": "man halt entsprechend überhaupt keinen Boden dafür, weil die Sache ist ja nicht mal unbedingt nur"
+    },
+    {
+      "start": 1476.43,
+      "end": 1480.31,
+      "text": "ökonomisch zu sehen, sondern halt auch einfach davon, ja, es gibt halt keine entsprechende"
+    },
+    {
+      "start": 1480.31,
+      "end": 1486.07,
+      "text": "Alternative. Richtig, ja, stimm mich voll zu. Da würde ich halt mein persönliches Fazit ist,"
+    },
+    {
+      "start": 1486.07,
+      "end": 1492.91,
+      "text": "weil die USA sitzt am längeren Hebel. Ja, aber halt auch nur, solange man sich im"
+    },
+    {
+      "start": 1492.95,
+      "end": 1498.47,
+      "text": "Einzelnen nichts getraut dagegen zu agieren, sag ich jetzt mal, weil die können halt nicht mit"
+    },
+    {
+      "start": 1498.47,
+      "end": 1504.19,
+      "text": "30 Parteien gleichzeitig verhandeln, die können das schon, aber ja, dann laufen die Verhandlungen"
+    },
+    {
+      "start": 1504.19,
+      "end": 1508.55,
+      "text": "vielleicht nicht so gut. Aber wenn du halt nur einen Outlier hast, sag ich jetzt mal,"
+    },
+    {
+      "start": 1508.55,
+      "end": 1513.71,
+      "text": "dann wird sich halt auf den fokussiert und dann wird der abgestraft. Also wenn man da..."
+    },
+    {
+      "start": 1513.71,
+      "end": 1520.11,
+      "text": "Das ist die Art of the deal in Frage von Trump. Er verhandelt alleine mit 30 Großmächten."
+    },
+    {
+      "start": 1520.43,
+      "end": 1526.39,
+      "text": "Nee, selbstverständlich nicht. Also das hat er auch schon 7 Kriege beendet und 57 Prozent, das hat er"
+    },
+    {
+      "start": 1526.39,
+      "end": 1532.15,
+      "text": "letztens gepostet, 57 Prozent der Amerikaner mögen ihn als Präsidenten. Und er hatte mit dem"
+    },
+    {
+      "start": 1532.15,
+      "end": 1536.35,
+      "text": "Intel-Deal innerhalb von zwei Wochen 20 Prozent drin, Dieter, also Outlier von Tutor, uns alle"
+    },
+    {
+      "start": 1536.35,
+      "end": 1541.71,
+      "text": "auch noch. Das sowieso, ja, das kann doch nicht. Das ist definitiv sogar besser als Warren Buffett."
+    },
+    {
+      "start": 1541.71,
+      "end": 1549.23,
+      "text": "Ja, alle von den Jungs in USA, die da in der Regierung sitzen haben,"
+    },
+    {
+      "start": 1549.35,
+      "end": 1553.87,
+      "text": "statistisch eine Besse Info vor uns als Buffett. Ich habe da mir mal die Liste angeschaut,"
+    },
+    {
+      "start": 1553.87,
+      "end": 1560.75,
+      "text": "also da hat das teilweise 130 Prozent drin. Moff, Trump ist am besten. Das muss man festgehalten"
+    },
+    {
+      "start": 1560.75,
+      "end": 1566.19,
+      "text": "haben. So, nach Trumpischer Darstellung, Trump ist, ich habe ihn damals in allem der Beste."
+    },
+    {
+      "start": 1566.19,
+      "end": 1571.11,
+      "text": "Und deswegen, auch hier muss er der Beste sein. Jetzt haben wir doch eine gute Überleitung zum"
+    },
+    {
+      "start": 1571.11,
+      "end": 1575.23,
+      "text": "nächsten Thema und zwar dem US Government Shutdown, unterschätzt der Markt hier ein"
+    },
+    {
+      "start": 1575.23,
+      "end": 1581.55,
+      "text": "potenzielles Risiko oder einfach so absichtlich gemacht, oder? Natürlich. Sehr gut. Sehr gut."
+    },
+    {
+      "start": 1581.55,
+      "end": 1586.63,
+      "text": "Genau, wie sieht es damit aus? Wird es wieder Zeit für ein Shutdown? Ja, das müssen wir"
+    },
+    {
+      "start": 1586.63,
+      "end": 1593.11,
+      "text": "jetzt diesmal aussehen. Ja, also der Shutdown ist literally eminent, also dem kannst du"
+    },
+    {
+      "start": 1593.11,
+      "end": 1599.07,
+      "text": "nahezu nicht mehr aus dem Weg gehen. Der wird früher oder später kommen,"
+    },
+    {
+      "start": 1599.07,
+      "end": 1604.23,
+      "text": "wahrscheinlich schon relativ bald. Und es wird so Inzern gemunkeln,"
+    },
+    {
+      "start": 1604.23,
+      "end": 1612.79,
+      "text": "wenn du den Shutdown hast, dann müssen die ganzen Beamten eigentlich in den unbezahlten Urlaub"
+    },
+    {
+      "start": 1612.79,
+      "end": 1621.67,
+      "text": "gehen, dass in vielen, vielen einzelnen Instituten, die vom Government bezahlt werden, wohl im"
+    },
+    {
+      "start": 1621.67,
+      "end": 1629.31,
+      "text": "H.A. schon Listen geführt werden von wem man dann zurückbringen wird und wie nicht. Also da"
+    },
+    {
+      "start": 1629.35,
+      "end": 1637.11,
+      "text": "scheint es schon ordentlich was in Planung zu sein, aber also dem Marktpreis bis jetzt noch gar nicht"
+    },
+    {
+      "start": 1637.11,
+      "end": 1645.63,
+      "text": "sein von sowas, zumal die letzten vier Government Shutdowns halt ein riesiges Non-Event waren. Da"
+    },
+    {
+      "start": 1645.63,
+      "end": 1650.27,
+      "text": "gab es drei Monate vor ein Berichterstattung, oh nein, oh nein, der Government Shutdown kommt"
+    },
+    {
+      "start": 1650.27,
+      "end": 1655.23,
+      "text": "und dann kam der und nach zwei Tagen ist es vorbei, wir machen jetzt nochmal mehr Schulden."
+    },
+    {
+      "start": 1656.19,
+      "end": 1661.55,
+      "text": "Ich meine im Grunde läuft es ja in der Regel auch darauf hinaus. Die Sache ist hier diesmal allerdings"
+    },
+    {
+      "start": 1661.55,
+      "end": 1667.27,
+      "text": "anders als vielleicht vor wann auch immer, dass wir diesmal auch tatsächlich in einer"
+    },
+    {
+      "start": 1667.27,
+      "end": 1672.47,
+      "text": "ökonomischen Zwickmühle stecken. Wenn man alles wegschneidet, was dort auch Finanzdaten"
+    },
+    {
+      "start": 1672.47,
+      "end": 1676.67,
+      "text": "aus dem Inland berichtet, dann könnte es tatsächlich, falls dieser Shutdown länger"
+    },
+    {
+      "start": 1676.67,
+      "end": 1680.75,
+      "text": "fristig anhalten sollte, sein, dass die Fed nicht mehr ordentlich darauf reagieren kann,"
+    },
+    {
+      "start": 1680.75,
+      "end": 1685.91,
+      "text": "was im Land passiert. Weil diese, sag ich mal unwichtigen oder nicht essentiellen"
+    },
+    {
+      "start": 1685.91,
+      "end": 1690.19,
+      "text": "Stellen sind dann entsprechende weg und darunter kann unter anderem dann auch die Berichterstattung"
+    },
+    {
+      "start": 1690.19,
+      "end": 1696.59,
+      "text": "über Finanzdaten im Inland fallen. Ja, letztes Mal gab es ja so ein Riesending mit"
+    },
+    {
+      "start": 1696.59,
+      "end": 1701.63,
+      "text": "den Rollover-Kosten von der Frau Yellen, die sie ausgeben muss während des Shutdowns,"
+    },
+    {
+      "start": 1701.63,
+      "end": 1707.87,
+      "text": "das heißt nicht, ob wir das nochmal sehen, vermutlich nicht. Aber die Frau Yellen weiß"
+    },
+    {
+      "start": 1707.95,
+      "end": 1714.03,
+      "text": "sich nur so viel, dass sie gesagt hat, Inflation ist transitory. Inflation ist immer transitory,"
+    },
+    {
+      "start": 1714.03,
+      "end": 1721.39,
+      "text": "das musst du noch lernen. Das hat schon Jerome gesagt. Na gut, dann mal gucken, wann es so"
+    },
+    {
+      "start": 1721.39,
+      "end": 1728.99,
+      "text": "weit wird und was wird. Vor allem was wird. Was wird? Was wird, genau. Kommen wir zum"
+    },
+    {
+      "start": 1728.99,
+      "end": 1736.19,
+      "text": "nächsten Thema. US-PCE-Data ist rausgekommen. Moeuf, das ist wahrscheinlich wieder dein Thema,"
+    },
+    {
+      "start": 1736.19,
+      "end": 1742.19,
+      "text": "oder? Ich glaube, das ist tatsächlich Alfas-Thema heute. Ernst? Ja, ich habe Moeuf ziemlich,"
+    },
+    {
+      "start": 1742.19,
+      "end": 1745.67,
+      "text": "also so ein paar Vorschläge gemacht, weil er meinte, dass er nichts für die Agenda findet."
+    },
+    {
+      "start": 1745.67,
+      "end": 1750.83,
+      "text": "Mhm. Also US-PCE war tatsächlich von mir, so nicht heißen, dass ich mich groß dazu informiert habe."
+    },
+    {
+      "start": 1750.83,
+      "end": 1757.15,
+      "text": "Nein, also. Perfekt, Qualität im Podcast ist da. Entspanitätsoffensive, sehr gut."
+    },
+    {
+      "start": 1757.15,
+      "end": 1764.07,
+      "text": "Die Kurzversion ist US-PCE ist gewissermaßen der Light-Indicator, wenn man so will,"
+    },
+    {
+      "start": 1764.15,
+      "end": 1769.35,
+      "text": "beziehungsweise der Light-Index für Inflation in den US, beziehungsweise das, woran sich die FED am"
+    },
+    {
+      "start": 1769.35,
+      "end": 1775.91,
+      "text": "meisten misst. Und kurzum kam, glaube ich, 2,7 Prozent über den letzten Berichtszeitraum raus,"
+    },
+    {
+      "start": 1775.91,
+      "end": 1783.87,
+      "text": "was genau auf den Erwartungen lag. Entsprechend kam aus einigen Stellen dann die Annahme. Nun hat"
+    },
+    {
+      "start": 1783.87,
+      "end": 1791.67,
+      "text": "die FED ja eigentlich, wenn das in den Erwartungen liegt, sofern diese gut sind, eigentlich keine"
+    },
+    {
+      "start": 1791.67,
+      "end": 1796.95,
+      "text": "Barriere mehr, beziehungsweise keine so große Barriere mehr, um sich zu entscheiden, die Zinsen"
+    },
+    {
+      "start": 1796.95,
+      "end": 1803.35,
+      "text": "weiter zu senken. Weil die Inflation mehr und mehr Richtung sich mehr und mehr stabilisiert. Man"
+    },
+    {
+      "start": 1803.35,
+      "end": 1807.39,
+      "text": "kann ja jetzt leider nicht mehr sagen, sie trendet Richtung 2 Prozent, was ja eigentlich ihr Ziel"
+    },
+    {
+      "start": 1807.39,
+      "end": 1812.35,
+      "text": "ist. Wobei sie da, also da korrigier mich da, wenn ich da jetzt falsch liege, aber die FED"
+    },
+    {
+      "start": 1812.35,
+      "end": 1817.95,
+      "text": "orientiert sich da immer an den CPI, Consumer Price Index. Und das ist jetzt der PCI, das ist"
+    },
+    {
+      "start": 1818.71,
+      "end": 1825.91,
+      "text": "der, wie heißt, Consumer Expandager Index, Product Consumer Expandager Index oder so. Das ist ja"
+    },
+    {
+      "start": 1825.91,
+      "end": 1831.03,
+      "text": "nicht genau dasselbe, wenn ich mich nicht irre. Nee, das ist was anderes auf jeden Fall. Ist ein"
+    },
+    {
+      "start": 1831.03,
+      "end": 1837.19,
+      "text": "anderer Korb, ein anderer Warnkorb auch. Also ich glaube der PCI ist das realistischere, was im"
+    },
+    {
+      "start": 1837.19,
+      "end": 1841.11,
+      "text": "Endeffekt bei den Bürgern ankommt, aber die FED orientiert sich immer am CPI mehr oder"
+    },
+    {
+      "start": 1841.11,
+      "end": 1844.67,
+      "text": "minder. Genau. So wie ich das verstanden habe, wie ich sage, ich habe jetzt keinen Plan"
+    },
+    {
+      "start": 1844.67,
+      "end": 1850.79,
+      "text": "davon, ist der PCI erlässt mehr Substitute im Warnkorb zu, dass du irgendwie anders tauschen"
+    },
+    {
+      "start": 1850.79,
+      "end": 1855.11,
+      "text": "kannst. Aber wie gesagt, ich lehne mich jetzt hier sehr weit aus dem Fenster. Es ist auf jeden Fall"
+    },
+    {
+      "start": 1855.11,
+      "end": 1861.51,
+      "text": "was anderes. Auf jeden Fall habe ich vom PCI die Historie offen dieses Jahr. Also wir waren,"
+    },
+    {
+      "start": 1861.51,
+      "end": 1869.39,
+      "text": "der Tiefpunkt dieses Jahr war am 30. Mai, da waren wir bei 2,1 Prozent, im Juni bei 2,3 und"
+    },
+    {
+      "start": 1869.39,
+      "end": 1874.67,
+      "text": "jetzt sind wir bei 2,7 Prozent. Also der Trend ist eigentlich nicht cool. Also der Trend ist eigentlich"
+    },
+    {
+      "start": 1874.67,
+      "end": 1881.91,
+      "text": "schon, es wird teurer im Endeffekt für den Verbraucher. Okay. Vielleicht noch mal so kurz zur"
+    },
+    {
+      "start": 1881.91,
+      "end": 1889.43,
+      "text": "Erwärtung, was genau ist der PCI und was ist das CPI? Der CPI ist der Consumer Price Index,"
+    },
+    {
+      "start": 1889.43,
+      "end": 1899.11,
+      "text": "während der PCI der Personal Consumption Expansion Index ist und der wird tatsächlich von der FED"
+    },
+    {
+      "start": 1899.95,
+      "end": 1909.75,
+      "text": "als das Go-to Index genommen, wenn es um die Wirtschaftsdaten geht. Einfach nur, weil du da ein"
+    },
+    {
+      "start": 1909.75,
+      "end": 1915.87,
+      "text": "breiteres Spektrum an Ausgaben drin hast, dass du beispielsweise auch Ausgaben von Non-profits"
+    },
+    {
+      "start": 1915.87,
+      "end": 1923.55,
+      "text": "bei und du kannst Änderung im Konsumverhalten viel, viel besser berücksichtigen, weil du"
+    },
+    {
+      "start": 1923.55,
+      "end": 1931.55,
+      "text": "da halt keine Rente und die Fixkosten weniger abgebildet hast und du dementsprechend einen"
+    },
+    {
+      "start": 1931.55,
+      "end": 1940.79,
+      "text": "höheren Unterschied siehst, wenn das Spending bei Sachen runter oder hoch geht, die man jetzt"
+    },
+    {
+      "start": 1940.79,
+      "end": 1951.67,
+      "text": "braucht und bei Sachen, die man zum Leben braucht im CPI in dem Fall. Okay. Unsätzlich kann"
+    },
+    {
+      "start": 1951.67,
+      "end": 1957.15,
+      "text": "man sagen, CPI ist sozusagen die klassische Kennziffer und PCI ist im Grunde ein deutlich"
+    },
+    {
+      "start": 1957.15,
+      "end": 1962.35,
+      "text": "breiterer Warenkorb, der dann auch Dienstleistungen, also Veränderungen beispielsweise in den"
+    },
+    {
+      "start": 1962.35,
+      "end": 1966.59,
+      "text": "Dienstleistungen mit eingerechnet, die auch vom Staat übernommen werden können oder dergleichen."
+    },
+    {
+      "start": 1966.59,
+      "end": 1971.59,
+      "text": "Also kannst du dir vorstellen, dass beispielsweise Gesundheitsausgaben, die von Versicherung oder"
+    },
+    {
+      "start": 1971.59,
+      "end": 1977.47,
+      "text": "dergleichen bezahlt werden, die sind beim PCI jetzt auch mit dabei? Genau. Okay. Da haben wir"
+    },
+    {
+      "start": 1977.47,
+      "end": 1984.99,
+      "text": "das geklärt. Wild. Okay. Das heißt, keine neuen Zinssenkungen mehr. Doch sicher. Ja. Der gute Mann"
+    },
+    {
+      "start": 1984.99,
+      "end": 1991.23,
+      "text": "von der, der, der eine Mann von ... Nee, der war bei 15 Zinssenkungen, die nächsten 15"
+    },
+    {
+      "start": 1991.23,
+      "end": 1996.39,
+      "text": "Zinssenkungen, 25 Basispunkte, oder? Okay. Weißt du ja, du hast letztens vom Dotplot gesprochen,"
+    },
+    {
+      "start": 1996.39,
+      "end": 2001.71,
+      "text": "ist so ein ziemlich integrales Problem, das Dotplot, das das eigentlich darstellen soll,"
+    },
+    {
+      "start": 2001.75,
+      "end": 2007.23,
+      "text": "wie sich jedes jeweilige Mitglied vorstellt innerhalb von, ich meine, zwei Jahren waren es,"
+    },
+    {
+      "start": 2007.23,
+      "end": 2014.11,
+      "text": "wieder auf die Zieldate von zwei Prozent zu kommen? Das ist so etwas, das mir letztens so durch den"
+    },
+    {
+      "start": 2014.11,
+      "end": 2017.95,
+      "text": "Kopf ging. Das habe ich glaube ich so irgendwo überlesen, aber ich weiß nicht, ob das stimmt."
+    },
+    {
+      "start": 2017.95,
+      "end": 2022.75,
+      "text": "Ja, nicht nur auf die zwei Prozent zu kommen, sondern generell Notenpolitische"
+    },
+    {
+      "start": 2022.75,
+      "end": 2027.07,
+      "text": "Aufwandungen. Also da ist der Arbeitsmarkt auch drin. Also basically, wenn jetzt die"
+    },
+    {
+      "start": 2027.07,
+      "end": 2032.59,
+      "text": "nächsten zwei Jahre alles gleich bleiben würde, dann würde man das tun. So würde ich das jetzt"
+    },
+    {
+      "start": 2032.59,
+      "end": 2038.23,
+      "text": "verstehen. Wenn man jetzt keine neuen Datenlage bekommen würde, dann wären das die nächsten"
+    },
+    {
+      "start": 2038.23,
+      "end": 2044.15,
+      "text": "Schritte. Also so was die Projectory wäre, wenn sich nicht verändert. Die können ja auch nicht"
+    },
+    {
+      "start": 2044.15,
+      "end": 2049.47,
+      "text": "in die Zukunft sehen. Ja, ja. Also wenn wir den Government-Shutdown haben die nächsten zwei"
+    },
+    {
+      "start": 2049.47,
+      "end": 2055.39,
+      "text": "Jahre, dann wissen wir, was passiert. Nee, dann ist das nämlich sehr akkurat. Dann bekommen wir"
+    },
+    {
+      "start": 2055.39,
+      "end": 2062.11,
+      "text": "keine Daten, dann passiert genau das. Ja, 200 Basispunkte, ab geht's. Das wäre, das ist nie, nie,"
+    },
+    {
+      "start": 2062.11,
+      "end": 2067.95,
+      "text": "das wäre eigentlich genial dieser Government-Shutdown. Nicht wahr? Finde ich nämlich auch. Du musst"
+    },
+    {
+      "start": 2067.95,
+      "end": 2073.39,
+      "text": "überlegen, Trump hatte das Wahlversprechen, dass die Inflation bekämpft, wenn man die darstellt."
+    },
+    {
+      "start": 2073.39,
+      "end": 2083.47,
+      "text": "Aus den Augen, aus dem Sinn. Inflation wäre bei Null, ne? Also wir haben die Inflation"
+    },
+    {
+      "start": 2083.47,
+      "end": 2087.87,
+      "text": "einfach abgeschafft. Ich sollte eigentlich wirklich in die Politik gehen. Ich glaube,"
+    },
+    {
+      "start": 2087.87,
+      "end": 2092.75,
+      "text": "ich habe dann ein Händchen für. Meine Schlimme ist, unsere eigene Partei aufmachen. Oh nein,"
+    },
+    {
+      "start": 2092.75,
+      "end": 2102.55,
+      "text": "oh nein. Nein, das geht wieder los. Nein. Die Hepler-Partei. Die Hepler-Partei. Oh Gott."
+    },
+    {
+      "start": 2102.55,
+      "end": 2110.35,
+      "text": "Wie werdet euch noch hier dran erinnern? Ja, na gut. Wild auf jeden Fall. Das heißt,"
+    },
+    {
+      "start": 2110.35,
+      "end": 2117.43,
+      "text": "Zinssenkungen, ja, weiter noch. Und die PC-Data eigentlich sagt, wir brauchen keine mehr. Na gut."
+    },
+    {
+      "start": 2117.43,
+      "end": 2121.15,
+      "text": "Ja, brauchen keine, aber haben ist immer besser, oder? Haben ist immer besser als brauchen,"
+    },
+    {
+      "start": 2121.15,
+      "end": 2127.39,
+      "text": "genau, von daher nach der Logik. Sehr gut. Dann kommen wir zum Tiktok-Deal. Ich habe das gar"
+    },
+    {
+      "start": 2127.39,
+      "end": 2130.75,
+      "text": "nicht verfolgt tatsächlich. Ich habe nur mitgekriegt, es gibt anscheinend ein Tiktok-Deal"
+    },
+    {
+      "start": 2130.75,
+      "end": 2136.03,
+      "text": "jetzt. Das wird wahrscheinlich sehr viele Leute freuen in den USA. Weiß jemand mehr"
+    },
+    {
+      "start": 2136.03,
+      "end": 2142.95,
+      "text": "davon? Ja, den gab es vor zwei Wochen schon, aber jetzt um sich die Anteile noch mal so ein"
+    },
+    {
+      "start": 2142.95,
+      "end": 2147.11,
+      "text": "bisschen um zwei, drei Prozent verschoben und die Frist wurde so ein bisschen verlängert."
+    },
+    {
+      "start": 2147.11,
+      "end": 2152.19,
+      "text": "Okay. Ist ja eigentlich bei Trump Dauer-Thema. Das war ja auch schon während seiner ersten Amtszeit"
+    },
+    {
+      "start": 2152.19,
+      "end": 2155.71,
+      "text": "so, glaube ich, oder? Ja, ich glaube, das ist einfach ein gutes Thema, dass man so pushen kann,"
+    },
+    {
+      "start": 2155.71,
+      "end": 2159.51,
+      "text": "oder? So irgendwie gefühlt ist das so ein Nichtsbürger, aber eigentlich kann man da"
+    },
+    {
+      "start": 2159.51,
+      "end": 2163.91,
+      "text": "schon was machen. Also, ich glaube, das nimmt immer sehr gern her, das Thema. Ja,"
+    },
+    {
+      "start": 2163.95,
+      "end": 2171.03,
+      "text": "ja. Du hast halt, ja, kannst halt die jungen Leute damit zumindest catching. Ja,"
+    },
+    {
+      "start": 2171.03,
+      "end": 2176.07,
+      "text": "da macht das schon ganz klug gemälich zu sein. Aber gut, ja. Aber ich muss auch sagen, also"
+    },
+    {
+      "start": 2176.07,
+      "end": 2182.95,
+      "text": "jetzt der US-Weißpräsident, J.D. Weiß, ist jetzt noch rausgekommen und zwar wird Tiktok-US auf"
+    },
+    {
+      "start": 2182.95,
+      "end": 2190.19,
+      "text": "14 Milliarden US oder bewertet. Das klingt schon verdammt billig. Was günstig. Also,"
+    },
+    {
+      "start": 2190.19,
+      "end": 2196.35,
+      "text": "ich hatte mal was von 100 Milliarden im Kopf. Und ich meine, Beidens sind so 300 Milliarden."
+    },
+    {
+      "start": 2196.35,
+      "end": 2203.87,
+      "text": "Ja, also 14 Milliarden klingt da schon billig, ne? Also würde ich gerne nehmen. Wie gesagt,"
+    },
+    {
+      "start": 2203.87,
+      "end": 2210.67,
+      "text": "das war in etwa der 2,6 Prozent Drawdown von SAP. Und wenn du vergleichst 2,6 Prozent von SAP"
+    },
+    {
+      "start": 2210.67,
+      "end": 2216.87,
+      "text": "oder komplett Tiktok-US, dann würde ich halt schon Tiktok-US nehmen. Also, das ist im"
+    },
+    {
+      "start": 2216.91,
+      "end": 2222.39,
+      "text": "Endeffekt ein totales Slowball, das ist angeboten. Also z.B. Wet Bush hat Tiktok mal auf 100 Milliarden"
+    },
+    {
+      "start": 2222.39,
+      "end": 2227.71,
+      "text": "geschätzt. Ja, dann hatte ich das noch im Kopf. Das ist ja eigentlich ähnlich wie wenn Perplexity"
+    },
+    {
+      "start": 2227.71,
+      "end": 2234.71,
+      "text": "rauskommt und sagen, die wollen Google Chrome kaufen. Dann das gleiche. Ja, die USA kauft"
+    },
+    {
+      "start": 2234.71,
+      "end": 2243.99,
+      "text": "Tiktok und die Mexikaner werden dafür bezahlen. Geil. Ich habe gesagt, du sollst hier die"
+    },
+    {
+      "start": 2243.99,
+      "end": 2252.99,
+      "text": "Wahlversprechen der Hebelpartei nicht öffentlich ernennen. Ach so, ja. Oh Mann. Sonst gibt es in"
+    },
+    {
+      "start": 2252.99,
+      "end": 2258.71,
+      "text": "Deutschland nicht so ein, dass du für Parteiaufsicht oder sowas. Sonst müssen wir uns da noch anmelden."
+    },
+    {
+      "start": 2258.71,
+      "end": 2263.91,
+      "text": "Boah, das ist eine gute Frage. Ich glaube damit muss man sich irgendwie anmelden, wenn man so"
+    },
+    {
+      "start": 2263.91,
+      "end": 2271.91,
+      "text": "Scheiße erzählt wie wir. Warte mal. Chaggipiti. Wie gründe ich in Deutschland? Nein, nein, nein."
+    },
+    {
+      "start": 2271.91,
+      "end": 2281.91,
+      "text": "Das war mir jetzt nicht geternst, wenn Chaggipiti gefragt wird. Prakti Europäische KI. Wie heißt"
+    },
+    {
+      "start": 2281.91,
+      "end": 2288.31,
+      "text": "die nochmal? Lichett. Lichett? Ja, genau Lichett. Da muss ich nochmal kurz französisch lernen."
+    },
+    {
+      "start": 2288.31,
+      "end": 2298.87,
+      "text": "Schritt für Schritt Checkliste. Ja, okay, schaue ich mir später an. Okay, gut. Danke dafür. Haben wir"
+    },
+    {
+      "start": 2298.87,
+      "end": 2302.51,
+      "text": "sonst noch Themen? Wir sind durch, Leute. Aber das gibt es doch nicht. Wir sind durch. Wir haben"
+    },
+    {
+      "start": 2302.51,
+      "end": 2308.99,
+      "text": "eine Stunde schon. Ja, wir sind durch. Also ja, es ist kein Lange offensiv. Ja, es gab dann"
+    },
+    {
+      "start": 2308.99,
+      "end": 2316.43,
+      "text": "auch so noch ein kleines Ding mit Quantum Computing, das ich im Kopf hatte. Wir hatten,"
+    },
+    {
+      "start": 2316.43,
+      "end": 2325.87,
+      "text": "warte mal, wir sind nicht durch. UBS. Ja, stimmt, UBS. Die Schweizer kommen. Noch sind sie Schweizer."
+    },
+    {
+      "start": 2325.87,
+      "end": 2332.39,
+      "text": "Also es gab tatsächlich so letzten zwei, drei Wochen so ein bisschen die Gerüchte, dass die UBS"
+    },
+    {
+      "start": 2332.39,
+      "end": 2340.67,
+      "text": "vielleicht nicht mehr so lange in der Schweiz bleiben will und zwar ist der Konflikt vor allem"
+    },
+    {
+      "start": 2340.67,
+      "end": 2347.27,
+      "text": "wegen einem Gesetzentwurf, der die UBS dazu zwingen würde, ihre Kapitalreserven deutlich zu"
+    },
+    {
+      "start": 2347.27,
+      "end": 2356.71,
+      "text": "erhöhen. Ja, deshalb will man das ganze vielleicht richtigen USA verschiffen, denn die Schweizer"
+    },
+    {
+      "start": 2356.71,
+      "end": 2363.63,
+      "text": "Regierung will von der UBS verlangen, dass du einen zusätzlichen Kapitalpuffer auf bis zu"
+    },
+    {
+      "start": 2363.63,
+      "end": 2372.75,
+      "text": "26 Mio. Dollar aufzubauen. Das hat tatsächlich Gründe, die man bereits seit der Übernahme der"
+    },
+    {
+      "start": 2372.75,
+      "end": 2378.15,
+      "text": "Credit Suisse zumindest so ein bisschen in der Schweizer Politik besprochen hatte. Und zwar,"
+    },
+    {
+      "start": 2378.15,
+      "end": 2386.11,
+      "text": "die UBS war halt seit 2000, 2000 da schon zu big zu fällen. Also die war zu groß, um"
+    },
+    {
+      "start": 2386.15,
+      "end": 2393.75,
+      "text": "dazu gehen. Die Frage ist, die UBS ist seit der Übernahme der Credit Suisse wirklich riesig und"
+    },
+    {
+      "start": 2393.75,
+      "end": 2401.03,
+      "text": "ist vielleicht nicht mehr zu big to fail, sondern zu groß und gerettet zu werden, weil die halt"
+    },
+    {
+      "start": 2401.03,
+      "end": 2406.43,
+      "text": "wirklich so, so viele Assets verwaltet und die Schweiz zwar durchaus ein reiches Landes,"
+    },
+    {
+      "start": 2406.43,
+      "end": 2414.35,
+      "text": "aber kein großes. Und wenn man jetzt im Notfall so einen riesen Finanzinstitut retten müsste,"
+    },
+    {
+      "start": 2414.47,
+      "end": 2418.99,
+      "text": "wenn alles, alles titan hochgeht, ob man das überhaupt noch kann. Und wenn man das nicht"
+    },
+    {
+      "start": 2418.99,
+      "end": 2428.03,
+      "text": "kann und die einen Weg gerettet muss, dann hast du 2008. Und das man versucht, man halt zusätzliche"
+    },
+    {
+      "start": 2428.03,
+      "end": 2434.03,
+      "text": "Sicherheitsmaßnahmen einzupauen, beispielsweise diesen größeren Kapitalpuffer, dass das auf"
+    },
+    {
+      "start": 2434.03,
+      "end": 2440.47,
+      "text": "jeden Fall nicht passiert, dass die UBS gerettet werden müsse und versucht damit so dem Ganzen"
+    },
+    {
+      "start": 2441.39,
+      "end": 2448.75,
+      "text": "ein bisschen zu umgehen. Es gab da auch von UBS-Chef, der hat bereits eine Delegation in die USA"
+    },
+    {
+      "start": 2448.75,
+      "end": 2457.71,
+      "text": "geschickt und hat versucht, einen potentiellen Umsug auszuloten. Man könnte das natürlich machen,"
+    },
+    {
+      "start": 2457.71,
+      "end": 2466.35,
+      "text": "indem die UBS ein etwas kleineres amerikanische Institut übernimmt oder damit merged und"
+    },
+    {
+      "start": 2466.35,
+      "end": 2474.19,
+      "text": "dann den Firmenhauptsitz dort hinverschiebt. Also die Standard-Experience von jedem MS-Wähler,"
+    },
+    {
+      "start": 2474.19,
+      "end": 2480.79,
+      "text": "der auf Ai, der auf Margarine unterwegs ist, der Broker will, dass man mehr ein Kapitalreserven"
+    },
+    {
+      "start": 2480.79,
+      "end": 2486.15,
+      "text": "aufbaut. Kann man das so zusammenfassen? Also wir können uns eigentlich abschreiben,"
+    },
+    {
+      "start": 2486.15,
+      "end": 2493.83,
+      "text": "einfach in den US eigene Firma übernehmen und das ganze defft dann in den USA aufloten,"
+    },
+    {
+      "start": 2493.83,
+      "end": 2499.83,
+      "text": "weil da die Zinsen sind dann nicht mal günstiger. Man dreht sich weg vom Heimatmarkt, schön in die"
+    },
+    {
+      "start": 2499.83,
+      "end": 2506.71,
+      "text": "USA und dann passt alles. Kann man jetzt eigentlich Bauanträge in der USA flippen? Also wenn ich"
+    },
+    {
+      "start": 2506.71,
+      "end": 2513.87,
+      "text": "jetzt ein genehmigtes Bauvorhaben habe in der USA, kann ich das dann an europäische Farmerkonzerne"
+    },
+    {
+      "start": 2513.87,
+      "end": 2519.15,
+      "text": "flippen? Boah, jetzt fängt der an zu kochen. Aber es muss ja auch für die Produktion von"
+    },
+    {
+      "start": 2519.15,
+      "end": 2529.71,
+      "text": "Farmer Sachen sein. Ja, ich sage einfach, ich mache abnehmen Pillen. Yeah. Trust me, bro. Ja,"
+    },
+    {
+      "start": 2529.71,
+      "end": 2533.71,
+      "text": "vielleicht, weil die müssen ja relativ schnell agieren. Die haben jetzt noch, was haben die noch?"
+    },
+    {
+      "start": 2533.71,
+      "end": 2544.43,
+      "text": "Drei Tage, vier Tage? Oh, das heißt, man kann die Zero Day to Expiry für das Sprit. Ja, genau."
+    },
+    {
+      "start": 2545.43,
+      "end": 2552.63,
+      "text": "Ja, kannst ja mal was versuchen. Du musst einfach mal irgendwie die Nouveau Nordes"
+    },
+    {
+      "start": 2552.63,
+      "end": 2559.75,
+      "text": "kann oder so und sagst, ob die mal einen Produktionsstandort kaufen wollen in einem"
+    },
+    {
+      "start": 2559.75,
+      "end": 2564.71,
+      "text": "amerikanischen Futter oder so in der Garage. Hat die Orochenhaut irgendwie gesagt, es gibt"
+    },
+    {
+      "start": 2564.71,
+      "end": 2570.11,
+      "text": "eine Mindestanforderung an, was bei sich, Fläche, die man da bebauen muss? Nee,"
+    },
+    {
+      "start": 2570.11,
+      "end": 2574.51,
+      "text": "oder? Das kann auch ein Späti sein, oder? Ich glaube, die haben nicht anders gedacht. In"
+    },
+    {
+      "start": 2574.51,
+      "end": 2579.19,
+      "text": "einem Post auf Wahrheitssozial steht jedenfalls nichts. Also, wenn ich sage, ich mache ein Späti"
+    },
+    {
+      "start": 2579.19,
+      "end": 2585.39,
+      "text": "für abnehmen Pillen, dann geht das schick, oder? Späti für. Also, da muss sie dort produzieren."
+    },
+    {
+      "start": 2585.39,
+      "end": 2590.79,
+      "text": "Deswegen, Späti würde nicht funktionieren. Ist ja ein Manufacturing Plant. Genau. Das"
+    },
+    {
+      "start": 2590.79,
+      "end": 2595.71,
+      "text": "ist ja Hymns der Späti. Ja, stimmt. Mach's irgendwie, kannst du einfach Verpackung produzieren,"
+    },
+    {
+      "start": 2595.71,
+      "end": 2601.07,
+      "text": "oder? Verpackung für die Pillen einfach machen. Keine Ahnung, hast du eine kleine Firma? Da"
+    },
+    {
+      "start": 2601.07,
+      "end": 2606.03,
+      "text": "brauchst du doch nicht viel, oder? Genau, die drücke ich mir dann bei Flyer Alarm. Ja, genau."
+    },
+    {
+      "start": 2606.03,
+      "end": 2612.83,
+      "text": "Wie schießt der Wert, der aus dem S&P 500 gefallen ist? Die ganzen Apotheken. Das weiß"
+    },
+    {
+      "start": 2612.83,
+      "end": 2619.75,
+      "text": "du bestimmt, Alpha. Die mit dem Drive in, die könnte man aufkaufen. Ich erinnere mich. Ich"
+    },
+    {
+      "start": 2619.79,
+      "end": 2627.67,
+      "text": "habe das auch nicht, ne? Also, einfach so die aufkaufen, dann irgendwie in jeder einzelnen"
+    },
+    {
+      "start": 2627.67,
+      "end": 2632.23,
+      "text": "Apotheke als einzelnes Unternehmens benoffen und dann das Unternehmen als Produktionsstatte"
+    },
+    {
+      "start": 2632.23,
+      "end": 2641.23,
+      "text": "verkaufen. Zack gewinnt, zack wieder mit S&P 500. Ich habe ja gesagt, kreatives Fördern des CFOs."
+    },
+    {
+      "start": 2642.23,
+      "end": 2646.91,
+      "text": "Siehst du, auf so Lösungen kannst du kommen. Aber nee, darfst du nicht. Das finde ich habe."
+    },
+    {
+      "start": 2646.91,
+      "end": 2650.63,
+      "text": "Eine Schande, es ist eine Schande. Ja. Ja, gut, Jungs."
+    },
+    {
+      "start": 2650.63,
+      "end": 2655.43,
+      "text": "Das wählte MSW bei der nächsten Bundestagswahl. Hier habt ihr es gehört. Moeuf und die letzte"
+    },
+    {
+      "start": 2655.43,
+      "end": 2660.43,
+      "text": "Worte. Lange auf die Hebelpartei. Das war meine letzte Worte. Das waren deine Moeufs, sorry,"
+    },
+    {
+      "start": 2660.43,
+      "end": 2665.19,
+      "text": "was hast du gesagt? Lange auf die Hebelpartei. Lange auf die Hebelpartei, sehr gut. Und"
+    },
+    {
+      "start": 2665.19,
+      "end": 2669.55,
+      "text": "dann Alpha noch. Eins zu eins, dasselbe wie Moeuf. Lange auf die Hebelpartei,"
+    },
+    {
+      "start": 2669.87,
+      "end": 2673.47,
+      "text": "lasst uns, ja, keine Ahnung, wer hat kein Parteiprogramm mit drin, kann ich nicht wirklich"
+    },
+    {
+      "start": 2673.47,
+      "end": 2677.55,
+      "text": "sagen, lasst uns Politik machen. Aber lange auf die Hebelpartei. Lange auf die Hebelpartei,"
+    },
+    {
+      "start": 2677.55,
+      "end": 2683.19,
+      "text": "sehr gut. Vielen Dank fürs Zuhören. In ewiger Liebe, euer Manchella. Lange auf die Hebelpartei."
+    },
+    {
+      "start": 2689.19,
+      "end": 2693.19,
+      "text": "Das ist so bescheuert. Das ist so bescheuert. Das ist so bescheuert. Das ist so bescheuert."
+    },
+    {
+      "start": 2693.39,
+      "end": 2699.31,
+      "text": "Politik auf MSB. Wir sollten die Folk auch irgendwie so nennen. Keine Ahnung, ob wir gründen. Die gründen"
+    },
+    {
+      "start": 2699.31,
+      "end": 2720.54,
+      "text": "unsere eigene Partei oder so. So, hallo liebe Leute. Hier ist Zauflächschen mal wieder. Euer"
+    },
+    {
+      "start": 2720.54,
+      "end": 2728.84,
+      "text": "Petlhem Aka Schlafschenken, direkt vom München Oktoberfest von der Odenwiesen. Da gibt es die"
+    },
+    {
+      "start": 2728.84,
+      "end": 2737.84,
+      "text": "Die schönen Tische mit Decke drauf, da gibt es die Massen aus den Steinkrügen, aus dem Käfeloer Grub und vor allem aus dem Holzpass."
+    },
+    {
+      "start": 2737.84,
+      "end": 2743.84,
+      "text": "Und ich freue mich wieder wie dieses Jahr, dass ich die Runde da begrüßen darf, v.a. Kloberfest, die über Schöpfer hatten."
+    },
+    {
+      "start": 2743.84,
+      "end": 2749.84,
+      "text": "Ich muss mir ein bisschen entschuldigen, weil ich war es lange nicht dabei, aber einen neuen Job in der Rüstung."
+    },
+    {
+      "start": 2749.84,
+      "end": 2755.84,
+      "text": "Das ist halt viel los, entspricht mehr oder mehr von mir wenig, sieh von mir wenig, macht schon Spaß, aber ich lese immer noch mit."
+    },
+    {
+      "start": 2755.84,
+      "end": 2760.84,
+      "text": "Aber ich bin ein bisschen untergetaubt, ich will mich nicht verlassen, denn ich bin immer noch bei."
+    },
+    {
+      "start": 2760.84,
+      "end": 2791.16,
+      "text": "Ich muss mal durchziehen, Momentum ist auf unserer Seite und das machen wir auf jeden Fall."
+    },
+    {
+      "start": 2791.16,
+      "end": 2798.16,
+      "text": "Und ich sage auch immer nur, also ich bin nämlich 2 oder der Spion bei 6600, viel zu günstig."
+    },
+    {
+      "start": 2798.16,
+      "end": 2803.16,
+      "text": "Alles unter 7, also leckende Hände, genau, muss man."
+    },
+    {
+      "start": 2803.16,
+      "end": 2805.16,
+      "text": "Lung, Lung, Lung, Lung, Lung."
+    },
+    {
+      "start": 2805.16,
+      "end": 2811.16,
+      "text": "So, ich darf heute die begrüßen, den Margarine Meyer, der ist das erste Mal dabei auf der Wiesn."
+    },
+    {
+      "start": 2811.16,
+      "end": 2815.16,
+      "text": "Ich hoffe, wegen Zeit keinen so großen Kultur-Schock."
+    },
+    {
+      "start": 2815.16,
+      "end": 2818.16,
+      "text": "Margarine Meyer, was sagst du denn, wie geht's dir?"
+    },
+    {
+      "start": 2818.16,
+      "end": 2825.16,
+      "text": "Also, auf jeden Fall ein wunderbares Prostit wünsche ich dir die Runde."
+    },
+    {
+      "start": 2825.16,
+      "end": 2829.16,
+      "text": "Und ja, viele Grüße aus dem Hof."
+    },
+    {
+      "start": 2829.16,
+      "end": 2841.16,
+      "text": "Ich verstehe den Prost-Nachfolger auf jeden Fall, der da ein Tunnel graben will durch Salzburg, denn der hin, wer zu Wiesn will, das ist ein Grauen."
+    },
+    {
+      "start": 2841.16,
+      "end": 2851.16,
+      "text": "Schott, Deutsche Bahn und Lung, Anhäuser Busch, Einäckne und Kaufbäurens, Abzengesellschaften."
+    },
+    {
+      "start": 2851.16,
+      "end": 2856.16,
+      "text": "Möbex, schnell übrengst die Nixbecks."
+    },
+    {
+      "start": 2856.16,
+      "end": 2862.16,
+      "text": "Stoppen wir mal, also das sind die Nixbecks, kaufen wir doch."
+    },
+    {
+      "start": 2862.16,
+      "end": 2866.16,
+      "text": "Also, so, aber wir sind ja nicht allein."
+    },
+    {
+      "start": 2866.16,
+      "end": 2868.16,
+      "text": "Wie geht's dem Rest?"
+    },
+    {
+      "start": 2868.16,
+      "end": 2871.16,
+      "text": "Wenderte Lorian, wie geht's dir?"
+    },
+    {
+      "start": 2872.16,
+      "end": 2879.16,
+      "text": "Hey, das Wiesn ist wie die Börse, in Bayern, oben auf dich, du weißt nicht, wo was geht."
+    },
+    {
+      "start": 2879.16,
+      "end": 2881.16,
+      "text": "Ich hab hier gar nichts mehr."
+    },
+    {
+      "start": 2881.16,
+      "end": 2882.16,
+      "text": "Zum Wohl."
+    },
+    {
+      "start": 2882.16,
+      "end": 2885.16,
+      "text": "Da waren wir noch, den guten alten Noxen."
+    },
+    {
+      "start": 2885.16,
+      "end": 2887.16,
+      "text": "Du hast schon ein bisschen rüber, komm."
+    },
+    {
+      "start": 2887.16,
+      "end": 2888.16,
+      "text": "Was geht's?"
+    },
+    {
+      "start": 2888.16,
+      "end": 2890.16,
+      "text": "Komm mal, Podcast."
+    },
+    {
+      "start": 2890.16,
+      "end": 2894.16,
+      "text": "Ah, stopp, jetzt hab ich die Oberschicht, die wir sehen, verladen, links und rechts, hopp."
+    },
+    {
+      "start": 2894.16,
+      "end": 2896.16,
+      "text": "Erst mal ein Grüß für die Oberschicht, liebe Oberschicht."
+    },
+    {
+      "start": 2896.16,
+      "end": 2898.16,
+      "text": "Wie geht's dir?"
+    },
+    {
+      "start": 2899.16,
+      "end": 2901.16,
+      "text": "Oh Mann."
+    },
+    {
+      "start": 2904.16,
+      "end": 2908.16,
+      "text": "Ich brauche meine Atem noch, muss später noch die Chinesen straxeln."
+    },
+    {
+      "start": 2908.16,
+      "end": 2914.16,
+      "text": "Die Beckenbodenmassage der Chinesen, die geht nicht von alleine leider."
+    },
+    {
+      "start": 2914.16,
+      "end": 2916.16,
+      "text": "Das muss einer machen."
+    },
+    {
+      "start": 2916.16,
+      "end": 2920.16,
+      "text": "So, jetzt gehen wir zum Noxen und fragen, wie es denn heute geht."
+    },
+    {
+      "start": 2920.16,
+      "end": 2922.16,
+      "text": "Ich hab keine Ahnung, was geht."
+    },
+    {
+      "start": 2922.16,
+      "end": 2926.16,
+      "text": "Ich würde sagen Long Palatier, Long Invidia ist auch noch okay."
+    },
+    {
+      "start": 2930.81,
+      "end": 2932.81,
+      "text": "Long Beer auf jeden Fall."
+    },
+    {
+      "start": 2932.81,
+      "end": 2936.81,
+      "text": "Und noch was anderes, aber das ist nicht unfrei."
+    },
+    {
+      "start": 2936.81,
+      "end": 2938.81,
+      "text": "Wichtig und richtig."
+    },
+    {
+      "start": 2938.81,
+      "end": 2940.81,
+      "text": "Und jetzt gehen wir noch kurz an die Nümen."
+    },
+    {
+      "start": 2940.81,
+      "end": 2942.81,
+      "text": "Was sagt denn an die Nümen heute?"
+    },
+    {
+      "start": 2942.81,
+      "end": 2944.81,
+      "text": "Wie geht's dir?"
+    },
+    {
+      "start": 2944.81,
+      "end": 2948.81,
+      "text": "Es geht mir hervorragend, weil immer, wenn ich mit den Pumpern am Aarstraßen unterwegs bin,"
+    },
+    {
+      "start": 2948.81,
+      "end": 2950.81,
+      "text": "es ist einfach ein inneres Plum im Flöcken."
+    },
+    {
+      "start": 2950.81,
+      "end": 2952.81,
+      "text": "Ich mein mir das dann jetzt schon als zweiter Jahr."
+    },
+    {
+      "start": 2952.81,
+      "end": 2954.81,
+      "text": "Da herinner der Schützenlesel."
+    },
+    {
+      "start": 2954.81,
+      "end": 2958.81,
+      "text": "Er war letztes Jahr schon eine DD zu Schnupterback versprochen."
+    },
+    {
+      "start": 2959.81,
+      "end": 2962.81,
+      "text": "Aber mittlerweile, die beste Mischung, sagt der Bernd gerade,"
+    },
+    {
+      "start": 2962.81,
+      "end": 2966.81,
+      "text": "ja logisch, mittlerweile haben wir noch einen extra Contender."
+    },
+    {
+      "start": 2966.81,
+      "end": 2971.81,
+      "text": "Aber letztes Jahr haben wir angefangen mit einer DD über die Wiesenbedienung,"
+    },
+    {
+      "start": 2971.81,
+      "end": 2973.81,
+      "text": "die wir sehen."
+    },
+    {
+      "start": 2973.81,
+      "end": 2976.81,
+      "text": "Aber jetzt die Matilda, die legt da nochmal ordentlich was drauf."
+    },
+    {
+      "start": 2976.81,
+      "end": 2979.81,
+      "text": "Also dem müssen wir uns schon einmal genauer ausschauen."
+    },
+    {
+      "start": 2979.81,
+      "end": 2985.81,
+      "text": "Aber wie immer mit genialer Ponte da an die Nümen überzeugt."
+    },
+    {
+      "start": 2986.81,
+      "end": 2989.81,
+      "text": "Dann will ich sagen, wir wollen es heute eher kürzahlen."
+    },
+    {
+      "start": 2989.81,
+      "end": 2998.46,
+      "text": "Ich dachte, die Musik passt in den Ausmusik der Grund."
+    },
+    {
+      "start": 2998.46,
+      "end": 3000.46,
+      "text": "Stört nicht."
+    },
+    {
+      "start": 3000.46,
+      "end": 3003.46,
+      "text": "Sonst hatte ich noch immer das Prameradenwiesen."
+    },
+    {
+      "start": 3003.46,
+      "end": 3006.46,
+      "text": "Schöne alte Beile des Ausmusik, die man sich anhören kann,"
+    },
+    {
+      "start": 3006.46,
+      "end": 3007.46,
+      "text": "die man genießen kann."
+    },
+    {
+      "start": 3007.46,
+      "end": 3009.46,
+      "text": "Und alle Zuhörer, ich weiß nicht, was ihr übermacht,"
+    },
+    {
+      "start": 3009.46,
+      "end": 3011.46,
+      "text": "auf Auto fahren oder wie immer."
+    },
+    {
+      "start": 3011.46,
+      "end": 3013.46,
+      "text": "Aber manchmal muss man sich die Zeit nehmen."
+    },
+    {
+      "start": 3013.46,
+      "end": 3015.46,
+      "text": "Und einem, was ihr, also ein Elitapier,"
+    },
+    {
+      "start": 3015.46,
+      "end": 3017.46,
+      "text": "in einem genießen."
+    },
+    {
+      "start": 3017.46,
+      "end": 3019.46,
+      "text": "Also eine schöne Zeit."
+    },
+    {
+      "start": 3019.46,
+      "end": 3022.46,
+      "text": "Beste Grüße von der Wiesen, von der Allentruppe da."
+    },
+    {
+      "start": 3022.46,
+      "end": 3024.46,
+      "text": "Also wir sind noch nicht durch, ja."
+    },
+    {
+      "start": 3024.46,
+      "end": 3026.46,
+      "text": "Das Schönebett hat uns nicht eingeholt."
+    },
+    {
+      "start": 3026.46,
+      "end": 3030.46,
+      "text": "Wir sind auf dem besten Weg."
+    },
+    {
+      "start": 3030.46,
+      "end": 3033.46,
+      "text": "So kurz, finanziell unabhängig."
+    },
+    {
+      "start": 3033.46,
+      "end": 3035.46,
+      "text": "Retire Zeitiger."
+    },
+    {
+      "start": 3035.46,
+      "end": 3037.46,
+      "text": "Ruhestandzeitiger."
+    },
+    {
+      "start": 3037.46,
+      "end": 3039.46,
+      "text": "Ich sag mir damit, wenn wir schlägtscheinlich spielen."
+    },
+    {
+      "start": 3039.46,
+      "end": 3040.46,
+      "text": "Richtig."
+    },
+    {
+      "start": 3040.46,
+      "end": 3042.46,
+      "text": "Also wenn ihr lieben macht, ist es gut, geil."
+    },
+    {
+      "start": 3042.46,
+      "end": 3044.46,
+      "text": "Und kurz, das ist das Motto."
+    },
+    {
+      "start": 3044.46,
+      "end": 3055.74,
+      "text": "Brust."
+    },
+    {
+      "start": 3056.74,
+      "end": 3058.74,
+      "text": "Auf der 24."
+    },
+    {
+      "start": 3058.74,
+      "end": 3059.74,
+      "text": "7."
+    },
+    {
+      "start": 3059.74,
+      "end": 3060.74,
+      "text": "3."
+    },
+    {
+      "start": 3060.74,
+      "end": 3061.74,
+      "text": "Vom A65-Tage gewinnt."
+    },
+    {
+      "start": 3061.74,
+      "end": 3063.74,
+      "text": "Nass, Tags, immer Lang, Freitag, immer Grün."
+    },
+    {
+      "start": 3063.74,
+      "end": 3065.74,
+      "text": "So ist es bekannt."
+    },
+    {
+      "start": 3065.74,
+      "end": 3067.74,
+      "text": "Grün, Beiß, Schließung, mein Markenzeichen,"
+    },
+    {
+      "start": 3067.74,
+      "end": 3069.74,
+      "text": "Diamanten in der Hand."
+    },
+    {
+      "start": 3069.74,
+      "end": 3071.74,
+      "text": "Börse, Susanne, Tomatenzeichen,"
+    },
+    {
+      "start": 3071.74,
+      "end": 3073.74,
+      "text": "Diamanten in der Hand."
+    },
+    {
+      "start": 3073.74,
+      "end": 3076.74,
+      "text": "Röse so simpel, long of deck, die Formel still."
+    },
+    {
+      "start": 3076.74,
+      "end": 3079.74,
+      "text": "Grün, Beiß, Schließung, mein Credo anstut,"
+    },
+    {
+      "start": 3079.74,
+      "end": 3082.74,
+      "text": "Zweifel verwebt."
+    },
+    {
+      "start": 3082.74,
+      "end": 3084.74,
+      "text": "Schatz, tanzen und Takt."
+    },
+    {
+      "start": 3084.74,
+      "end": 3086.74,
+      "text": "Vom A65-Tage gewinnt."
+    },
+    {
+      "start": 3086.74,
+      "end": 3089.74,
+      "text": "Nass, Tags, immer Lang, Freitag, immer Grün."
+    },
+    {
+      "start": 3089.74,
+      "end": 3094.1,
+      "text": "Richtig."
+    },
+    {
+      "start": 3094.1,
+      "end": 3096.1,
+      "text": "Also wenn ihr lieben macht, ist es gut, geil."
+    },
+    {
+      "start": 3096.1,
+      "end": 3098.1,
+      "text": "Und kurz, das Motto."
+    },
+    {
+      "start": 3098.1,
+      "end": 3099.1,
+      "text": "Brust."
+    },
+    {
+      "start": 3099.1,
+      "end": 3143.44,
+      "text": "Auf der 24."
+    },
+    {
+      "start": 3143.44,
+      "end": 3144.44,
+      "text": "7."
+    },
+    {
+      "start": 3144.44,
+      "end": 3145.44,
+      "text": "3."
+    },
+    {
+      "start": 3145.44,
+      "end": 3147.44,
+      "text": "Vom A65-Tage gewinnt."
+    },
+    {
+      "start": 3147.44,
+      "end": 3149.44,
+      "text": "Nass, Tags, immer Lang, Freitag, immer Grün."
+    },
+    {
+      "start": 3149.44,
+      "end": 3151.44,
+      "text": "So ist es bekannt."
+    },
+    {
+      "start": 3151.44,
+      "end": 3152.44,
+      "text": "Richtig."
+    },
+    {
+      "start": 3152.44,
+      "end": 3154.44,
+      "text": "Also wenn ihr lieben macht, ist es gut, geil."
+    },
+    {
+      "start": 3154.44,
+      "end": 3156.44,
+      "text": "Und kurz, das Motto."
+    },
+    {
+      "start": 3156.44,
+      "end": 3158.44,
+      "text": "Vom A65-Tage gewinnt."
+    },
+    {
+      "start": 3158.44,
+      "end": 3159.44,
+      "text": "Die Formel still."
+    },
+    {
+      "start": 3159.44,
+      "end": 3162.44,
+      "text": "Grün, Beiß, Schließung, mein Credo anstut,"
+    },
+    {
+      "start": 3162.44,
+      "end": 3164.44,
+      "text": "Zweifel verwebt."
+    },
+    {
+      "start": 3164.44,
+      "end": 3166.44,
+      "text": "Schatz, tanzen und Takt."
+    },
+    {
+      "start": 3166.44,
+      "end": 3168.44,
+      "text": "Kursefigen gewinnt immens."
+    },
+    {
+      "start": 3168.44,
+      "end": 3171.44,
+      "text": "Vergiss die Bedenken, vertraue den Trend."
+    }
+  ]
+}
