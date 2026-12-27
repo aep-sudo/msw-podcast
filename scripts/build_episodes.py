@@ -54,6 +54,8 @@ PLATFORMS = [
      "M9 4v10.6A3.5 3.5 0 1 0 11 17.7V8.3l8-1.8v6.1a3.5 3.5 0 1 0 2 3.1V2zM2.5 19.2c4.6 3 13.4 3.4 19-.3.4-.3.1-.8-.3-.6-5.4 2.4-12.6 2.2-18.3.3-.4-.1-.7.4-.4.6z"),
     ("Deezer", "https://www.deezer.com/show/1003912842", "#a238ff",
      "M2 17h4v2H2zm5 0h4v2H7zm5 0h4v2h-4zm5 0h5v2h-5zm0-3h5v2h-5zm-5 0h4v2h-4zm-5 0h4v2H7zm10-3h5v2h-5zm-5 0h4v2h-4zm5-3h5v2h-5zm0-3h5v2h-5z"),
+    ("Podimo", "https://podimo.com/de/shows/mauerstrassenwetten-podcast", "#7c5cff",
+     "M7 3.5h6.4A5.1 5.1 0 0 1 18.5 8.6 5.1 5.1 0 0 1 13.4 13.7H10.2V20.5H7V3.5zm3.2 3.1v4h3.1a2 2 0 0 0 0-4H10.2z"),
     ("TuneIn", "https://tunein.com/radio/p4885604", "#14d8cc",
      "M3 4h18a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zm2 4v2h3v6h2v-6h3V8zm10 0v8h4V8z"),
     ("Pocket Casts", "https://pca.st/itunes/6849402416", "#f43e37",
