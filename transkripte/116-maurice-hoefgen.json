@@ -1,0 +1,6697 @@
+{
+  "slug": "116-maurice-hoefgen",
+  "title": "#116 MAURICE HÖFGEN",
+  "language": "de",
+  "model": "small",
+  "compute_type": "int8",
+  "vad": true,
+  "audio_seconds": 3285.0,
+  "transcribe_seconds": 820.8,
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 27.77,
+      "text": "Herzlich willkommen zum Mauerstraßenwetten-Podcast. Heute haben wir mal wieder einen externen Gast da und zwar haben wir den guten Mauris Höfken bei uns. Mauris, wie geht's dir?"
+    },
+    {
+      "start": 27.77,
+      "end": 36.77,
+      "text": "Ja, Tag zusammen. Danke für die Einladung. Mir geht's bestens. Es ist ja Freitag gerade, wenn wir aufnehmen und wie soll es einem da schon gehen? Natürlich besser als Montags."
+    },
+    {
+      "start": 37.77,
+      "end": 51.77,
+      "text": "Das ist sehr, sehr cool. Für diejenigen von euch, die den guten Mauris nicht kennen, erstmal Schande auf euer Haupt. Der gute Ökonomumpublicist ist sehr aktiv auf YouTube, auf X, auf wo überall noch Mauris, ich weiß gerade gar nicht."
+    },
+    {
+      "start": 51.77,
+      "end": 65.77,
+      "text": "Ja, genau. Auf Instagram tatsächlich auch noch. Ich hab einen eigenen Newsletter auf Substack, den man noch abonnieren kann. Tiktok, woher man mich sucht, findet man meinen Kram."
+    },
+    {
+      "start": 66.77,
+      "end": 81.77,
+      "text": "Genau. Vielleicht noch kurz vorab bei diesem externen Gast so vielleicht, ich will es nicht disclaimer nennen, Mauris, aber vielleicht für diejenigen unter euch, die sich irgendwie wundern, hey, Mauerstraßenwetten, ihr seid doch im Kapitalmarktforum. Wieso sprecht ihr jetzt mit Mauris?"
+    },
+    {
+      "start": 81.77,
+      "end": 90.77,
+      "text": "Erst mal, wenn man aufhört mit irgendwelchen Leuten zu sprechen, die vielleicht nicht 100 Prozent die eigene Meinung haben, dann hat man ein Problem, würde ich mal behaupten."
+    },
+    {
+      "start": 90.77,
+      "end": 100.77,
+      "text": "Und so sind wir nicht, so ist Mauris auch nicht. Mauris stellt sich uns und wir stellen uns ihm. Also von daher, ja, ich hoffe ihr lernt was."
+    },
+    {
+      "start": 100.77,
+      "end": 107.77,
+      "text": "Ich hatte vor kurzem ein Streitgespräch mit Roman Rea, dem Blocktrainer und ich würde sagen, schlimmer kann es nicht werden, also alles gut."
+    },
+    {
+      "start": 107.77,
+      "end": 113.77,
+      "text": "Das muss mir tatsächlich noch anhören, das hat mir völlig auch gesagt, da ging es dann um die Privatisierung der Polizei und so, ne?"
+    },
+    {
+      "start": 113.77,
+      "end": 117.77,
+      "text": "Ja, genau, Bitcoin als die Rettung der Welt, ja, natürlich."
+    },
+    {
+      "start": 117.77,
+      "end": 129.77,
+      "text": "Geil. Gut, dann legen wir mal direkt los. Ich sollte dich fragen, es war auch in der Community tatsächlich, also alle Fragen, die ich dir hier stellen, Mauris, sind aus der Community, von der Community und ich bin quasi nur das Sprachrohr."
+    },
+    {
+      "start": 129.77,
+      "end": 135.77,
+      "text": "Ich sollte damit anfangen und ich fragen, wie es denn Becker Lutze geht."
+    },
+    {
+      "start": 135.77,
+      "end": 143.14,
+      "text": "Becker Lutze geht es gut, da am Wochenende immer viel zu tun, ne? Die Leute, wann kommen die schon zum Brötchen kaufen? Klar, am Wochenende."
+    },
+    {
+      "start": 144.14,
+      "end": 150.14,
+      "text": "Da brummt jetzt das Geschäft, ja, von daher dem geht es gut."
+    },
+    {
+      "start": 150.14,
+      "end": 154.14,
+      "text": "Sehr gut, das heißt, er merkt noch nix von der drunden Rezession."
+    },
+    {
+      "start": 154.14,
+      "end": 165.14,
+      "text": "Es geht ja so langsam wieder raus, noch zu langsam, weil die Real-Löhne noch immer niedriger sind als 2019, das heißt, die Leute haben noch immer weniger Kaufkraft als vor der Krise."
+    },
+    {
+      "start": 165.14,
+      "end": 170.14,
+      "text": "Das heißt natürlich, die Sparen bei den Brötchen, das macht ihm schon ein bisschen zu schaffen."
+    },
+    {
+      "start": 170.14,
+      "end": 174.14,
+      "text": "Aber der ist ja klug, der denkt ja nicht volkswirtschaftlich, sondern betriebswirtschaftlich,"
+    },
+    {
+      "start": 174.14,
+      "end": 181.14,
+      "text": "von daher hat er seine Kosten ein bisschen minimiert, hat einen guten Deal mit seinen mehrlieferanten Geschossen und kann das damit kompensieren, ja?"
+    },
+    {
+      "start": 181.14,
+      "end": 186.14,
+      "text": "Sehr gut, sehr gut, er hat da vorgesorgt. Das ist ja cool."
+    },
+    {
+      "start": 186.14,
+      "end": 192.14,
+      "text": "Wir legen direkt los mit der ersten offiziellen Frage, das war irgendwie nur so ein Vorspiel, das wir zwei hier noch geführt haben."
+    },
+    {
+      "start": 193.14,
+      "end": 203.14,
+      "text": "Und zwar wollten echt viele bei uns wissen, ob du Mauerstraßenwetten überhaupt vor der Anfrage gekannt hast und ob du auch privat auf Reddit unterwegs bist."
+    },
+    {
+      "start": 203.14,
+      "end": 215.14,
+      "text": "Nee, privat bin ich nicht auf Reddit unterwegs, das ist ein großes Loch für mich, eine große Bildungslücke und eine große Internetlücke bei mir."
+    },
+    {
+      "start": 215.14,
+      "end": 221.14,
+      "text": "Entsprechend, weil ich nicht da unterwegs bin, habe ich euch auch vorher nicht gekannt, aber habe vorher reingeschaut, was da so abgeht."
+    },
+    {
+      "start": 221.14,
+      "end": 227.14,
+      "text": "Und ja, bin ganz gespannt, was das heute gibt."
+    },
+    {
+      "start": 227.14,
+      "end": 233.14,
+      "text": "Das ist ja cool. Ich habe gleich eine Empfehlung für dich, Mauriz, wenn wir schon dabei sind."
+    },
+    {
+      "start": 233.14,
+      "end": 241.14,
+      "text": "Also wenn du dich dann in die Sphären hineinbegeben möchtest bei uns, es gibt ein lustiges AMA, das ist so ein Ask Me Anything,"
+    },
+    {
+      "start": 241.14,
+      "end": 246.14,
+      "text": "das ist so ein Format auf Reddit entstanden, mit dem guten Christian Lindner, den du mit Christian magst."
+    },
+    {
+      "start": 246.14,
+      "end": 251.14,
+      "text": "Ja, Christian ist mein bester Freund, das stimmt."
+    },
+    {
+      "start": 251.14,
+      "end": 258.14,
+      "text": "Genau, habe ich auch so wahrgenommen. Gibt es auf jeden Fall dort zu lesen natürlich."
+    },
+    {
+      "start": 258.14,
+      "end": 265.14,
+      "text": "Ich hatte auch mal, ich habe ein Verriss über Jens Spahn geschrieben und seine tolle Maskenbeschaffung,"
+    },
+    {
+      "start": 265.14,
+      "end": 270.14,
+      "text": "die ja so teuer ist, dass noch immer dem Bund drei Milliarden Euro Schadensersatz zu stehen kommen,"
+    },
+    {
+      "start": 270.14,
+      "end": 274.14,
+      "text": "nachdem Jens Spahn die Masken ja schon überteuert eingekauft hat."
+    },
+    {
+      "start": 274.14,
+      "end": 279.14,
+      "text": "Auf jeden Fall gucke ich so in meinem Newsletter irgendwie die Views ganz normal"
+    },
+    {
+      "start": 279.14,
+      "end": 282.14,
+      "text": "und auf einmal sehe ich 25.000 Views auf Reddit."
+    },
+    {
+      "start": 282.14,
+      "end": 287.14,
+      "text": "Also das ist da irgendwo, hat das eine Runde gezogen und ordentlich was gebracht."
+    },
+    {
+      "start": 287.14,
+      "end": 292.14,
+      "text": "Also ja, Reddit, da muss ich mal ran an der Theme."
+    },
+    {
+      "start": 292.14,
+      "end": 295.14,
+      "text": "Sehr, sehr cool. Bist du jetzt halt gern gesehen auf Reddit auf jeden Fall."
+    },
+    {
+      "start": 295.14,
+      "end": 302.14,
+      "text": "Es ist tatsächlich aber so, wie du es auch sagst, es ist weniger aktiv, würde ich behaupten, dort,"
+    },
+    {
+      "start": 302.14,
+      "end": 305.14,
+      "text": "als zum Beispiel jetzt auf X oder auch auf YouTube."
+    },
+    {
+      "start": 305.14,
+      "end": 310.14,
+      "text": "Man kriegt nicht so viel Kommentare und so viel, ich sage jetzt mal, Hard Likes,"
+    },
+    {
+      "start": 310.14,
+      "end": 313.14,
+      "text": "aber man kriegt extrem viele Views."
+    },
+    {
+      "start": 313.14,
+      "end": 318.14,
+      "text": "Also da sind viele Leute unterwegs und die genießen das alle passiv."
+    },
+    {
+      "start": 318.14,
+      "end": 322.14,
+      "text": "Wird viel gelesen, aber wenig selber kommentiert ist."
+    },
+    {
+      "start": 322.14,
+      "end": 325.14,
+      "text": "Wie gesagt, es ist eine Bildungslücke, ich habe es schon eingesehen."
+    },
+    {
+      "start": 325.14,
+      "end": 327.14,
+      "text": "Da muss ich ran, ja."
+    },
+    {
+      "start": 327.14,
+      "end": 330.14,
+      "text": "Ich bin ja anders als andere, ich versuche ja wirklich fast alles zu machen."
+    },
+    {
+      "start": 330.14,
+      "end": 333.14,
+      "text": "Ich habe sogar einen Zeit lang mal Twitch gemacht, das mache ich jetzt nicht mehr."
+    },
+    {
+      "start": 333.14,
+      "end": 337.14,
+      "text": "Genau, weil zu aufwendig, neben all den ganzen YouTube-Krams."
+    },
+    {
+      "start": 337.14,
+      "end": 341.14,
+      "text": "Ich habe noch so ein paar Zeitungen, für die ich regelmäßig Kolumnen schreibe."
+    },
+    {
+      "start": 341.14,
+      "end": 346.14,
+      "text": "Und deswegen, alles geht nicht, aber meine Strategie ist schon möglichst viele Plattformen,"
+    },
+    {
+      "start": 346.14,
+      "end": 349.14,
+      "text": "damit, falls so was passiert wie auf X,"
+    },
+    {
+      "start": 349.14,
+      "end": 352.14,
+      "text": "und Elon Musk dreht ein bisschen am Rad und zerstört so eine Plattform,"
+    },
+    {
+      "start": 352.14,
+      "end": 354.14,
+      "text": "damit ich da nicht so abhängig von bin."
+    },
+    {
+      "start": 354.14,
+      "end": 356.14,
+      "text": "Nicht all in einen Korb, das dieses Thema."
+    },
+    {
+      "start": 356.14,
+      "end": 358.14,
+      "text": "Diversifikation, Mauri."
+    },
+    {
+      "start": 359.14,
+      "end": 363.14,
+      "text": "Und deswegen ja, Reddit ist auf meiner To-do."
+    },
+    {
+      "start": 363.14,
+      "end": 365.14,
+      "text": "Cool, cool, cool."
+    },
+    {
+      "start": 365.14,
+      "end": 369.14,
+      "text": "Ja, dann lass uns mal direkt das eingehen, es kamen echt viele Fragen an dich."
+    },
+    {
+      "start": 369.14,
+      "end": 371.14,
+      "text": "Ich weiß nicht, ob du mir das fragst."
+    },
+    {
+      "start": 371.14,
+      "end": 376.14,
+      "text": "Nein, ich freue mich ja dann immer, aber du kamst echt gut an."
+    },
+    {
+      "start": 376.14,
+      "end": 378.14,
+      "text": "Ich habe das gar nicht gedacht."
+    },
+    {
+      "start": 378.14,
+      "end": 381.14,
+      "text": "Also bei uns doch freudet, weil wir sind halt echt ein ausschließlich Kapitarmarkt-Forum,"
+    },
+    {
+      "start": 381.14,
+      "end": 385.14,
+      "text": "aber das muss sich unseren User und Userinnen natürlich echt so gut erhalten."
+    },
+    {
+      "start": 385.14,
+      "end": 389.14,
+      "text": "Die sind einfach offen, die klingen sich das."
+    },
+    {
+      "start": 389.14,
+      "end": 395.14,
+      "text": "Also auch wenn es da irgendwie keine Ahnung, je nachdem wie du vom Kapitarmarkt denkst und so weiter,"
+    },
+    {
+      "start": 395.14,
+      "end": 399.14,
+      "text": "darauf basiert das nächste Frage, ich versuche jetzt mal hier halbprofessionelle Überleitung hinzubegen."
+    },
+    {
+      "start": 399.14,
+      "end": 403.14,
+      "text": "Wie stehst du denn eigentlich zum Aktienmarkt und investierst du selber"
+    },
+    {
+      "start": 403.14,
+      "end": 406.14,
+      "text": "und wenn ja, wollen natürlich alle wissen, in welche Aktien."
+    },
+    {
+      "start": 406.14,
+      "end": 410.14,
+      "text": "Ja, also dazu kann und will ich nicht sagen,"
+    },
+    {
+      "start": 410.14,
+      "end": 413.14,
+      "text": "weil ich immer bei der volkswirtschaftlichen Analyse bleiben will"
+    },
+    {
+      "start": 413.14,
+      "end": 416.14,
+      "text": "und wenn man dann in einzelne Unternehmen investiert ist"
+    },
+    {
+      "start": 416.14,
+      "end": 418.14,
+      "text": "und da öffentlich drüber spricht, dann hat man natürlich ein Bayes."
+    },
+    {
+      "start": 418.14,
+      "end": 423.14,
+      "text": "Von daher rede ich da nie drüber, aber lasst mich es trotzdem so formulieren."
+    },
+    {
+      "start": 423.14,
+      "end": 431.14,
+      "text": "Es ist sehr rational als Privatperson, das Geld, was man nicht übermorgen braucht, anzulegen."
+    },
+    {
+      "start": 431.14,
+      "end": 437.14,
+      "text": "Von daher bin ich da total entspannt und total offen."
+    },
+    {
+      "start": 438.14,
+      "end": 441.14,
+      "text": "Wo ich mich dann mit Krishi beispielsweise streite,"
+    },
+    {
+      "start": 441.14,
+      "end": 444.14,
+      "text": "ist nicht, ob die Leute das machen sollen,"
+    },
+    {
+      "start": 444.14,
+      "end": 451.14,
+      "text": "sondern ob das zum Beispiel die bestmögliche Lösung ist, um die Rente zu retten."
+    },
+    {
+      "start": 451.14,
+      "end": 454.14,
+      "text": "Da habe ich dann eine andere Meinung als Christian Lindner."
+    },
+    {
+      "start": 454.14,
+      "end": 459.14,
+      "text": "Aber als Privatperson, um sein Geld anzulegen, was man gerade nicht braucht,"
+    },
+    {
+      "start": 459.14,
+      "end": 463.14,
+      "text": "ist das schon sehr, sehr sinnvoll."
+    },
+    {
+      "start": 463.14,
+      "end": 466.14,
+      "text": "Und ja auch, wenn man jetzt nicht zu einem Zeitpunkt reingeht"
+    },
+    {
+      "start": 466.14,
+      "end": 470.14,
+      "text": "und nicht irgendwie so Klumpenrisiko hat und über lange Zeiten das liegen lässt,"
+    },
+    {
+      "start": 470.14,
+      "end": 472.14,
+      "text": "wenn man sich da die Rendite drei Ecke anschaut,"
+    },
+    {
+      "start": 472.14,
+      "end": 474.14,
+      "text": "ist das ja auch echt entspannt."
+    },
+    {
+      "start": 474.14,
+      "end": 476.14,
+      "text": "Meine Position ist zum Beispiel auch nicht,"
+    },
+    {
+      "start": 476.14,
+      "end": 479.14,
+      "text": "dass die Aktienrente jetzt irgendwie total die Zockerei wäre oder so."
+    },
+    {
+      "start": 479.14,
+      "end": 482.14,
+      "text": "Der Staat hat keine Not zu verkaufen."
+    },
+    {
+      "start": 482.14,
+      "end": 484.14,
+      "text": "Von daher, wenn er lange drin bleibt,"
+    },
+    {
+      "start": 484.14,
+      "end": 488.14,
+      "text": "wird er aus dem Geld schon mehr Geld machen können,"
+    },
+    {
+      "start": 488.14,
+      "end": 493.14,
+      "text": "so denn die Wirtschaft nicht komplett irgendwie kollepst oder so."
+    },
+    {
+      "start": 493.14,
+      "end": 495.14,
+      "text": "Aber davon ist ja nicht auszugehen."
+    },
+    {
+      "start": 495.14,
+      "end": 499.14,
+      "text": "Und deswegen habe ich dann, was zumindest die privaten Finanzen angeht,"
+    },
+    {
+      "start": 499.14,
+      "end": 502.14,
+      "text": "einen ganz, ganz entspannten Take dazu."
+    },
+    {
+      "start": 502.14,
+      "end": 506.14,
+      "text": "Wenn es um Staatsfinanzen geht, sage ich, die Aktienrente, die da jetzt geplant ist,"
+    },
+    {
+      "start": 506.14,
+      "end": 509.14,
+      "text": "ist für das, was Christian Lindner will, erstens viel zu klein."
+    },
+    {
+      "start": 509.14,
+      "end": 512.14,
+      "text": "Aber sie schadet jetzt auch nicht krass."
+    },
+    {
+      "start": 512.14,
+      "end": 513.14,
+      "text": "Es ist okay."
+    },
+    {
+      "start": 513.14,
+      "end": 516.14,
+      "text": "Nur es löst nicht das Rentenproblem, das eigentlich."
+    },
+    {
+      "start": 516.14,
+      "end": 520.14,
+      "text": "Da wäre ich dann dagegen."
+    },
+    {
+      "start": 520.14,
+      "end": 522.14,
+      "text": "Wichtiger Punkt tatsächlich,"
+    },
+    {
+      "start": 522.14,
+      "end": 525.14,
+      "text": "weil das ist, glaube ich, auch ehrlicherweise etwas,"
+    },
+    {
+      "start": 525.14,
+      "end": 527.14,
+      "text": "was viele außen vorlassen."
+    },
+    {
+      "start": 527.14,
+      "end": 530.14,
+      "text": "Man denkt dann immer, ja, der Staat soll am Kapitalmarkt investieren,"
+    },
+    {
+      "start": 530.14,
+      "end": 532.14,
+      "text": "das ist was Gutes, bla, bla, bla."
+    },
+    {
+      "start": 532.14,
+      "end": 534.14,
+      "text": "Aber man muss sich ja auch noch immer vor Augen erhalten,"
+    },
+    {
+      "start": 534.14,
+      "end": 537.14,
+      "text": "dass das jetzt kein privater Akteur auf dem Aktienmarkt ist,"
+    },
+    {
+      "start": 537.14,
+      "end": 540.14,
+      "text": "der vielleicht einfach mal, sage ich mal,"
+    },
+    {
+      "start": 540.14,
+      "end": 542.14,
+      "text": "so starke Hände hat, nicht sofort verkauft,"
+    },
+    {
+      "start": 542.14,
+      "end": 544.14,
+      "text": "sondern das ist halt Politik."
+    },
+    {
+      "start": 545.14,
+      "end": 548.14,
+      "text": "Manchmal ein bisschen kurzfristig ist in der Planung."
+    },
+    {
+      "start": 548.14,
+      "end": 550.14,
+      "text": "Und wenn man dann hin und her macht Tasche leer,"
+    },
+    {
+      "start": 550.14,
+      "end": 553.14,
+      "text": "wie man so schön sagt, es gibt vielleicht auch negative Sachen."
+    },
+    {
+      "start": 553.14,
+      "end": 555.14,
+      "text": "Ja, das stimmt."
+    },
+    {
+      "start": 555.14,
+      "end": 559.14,
+      "text": "Wobei ich jetzt, selbst wenn also das Generationenkapital wäre,"
+    },
+    {
+      "start": 559.14,
+      "end": 562.14,
+      "text": "das ja nennt, also die Aktienrente, 12,5 Milliarden,"
+    },
+    {
+      "start": 562.14,
+      "end": 564.14,
+      "text": "damit haben die jetzt, glaube ich, angefangen,"
+    },
+    {
+      "start": 564.14,
+      "end": 566.14,
+      "text": "es steigert sich mit der allgemeinen Lohnentwicklung"
+    },
+    {
+      "start": 566.14,
+      "end": 569.14,
+      "text": "und bis 35 wollen da über 200 Milliarden drin haben im Topf."
+    },
+    {
+      "start": 569.14,
+      "end": 572.14,
+      "text": "Selbst wenn da zwischenzeitlich mal eine rote Zahl steht,"
+    },
+    {
+      "start": 573.14,
+      "end": 576.14,
+      "text": "also irgendwie der Marktwert gerade gesunken ist,"
+    },
+    {
+      "start": 576.14,
+      "end": 578.14,
+      "text": "weil die Börsen irgendwie tief stehen,"
+    },
+    {
+      "start": 578.14,
+      "end": 581.14,
+      "text": "würde ich da jetzt noch immer entspannt,"
+    },
+    {
+      "start": 581.14,
+      "end": 583.14,
+      "text": "halte ich das jetzt nicht so für problematisch,"
+    },
+    {
+      "start": 583.14,
+      "end": 585.14,
+      "text": "man kann es schon machen, nur der Gedanke,"
+    },
+    {
+      "start": 585.14,
+      "end": 588.14,
+      "text": "erst zum Beispiel alle Staaten auf dieser Welt,"
+    },
+    {
+      "start": 588.14,
+      "end": 590.14,
+      "text": "ihr Rentensystem damit finanzieren,"
+    },
+    {
+      "start": 590.14,
+      "end": 594.14,
+      "text": "dass sie in Aktien investieren, was ja de facto bedeutet,"
+    },
+    {
+      "start": 594.14,
+      "end": 597.14,
+      "text": "was für Deutschland der Vorteil ist,"
+    },
+    {
+      "start": 597.14,
+      "end": 600.14,
+      "text": "sie kriegen Gewinne von ausländischen Unternehmen,"
+    },
+    {
+      "start": 600.14,
+      "end": 604.14,
+      "text": "daran beteiligen sie sich, plus ein paar Kursgewinne, okay."
+    },
+    {
+      "start": 604.14,
+      "end": 606.14,
+      "text": "Aber geht das für die ganze Welt auf,"
+    },
+    {
+      "start": 606.14,
+      "end": 610.14,
+      "text": "kann die ganze Welt sich mit ausländischen Unternehmensgewinn"
+    },
+    {
+      "start": 610.14,
+      "end": 612.14,
+      "text": "und die eigene Rente finanzieren,"
+    },
+    {
+      "start": 612.14,
+      "end": 614.14,
+      "text": "da merkt man so ein bisschen, da gibt es ein Logikproblem,"
+    },
+    {
+      "start": 614.14,
+      "end": 615.14,
+      "text": "das klappt nicht."
+    },
+    {
+      "start": 615.14,
+      "end": 618.14,
+      "text": "Das Rentenproblem ist auch gar kein Geldproblem im Übrigen,"
+    },
+    {
+      "start": 618.14,
+      "end": 621.14,
+      "text": "also da fängt es schon an, sondern ein Verteilungsproblem."
+    },
+    {
+      "start": 621.14,
+      "end": 623.14,
+      "text": "Wir müssen ja Güter- und Dienstleistungen produzieren,"
+    },
+    {
+      "start": 623.14,
+      "end": 626.14,
+      "text": "die dann die vielen Rentner irgendwann konsumieren."
+    },
+    {
+      "start": 626.14,
+      "end": 629.14,
+      "text": "So, und wie produzieren wir mit weniger werbstätigen Genug"
+    },
+    {
+      "start": 629.14,
+      "end": 631.14,
+      "text": "für alle, ist also die Frage, und da muss man sagen,"
+    },
+    {
+      "start": 631.14,
+      "end": 634.14,
+      "text": "erst mal alles nutzen, also Vollbeschäftigungspolitik,"
+    },
+    {
+      "start": 634.14,
+      "end": 637.14,
+      "text": "dazu dann investieren, investieren, investieren,"
+    },
+    {
+      "start": 637.14,
+      "end": 640.14,
+      "text": "um produktiver zu werden, denn wenn du produktiver bist,"
+    },
+    {
+      "start": 640.14,
+      "end": 643.14,
+      "text": "kannst du aus einem werbstätigen Mehr rausholen,"
+    },
+    {
+      "start": 643.14,
+      "end": 646.14,
+      "text": "wenn wir weniger sind, müssen wir aus dem Mehr rausholen."
+    },
+    {
+      "start": 646.14,
+      "end": 649.14,
+      "text": "Und Zuwanderung wäre dann auch ein Thema in den Arbeitsmarkt,"
+    },
+    {
+      "start": 649.14,
+      "end": 652.14,
+      "text": "damit kriegt man es gelöst, aber nicht mit Aktienrente."
+    },
+    {
+      "start": 652.14,
+      "end": 655.14,
+      "text": "Die kann sogar schädlich sein, denn,"
+    },
+    {
+      "start": 655.14,
+      "end": 658.14,
+      "text": "da müssen wir jetzt noch mal Begriffe reden."
+    },
+    {
+      "start": 658.14,
+      "end": 661.14,
+      "text": "Es weiß, es ist verbreitet, zu sagen,"
+    },
+    {
+      "start": 661.14,
+      "end": 663.14,
+      "text": "dass man in Aktien investiert."
+    },
+    {
+      "start": 663.14,
+      "end": 666.14,
+      "text": "Und das ist vielleicht für das Private auch okay,"
+    },
+    {
+      "start": 666.14,
+      "end": 668.14,
+      "text": "und es fühlt sich auch an wie eine Investition,"
+    },
+    {
+      "start": 668.14,
+      "end": 671.14,
+      "text": "aber volkswirtschaftlich ist das keine Investition."
+    },
+    {
+      "start": 671.14,
+      "end": 675.14,
+      "text": "Denn wenn ich eine VW-Aktie jetzt beispielsweise kaufe,"
+    },
+    {
+      "start": 675.14,
+      "end": 678.14,
+      "text": "dann kaufe ich ja wem anders die nur ab."
+    },
+    {
+      "start": 678.14,
+      "end": 681.14,
+      "text": "Es ist ja nicht, dass mein Geld gleich zu VW geht"
+    },
+    {
+      "start": 681.14,
+      "end": 685.14,
+      "text": "und die kaufen damit eine neue Maschine oder so."
+    },
+    {
+      "start": 685.14,
+      "end": 688.14,
+      "text": "Ich meine, was bei VW gerade nicht ansteht."
+    },
+    {
+      "start": 688.14,
+      "end": 692.14,
+      "text": "Das einzige Moment in dem VW so wirklich profitiert ist,"
+    },
+    {
+      "start": 692.14,
+      "end": 696.14,
+      "text": "wenn sie neue Aktien ausgeben, die Aktien haben einen hohen Preis"
+    },
+    {
+      "start": 696.14,
+      "end": 699.14,
+      "text": "und sie müssen quasi die bestehenden Anteilseigner,"
+    },
+    {
+      "start": 699.14,
+      "end": 703.14,
+      "text": "müssen weniger Anteile aufgeben, um mehr Geld reinzuholen."
+    },
+    {
+      "start": 703.14,
+      "end": 706.14,
+      "text": "Da ja, da ist es eine Investition,"
+    },
+    {
+      "start": 706.14,
+      "end": 709.14,
+      "text": "aber sonst ist es eigentlich mehr Sparen."
+    },
+    {
+      "start": 709.14,
+      "end": 712.14,
+      "text": "Wenn Christianin mich anreizt, jetzt Geld in Aktien anzulegen,"
+    },
+    {
+      "start": 712.14,
+      "end": 714.14,
+      "text": "was ich vorher vielleicht ausgegeben hätte,"
+    },
+    {
+      "start": 714.14,
+      "end": 716.14,
+      "text": "dann ist es für die Volkswirtschaft nicht gut."
+    },
+    {
+      "start": 716.14,
+      "end": 718.14,
+      "text": "Wenn Becker Lutz verkauft dann weniger Brötchen,"
+    },
+    {
+      "start": 718.14,
+      "end": 721.14,
+      "text": "der braucht dann weniger Leute und dann entsteht Arbeitslosigkeit."
+    },
+    {
+      "start": 721.14,
+      "end": 724.14,
+      "text": "Deswegen, da müssen wir immer feinsäuberlich voneinander trennen,"
+    },
+    {
+      "start": 724.14,
+      "end": 727.14,
+      "text": "die Volkswirtschaft und die Betriebswirtschaft"
+    },
+    {
+      "start": 727.14,
+      "end": 730.14,
+      "text": "oder die eigenen Finanzen und die Staatsfinanzen."
+    },
+    {
+      "start": 730.14,
+      "end": 733.14,
+      "text": "Würdest du wirklich sagen, Mauri, ich wollte dich jetzt nicht unterbrechen,"
+    },
+    {
+      "start": 733.14,
+      "end": 736.14,
+      "text": "weil du warst gerade so im Flow, das hat mir so gut gefallen."
+    },
+    {
+      "start": 736.14,
+      "end": 738.14,
+      "text": "Da wollte ich einfach nicht dazwischen."
+    },
+    {
+      "start": 738.14,
+      "end": 740.14,
+      "text": "Gräsch ruhig immer rein, alles gut, ich kann das auch."
+    },
+    {
+      "start": 740.14,
+      "end": 742.14,
+      "text": "Ich bin doch netter, du kennst mich doch."
+    },
+    {
+      "start": 742.14,
+      "end": 744.14,
+      "text": "Ich hab's jetzt zum Stock Trainer gesprochen,"
+    },
+    {
+      "start": 744.14,
+      "end": 747.14,
+      "text": "da hab ich keine zwei Silben miteinander."
+    },
+    {
+      "start": 747.14,
+      "end": 750.14,
+      "text": "Aber jetzt mal darauf bezogen,"
+    },
+    {
+      "start": 750.14,
+      "end": 752.14,
+      "text": "so was finde ich gar nicht so geil in dem Podcast."
+    },
+    {
+      "start": 752.14,
+      "end": 754.14,
+      "text": "Also ich mag schon Streitgespräche auch,"
+    },
+    {
+      "start": 754.14,
+      "end": 757.14,
+      "text": "aber ich finde, wenn man jemanden in ein Podcastformat einlädt,"
+    },
+    {
+      "start": 757.14,
+      "end": 759.14,
+      "text": "in seinen Podcastformat einlädt,"
+    },
+    {
+      "start": 759.14,
+      "end": 761.14,
+      "text": "dann sollte man ihn auch lassen,"
+    },
+    {
+      "start": 761.14,
+      "end": 763.14,
+      "text": "dass er seine Punkte zu Ende bringen kann."
+    },
+    {
+      "start": 763.14,
+      "end": 765.14,
+      "text": "Wir waren tatsächlich beide zu Gast bei Mario Loch,"
+    },
+    {
+      "start": 765.14,
+      "end": 767.14,
+      "text": "der macht ja auch einiges zu Aktien."
+    },
+    {
+      "start": 767.14,
+      "end": 769.14,
+      "text": "Also wir waren beide Gäste,"
+    },
+    {
+      "start": 769.14,
+      "end": 772.14,
+      "text": "und das ist auch okay, ich will jetzt gar nicht zu sehr nach."
+    },
+    {
+      "start": 772.14,
+      "end": 774.14,
+      "text": "Ja, ja, merkst du schon."
+    },
+    {
+      "start": 774.14,
+      "end": 776.14,
+      "text": "Aber eine Punkt bei dir,"
+    },
+    {
+      "start": 776.14,
+      "end": 778.14,
+      "text": "der hat mir ein bisschen zu schaffen gemacht, nur allein."
+    },
+    {
+      "start": 778.14,
+      "end": 779.14,
+      "text": "Investieren."
+    },
+    {
+      "start": 779.14,
+      "end": 781.14,
+      "text": "Nein, also sparen investieren sehe ich auch."
+    },
+    {
+      "start": 781.14,
+      "end": 784.14,
+      "text": "Ja, klar, das sind zwei unterschiedliche Paar Schuhe auf jeden Fall."
+    },
+    {
+      "start": 784.14,
+      "end": 786.14,
+      "text": "Bei uns bist du übrigens nicht da,"
+    },
+    {
+      "start": 786.14,
+      "end": 788.14,
+      "text": "wo du dein Geld anlegst für übermorgen,"
+    },
+    {
+      "start": 788.14,
+      "end": 790.14,
+      "text": "sondern das Geld, was du erst übermorgen brauchst,"
+    },
+    {
+      "start": 790.14,
+      "end": 792.14,
+      "text": "sondern bei uns bist du da und legst das Geld an,"
+    },
+    {
+      "start": 792.14,
+      "end": 794.14,
+      "text": "was du gestern gebraucht hast."
+    },
+    {
+      "start": 794.14,
+      "end": 796.14,
+      "text": "Ja, ja, ja, gut."
+    },
+    {
+      "start": 796.14,
+      "end": 799.14,
+      "text": "Wir sind auf Leverage, kennst du Big Short in Film?"
+    },
+    {
+      "start": 799.14,
+      "end": 800.14,
+      "text": "Ja, klar."
+    },
+    {
+      "start": 800.14,
+      "end": 803.14,
+      "text": "Wir sind Leverage to the Tits, wie man so schön sagt bei uns."
+    },
+    {
+      "start": 803.14,
+      "end": 806.14,
+      "text": "Nein, Marius, aber der Vergleichen,"
+    },
+    {
+      "start": 806.14,
+      "end": 808.14,
+      "text": "dem Rebecca Lutz mit dem,"
+    },
+    {
+      "start": 808.14,
+      "end": 810.14,
+      "text": "dass jemand, wenn er eine Aktie kauft,"
+    },
+    {
+      "start": 810.14,
+      "end": 812.14,
+      "text": "sie eigentlich jemanden wegnimmt."
+    },
+    {
+      "start": 812.14,
+      "end": 814.14,
+      "text": "Ich würde das eher so sehen,"
+    },
+    {
+      "start": 814.14,
+      "end": 816.14,
+      "text": "und das ist jetzt nett gemeint."
+    },
+    {
+      "start": 816.14,
+      "end": 817.14,
+      "text": "Ja, abkauft."
+    },
+    {
+      "start": 817.14,
+      "end": 819.14,
+      "text": "Ja, genau, er verkauft sie."
+    },
+    {
+      "start": 819.14,
+      "end": 821.14,
+      "text": "Also jemand will diese Aktie nicht mehr haben,"
+    },
+    {
+      "start": 821.14,
+      "end": 823.14,
+      "text": "und jemand will diese Aktie haben."
+    },
+    {
+      "start": 823.14,
+      "end": 825.14,
+      "text": "Sie haben sich dann quasi zwei Spielgefährten"
+    },
+    {
+      "start": 825.14,
+      "end": 827.14,
+      "text": "und haben ein kleines Tänzchen."
+    },
+    {
+      "start": 827.14,
+      "end": 829.14,
+      "text": "Ja, nein, das ist ja auch vollkommen okay."
+    },
+    {
+      "start": 829.14,
+      "end": 832.14,
+      "text": "Und theoretisch, wenn dann die Person,"
+    },
+    {
+      "start": 832.14,
+      "end": 834.14,
+      "text": "die die VW-Aktie verkauft,"
+    },
+    {
+      "start": 834.14,
+      "end": 836.14,
+      "text": "das Geld dann zu Rebecca Lutze trägt,"
+    },
+    {
+      "start": 836.14,
+      "end": 838.14,
+      "text": "dann ist ja für die Volkswirtschaft da wieder alles okay,"
+    },
+    {
+      "start": 838.14,
+      "end": 840.14,
+      "text": "aber das wird es ja wahrscheinlich nicht sein,"
+    },
+    {
+      "start": 840.14,
+      "end": 842.14,
+      "text": "sondern wird es dann vielleicht woanders investieren"
+    },
+    {
+      "start": 842.14,
+      "end": 845.14,
+      "text": "oder anlegen in eine andere Aktie"
+    },
+    {
+      "start": 845.14,
+      "end": 848.14,
+      "text": "oder wo rein auch immer Bitcoin, was auch immer."
+    },
+    {
+      "start": 848.14,
+      "end": 851.14,
+      "text": "Und dann ist es weiterhin der Volkswirtschaft entzogen."
+    },
+    {
+      "start": 851.14,
+      "end": 853.14,
+      "text": "Also sobald jemand spart,"
+    },
+    {
+      "start": 853.14,
+      "end": 856.14,
+      "text": "heißt das ja, er gibt weniger aus, als er eingenommen hat"
+    },
+    {
+      "start": 856.14,
+      "end": 859.14,
+      "text": "und entzieht der Volkswirtschaft Nachfrage."
+    },
+    {
+      "start": 859.14,
+      "end": 861.14,
+      "text": "Und weniger Nachfrage heißt eben,"
+    },
+    {
+      "start": 861.14,
+      "end": 863.14,
+      "text": "das ist für die Volkswirtschaft problematisch."
+    },
+    {
+      "start": 863.14,
+      "end": 864.14,
+      "text": "Und deswegen meine ich,"
+    },
+    {
+      "start": 864.14,
+      "end": 867.14,
+      "text": "das ist für unser Rentenproblem z.B. destruktiv,"
+    },
+    {
+      "start": 867.14,
+      "end": 869.14,
+      "text": "wenn man jetzt Sparanreize setzt,"
+    },
+    {
+      "start": 869.14,
+      "end": 871.14,
+      "text": "dann gibt es ja weniger Auslastung,"
+    },
+    {
+      "start": 871.14,
+      "end": 873.14,
+      "text": "dann gibt es mehr Arbeitslosigkeit,"
+    },
+    {
+      "start": 873.14,
+      "end": 875.14,
+      "text": "dann stagniert die Wirtschaft,"
+    },
+    {
+      "start": 875.14,
+      "end": 878.14,
+      "text": "dann wenn die stagniert und investieren auch die privaten weniger,"
+    },
+    {
+      "start": 878.14,
+      "end": 880.14,
+      "text": "es gibt weniger Steuereinnahmen für den Staat,"
+    },
+    {
+      "start": 880.14,
+      "end": 882.14,
+      "text": "mit der Schuldenbremse sicher auch noch oben rein,"
+    },
+    {
+      "start": 882.14,
+      "end": 884.14,
+      "text": "einengt und dann auch weniger investiert."
+    },
+    {
+      "start": 884.14,
+      "end": 886.14,
+      "text": "Und eigentlich bräuchten wir genau das."
+    },
+    {
+      "start": 886.14,
+      "end": 889.14,
+      "text": "Also Investitionen, als gäbe es kein Morgen."
+    },
+    {
+      "start": 889.14,
+      "end": 891.14,
+      "text": "Lieber zu viel als zu wenig,"
+    },
+    {
+      "start": 891.14,
+      "end": 897.14,
+      "text": "denn wenn wir bald ganz viele Boomer in Rente zu versorgen haben,"
+    },
+    {
+      "start": 897.14,
+      "end": 903.14,
+      "text": "dann brauchen wir halt jedes Pünktchen an Produktivität"
+    },
+    {
+      "start": 903.14,
+      "end": 906.14,
+      "text": "und müssen alles aus den vorhandenen Ressourcen rauskitzeln."
+    },
+    {
+      "start": 906.14,
+      "end": 909.14,
+      "text": "Und das geht nicht mit Sparen und Erbsenzählen,"
+    },
+    {
+      "start": 909.14,
+      "end": 911.14,
+      "text": "sondern Quatsen."
+    },
+    {
+      "start": 911.14,
+      "end": 914.14,
+      "text": "Konsum, Konsum, Angst und Gier."
+    },
+    {
+      "start": 914.14,
+      "end": 915.14,
+      "text": "Nein, Quatsch."
+    },
+    {
+      "start": 915.14,
+      "end": 917.14,
+      "text": "So, nämlich."
+    },
+    {
+      "start": 917.14,
+      "end": 919.14,
+      "text": "Maurice, wir müssen, fuck,"
+    },
+    {
+      "start": 919.14,
+      "end": 921.14,
+      "text": "die Themen sind schon, die zweite Frage ist schon so gut,"
+    },
+    {
+      "start": 921.14,
+      "end": 924.14,
+      "text": "ich könnte, glaube ich, alleine eine Stunde mit dir darüber sprechen."
+    },
+    {
+      "start": 924.14,
+      "end": 926.14,
+      "text": "Leider hast du einen harten Anschlag"
+    },
+    {
+      "start": 926.14,
+      "end": 928.14,
+      "text": "und wir haben noch echt viele Fragen."
+    },
+    {
+      "start": 928.14,
+      "end": 930.14,
+      "text": "Ich verspreche mich, ein bisschen kürzer zu halten."
+    },
+    {
+      "start": 930.14,
+      "end": 933.14,
+      "text": "Nein, mach das bitte nicht, halt dich so lange, wie du willst."
+    },
+    {
+      "start": 933.14,
+      "end": 935.14,
+      "text": "Und wenn ich Schmarrie erzähle,"
+    },
+    {
+      "start": 935.14,
+      "end": 937.14,
+      "text": "wie man bei uns in Bayern sagt, wo ich ursprünglich hierher bin,"
+    },
+    {
+      "start": 937.14,
+      "end": 939.14,
+      "text": "dann unterbrech mich auch, bitte."
+    },
+    {
+      "start": 939.14,
+      "end": 941.14,
+      "text": "Wir kommen nämlich jetzt zu deinem eigentlichen,"
+    },
+    {
+      "start": 941.14,
+      "end": 943.14,
+      "text": "dem Hauptthema, würde ich sagen."
+    },
+    {
+      "start": 943.14,
+      "end": 945.14,
+      "text": "Also, wie würde es..."
+    },
+    {
+      "start": 945.14,
+      "end": 947.14,
+      "text": "Bäckerbrötchen backen."
+    },
+    {
+      "start": 947.14,
+      "end": 950.14,
+      "text": "Genau, wie sieht dein Effekt aus?"
+    },
+    {
+      "start": 950.14,
+      "end": 952.14,
+      "text": "Nein, Quatsch."
+    },
+    {
+      "start": 952.14,
+      "end": 954.14,
+      "text": "Die MMM-Theorie."
+    },
+    {
+      "start": 954.14,
+      "end": 957.14,
+      "text": "Wie würde dieser den Aktienmarkt denn beeinflussen?"
+    },
+    {
+      "start": 957.14,
+      "end": 959.14,
+      "text": "Wir haben es ein bisschen schon angesprochen,"
+    },
+    {
+      "start": 959.14,
+      "end": 961.14,
+      "text": "jetzt holt er gerne aus und erklär vielleicht auch erstmal"
+    },
+    {
+      "start": 961.14,
+      "end": 963.14,
+      "text": "für die Zuhörer, die sich jetzt da nicht wissen,"
+    },
+    {
+      "start": 963.14,
+      "end": 966.14,
+      "text": "was die MMM-Theorie denn ist."
+    },
+    {
+      "start": 966.14,
+      "end": 969.14,
+      "text": "Die MMM-Theorie steht für Modern Monetary Theory."
+    },
+    {
+      "start": 969.14,
+      "end": 972.14,
+      "text": "Es ist eine ökonomische Denkschule nah dran an dem,"
+    },
+    {
+      "start": 972.14,
+      "end": 975.14,
+      "text": "was man so unter Keynesianismus versteht."
+    },
+    {
+      "start": 975.14,
+      "end": 978.14,
+      "text": "Also, der Staat soll für ausreichende Nachfrage sorgen"
+    },
+    {
+      "start": 978.14,
+      "end": 980.14,
+      "text": "mit seiner Wirtschaftspolitik"
+    },
+    {
+      "start": 980.14,
+      "end": 983.14,
+      "text": "und anders als jetzt die österreichische Schule"
+    },
+    {
+      "start": 983.14,
+      "end": 985.14,
+      "text": "oder die neoklassische Schule, die sagen,"
+    },
+    {
+      "start": 985.14,
+      "end": 988.14,
+      "text": "ne, lass uns mal lieber auf die Angebotsseite konzentrieren."
+    },
+    {
+      "start": 988.14,
+      "end": 990.14,
+      "text": "Arbeit muss günstig sein, damit die Unternehmen"
+    },
+    {
+      "start": 990.14,
+      "end": 992.14,
+      "text": "genug Leute nachfragen und so."
+    },
+    {
+      "start": 992.14,
+      "end": 994.14,
+      "text": "Und der Staat soll irgendwie möglichst klein sein"
+    },
+    {
+      "start": 994.14,
+      "end": 996.14,
+      "text": "und solche Sachen."
+    },
+    {
+      "start": 996.14,
+      "end": 998.14,
+      "text": "Und die MMM-Theorie unterscheidet sich von all denen,"
+    },
+    {
+      "start": 998.14,
+      "end": 1000.14,
+      "text": "weil die nochmal ganz anders reingeht"
+    },
+    {
+      "start": 1000.14,
+      "end": 1003.14,
+      "text": "und sagt vor allem, wir gucken uns an,"
+    },
+    {
+      "start": 1003.14,
+      "end": 1005.14,
+      "text": "wie funktioniert eigentlich das Geldsystem?"
+    },
+    {
+      "start": 1005.14,
+      "end": 1007.14,
+      "text": "Woher kommt Geld?"
+    },
+    {
+      "start": 1007.14,
+      "end": 1009.14,
+      "text": "Was machen Banken und Zentralbanken?"
+    },
+    {
+      "start": 1009.14,
+      "end": 1011.14,
+      "text": "Ganz genau, was passiert auf deren Bilanz,"
+    },
+    {
+      "start": 1011.14,
+      "end": 1013.14,
+      "text": "wenn die zum Beispiel einen Kredit vergeben,"
+    },
+    {
+      "start": 1013.14,
+      "end": 1015.14,
+      "text": "an Becker Lutze, oder eine Anleihe kaufen"
+    },
+    {
+      "start": 1015.14,
+      "end": 1017.14,
+      "text": "von Christian Nendner?"
+    },
+    {
+      "start": 1017.14,
+      "end": 1020.14,
+      "text": "Und wenn man das durchexessiert,"
+    },
+    {
+      "start": 1020.14,
+      "end": 1023.14,
+      "text": "dann merkt man, oh, so wie wir über Geld reden,"
+    },
+    {
+      "start": 1023.14,
+      "end": 1025.14,
+      "text": "ist eigentlich ziemlich falsch."
+    },
+    {
+      "start": 1025.14,
+      "end": 1028.14,
+      "text": "Denn wir tun immer so, als könnte der Staat nur ausgeben,"
+    },
+    {
+      "start": 1028.14,
+      "end": 1031.14,
+      "text": "was er von seinen Steuerzahlern eindämmt."
+    },
+    {
+      "start": 1031.14,
+      "end": 1033.14,
+      "text": "Deswegen nennen wir das auch Steuerzahlergeld,"
+    },
+    {
+      "start": 1033.14,
+      "end": 1035.14,
+      "text": "was Christian Nendner ausgibt zum Beispiel."
+    },
+    {
+      "start": 1035.14,
+      "end": 1038.14,
+      "text": "Der Christian Nendner sagt, der Staat kann nur verteilen,"
+    },
+    {
+      "start": 1038.14,
+      "end": 1040.14,
+      "text": "was vorher erwirtschaftet wurde."
+    },
+    {
+      "start": 1040.14,
+      "end": 1042.14,
+      "text": "Aber das ist alles, alles Großer Kokolores,"
+    },
+    {
+      "start": 1042.14,
+      "end": 1044.14,
+      "text": "alles falsch, alles unlogisch tatsächlich,"
+    },
+    {
+      "start": 1044.14,
+      "end": 1047.14,
+      "text": "denn die Währung ist ein staatliches Monopole"
+    },
+    {
+      "start": 1047.14,
+      "end": 1049.14,
+      "text": "und der Staat schöpft Geld."
+    },
+    {
+      "start": 1049.14,
+      "end": 1052.14,
+      "text": "Niemand, als wir den Euro eingeführt haben"
+    },
+    {
+      "start": 1052.14,
+      "end": 1055.14,
+      "text": "in Deutschland, gab es keinen Steuerzahler,"
+    },
+    {
+      "start": 1055.14,
+      "end": 1058.14,
+      "text": "der Euros zahlen konnte, sondern dann hat der Staat"
+    },
+    {
+      "start": 1058.14,
+      "end": 1063.14,
+      "text": "die ganze Geldmenge in Demark aufgekauft mit Euros"
+    },
+    {
+      "start": 1063.14,
+      "end": 1065.14,
+      "text": "und die Euros sind aus dem Nichts entstanden."
+    },
+    {
+      "start": 1065.14,
+      "end": 1067.14,
+      "text": "Geld ist also nicht knapp."
+    },
+    {
+      "start": 1067.14,
+      "end": 1070.14,
+      "text": "Das weiß auch jeder, der Monopoly spielt."
+    },
+    {
+      "start": 1070.14,
+      "end": 1073.14,
+      "text": "Du kennst das Gesellschaftspielmonopoly wahrscheinlich?"
+    },
+    {
+      "start": 1073.14,
+      "end": 1075.14,
+      "text": "Natürlich, natürlich."
+    },
+    {
+      "start": 1075.14,
+      "end": 1079.14,
+      "text": "Ich hab immer geschummelt im Monopoly als Kind."
+    },
+    {
+      "start": 1079.14,
+      "end": 1081.14,
+      "text": "Tält das auch, oder?"
+    },
+    {
+      "start": 1081.14,
+      "end": 1083.14,
+      "text": "Ja, ja."
+    },
+    {
+      "start": 1083.14,
+      "end": 1085.14,
+      "text": "Das ist der Raubtier-Kapitalismus."
+    },
+    {
+      "start": 1085.14,
+      "end": 1087.14,
+      "text": "Eine Sache können wir von Monopoly lernen,"
+    },
+    {
+      "start": 1087.14,
+      "end": 1089.14,
+      "text": "und zwar bei unser Geldsystem,"
+    },
+    {
+      "start": 1089.14,
+      "end": 1091.14,
+      "text": "denn Monopoly ist völlig klar, die Monopoly-Bank"
+    },
+    {
+      "start": 1091.14,
+      "end": 1094.14,
+      "text": "muss die Monopoly-Währung erst ausgeben,"
+    },
+    {
+      "start": 1094.14,
+      "end": 1096.14,
+      "text": "bevor sie die wieder einnehmen kann."
+    },
+    {
+      "start": 1096.14,
+      "end": 1099.14,
+      "text": "Am Anfang gibt es 1500 Euro Startgeld an jeden"
+    },
+    {
+      "start": 1099.14,
+      "end": 1101.14,
+      "text": "und wenn man dann ne Vier würfelt,"
+    },
+    {
+      "start": 1101.14,
+      "end": 1103.14,
+      "text": "beim Beginn des Spiels und würfeln ne Vier,"
+    },
+    {
+      "start": 1103.14,
+      "end": 1105.14,
+      "text": "kommt man direkt auf dieses Elendefeld,"
+    },
+    {
+      "start": 1105.14,
+      "end": 1107.14,
+      "text": "wo man Steuern zahlen muss."
+    },
+    {
+      "start": 1107.14,
+      "end": 1110.14,
+      "text": "Und wenn wir das jetzt übertragen auf die reale Wirtschaft,"
+    },
+    {
+      "start": 1110.14,
+      "end": 1113.14,
+      "text": "würden wir sagen, Gott sei Dank wurden da jetzt Steuern gezahlt."
+    },
+    {
+      "start": 1113.14,
+      "end": 1116.14,
+      "text": "Wenn jetzt jemand über loskommt, gibt es genug Geld in der Kasse."
+    },
+    {
+      "start": 1116.14,
+      "end": 1118.14,
+      "text": "Bei Monopoly denkt ja keiner so."
+    },
+    {
+      "start": 1118.14,
+      "end": 1120.14,
+      "text": "Keiner denkt dann, oh Gott sei Dank,"
+    },
+    {
+      "start": 1120.14,
+      "end": 1122.14,
+      "text": "jetzt ist die Monopoly-Bank finanziert,"
+    },
+    {
+      "start": 1122.14,
+      "end": 1125.14,
+      "text": "sondern jeder regt sich nur auf, dass er ärmer geworden ist."
+    },
+    {
+      "start": 1125.14,
+      "end": 1128.14,
+      "text": "Und wenn man immer ganz genau darüber nachdenkt,"
+    },
+    {
+      "start": 1128.14,
+      "end": 1131.14,
+      "text": "was befähigt einen eigentlich diese Steuern im Monopoly-Spiel zu zahlen?"
+    },
+    {
+      "start": 1131.14,
+      "end": 1133.14,
+      "text": "Nur weil man das Startgeld bekommen hat,"
+    },
+    {
+      "start": 1133.14,
+      "end": 1136.14,
+      "text": "hätte man das Startgeld von der Monopoly-Bank nicht bekommen,"
+    },
+    {
+      "start": 1136.14,
+      "end": 1138.14,
+      "text": "wenn man direkt pleite."
+    },
+    {
+      "start": 1138.14,
+      "end": 1141.14,
+      "text": "Niemand würde also im Monopoly-Spiel behaupten,"
+    },
+    {
+      "start": 1141.14,
+      "end": 1144.14,
+      "text": "dass die Spieler die Bank finanzieren, das ist komplett andersherum."
+    },
+    {
+      "start": 1144.14,
+      "end": 1147.14,
+      "text": "Die Bank ist der Souverän und die finanziert den ganzen Bums."
+    },
+    {
+      "start": 1147.14,
+      "end": 1150.14,
+      "text": "Und die Schulden der Monopoly-Bank, wenn man so will,"
+    },
+    {
+      "start": 1150.14,
+      "end": 1152.14,
+      "text": "also das Geld, was sie mehr ausgegeben hat,"
+    },
+    {
+      "start": 1152.14,
+      "end": 1155.14,
+      "text": "als sie von den Spielern wieder einkassiert hat,"
+    },
+    {
+      "start": 1155.14,
+      "end": 1158.14,
+      "text": "das sind ganz offensichtlich die Geldgut haben,"
+    },
+    {
+      "start": 1158.14,
+      "end": 1161.14,
+      "text": "die bei den Monopoly-Spielern auf dem Brett liegen."
+    },
+    {
+      "start": 1161.14,
+      "end": 1164.14,
+      "text": "Und so ist es auch in der Volkswirtschaft."
+    },
+    {
+      "start": 1164.14,
+      "end": 1167.14,
+      "text": "Denn die Schulden des Staates, 2,5 Billionen Euro,"
+    },
+    {
+      "start": 1167.14,
+      "end": 1170.14,
+      "text": "sind 2,5 Billionen Euro, die hat er ausgegeben."
+    },
+    {
+      "start": 1170.14,
+      "end": 1173.14,
+      "text": "Neu geschöpft, ausgegeben, reingepumpt in die Wirtschaft,"
+    },
+    {
+      "start": 1173.14,
+      "end": 1176.14,
+      "text": "die liegen auf unseren Konten, in Klammern sind schlecht verteilt, aber liegen da."
+    },
+    {
+      "start": 1176.14,
+      "end": 1179.14,
+      "text": "Und wurden bisher noch nicht über Steuern eingezogen."
+    },
+    {
+      "start": 1179.14,
+      "end": 1183.14,
+      "text": "Wenn man also wollte, dass die Monopoly-Bank die Schulden auf Null reduziert,"
+    },
+    {
+      "start": 1183.14,
+      "end": 1185.14,
+      "text": "müsste sie den Spielern das ganze Geld wegnehmen."
+    },
+    {
+      "start": 1185.14,
+      "end": 1188.14,
+      "text": "Würde man wollen, dass der Staat seine Staatsschulden auf Null reduziert,"
+    },
+    {
+      "start": 1188.14,
+      "end": 1192.14,
+      "text": "hieße das, wir alle hätten 2,5 Billionen Euro weniger,"
+    },
+    {
+      "start": 1192.14,
+      "end": 1194.14,
+      "text": "die wir irgendwie in Aktien anlegen können,"
+    },
+    {
+      "start": 1194.14,
+      "end": 1196.14,
+      "text": "also die wir weniger auf dem Konto haben."
+    },
+    {
+      "start": 1196.14,
+      "end": 1197.14,
+      "text": "Und das ist nicht gut."
+    },
+    {
+      "start": 1197.14,
+      "end": 1199.14,
+      "text": "Und da setzt die MMT so ein bisschen an,"
+    },
+    {
+      "start": 1199.14,
+      "end": 1202.14,
+      "text": "um zu erklären, okay, Geld ist nicht knapp, was knapp ist,"
+    },
+    {
+      "start": 1202.14,
+      "end": 1205.14,
+      "text": "sind reale Ressourcen, also sind so Sachen wie eine Schuldenbremse"
+    },
+    {
+      "start": 1205.14,
+      "end": 1206.14,
+      "text": "und so weiter destruktiv."
+    },
+    {
+      "start": 1206.14,
+      "end": 1210.14,
+      "text": "Wir nutzen unser Geld und auch die Finanzkraft des Staates"
+    },
+    {
+      "start": 1210.14,
+      "end": 1213.14,
+      "text": "nicht so, wie wir sie nutzen könnten."
+    },
+    {
+      "start": 1213.14,
+      "end": 1216.14,
+      "text": "Aber, das claimer jetzt von meiner Seite,"
+    },
+    {
+      "start": 1216.14,
+      "end": 1218.14,
+      "text": "MMT ist kein politisches Regime."
+    },
+    {
+      "start": 1218.14,
+      "end": 1221.14,
+      "text": "Wenn Christian Lindner die MMT verstünde,"
+    },
+    {
+      "start": 1221.14,
+      "end": 1223.14,
+      "text": "dann sehen wir mal, wie so eine Brille oder Linse,"
+    },
+    {
+      "start": 1223.14,
+      "end": 1226.14,
+      "text": "durch die man die Wirtschaft und die Zusammenhänge dann anders sieht."
+    },
+    {
+      "start": 1226.14,
+      "end": 1228.14,
+      "text": "Ich würde sagen, klarer sieht."
+    },
+    {
+      "start": 1228.14,
+      "end": 1231.14,
+      "text": "Manche würden vielleicht sagen verschwommen, ich sage klarer."
+    },
+    {
+      "start": 1231.14,
+      "end": 1233.14,
+      "text": "Jedenfalls würde Christian Lindner damit dann sagen,"
+    },
+    {
+      "start": 1233.14,
+      "end": 1237.14,
+      "text": "okay, dann senken wir die Steuern, um die Wirtschaft anzukobeln."
+    },
+    {
+      "start": 1237.14,
+      "end": 1239.14,
+      "text": "Schuldenbremse scheiß drauf."
+    },
+    {
+      "start": 1239.14,
+      "end": 1241.14,
+      "text": "Vielleicht streichen wir dann irgendwie 10 Bagatellsteuern,"
+    },
+    {
+      "start": 1241.14,
+      "end": 1243.14,
+      "text": "die wir haben oder so."
+    },
+    {
+      "start": 1243.14,
+      "end": 1245.14,
+      "text": "Das ist sowieso eure, wie viele Steuern wir haben."
+    },
+    {
+      "start": 1245.14,
+      "end": 1247.14,
+      "text": "Aber das ist doch auch die Regel,"
+    },
+    {
+      "start": 1247.14,
+      "end": 1250.14,
+      "text": "da muss ich kurz rein, die Regel bei Monopoly auch,"
+    },
+    {
+      "start": 1250.14,
+      "end": 1253.14,
+      "text": "die allererste Regel ist, glaube ich, die Bank kann niemals pleite gehen."
+    },
+    {
+      "start": 1253.14,
+      "end": 1254.14,
+      "text": "Ja, ja, ja."
+    },
+    {
+      "start": 1254.14,
+      "end": 1257.14,
+      "text": "Ist das dann, bewegen wir uns eigentlich von Keynes wieder weg"
+    },
+    {
+      "start": 1257.14,
+      "end": 1259.14,
+      "text": "mit der Logik, oder?"
+    },
+    {
+      "start": 1259.14,
+      "end": 1261.14,
+      "text": "Weil das ist doch dann eher so Hayek,"
+    },
+    {
+      "start": 1261.14,
+      "end": 1263.14,
+      "text": "so lasst die Banken mal ruhig pleite gehen mäßig, oder?"
+    },
+    {
+      "start": 1263.14,
+      "end": 1265.14,
+      "text": "Nee, nee, nee, nee, nee."
+    },
+    {
+      "start": 1265.14,
+      "end": 1267.14,
+      "text": "Geht ja nicht darum, irgendwie ein pleite gehen zu lassen,"
+    },
+    {
+      "start": 1267.14,
+      "end": 1269.14,
+      "text": "sondern einfach die Erkenntnis der Staat"
+    },
+    {
+      "start": 1269.14,
+      "end": 1271.14,
+      "text": "oder in dem Fall die Monopoly Bank,"
+    },
+    {
+      "start": 1271.14,
+      "end": 1273.14,
+      "text": "die können niemals pleite gehen."
+    },
+    {
+      "start": 1273.14,
+      "end": 1275.14,
+      "text": "Private Banken können pleite gehen."
+    },
+    {
+      "start": 1275.14,
+      "end": 1277.14,
+      "text": "Sehr wohl, na klar."
+    },
+    {
+      "start": 1277.14,
+      "end": 1279.14,
+      "text": "Die dürfen nicht mit negativen Eigenkapital operieren,"
+    },
+    {
+      "start": 1279.14,
+      "end": 1281.14,
+      "text": "und wenn eine Bankenkreditvergibt, dann Bäcker-Lütze,"
+    },
+    {
+      "start": 1281.14,
+      "end": 1283.14,
+      "text": "und der verseuft den,"
+    },
+    {
+      "start": 1283.14,
+      "end": 1285.14,
+      "text": "statt dafür neuen Ofen zu kaufen,"
+    },
+    {
+      "start": 1285.14,
+      "end": 1288.14,
+      "text": "und geht dann irgendwann, ja genau, geht da irgendwann pleite,"
+    },
+    {
+      "start": 1288.14,
+      "end": 1291.14,
+      "text": "dann muss die Bank das mit ihrem Eigenkapital"
+    },
+    {
+      "start": 1291.14,
+      "end": 1293.14,
+      "text": "kompensieren."
+    },
+    {
+      "start": 1293.14,
+      "end": 1295.14,
+      "text": "Das sinkt also, und es gibt die Regel"
+    },
+    {
+      "start": 1295.14,
+      "end": 1297.14,
+      "text": "in Deutschland oder Europa,"
+    },
+    {
+      "start": 1297.14,
+      "end": 1300.14,
+      "text": "dass Banken nicht mit negativen Eigenkapital operieren dürfen,"
+    },
+    {
+      "start": 1300.14,
+      "end": 1302.14,
+      "text": "heißt, Banken können pleite gehen."
+    },
+    {
+      "start": 1302.14,
+      "end": 1304.14,
+      "text": "Aber der Staat nicht,"
+    },
+    {
+      "start": 1304.14,
+      "end": 1306.14,
+      "text": "und meine Zentralbank auch nicht."
+    },
+    {
+      "start": 1306.14,
+      "end": 1308.14,
+      "text": "Eine negative Eigenkapital hat für eine Zentralbank"
+    },
+    {
+      "start": 1308.14,
+      "end": 1310.14,
+      "text": "keine Bedeutung."
+    },
+    {
+      "start": 1310.14,
+      "end": 1312.14,
+      "text": "Die Monopoly Bank hätte ja quasi auch"
+    },
+    {
+      "start": 1312.14,
+      "end": 1314.14,
+      "text": "negative Eigenkapital dann irgendwann."
+    },
+    {
+      "start": 1314.14,
+      "end": 1316.14,
+      "text": "Es ist komplett scheißegal."
+    },
+    {
+      "start": 1316.14,
+      "end": 1318.14,
+      "text": "Währungsherausgeber, der Staat,"
+    },
+    {
+      "start": 1318.14,
+      "end": 1320.14,
+      "text": "funktionieren anders als Währungsnutzer,"
+    },
+    {
+      "start": 1320.14,
+      "end": 1322.14,
+      "text": "wie alle."
+    },
+    {
+      "start": 1322.14,
+      "end": 1324.14,
+      "text": "Und wenn man das alles akzeptiert,"
+    },
+    {
+      "start": 1324.14,
+      "end": 1326.14,
+      "text": "folgt da halt ein bisschen was raus"
+    },
+    {
+      "start": 1326.14,
+      "end": 1328.14,
+      "text": "für die Volkswirtschaft."
+    },
+    {
+      "start": 1328.14,
+      "end": 1330.14,
+      "text": "Aber was ich sagen wollte, Christian Nintner,"
+    },
+    {
+      "start": 1330.14,
+      "end": 1332.14,
+      "text": "würde das anders interpretieren"
+    },
+    {
+      "start": 1332.14,
+      "end": 1334.14,
+      "text": "als wenn man den Linken wäre auch immer."
+    },
+    {
+      "start": 1334.14,
+      "end": 1336.14,
+      "text": "Das heißt, die MMT heißt"
+    },
+    {
+      "start": 1336.14,
+      "end": 1338.14,
+      "text": "nicht ein gewisses vordefiniertes,"
+    },
+    {
+      "start": 1338.14,
+      "end": 1340.14,
+      "text": "es ist keine vordefinierte Reformagenda,"
+    },
+    {
+      "start": 1340.14,
+      "end": 1342.14,
+      "text": "dann machen wir x, y, z,"
+    },
+    {
+      "start": 1342.14,
+      "end": 1344.14,
+      "text": "sondern die zeigt nur auch, was möglich wäre"
+    },
+    {
+      "start": 1344.14,
+      "end": 1346.14,
+      "text": "und dann ist es politische,"
+    },
+    {
+      "start": 1346.14,
+      "end": 1348.14,
+      "text": "auch parteipolitische Entscheidung,"
+    },
+    {
+      "start": 1348.14,
+      "end": 1350.14,
+      "text": "was macht man damit?"
+    },
+    {
+      "start": 1350.14,
+      "end": 1352.14,
+      "text": "Das heißt, wenn du jetzt fragst,"
+    },
+    {
+      "start": 1352.14,
+      "end": 1354.14,
+      "text": "was bedeutet die MMT für den Aktienmarkt,"
+    },
+    {
+      "start": 1354.14,
+      "end": 1356.14,
+      "text": "kann ich dir nichts dazu sagen,"
+    },
+    {
+      "start": 1356.14,
+      "end": 1358.14,
+      "text": "weil die könnte halt bedeuten,"
+    },
+    {
+      "start": 1358.14,
+      "end": 1360.14,
+      "text": "okay, der Staat macht halt"
+    },
+    {
+      "start": 1360.14,
+      "end": 1362.14,
+      "text": "die Aktienrente"
+    },
+    {
+      "start": 1364.14,
+      "end": 1366.14,
+      "text": "auf Koks, mal 100,"
+    },
+    {
+      "start": 1366.14,
+      "end": 1368.14,
+      "text": "mal 1000, was auch immer,"
+    },
+    {
+      "start": 1368.14,
+      "end": 1370.14,
+      "text": "richtig fett geht da rein"
+    },
+    {
+      "start": 1370.14,
+      "end": 1372.14,
+      "text": "und schiebt den Aktienmarkt ein bisschen an."
+    },
+    {
+      "start": 1372.14,
+      "end": 1374.14,
+      "text": "So, dann würde das natürlich was Besseres bedeuten,"
+    },
+    {
+      "start": 1374.14,
+      "end": 1376.14,
+      "text": "als, ich weiß nicht,"
+    },
+    {
+      "start": 1376.14,
+      "end": 1378.14,
+      "text": "wir erhöhen irgendwie Kindergeld"
+    },
+    {
+      "start": 1378.14,
+      "end": 1380.14,
+      "text": "und Bürgergeld und die Wirtschaft läuft nur ein bisschen besser."
+    },
+    {
+      "start": 1380.14,
+      "end": 1382.14,
+      "text": "Wie viel das dann"
+    },
+    {
+      "start": 1382.14,
+      "end": 1384.14,
+      "text": "für den Aktienmarkt bedeutet, weiß ich nicht."
+    },
+    {
+      "start": 1384.14,
+      "end": 1386.14,
+      "text": "Vielleicht in der Absprache,"
+    },
+    {
+      "start": 1386.14,
+      "end": 1388.14,
+      "text": "dass man einfach Anleihenfall hat, oder?"
+    },
+    {
+      "start": 1388.14,
+      "end": 1390.14,
+      "text": "Das ist irgendwie so in der Praxis,"
+    },
+    {
+      "start": 1390.14,
+      "end": 1392.14,
+      "text": "wenn wir jetzt mal von der Theorie weggehen,"
+    },
+    {
+      "start": 1392.14,
+      "end": 1394.14,
+      "text": "dass man einfach dann irgendwie sagt,"
+    },
+    {
+      "start": 1394.14,
+      "end": 1396.14,
+      "text": "ey, ganz ehrlich, wir kaufen jetzt über irgendein Vehikel selber"
+    },
+    {
+      "start": 1396.14,
+      "end": 1398.14,
+      "text": "unsere eigenen Anleihen,"
+    },
+    {
+      "start": 1398.14,
+      "end": 1400.14,
+      "text": "so wie Aktien, so wie Unternehmen"
+    },
+    {
+      "start": 1400.14,
+      "end": 1402.14,
+      "text": "dann vielleicht so Buybacks machen,"
+    },
+    {
+      "start": 1402.14,
+      "end": 1404.14,
+      "text": "so gibt's dann halt irgendwie so eine,"
+    },
+    {
+      "start": 1404.14,
+      "end": 1406.14,
+      "text": "weiß ich nicht, so in Deutschland"
+    },
+    {
+      "start": 1406.14,
+      "end": 1408.14,
+      "text": "sind wir ein großer Fan von AG und BH,"
+    },
+    {
+      "start": 1408.14,
+      "end": 1410.14,
+      "text": "gibt's irgendwie so eine komische Deutschland-GmbH,"
+    },
+    {
+      "start": 1410.14,
+      "end": 1412.14,
+      "text": "also oh Gott, ich meine jetzt nicht die Verschwörungsscheiße."
+    },
+    {
+      "start": 1412.14,
+      "end": 1414.14,
+      "text": "Ich meine wirklich so eine Deutschland AG,"
+    },
+    {
+      "start": 1414.14,
+      "end": 1416.14,
+      "text": "wir nennen das Deutschland AG 2.0,"
+    },
+    {
+      "start": 1416.14,
+      "end": 1418.14,
+      "text": "vom Staat."
+    },
+    {
+      "start": 1418.14,
+      "end": 1420.14,
+      "text": "Muss sie nicht mal, macht ihr die Zentralbank schon?"
+    },
+    {
+      "start": 1420.14,
+      "end": 1422.14,
+      "text": "Ein Drittel der ausgegebenen"
+    },
+    {
+      "start": 1422.14,
+      "end": 1424.14,
+      "text": "deutschen Anleihen liegt bei der Bundesbank."
+    },
+    {
+      "start": 1426.14,
+      "end": 1428.14,
+      "text": "Und ich würde sogar sagen,"
+    },
+    {
+      "start": 1428.14,
+      "end": 1430.14,
+      "text": "wir können uns das ganze Ding"
+    },
+    {
+      "start": 1430.14,
+      "end": 1432.14,
+      "text": "mit den Anleihen sogar kneifen."
+    },
+    {
+      "start": 1432.14,
+      "end": 1434.14,
+      "text": "Es wäre viel einfacher,"
+    },
+    {
+      "start": 1434.14,
+      "end": 1436.14,
+      "text": "wenn der Staat"
+    },
+    {
+      "start": 1436.14,
+      "end": 1438.14,
+      "text": "einfach sein Konto bei der Zentralbank überzieht."
+    },
+    {
+      "start": 1438.14,
+      "end": 1440.14,
+      "text": "Am Ende hat das, wenn man das mal"
+    },
+    {
+      "start": 1440.14,
+      "end": 1442.14,
+      "text": "durchexistiert,"
+    },
+    {
+      "start": 1442.14,
+      "end": 1444.14,
+      "text": "fast keine"
+    },
+    {
+      "start": 1444.14,
+      "end": 1446.14,
+      "text": "Änderungen zum Status quo,"
+    },
+    {
+      "start": 1446.14,
+      "end": 1448.14,
+      "text": "außer dass die Banken halt nicht dieses Privileg haben,"
+    },
+    {
+      "start": 1448.14,
+      "end": 1450.14,
+      "text": "dass sie vom Staat"
+    },
+    {
+      "start": 1450.14,
+      "end": 1452.14,
+      "text": "verzinste Anleihen abkaufen dürfen."
+    },
+    {
+      "start": 1452.14,
+      "end": 1454.14,
+      "text": "Die machen also"
+    },
+    {
+      "start": 1454.14,
+      "end": 1456.14,
+      "text": "eine Profitmöglichkeit weniger."
+    },
+    {
+      "start": 1456.14,
+      "end": 1458.14,
+      "text": "Und die Finanzmärkte fänden das natürlich blöd,"
+    },
+    {
+      "start": 1458.14,
+      "end": 1460.14,
+      "text": "wenn es nicht diesen"
+    },
+    {
+      "start": 1460.14,
+      "end": 1462.14,
+      "text": "sicheren Hafen von deutschen Anleihen gäbe."
+    },
+    {
+      "start": 1462.14,
+      "end": 1464.14,
+      "text": "Aber mein Gott, ich meine also,"
+    },
+    {
+      "start": 1464.14,
+      "end": 1466.14,
+      "text": "wenn deutsche Anleihen ja so sicher sind"
+    },
+    {
+      "start": 1466.14,
+      "end": 1468.14,
+      "text": "und es darauf Zinsen gibt,"
+    },
+    {
+      "start": 1468.14,
+      "end": 1470.14,
+      "text": "dann ist das ja so ein bisschen wie das,"
+    },
+    {
+      "start": 1470.14,
+      "end": 1472.14,
+      "text": "so ein bisschen wie ein bedingungsloses Grundeinkommen"
+    },
+    {
+      "start": 1472.14,
+      "end": 1474.14,
+      "text": "für Aktienanleger"
+    },
+    {
+      "start": 1474.14,
+      "end": 1476.14,
+      "text": "oder Kapitalmarktakteure."
+    },
+    {
+      "start": 1476.14,
+      "end": 1478.14,
+      "text": "Keine Ahnung."
+    },
+    {
+      "start": 1478.14,
+      "end": 1480.14,
+      "text": "Ich bin generell gegen BGE,"
+    },
+    {
+      "start": 1480.14,
+      "end": 1482.14,
+      "text": "also bin ich auch gegen das BGE"
+    },
+    {
+      "start": 1482.14,
+      "end": 1484.14,
+      "text": "für Banken- und Kapitalmarktakteure."
+    },
+    {
+      "start": 1484.14,
+      "end": 1486.14,
+      "text": "Von daher lass uns das gerne kneifen,"
+    },
+    {
+      "start": 1486.14,
+      "end": 1488.14,
+      "text": "der Staat überzieht einfach seinen Konto."
+    },
+    {
+      "start": 1488.14,
+      "end": 1490.14,
+      "text": "Ähnlich so wie die Monopolybank."
+    },
+    {
+      "start": 1490.14,
+      "end": 1492.14,
+      "text": "Die Monopolybank geht auch ans Minus."
+    },
+    {
+      "start": 1492.14,
+      "end": 1494.14,
+      "text": "Da ist es halt Bargeld,"
+    },
+    {
+      "start": 1494.14,
+      "end": 1496.14,
+      "text": "was da ausgegeben wird."
+    },
+    {
+      "start": 1496.14,
+      "end": 1498.14,
+      "text": "Wie eine Gelddruckmaschine,"
+    },
+    {
+      "start": 1498.14,
+      "end": 1500.14,
+      "text": "die die Monopolybank hat."
+    },
+    {
+      "start": 1500.14,
+      "end": 1502.14,
+      "text": "Die Monopolybank muss vorher Anleihen verkaufen."
+    },
+    {
+      "start": 1502.14,
+      "end": 1504.14,
+      "text": "An private Banken"
+    },
+    {
+      "start": 1504.14,
+      "end": 1506.14,
+      "text": "und die bezahlen mit dem Geld"
+    },
+    {
+      "start": 1506.14,
+      "end": 1508.14,
+      "text": "aus der Monopolybank dann wiederum."
+    },
+    {
+      "start": 1508.14,
+      "end": 1510.14,
+      "text": "Also alles kompliziert."
+    },
+    {
+      "start": 1510.14,
+      "end": 1512.14,
+      "text": "Hin und linke Tasche, rechte Tasche,"
+    },
+    {
+      "start": 1512.14,
+      "end": 1514.14,
+      "text": "alles nicht nötig."
+    },
+    {
+      "start": 1514.14,
+      "end": 1516.14,
+      "text": "Und dann hätten wir beispielsweise auch keine Zinsen"
+    },
+    {
+      "start": 1516.14,
+      "end": 1518.14,
+      "text": "für den Staat."
+    },
+    {
+      "start": 1518.14,
+      "end": 1520.14,
+      "text": "Also wir können weiter Zinsen von der EZP festlegen lassen."
+    },
+    {
+      "start": 1520.14,
+      "end": 1522.14,
+      "text": "Aber wir hätten keine Zinslasten für den Staat."
+    },
+    {
+      "start": 1522.14,
+      "end": 1524.14,
+      "text": "So, da regt es Christian Nenner ja auch drüber auf."
+    },
+    {
+      "start": 1524.14,
+      "end": 1526.14,
+      "text": "Würde ich ihm ja gerne mal nahelegen."
+    },
+    {
+      "start": 1526.14,
+      "end": 1528.14,
+      "text": "Was ist denn mit dir und ihm passiert, Maurice?"
+    },
+    {
+      "start": 1528.14,
+      "end": 1530.14,
+      "text": "Du erwähnst ihn ja in jedem zweiten Satz der Arme."
+    },
+    {
+      "start": 1530.14,
+      "end": 1532.14,
+      "text": "Langsam tut er mir schon leid."
+    },
+    {
+      "start": 1532.14,
+      "end": 1534.14,
+      "text": "Echt? Nein, nein, nein, nein."
+    },
+    {
+      "start": 1534.14,
+      "end": 1536.14,
+      "text": "Ich finde Christian Nenner"
+    },
+    {
+      "start": 1536.14,
+      "end": 1538.14,
+      "text": "ist eine ausgezeichneter Politiker."
+    },
+    {
+      "start": 1538.14,
+      "end": 1540.14,
+      "text": "Ein begnadeter Rhetoriker."
+    },
+    {
+      "start": 1540.14,
+      "end": 1542.14,
+      "text": "Jetzt kommt die Lobeshymnen."
+    },
+    {
+      "start": 1542.14,
+      "end": 1544.14,
+      "text": "Das ist so wie in der Schule."
+    },
+    {
+      "start": 1544.14,
+      "end": 1546.14,
+      "text": "Oder ich bin das Freitschlichter."
+    },
+    {
+      "start": 1546.14,
+      "end": 1548.14,
+      "text": "Dann bleibt es mal auf, was am anderen gut findet."
+    },
+    {
+      "start": 1548.14,
+      "end": 1550.14,
+      "text": "Das ist das Feedback sandwich."
+    },
+    {
+      "start": 1550.14,
+      "end": 1552.14,
+      "text": "Ja genau."
+    },
+    {
+      "start": 1552.14,
+      "end": 1554.14,
+      "text": "Zwei gute Nachrichten."
+    },
+    {
+      "start": 1554.14,
+      "end": 1556.14,
+      "text": "Du kennst dich auch sehr gut."
+    },
+    {
+      "start": 1556.14,
+      "end": 1558.14,
+      "text": "Aber er verkackt es halt gerade."
+    },
+    {
+      "start": 1558.14,
+      "end": 1560.14,
+      "text": "Drei Jahre ein FDPler im Finanzministerium"
+    },
+    {
+      "start": 1560.14,
+      "end": 1562.14,
+      "text": "und die Wirtschaft stagniert noch immer."
+    },
+    {
+      "start": 1562.14,
+      "end": 1564.14,
+      "text": "Es gibt keine echte Steuersenkung."
+    },
+    {
+      "start": 1564.14,
+      "end": 1566.14,
+      "text": "Fragt man sich schon, warum hat er"
+    },
+    {
+      "start": 1566.14,
+      "end": 1568.14,
+      "text": "so um dieses Amt gekämpft?"
+    },
+    {
+      "start": 1568.14,
+      "end": 1570.14,
+      "text": "Also nur um Sparkommissar zu werden, weiß ich nicht."
+    },
+    {
+      "start": 1570.14,
+      "end": 1572.14,
+      "text": "Gibt auch cooleres im Leben wahrscheinlich,"
+    },
+    {
+      "start": 1572.14,
+      "end": 1574.14,
+      "text": "als die ganze Zeit auf Sparen zu pochen."
+    },
+    {
+      "start": 1574.14,
+      "end": 1576.14,
+      "text": "Ich glaube auch, die FDP würde höher stehen."
+    },
+    {
+      "start": 1576.14,
+      "end": 1578.14,
+      "text": "Würde auch wahrscheinlich bei euch im Forum noch besser ankommen,"
+    },
+    {
+      "start": 1578.14,
+      "end": 1580.14,
+      "text": "wenn die auf die Schuldenbremse scheißen würden."
+    },
+    {
+      "start": 1580.14,
+      "end": 1582.14,
+      "text": "Und stattdessen mal ein bisschen liberale"
+    },
+    {
+      "start": 1582.14,
+      "end": 1584.14,
+      "text": "Finanzpolitik."
+    },
+    {
+      "start": 1584.14,
+      "end": 1586.14,
+      "text": "Zum Beispiel so was wie Freibeträge hoch,"
+    },
+    {
+      "start": 1586.14,
+      "end": 1588.14,
+      "text": "Arbeitnehmer-Pause-Betrag hoch."
+    },
+    {
+      "start": 1588.14,
+      "end": 1590.14,
+      "text": "Echter Liberalismus halt?"
+    },
+    {
+      "start": 1590.14,
+      "end": 1592.14,
+      "text": "Echter Liberalismus, ja."
+    },
+    {
+      "start": 1592.14,
+      "end": 1594.14,
+      "text": "Bagatellsteuernsteuer,"
+    },
+    {
+      "start": 1594.14,
+      "end": 1596.14,
+      "text": "jetzt mal ehrlich, diese ganze"
+    },
+    {
+      "start": 1596.14,
+      "end": 1598.14,
+      "text": "Feuerschutzsteuer, Versicherungsteuer,"
+    },
+    {
+      "start": 1598.14,
+      "end": 1600.14,
+      "text": "Schaumweinsteuer, Kaffeesteuer."
+    },
+    {
+      "start": 1600.14,
+      "end": 1602.14,
+      "text": "Wer braucht den ganzen Kokolores?"
+    },
+    {
+      "start": 1602.14,
+      "end": 1604.14,
+      "text": "Genau."
+    },
+    {
+      "start": 1604.14,
+      "end": 1606.14,
+      "text": "Ich glaube, du siehst also,"
+    },
+    {
+      "start": 1606.14,
+      "end": 1608.14,
+      "text": "in der Hinsicht stimme ich dir natürlich zu,"
+    },
+    {
+      "start": 1608.14,
+      "end": 1610.14,
+      "text": "weil wenn sogar ein Hardcore-Kapitalmarkt-"
+    },
+    {
+      "start": 1610.14,
+      "end": 1612.14,
+      "text": "Forum für risikohafte Anlagen"
+    },
+    {
+      "start": 1612.14,
+      "end": 1614.14,
+      "text": "nicht hundertprozentig hinter einer liberalen"
+    },
+    {
+      "start": 1614.14,
+      "end": 1616.14,
+      "text": "Partei steht,"
+    },
+    {
+      "start": 1616.14,
+      "end": 1618.14,
+      "text": "ja, es ist halt auch schwer,"
+    },
+    {
+      "start": 1618.14,
+      "end": 1620.14,
+      "text": "ob man diese dann wirklich hundertprozentig liberal"
+    },
+    {
+      "start": 1620.14,
+      "end": 1622.14,
+      "text": "bezeichnen kann."
+    },
+    {
+      "start": 1622.14,
+      "end": 1624.14,
+      "text": "Ohne jetzt zu politisch zu werden"
+    },
+    {
+      "start": 1624.14,
+      "end": 1626.14,
+      "text": "hier Maulins, aber mit dir kann ich gar nicht anders."
+    },
+    {
+      "start": 1626.14,
+      "end": 1628.14,
+      "text": "Nein, nein, ist ja auch richtig."
+    },
+    {
+      "start": 1628.14,
+      "end": 1630.14,
+      "text": "Aber zum Beispiel Sparer-Pause-Betrag,"
+    },
+    {
+      "start": 1630.14,
+      "end": 1632.14,
+      "text": "da kann man die vielleicht auch mal erhöhen,"
+    },
+    {
+      "start": 1632.14,
+      "end": 1634.14,
+      "text": "ohne Sinn, dass sie so niedrig ist."
+    },
+    {
+      "start": 1634.14,
+      "end": 1636.14,
+      "text": "Also da wäre ich überall dafür."
+    },
+    {
+      "start": 1636.14,
+      "end": 1638.14,
+      "text": "Das ist übrigens"
+    },
+    {
+      "start": 1638.14,
+      "end": 1640.14,
+      "text": "ersten Steuerentlastung, die Leute haben mehr Kaufkraft."
+    },
+    {
+      "start": 1640.14,
+      "end": 1642.14,
+      "text": "Zweitens ist das Bürokratieabbau."
+    },
+    {
+      "start": 1642.14,
+      "end": 1644.14,
+      "text": "Und drittens"
+    },
+    {
+      "start": 1644.14,
+      "end": 1646.14,
+      "text": "wäre das populäre"
+    },
+    {
+      "start": 1646.14,
+      "end": 1648.14,
+      "text": "liberale Politik, weil"
+    },
+    {
+      "start": 1648.14,
+      "end": 1650.14,
+      "text": "ich meine, dafür stehen die ja."
+    },
+    {
+      "start": 1650.14,
+      "end": 1652.14,
+      "text": "Und da wäre es dann auch okay,"
+    },
+    {
+      "start": 1652.14,
+      "end": 1654.14,
+      "text": "dann verkleinert man den Staat dadurch,"
+    },
+    {
+      "start": 1654.14,
+      "end": 1656.14,
+      "text": "dass er weniger Steuern hat"
+    },
+    {
+      "start": 1656.14,
+      "end": 1658.14,
+      "text": "und weniger Beamte einstellen muss,"
+    },
+    {
+      "start": 1658.14,
+      "end": 1660.14,
+      "text": "um diese scheiß Steuern zu erheben."
+    },
+    {
+      "start": 1660.14,
+      "end": 1662.14,
+      "text": "Ich sehe übrigens,"
+    },
+    {
+      "start": 1662.14,
+      "end": 1664.14,
+      "text": "also falls Christian Lindner das gerade hört,"
+    },
+    {
+      "start": 1664.14,
+      "end": 1666.14,
+      "text": "melde dich gerne bei uns,"
+    },
+    {
+      "start": 1666.14,
+      "end": 1668.14,
+      "text": "wir haben da Ideen, wie du es noch reißen kannst,"
+    },
+    {
+      "start": 1668.14,
+      "end": 1670.14,
+      "text": "weil ich sehe die mich gerade,"
+    },
+    {
+      "start": 1670.14,
+      "end": 1672.14,
+      "text": "ich habe mich bei der Aufnahme dieses Podcast"
+    },
+    {
+      "start": 1672.14,
+      "end": 1674.14,
+      "text": "kurz verklickt, und wir sind jetzt"
+    },
+    {
+      "start": 1674.14,
+      "end": 1676.14,
+      "text": "ohne Titel, ohne nichts, auch gleichzeitig"
+    },
+    {
+      "start": 1676.14,
+      "end": 1678.14,
+      "text": "auf eine irgendeinem YouTube-Channel live,"
+    },
+    {
+      "start": 1678.14,
+      "end": 1680.14,
+      "text": "den ich mal gegründet habe."
+    },
+    {
+      "start": 1680.14,
+      "end": 1682.14,
+      "text": "Und wir haben da zwei Zuhörer live."
+    },
+    {
+      "start": 1682.14,
+      "end": 1684.14,
+      "text": "Ich nehme es danach wieder runter,"
+    },
+    {
+      "start": 1684.14,
+      "end": 1686.14,
+      "text": "weil das wird ordentlich gekattet und bearbeitet."
+    },
+    {
+      "start": 1686.14,
+      "end": 1688.14,
+      "text": "Also eigentlich nur bearbeitet, wir kappen nicht."
+    },
+    {
+      "start": 1688.14,
+      "end": 1690.14,
+      "text": "Aber nur, falls Christian Lindner"
+    },
+    {
+      "start": 1690.14,
+      "end": 1694.8,
+      "text": "einer von diesen beiden Leuten ist,"
+    },
+    {
+      "start": 1694.8,
+      "end": 1696.8,
+      "text": "dann melde dich gerne in den Kommentaren-Breh."
+    },
+    {
+      "start": 1696.8,
+      "end": 1698.8,
+      "text": "Der kennt sich das gerade mit Frank Alifeld."
+    },
+    {
+      "start": 1698.8,
+      "end": 1700.8,
+      "text": "Aber nicht jeder mit seinem Account,"
+    },
+    {
+      "start": 1700.8,
+      "end": 1702.8,
+      "text": "dann hätten wir ja schon drei Zuhörer."
+    },
+    {
+      "start": 1702.8,
+      "end": 1704.8,
+      "text": "Nein, das ist nicht falsch."
+    },
+    {
+      "start": 1704.8,
+      "end": 1706.8,
+      "text": "Du merkst bei uns, Inhalte überwinden."
+    },
+    {
+      "start": 1706.8,
+      "end": 1708.8,
+      "text": "Richtig, richtig, richtig, ja."
+    },
+    {
+      "start": 1708.8,
+      "end": 1710.8,
+      "text": "Aber Christian Lindner sehe ich schon,"
+    },
+    {
+      "start": 1710.8,
+      "end": 1712.8,
+      "text": "Freitags, Nametags ab 3,"
+    },
+    {
+      "start": 1712.8,
+      "end": 1714.8,
+      "text": "RTL, Baba Rasale."
+    },
+    {
+      "start": 1714.8,
+      "end": 1716.8,
+      "text": "Ich gucke normalerweise,"
+    },
+    {
+      "start": 1716.8,
+      "end": 1718.8,
+      "text": "das hat er gerade gesehen,"
+    },
+    {
+      "start": 1718.8,
+      "end": 1720.8,
+      "text": "dass hier was abgeht,"
+    },
+    {
+      "start": 1720.8,
+      "end": 1722.8,
+      "text": "und hat das mal parallel auf den Endi dazu geschaltet."
+    },
+    {
+      "start": 1722.8,
+      "end": 1724.8,
+      "text": "Sehr geil, sehr geil."
+    },
+    {
+      "start": 1724.8,
+      "end": 1726.8,
+      "text": "Lass uns mal gerne bei MMT"
+    },
+    {
+      "start": 1726.8,
+      "end": 1728.8,
+      "text": "direkt bleiben."
+    },
+    {
+      "start": 1728.8,
+      "end": 1730.8,
+      "text": "Weil da gab es auch einige Sachen zum Beispiel,"
+    },
+    {
+      "start": 1730.8,
+      "end": 1732.8,
+      "text": "wie das hat umsetzbar ist."
+    },
+    {
+      "start": 1732.8,
+      "end": 1734.8,
+      "text": "Also ich habe gerade schon irgendwie gesprochen."
+    },
+    {
+      "start": 1734.8,
+      "end": 1736.8,
+      "text": "Es ging echt, es hat viele interessiert quasi,"
+    },
+    {
+      "start": 1736.8,
+      "end": 1738.8,
+      "text": "wie du als Verfechter der Theorie,"
+    },
+    {
+      "start": 1738.8,
+      "end": 1740.8,
+      "text": "du bist ja auch einer der bekanntesten Verfechter"
+    },
+    {
+      "start": 1740.8,
+      "end": 1742.8,
+      "text": "dieser Theorie in Deutschland, würd ich behaupten."
+    },
+    {
+      "start": 1742.8,
+      "end": 1744.8,
+      "text": "Gibt ja nicht so viele, das ist der Vorteil."
+    },
+    {
+      "start": 1744.8,
+      "end": 1746.8,
+      "text": "Geil."
+    },
+    {
+      "start": 1746.8,
+      "end": 1748.8,
+      "text": "Aber wie man das halt echt in der Praxis anwenden kann,"
+    },
+    {
+      "start": 1748.8,
+      "end": 1750.8,
+      "text": "das ist halt das Schwere."
+    },
+    {
+      "start": 1750.8,
+      "end": 1752.8,
+      "text": "Ich habe so ein bisschen das Ding mit den Anleihen,"
+    },
+    {
+      "start": 1752.8,
+      "end": 1754.8,
+      "text": "aber du hast gemeint, das braucht es ja gar nicht,"
+    },
+    {
+      "start": 1754.8,
+      "end": 1758.8,
+      "text": "dass es schon so durch ein legitimeres Vehikel gemacht wird."
+    },
+    {
+      "start": 1758.8,
+      "end": 1760.8,
+      "text": "Ja, das ist einfach, es ist schon längst,"
+    },
+    {
+      "start": 1760.8,
+      "end": 1762.8,
+      "text": "MMT ist nicht so, wie man umsetzt,"
+    },
+    {
+      "start": 1762.8,
+      "end": 1764.8,
+      "text": "sondern es ist eine Linse, die zieht man sich auf"
+    },
+    {
+      "start": 1764.8,
+      "end": 1766.8,
+      "text": "und dann versteht man, was da draußen abgeht."
+    },
+    {
+      "start": 1766.8,
+      "end": 1768.8,
+      "text": "Und ich, nur weil ich jetzt sage,"
+    },
+    {
+      "start": 1768.8,
+      "end": 1770.8,
+      "text": "zum Beispiel, es wäre einfacher,"
+    },
+    {
+      "start": 1770.8,
+      "end": 1772.8,
+      "text": "wenn der Staat keine Anleihen mehr verkaufen würde,"
+    },
+    {
+      "start": 1772.8,
+      "end": 1774.8,
+      "text": "weil wieder alle dann Finanzen besser verstünden"
+    },
+    {
+      "start": 1774.8,
+      "end": 1776.8,
+      "text": "und es nicht so kompliziert wäre zu erfassen,"
+    },
+    {
+      "start": 1776.8,
+      "end": 1778.8,
+      "text": "okay, was kann der Staat in sich leisten"
+    },
+    {
+      "start": 1778.8,
+      "end": 1780.8,
+      "text": "und was nicht und wer hätte keine Zins kosten."
+    },
+    {
+      "start": 1780.8,
+      "end": 1782.8,
+      "text": "Heißt das nicht,"
+    },
+    {
+      "start": 1782.8,
+      "end": 1784.8,
+      "text": "dass notwendig wäre, um die MMT umzusetzen,"
+    },
+    {
+      "start": 1784.8,
+      "end": 1787.8,
+      "text": "denn also mit MMT erkenne ich heute schon,"
+    },
+    {
+      "start": 1787.8,
+      "end": 1789.8,
+      "text": "was kann der Staat sich leisten und was nicht"
+    },
+    {
+      "start": 1789.8,
+      "end": 1791.8,
+      "text": "und wir können uns viel, viel mehr leisten,"
+    },
+    {
+      "start": 1791.8,
+      "end": 1793.8,
+      "text": "auch mit dem aktuellen System."
+    },
+    {
+      "start": 1793.8,
+      "end": 1795.8,
+      "text": "Ich meine, Deutschland könnte einfach mehr Anleihen verkaufen."
+    },
+    {
+      "start": 1795.8,
+      "end": 1798.8,
+      "text": "Der Kapitalmarkt würde danach lächzen."
+    },
+    {
+      "start": 1798.8,
+      "end": 1801.8,
+      "text": "War ganz lustig als Wolfgang Scheuble"
+    },
+    {
+      "start": 1801.8,
+      "end": 1803.8,
+      "text": "vor, weiß ich, 8 Jahren oder so,"
+    },
+    {
+      "start": 1803.8,
+      "end": 1805.8,
+      "text": "als der Finanzminister war so wirklich"
+    },
+    {
+      "start": 1805.8,
+      "end": 1807.8,
+      "text": "hartkurschwarze Null gefahren hat,"
+    },
+    {
+      "start": 1807.8,
+      "end": 1809.8,
+      "text": "also 0,0 Schulden gemacht"
+    },
+    {
+      "start": 1809.8,
+      "end": 1811.8,
+      "text": "und deswegen auch zu wenig neue Anleihen verkauft hat,"
+    },
+    {
+      "start": 1811.8,
+      "end": 1814.8,
+      "text": "sind die ganzen Fonds irgendwann nervös geworden,"
+    },
+    {
+      "start": 1814.8,
+      "end": 1816.8,
+      "text": "weil es zu wenig deutsche Anleihen gab"
+    },
+    {
+      "start": 1816.8,
+      "end": 1819.8,
+      "text": "und wollten vom guten Wolfgang mehr Schulden haben."
+    },
+    {
+      "start": 1819.8,
+      "end": 1822.8,
+      "text": "Ganz lustig."
+    },
+    {
+      "start": 1822.8,
+      "end": 1825.8,
+      "text": "Ja, aber will sagen, also da gibt es nichts umzusetzen."
+    },
+    {
+      "start": 1825.8,
+      "end": 1828.8,
+      "text": "Es ist, der MMT beschreibt das System, wie es ist"
+    },
+    {
+      "start": 1828.8,
+      "end": 1831.8,
+      "text": "und dann kann man daraus Reformen ableiten,"
+    },
+    {
+      "start": 1831.8,
+      "end": 1835.8,
+      "text": "wie man es einfacher, besser, funktionabler machen kann,"
+    },
+    {
+      "start": 1835.8,
+      "end": 1840.8,
+      "text": "je nach persönlichen oder politischen Präferenzen."
+    },
+    {
+      "start": 1840.8,
+      "end": 1843.8,
+      "text": "Das ist eigentlich das Ding."
+    },
+    {
+      "start": 1843.8,
+      "end": 1846.8,
+      "text": "Das heißt, wir lassen auch die Bilanz der KfW in Ruhe,"
+    },
+    {
+      "start": 1846.8,
+      "end": 1848.8,
+      "text": "müssen wir nicht nochmal aufblasen,"
+    },
+    {
+      "start": 1848.8,
+      "end": 1850.8,
+      "text": "müssen wir nicht irgendwas..."
+    },
+    {
+      "start": 1850.8,
+      "end": 1852.8,
+      "text": "Ja, muss nicht, theoretisch nicht."
+    },
+    {
+      "start": 1852.8,
+      "end": 1854.8,
+      "text": "Es gibt einen KfW, wenn ihr zuhört."
+    },
+    {
+      "start": 1854.8,
+      "end": 1856.8,
+      "text": "Ja, genau."
+    },
+    {
+      "start": 1856.8,
+      "end": 1858.8,
+      "text": "Also für die MMT sind die wichtigen Hürden,"
+    },
+    {
+      "start": 1858.8,
+      "end": 1860.8,
+      "text": "das hat man vielleicht über der Rentendeparte"
+    },
+    {
+      "start": 1860.8,
+      "end": 1862.8,
+      "text": "eben schon bei mir rausgehört, nicht Geld."
+    },
+    {
+      "start": 1862.8,
+      "end": 1864.8,
+      "text": "Geld ist nicht knapp, Geld ist Mitte zum Zweck,"
+    },
+    {
+      "start": 1864.8,
+      "end": 1866.8,
+      "text": "kann man erzeugen, um was in der Wirtschaft"
+    },
+    {
+      "start": 1866.8,
+      "end": 1868.8,
+      "text": "in Bewegung zu bringen, aber das Wichtige sind"
+    },
+    {
+      "start": 1868.8,
+      "end": 1870.8,
+      "text": "die realen Ressourcen, die sind knapp."
+    },
+    {
+      "start": 1870.8,
+      "end": 1872.8,
+      "text": "Arbeitskraft ist knapp, Talent ist knapp,"
+    },
+    {
+      "start": 1872.8,
+      "end": 1876.8,
+      "text": "Materialien, natürliche Ressourcen, all das ist knapp."
+    },
+    {
+      "start": 1876.8,
+      "end": 1880.8,
+      "text": "Zumindest knapp als Geld, würde ich sagen, oder?"
+    },
+    {
+      "start": 1880.8,
+      "end": 1882.8,
+      "text": "Weil ich meine, mein Geld ist unendlich"
+    },
+    {
+      "start": 1882.8,
+      "end": 1884.8,
+      "text": "und das alles ist nicht unendlich."
+    },
+    {
+      "start": 1884.8,
+      "end": 1886.8,
+      "text": "Genau, genau."
+    },
+    {
+      "start": 1886.8,
+      "end": 1888.8,
+      "text": "Das ist eine per se knapp, heißt jetzt nicht,"
+    },
+    {
+      "start": 1888.8,
+      "end": 1890.8,
+      "text": "dass es, also knapp bedeutet nicht, von dem einen gibt es,"
+    },
+    {
+      "start": 1890.8,
+      "end": 1892.8,
+      "text": "will ich gar nicht sagen, von dem einen gibt es wenig"
+    },
+    {
+      "start": 1892.8,
+      "end": 1894.8,
+      "text": "und von dem anderen halt ganz wenig und von dem anderen viel,"
+    },
+    {
+      "start": 1894.8,
+      "end": 1896.8,
+      "text": "sondern einfach, es ist begrenzt, sagen wir so,"
+    },
+    {
+      "start": 1896.8,
+      "end": 1898.8,
+      "text": "die Grenzen sind halt überall andere."
+    },
+    {
+      "start": 1898.8,
+      "end": 1902.8,
+      "text": "Freie Arbeitskräfte gibt es jetzt nicht mehr so viele,"
+    },
+    {
+      "start": 1902.8,
+      "end": 1906.8,
+      "text": "wie es wahrscheinlich Zement gibt, aber es ist trotzdem begrenzt"
+    },
+    {
+      "start": 1906.8,
+      "end": 1908.8,
+      "text": "und aus dieser begrenzenden Ressourcen müssen wir das"
+    },
+    {
+      "start": 1908.8,
+      "end": 1911.8,
+      "text": "Meiste rausholen und dafür ist Geldmittel zum Zweck."
+    },
+    {
+      "start": 1911.8,
+      "end": 1913.8,
+      "text": "Wir sind aber so irre und begrenzen das Geld"
+    },
+    {
+      "start": 1913.8,
+      "end": 1915.8,
+      "text": "und lassen dafür die Ressourcen ungenutzt."
+    },
+    {
+      "start": 1915.8,
+      "end": 1917.8,
+      "text": "Also Arbeitslosigkeit ist zum Beispiel"
+    },
+    {
+      "start": 1917.8,
+      "end": 1919.8,
+      "text": "eine Verschwendung von Ressourcen."
+    },
+    {
+      "start": 1919.8,
+      "end": 1921.8,
+      "text": "Wenn einer ein Jahr lang nicht arbeitet,"
+    },
+    {
+      "start": 1921.8,
+      "end": 1924.8,
+      "text": "haben wir ein Jahr lang potenziellen Wohlstand verloren."
+    },
+    {
+      "start": 1925.8,
+      "end": 1927.8,
+      "text": "Der kann ja im nächsten Jahr nicht doppelt so viel arbeiten,"
+    },
+    {
+      "start": 1927.8,
+      "end": 1928.8,
+      "text": "dass wir da gut machen."
+    },
+    {
+      "start": 1928.8,
+      "end": 1932.8,
+      "text": "Deswegen ist Arbeitslosigkeit"
+    },
+    {
+      "start": 1932.8,
+      "end": 1934.8,
+      "text": "makroekonomische Ressourcenverschwendung."
+    },
+    {
+      "start": 1934.8,
+      "end": 1936.8,
+      "text": "So reden wir da aber nicht drüber."
+    },
+    {
+      "start": 1936.8,
+      "end": 1940.8,
+      "text": "Wir reden uns lieber auf, wenn in der Stadt"
+    },
+    {
+      "start": 1940.8,
+      "end": 1943.8,
+      "text": "mal irgendwie 0,1 Prozent-Pünktchen"
+    },
+    {
+      "start": 1943.8,
+      "end": 1946.8,
+      "text": "zu viel Defizit gemacht hat, dann ist es alles in Wallung,"
+    },
+    {
+      "start": 1946.8,
+      "end": 1948.8,
+      "text": "aber dass wir irgendwie Brücken verfallen lassen"
+    },
+    {
+      "start": 1948.8,
+      "end": 1951.8,
+      "text": "und Leute arbeitslos lassen und so was."
+    },
+    {
+      "start": 1951.8,
+      "end": 1953.8,
+      "text": "Du, ich stimme tatsächlich zu 100 Prozent zu,"
+    },
+    {
+      "start": 1953.8,
+      "end": 1955.8,
+      "text": "weil ich auch finde, die ganzen Diskussionen,"
+    },
+    {
+      "start": 1955.8,
+      "end": 1957.8,
+      "text": "die ich wahrnehme zum Bereich Arbeitslosigkeit,"
+    },
+    {
+      "start": 1957.8,
+      "end": 1960.8,
+      "text": "die werden immer sehr emotional geführt."
+    },
+    {
+      "start": 1960.8,
+      "end": 1963.8,
+      "text": "Also sehr wenig volkswirtschaftlich"
+    },
+    {
+      "start": 1963.8,
+      "end": 1965.8,
+      "text": "oder dass man dann auch irgendwie versucht,"
+    },
+    {
+      "start": 1965.8,
+      "end": 1967.8,
+      "text": "so wie du es jetzt gerade gemacht hast zu erklären,"
+    },
+    {
+      "start": 1967.8,
+      "end": 1971.8,
+      "text": "ey, das ist blöd, weil dies und das."
+    },
+    {
+      "start": 1971.8,
+      "end": 1973.8,
+      "text": "Dann fängt man darüber an, Emotionen zu erwecken."
+    },
+    {
+      "start": 1973.8,
+      "end": 1975.8,
+      "text": "Dann fängt man darüber an,"
+    },
+    {
+      "start": 1975.8,
+      "end": 1977.8,
+      "text": "vielleicht zu irgendeinen Schwarz und Peter"
+    },
+    {
+      "start": 1977.8,
+      "end": 1979.8,
+      "text": "jemanden zuzuschieben, irgendwie zu sagen,"
+    },
+    {
+      "start": 1979.8,
+      "end": 1981.8,
+      "text": "ja, das und das und komplett populistisch"
+    },
+    {
+      "start": 1981.8,
+      "end": 1983.8,
+      "text": "die ganze Diskussion fährt."
+    },
+    {
+      "start": 1983.8,
+      "end": 1985.8,
+      "text": "Übrigens auch von liberalen Parteien,"
+    },
+    {
+      "start": 1985.8,
+      "end": 1987.8,
+      "text": "aber auch von anderen Parteien,"
+    },
+    {
+      "start": 1987.8,
+      "end": 1989.8,
+      "text": "wohin gegen ich dem autonomal Bürger"
+    },
+    {
+      "start": 1989.8,
+      "end": 1991.8,
+      "text": "und Bürgerin zutrauen würde,"
+    },
+    {
+      "start": 1991.8,
+      "end": 1993.8,
+      "text": "auch das was, wie du jetzt MMT erklärt hast,"
+    },
+    {
+      "start": 1993.8,
+      "end": 1995.8,
+      "text": "das zu verstehen."
+    },
+    {
+      "start": 1995.8,
+      "end": 1997.8,
+      "text": "Weil du hast gute Beispiele,"
+    },
+    {
+      "start": 1997.8,
+      "end": 1999.8,
+      "text": "sei es jetzt der Bäcker,"
+    },
+    {
+      "start": 1999.8,
+      "end": 2001.8,
+      "text": "was ja auch ein bisschen ein Canes gerichtet ist,"
+    },
+    {
+      "start": 2001.8,
+      "end": 2003.8,
+      "text": "mit seinem Bein und so weiter."
+    },
+    {
+      "start": 2003.8,
+      "end": 2005.8,
+      "text": "Aber das sind ja gute Beispiele,"
+    },
+    {
+      "start": 2005.8,
+      "end": 2007.8,
+      "text": "die eigentlich, ich sag jetzt mal,"
+    },
+    {
+      "start": 2007.8,
+      "end": 2009.8,
+      "text": "deutschwirtschaftliche Modelle und Theorien"
+    },
+    {
+      "start": 2009.8,
+      "end": 2011.8,
+      "text": "eigentlich sehr verständlich jeden beibringen können."
+    },
+    {
+      "start": 2013.8,
+      "end": 2015.8,
+      "text": "Siehst du da ein bisschen so deine Aufgabe darin,"
+    },
+    {
+      "start": 2015.8,
+      "end": 2017.8,
+      "text": "quasi diese kompliziertere Theorien,"
+    },
+    {
+      "start": 2017.8,
+      "end": 2019.8,
+      "text": "nicht so wie im Studium zu erklären,"
+    },
+    {
+      "start": 2019.8,
+      "end": 2021.8,
+      "text": "sondern halt echt mit handfesten Beispielen"
+    },
+    {
+      "start": 2021.8,
+      "end": 2023.8,
+      "text": "einer größeren Masse zugänglich zu machen?"
+    },
+    {
+      "start": 2023.8,
+      "end": 2025.8,
+      "text": "Ja, auf jeden Fall."
+    },
+    {
+      "start": 2025.8,
+      "end": 2027.8,
+      "text": "Ich will auf allem, dass die Debatte rationaler ist."
+    },
+    {
+      "start": 2027.8,
+      "end": 2029.8,
+      "text": "Ja, auf jeden Fall."
+    },
+    {
+      "start": 2029.8,
+      "end": 2031.8,
+      "text": "Also zum Beispiel, wenn man sagt,"
+    },
+    {
+      "start": 2031.8,
+      "end": 2033.8,
+      "text": "es ist per se gut, wenn der Staat weniger Schulden macht"
+    },
+    {
+      "start": 2033.8,
+      "end": 2035.8,
+      "text": "und wenn man das dann halt mal durchexessiert"
+    },
+    {
+      "start": 2035.8,
+      "end": 2037.8,
+      "text": "und überlegt, was das bedeutet."
+    },
+    {
+      "start": 2037.8,
+      "end": 2039.8,
+      "text": "Also wenn Christian Lindner zum Beispiel"
+    },
+    {
+      "start": 2039.8,
+      "end": 2041.8,
+      "text": "der Bund im nächsten Jahr weniger Geld ausgibt,"
+    },
+    {
+      "start": 2041.8,
+      "end": 2043.8,
+      "text": "die Ausgaben des einen sind immer die Einnahmen"
+    },
+    {
+      "start": 2043.8,
+      "end": 2045.8,
+      "text": "eines anderen, da muss man halt dazu sagen,"
+    },
+    {
+      "start": 2045.8,
+      "end": 2047.8,
+      "text": "wer soll im nächsten Jahr weniger Einnahmen haben."
+    },
+    {
+      "start": 2047.8,
+      "end": 2049.8,
+      "text": "Wir reden aber mal darüber,"
+    },
+    {
+      "start": 2049.8,
+      "end": 2051.8,
+      "text": "oh, weniger Staatsausgaben ist per se gut."
+    },
+    {
+      "start": 2051.8,
+      "end": 2053.8,
+      "text": "Schlimmer ist der Hüter des Steuergeldes"
+    },
+    {
+      "start": 2053.8,
+      "end": 2055.8,
+      "text": "und er passt darauf gut auf."
+    },
+    {
+      "start": 2055.8,
+      "end": 2057.8,
+      "text": "Das ist das positive Narrativ."
+    },
+    {
+      "start": 2057.8,
+      "end": 2059.8,
+      "text": "Wenn aber ich das übersetze in,"
+    },
+    {
+      "start": 2059.8,
+      "end": 2061.8,
+      "text": "okay, wenn er Ausgaben kürzt"
+    },
+    {
+      "start": 2061.8,
+      "end": 2063.8,
+      "text": "oder weniger Schulden macht, heißt das,"
+    },
+    {
+      "start": 2063.8,
+      "end": 2065.8,
+      "text": "irgendwer anders nimmt weniger ein"
+    },
+    {
+      "start": 2065.8,
+      "end": 2067.8,
+      "text": "im Extremfall, wenn er jetzt sogar sparen würde."
+    },
+    {
+      "start": 2067.8,
+      "end": 2069.8,
+      "text": "Also mehr Geld einnimmt, als er ausgibt."
+    },
+    {
+      "start": 2069.8,
+      "end": 2071.8,
+      "text": "Also Steuereinnahmen höher,"
+    },
+    {
+      "start": 2071.8,
+      "end": 2073.8,
+      "text": "als die Staatsausgaben, würde er ja sogar"
+    },
+    {
+      "start": 2073.8,
+      "end": 2075.8,
+      "text": "mehr Geld aus der Wirtschaft rausziehen,"
+    },
+    {
+      "start": 2075.8,
+      "end": 2077.8,
+      "text": "als er reingibt."
+    },
+    {
+      "start": 2077.8,
+      "end": 2079.8,
+      "text": "Also irgendwen Geld vom Kontoräumen,"
+    },
+    {
+      "start": 2079.8,
+      "end": 2081.8,
+      "text": "irgendwen Ärmer machen."
+    },
+    {
+      "start": 2081.8,
+      "end": 2083.8,
+      "text": "Oh, das hört sich nach Enteignung an."
+    },
+    {
+      "start": 2083.8,
+      "end": 2085.8,
+      "text": "Christian, ja, ist den Faktor so, ja."
+    },
+    {
+      "start": 2085.8,
+      "end": 2087.8,
+      "text": "Aber das, so sprechen wir da nicht drüber,"
+    },
+    {
+      "start": 2087.8,
+      "end": 2089.8,
+      "text": "obwohl es dieselbe Botschaft, also"
+    },
+    {
+      "start": 2089.8,
+      "end": 2091.8,
+      "text": "ein neutraler Fakt, ein Staat"
+    },
+    {
+      "start": 2091.8,
+      "end": 2093.8,
+      "text": "erzielt einen"
+    },
+    {
+      "start": 2093.8,
+      "end": 2095.8,
+      "text": "Haushaltsüberschuss,"
+    },
+    {
+      "start": 2095.8,
+      "end": 2097.8,
+      "text": "das würde bedeuten"
+    },
+    {
+      "start": 2097.8,
+      "end": 2099.8,
+      "text": "für die Privaten"
+    },
+    {
+      "start": 2099.8,
+      "end": 2101.8,
+      "text": "die verlieren halt Geld."
+    },
+    {
+      "start": 2101.8,
+      "end": 2103.8,
+      "text": "Aber Haushaltsüberschuss wird"
+    },
+    {
+      "start": 2103.8,
+      "end": 2105.8,
+      "text": "abgefeiert, jetzt in Argentinien,"
+    },
+    {
+      "start": 2105.8,
+      "end": 2107.8,
+      "text": "hier bei dem wir heißen nochmal dieser"
+    },
+    {
+      "start": 2107.8,
+      "end": 2109.8,
+      "text": "Kettensägen verrückt, ja, genau,"
+    },
+    {
+      "start": 2109.8,
+      "end": 2111.8,
+      "text": "der Anarcho-Capitalist."
+    },
+    {
+      "start": 2111.8,
+      "end": 2113.8,
+      "text": "Der wird ja abgefeiert dafür,"
+    },
+    {
+      "start": 2113.8,
+      "end": 2115.8,
+      "text": "dass er ein Haushaltsüberschuss erzielt hat."
+    },
+    {
+      "start": 2115.8,
+      "end": 2117.8,
+      "text": "Ja, der hat die Privatwirtschaft ärmer gemacht."
+    },
+    {
+      "start": 2117.8,
+      "end": 2119.8,
+      "text": "Ja, da können die ganzen Bitcoin Bros."
+    },
+    {
+      "start": 2119.8,
+      "end": 2121.8,
+      "text": "können applaudieren."
+    },
+    {
+      "start": 2121.8,
+      "end": 2123.8,
+      "text": "Aber die feiern gerade ab, dass die ärmer gemacht wurden."
+    },
+    {
+      "start": 2123.8,
+      "end": 2125.8,
+      "text": "Es ist halt dumm."
+    },
+    {
+      "start": 2125.8,
+      "end": 2127.8,
+      "text": "Und deswegen, das ist eigentlich,"
+    },
+    {
+      "start": 2127.8,
+      "end": 2129.8,
+      "text": "dass ich will, dass uns rational drüber reden."
+    },
+    {
+      "start": 2129.8,
+      "end": 2131.8,
+      "text": "Wenn am Ende jemand sagt, keine Ahnung,"
+    },
+    {
+      "start": 2131.8,
+      "end": 2133.8,
+      "text": "ich will trotzdem, dass die Bahn privatisiert ist"
+    },
+    {
+      "start": 2133.8,
+      "end": 2135.8,
+      "text": "oder ich will,"
+    },
+    {
+      "start": 2135.8,
+      "end": 2137.8,
+      "text": "dass"
+    },
+    {
+      "start": 2137.8,
+      "end": 2139.8,
+      "text": "keine Ahnung, Fliegeheimen,"
+    },
+    {
+      "start": 2139.8,
+      "end": 2141.8,
+      "text": "Krankenhäuser, was auch immer privat sind"
+    },
+    {
+      "start": 2141.8,
+      "end": 2143.8,
+      "text": "und nicht der Staat, dann ist das eine"
+    },
+    {
+      "start": 2143.8,
+      "end": 2145.8,
+      "text": "völlig andere Debatte. Also"
+    },
+    {
+      "start": 2145.8,
+      "end": 2147.8,
+      "text": "mehr Schulden sich leisten können,"
+    },
+    {
+      "start": 2147.8,
+      "end": 2149.8,
+      "text": "oh, großer Staat oder kleiner Staat,"
+    },
+    {
+      "start": 2149.8,
+      "end": 2151.8,
+      "text": "das müssen wir auseinander dividieren."
+    },
+    {
+      "start": 2151.8,
+      "end": 2153.8,
+      "text": "Maurice, wenn die in Argentinien"
+    },
+    {
+      "start": 2153.8,
+      "end": 2155.8,
+      "text": "kein Geld mehr haben, sollen sie doch einfach Bitcoin kaufen."
+    },
+    {
+      "start": 2155.8,
+      "end": 2160.62,
+      "text": "Ich bringe das mal wieder kurz aufs Volk,"
+    },
+    {
+      "start": 2160.62,
+      "end": 2162.62,
+      "text": "weil ich eigentlich"
+    },
+    {
+      "start": 2162.62,
+      "end": 2164.62,
+      "text": "müsste eine Schatte, dass du gehen musst um 4,"
+    },
+    {
+      "start": 2164.62,
+      "end": 2166.62,
+      "text": "weil ich hätte gerne mit dir jetzt 3 Stunden"
+    },
+    {
+      "start": 2166.62,
+      "end": 2168.62,
+      "text": "aufgenommen und das Ganze dann schön gekattet"
+    },
+    {
+      "start": 2168.62,
+      "end": 2170.62,
+      "text": "in 4 Einzelepisoden."
+    },
+    {
+      "start": 2170.62,
+      "end": 2172.62,
+      "text": "Ja, wir können ja noch mal was anderes."
+    },
+    {
+      "start": 2172.62,
+      "end": 2174.62,
+      "text": "Ich will erst mal gucken, wie es ankommt,"
+    },
+    {
+      "start": 2174.62,
+      "end": 2176.62,
+      "text": "um ehrlich zu sein, weil ich hab Angst,"
+    },
+    {
+      "start": 2176.62,
+      "end": 2178.62,
+      "text": "dass sie mir Scheiße in ein Octagon werfen,"
+    },
+    {
+      "start": 2178.62,
+      "end": 2180.62,
+      "text": "dass sie mir Scheiße in ein Octagon werfen."
+    },
+    {
+      "start": 2180.62,
+      "end": 2182.62,
+      "text": "Ja, ja, ja."
+    },
+    {
+      "start": 2182.62,
+      "end": 2184.62,
+      "text": "Da gab es nämlich davor schon einige wenige."
+    },
+    {
+      "start": 2184.62,
+      "end": 2186.62,
+      "text": "Es gibt immer so ein Communities."
+    },
+    {
+      "start": 2186.62,
+      "end": 2188.62,
+      "text": "Du kannst nicht 100% der Leute mitziehen,"
+    },
+    {
+      "start": 2188.62,
+      "end": 2190.62,
+      "text": "das geht einfach nicht, das wär auch utopisch."
+    },
+    {
+      "start": 2190.62,
+      "end": 2192.62,
+      "text": "Nein, das wär so, wie wenn die Linke 100% hätte."
+    },
+    {
+      "start": 2192.62,
+      "end": 2194.62,
+      "text": "Ja, oh Gott, welcher war ich?"
+    },
+    {
+      "start": 2194.62,
+      "end": 2196.62,
+      "text": "Kein Quatsch."
+    },
+    {
+      "start": 2196.62,
+      "end": 2198.62,
+      "text": "Thema Linke, ui, die Überleitung ist mir"
+    },
+    {
+      "start": 2198.62,
+      "end": 2200.62,
+      "text": "gut gelungen, auch wenn ich sie nicht geplant hab."
+    },
+    {
+      "start": 2200.62,
+      "end": 2202.62,
+      "text": "Die Linke ist ja pro gemeinsame"
+    },
+    {
+      "start": 2202.62,
+      "end": 2204.62,
+      "text": "Schuldenaufnahme über die EU,"
+    },
+    {
+      "start": 2204.62,
+      "end": 2206.62,
+      "text": "soweit ich das mitgekriegt hab."
+    },
+    {
+      "start": 2206.62,
+      "end": 2208.62,
+      "text": "Wie würdest du das mit MMT vereinbaren?"
+    },
+    {
+      "start": 2208.62,
+      "end": 2210.62,
+      "text": "Kann man machen, muss man nicht."
+    },
+    {
+      "start": 2210.62,
+      "end": 2212.62,
+      "text": "Kann man machen, muss man nicht."
+    },
+    {
+      "start": 2212.62,
+      "end": 2214.62,
+      "text": "Ist nicht notwendig, um unsere Probleme zu lösen."
+    },
+    {
+      "start": 2214.62,
+      "end": 2216.62,
+      "text": "Hat einen charmanten Vorteil,"
+    },
+    {
+      "start": 2216.62,
+      "end": 2218.62,
+      "text": "vor allem für Länder wie Griechenland zum Beispiel,"
+    },
+    {
+      "start": 2218.62,
+      "end": 2222.62,
+      "text": "die höhere Zinskosten halt bezahlen müssen."
+    },
+    {
+      "start": 2222.62,
+      "end": 2224.62,
+      "text": "Insbesondere jetzt,"
+    },
+    {
+      "start": 2224.62,
+      "end": 2226.62,
+      "text": "wo die EZB versucht,"
+    },
+    {
+      "start": 2226.62,
+      "end": 2228.62,
+      "text": "ihre Anleihen aus der Bilanz zu bekommen."
+    },
+    {
+      "start": 2228.62,
+      "end": 2230.62,
+      "text": "Also vorher hat sie in den Jahren ja immer"
+    },
+    {
+      "start": 2230.62,
+      "end": 2232.62,
+      "text": "diese Anleihkaufprogramme gemacht."
+    },
+    {
+      "start": 2232.62,
+      "end": 2234.62,
+      "text": "Jetzt macht sie das Gegenteil."
+    },
+    {
+      "start": 2234.62,
+      "end": 2236.62,
+      "text": "Wenn sie die Anleihen auslaufen,"
+    },
+    {
+      "start": 2236.62,
+      "end": 2238.62,
+      "text": "nimmt sie das Geld nicht, um Neue zu kaufen."
+    },
+    {
+      "start": 2238.62,
+      "end": 2240.62,
+      "text": "Und das sorgt dafür,"
+    },
+    {
+      "start": 2240.62,
+      "end": 2242.62,
+      "text": "dass die Zinsen wieder weiter auseinandergehen"
+    },
+    {
+      "start": 2242.62,
+      "end": 2244.62,
+      "text": "zwischen den Euro-Ländern."
+    },
+    {
+      "start": 2244.62,
+      "end": 2246.62,
+      "text": "Also wenn Griechenland neue 100 Euro braucht,"
+    },
+    {
+      "start": 2246.62,
+      "end": 2248.62,
+      "text": "zahlen jeder für mehr Zinsen als Deutschland."
+    },
+    {
+      "start": 2248.62,
+      "end": 2250.62,
+      "text": "Und wenn man es sich jetzt"
+    },
+    {
+      "start": 2250.62,
+      "end": 2252.62,
+      "text": "gemeinsam verschuldet, wäre das nicht so."
+    },
+    {
+      "start": 2252.62,
+      "end": 2254.62,
+      "text": "Also quasi für Skandalismus gut."
+    },
+    {
+      "start": 2254.62,
+      "end": 2256.62,
+      "text": "Aber es ist jetzt für Deutschland,"
+    },
+    {
+      "start": 2256.62,
+      "end": 2258.62,
+      "text": "macht es keinen Unterschied,"
+    },
+    {
+      "start": 2258.62,
+      "end": 2260.62,
+      "text": "weil Deutschland ist ja der Fels in der Brandung"
+    },
+    {
+      "start": 2260.62,
+      "end": 2262.62,
+      "text": "in der Eurozone"
+    },
+    {
+      "start": 2262.62,
+      "end": 2264.62,
+      "text": "und gibt es einen Anleihen."
+    },
+    {
+      "start": 2264.62,
+      "end": 2266.62,
+      "text": "Das heißt, für uns macht es keinen Unterschied"
+    },
+    {
+      "start": 2266.62,
+      "end": 2268.62,
+      "text": "für Griechenland schon."
+    },
+    {
+      "start": 2268.62,
+      "end": 2270.62,
+      "text": "Würdest du nicht sogar so weit gehen"
+    },
+    {
+      "start": 2270.62,
+      "end": 2272.62,
+      "text": "und sagen, für uns wäre es eher schlecht?"
+    },
+    {
+      "start": 2272.62,
+      "end": 2274.62,
+      "text": "Oder bin ich hier zu provokant?"
+    },
+    {
+      "start": 2274.62,
+      "end": 2276.62,
+      "text": "Kannst ruhig provokant sein."
+    },
+    {
+      "start": 2276.62,
+      "end": 2278.62,
+      "text": "Für uns ist es nicht schlecht."
+    },
+    {
+      "start": 2278.62,
+      "end": 2280.62,
+      "text": "Weil also die ganze Gefahr von oh Gott,"
+    },
+    {
+      "start": 2280.62,
+      "end": 2282.62,
+      "text": "dann haffen wir für Griechenland."
+    },
+    {
+      "start": 2282.62,
+      "end": 2284.62,
+      "text": "Ich habe jetzt mal die Bild zitiert."
+    },
+    {
+      "start": 2284.62,
+      "end": 2286.62,
+      "text": "Ja, ja."
+    },
+    {
+      "start": 2286.62,
+      "end": 2288.62,
+      "text": "Oder Hans Werner Sinn geht auch."
+    },
+    {
+      "start": 2288.62,
+      "end": 2290.62,
+      "text": "Das war wahrscheinlich der zweite,"
+    },
+    {
+      "start": 2290.62,
+      "end": 2292.62,
+      "text": "das war das auch in der Leitung."
+    },
+    {
+      "start": 2292.62,
+      "end": 2294.62,
+      "text": "Also, der hat dann auch Angst."
+    },
+    {
+      "start": 2294.62,
+      "end": 2296.62,
+      "text": "Aber das ist auch falsch."
+    },
+    {
+      "start": 2296.62,
+      "end": 2298.62,
+      "text": "Es geht auch alles von einem falschen"
+    },
+    {
+      "start": 2298.62,
+      "end": 2300.62,
+      "text": "Geldverständnis aus,"
+    },
+    {
+      "start": 2300.62,
+      "end": 2302.62,
+      "text": "dass man glaubt, oh Gott,"
+    },
+    {
+      "start": 2302.62,
+      "end": 2304.62,
+      "text": "der deutsche Steuerzahler"
+    },
+    {
+      "start": 2304.62,
+      "end": 2306.62,
+      "text": "müsste da verhaften,"
+    },
+    {
+      "start": 2306.62,
+      "end": 2308.62,
+      "text": "wenn der griechische Staat dann irgendwann pleitegeht."
+    },
+    {
+      "start": 2308.62,
+      "end": 2310.62,
+      "text": "Nee, der griechische Staat muss niemals pleitegehen,"
+    },
+    {
+      "start": 2310.62,
+      "end": 2312.62,
+      "text": "wenn die Zentralbank da mitspielt."
+    },
+    {
+      "start": 2312.62,
+      "end": 2314.62,
+      "text": "Du kannst doch gar nicht pleitegehen,"
+    },
+    {
+      "start": 2314.62,
+      "end": 2316.62,
+      "text": "wenn du eine Zentralbank hast, oder?"
+    },
+    {
+      "start": 2316.62,
+      "end": 2318.62,
+      "text": "Ja, genau."
+    },
+    {
+      "start": 2318.62,
+      "end": 2320.62,
+      "text": "Das ist zumindest nicht."
+    },
+    {
+      "start": 2320.62,
+      "end": 2322.62,
+      "text": "Selbst ein Warren Buffett sagt das."
+    },
+    {
+      "start": 2322.62,
+      "end": 2324.62,
+      "text": "Die USA kann nicht pleitegehen,"
+    },
+    {
+      "start": 2324.62,
+      "end": 2326.62,
+      "text": "ab dem Zeitpunkt,"
+    },
+    {
+      "start": 2326.62,
+      "end": 2328.62,
+      "text": "an dem sie die US-Dollar ausgibt"
+    },
+    {
+      "start": 2328.62,
+      "end": 2330.62,
+      "text": "und darüber quasi die Verfügung hat."
+    },
+    {
+      "start": 2330.62,
+      "end": 2332.62,
+      "text": "Selbst ein Warren Buffett,"
+    },
+    {
+      "start": 2332.62,
+      "end": 2334.62,
+      "text": "selbst der größte Kapitalist,"
+    },
+    {
+      "start": 2334.62,
+      "end": 2336.62,
+      "text": "sage ich jetzt mal, auf der Welt,"
+    },
+    {
+      "start": 2336.62,
+      "end": 2338.62,
+      "text": "nach mir natürlich, Maurice."
+    },
+    {
+      "start": 2338.62,
+      "end": 2340.62,
+      "text": "Aber selbst..."
+    },
+    {
+      "start": 2340.62,
+      "end": 2342.62,
+      "text": "Wenn der das sagt,"
+    },
+    {
+      "start": 2342.62,
+      "end": 2344.62,
+      "text": "dann muss ja auch was dran sein."
+    },
+    {
+      "start": 2344.62,
+      "end": 2346.62,
+      "text": "Der ist natürlich euer Autoritätsargument,"
+    },
+    {
+      "start": 2346.62,
+      "end": 2348.62,
+      "text": "aber ich akzeptiere das gerne."
+    },
+    {
+      "start": 2348.62,
+      "end": 2350.62,
+      "text": "Der Mann hat Recht."
+    },
+    {
+      "start": 2350.62,
+      "end": 2352.62,
+      "text": "Der Mann sagt auch einiges kluges über Bitcoin."
+    },
+    {
+      "start": 2352.62,
+      "end": 2354.62,
+      "text": "Der verreist in Bitcoin nämlich nicht immer."
+    },
+    {
+      "start": 2354.62,
+      "end": 2356.62,
+      "text": "Rattengifte, das hat er dazu mal gesagt."
+    },
+    {
+      "start": 2356.62,
+      "end": 2358.62,
+      "text": "Und er kennt auch, dass Bitcoin"
+    },
+    {
+      "start": 2358.62,
+      "end": 2360.62,
+      "text": "ein großes Nullsummspiel ist."
+    },
+    {
+      "start": 2360.62,
+      "end": 2362.62,
+      "text": "Aber..."
+    },
+    {
+      "start": 2362.62,
+      "end": 2364.62,
+      "text": "Also gibt da so viele Logiken,"
+    },
+    {
+      "start": 2364.62,
+      "end": 2366.62,
+      "text": "die leider nicht erkannt werden."
+    },
+    {
+      "start": 2366.62,
+      "end": 2368.62,
+      "text": "Also das bei Bitcoin zum Beispiel,"
+    },
+    {
+      "start": 2368.62,
+      "end": 2370.62,
+      "text": "Bitcoin wird ja nichts erwirtschaftet."
+    },
+    {
+      "start": 2370.62,
+      "end": 2372.62,
+      "text": "Wer da Gewinne macht,"
+    },
+    {
+      "start": 2372.62,
+      "end": 2374.62,
+      "text": "macht die zulasten von anderen."
+    },
+    {
+      "start": 2374.62,
+      "end": 2376.62,
+      "text": "Dann kann ja nur..."
+    },
+    {
+      "start": 2376.62,
+      "end": 2378.62,
+      "text": "In Bitcoin wird ja nur umverteilt,"
+    },
+    {
+      "start": 2378.62,
+      "end": 2380.62,
+      "text": "was vorher eingezahlt wurde, wie am Poker-Tisch."
+    },
+    {
+      "start": 2380.62,
+      "end": 2382.62,
+      "text": "Alle bringen Geld mit,"
+    },
+    {
+      "start": 2382.62,
+      "end": 2384.62,
+      "text": "tauschen ihre Euros gegen Chips"
+    },
+    {
+      "start": 2384.62,
+      "end": 2386.62,
+      "text": "oder gegen Bitcoin, legen die auf den Tisch,"
+    },
+    {
+      "start": 2386.62,
+      "end": 2388.62,
+      "text": "spielen ihr Spiel, verteilen das um."
+    },
+    {
+      "start": 2388.62,
+      "end": 2390.62,
+      "text": "Und einer kann natürlich damit"
+    },
+    {
+      "start": 2390.62,
+      "end": 2392.62,
+      "text": "Gewinn rausgehen."
+    },
+    {
+      "start": 2392.62,
+      "end": 2394.62,
+      "text": "Viele können damit Gewinn rausgehen,"
+    },
+    {
+      "start": 2394.62,
+      "end": 2396.62,
+      "text": "aber eben nicht alle."
+    },
+    {
+      "start": 2396.62,
+      "end": 2398.62,
+      "text": "Das ist das Entscheidende."
+    },
+    {
+      "start": 2398.62,
+      "end": 2400.62,
+      "text": "Der Spelchere verliert."
+    },
+    {
+      "start": 2400.62,
+      "end": 2402.62,
+      "text": "Ja, der Dümmerer."
+    },
+    {
+      "start": 2402.62,
+      "end": 2404.62,
+      "text": "Der Party kommt und..."
+    },
+    {
+      "start": 2404.62,
+      "end": 2406.62,
+      "text": "Der bezahlt die Party."
+    },
+    {
+      "start": 2406.62,
+      "end": 2408.62,
+      "text": "Genau, wer dann auch meint,"
+    },
+    {
+      "start": 2408.62,
+      "end": 2410.62,
+      "text": "zu tanzen, obwohl die Musik schon aus ist,"
+    },
+    {
+      "start": 2410.62,
+      "end": 2412.62,
+      "text": "der muss den ganzen Bums dann bezahlen."
+    },
+    {
+      "start": 2412.62,
+      "end": 2414.62,
+      "text": "Mauri ist eben..."
+    },
+    {
+      "start": 2414.62,
+      "end": 2416.62,
+      "text": "Der hört die Musik in seinem eigenen Kopf einfach nur"
+    },
+    {
+      "start": 2416.62,
+      "end": 2418.62,
+      "text": "und deswegen..."
+    },
+    {
+      "start": 2418.62,
+      "end": 2420.62,
+      "text": "Obwohl sie eigentlich schon lange aus ist."
+    },
+    {
+      "start": 2420.62,
+      "end": 2422.62,
+      "text": "Aber die Bitcoiner würden ja sagen,"
+    },
+    {
+      "start": 2422.62,
+      "end": 2424.62,
+      "text": "nein, die tauschen ja den Bitcoin gar..."
+    },
+    {
+      "start": 2424.62,
+      "end": 2426.62,
+      "text": "Die würden ja gar niemals wieder raus aus dem Bitcoin wollen,"
+    },
+    {
+      "start": 2426.62,
+      "end": 2428.62,
+      "text": "weil den geht's ja gar nicht darum, Gewinne zu machen."
+    },
+    {
+      "start": 2428.62,
+      "end": 2430.62,
+      "text": "Es geht auch um eine Nachricht zu senden,"
+    },
+    {
+      "start": 2430.62,
+      "end": 2432.62,
+      "text": "um so nämlich..."
+    },
+    {
+      "start": 2432.62,
+      "end": 2434.62,
+      "text": "Ja, genau."
+    },
+    {
+      "start": 2434.62,
+      "end": 2436.62,
+      "text": "Da akzeptieren die auch Euroverluste dann für."
+    },
+    {
+      "start": 2436.62,
+      "end": 2438.62,
+      "text": "Aber das müsste man akzeptieren,"
+    },
+    {
+      "start": 2438.62,
+      "end": 2440.62,
+      "text": "genauso um ganz kurz nochmal auf das Thema zurückzukommen."
+    },
+    {
+      "start": 2440.62,
+      "end": 2442.62,
+      "text": "Arbeitslosigkeit."
+    },
+    {
+      "start": 2442.62,
+      "end": 2444.62,
+      "text": "Es wird immer so getan, als wäre jeder Arbeitslose"
+    },
+    {
+      "start": 2444.62,
+      "end": 2446.62,
+      "text": "selber Schuld, du hast es eben gesagt,"
+    },
+    {
+      "start": 2446.62,
+      "end": 2448.62,
+      "text": "da wird denen die Boomerkarte zugeschoben."
+    },
+    {
+      "start": 2448.62,
+      "end": 2450.62,
+      "text": "Aber die Realität ist,"
+    },
+    {
+      "start": 2450.62,
+      "end": 2452.62,
+      "text": "es gibt weniger offene Stellen"
+    },
+    {
+      "start": 2452.62,
+      "end": 2454.62,
+      "text": "als Arbeitslose."
+    },
+    {
+      "start": 2454.62,
+      "end": 2456.62,
+      "text": "Wir haben 3,6 Millionen offiziell"
+    },
+    {
+      "start": 2456.62,
+      "end": 2458.62,
+      "text": "Arbeitslose."
+    },
+    {
+      "start": 2458.62,
+      "end": 2460.62,
+      "text": "Die Beschäftigungsquote ist das,"
+    },
+    {
+      "start": 2460.62,
+      "end": 2462.62,
+      "text": "wenn jemand einen Durchfall hat,"
+    },
+    {
+      "start": 2462.62,
+      "end": 2464.62,
+      "text": "Tag der Statistik, dann ist der nicht arbeitslos,"
+    },
+    {
+      "start": 2464.62,
+      "end": 2466.62,
+      "text": "sondern unterbeschäftigt."
+    },
+    {
+      "start": 2466.62,
+      "end": 2468.62,
+      "text": "Aber wir nehmen mal die richtige Quote."
+    },
+    {
+      "start": 2468.62,
+      "end": 2470.62,
+      "text": "Also 3,6 Millionen."
+    },
+    {
+      "start": 2470.62,
+      "end": 2472.62,
+      "text": "Fast 8 Prozent müssten das sein."
+    },
+    {
+      "start": 2472.62,
+      "end": 2474.62,
+      "text": "Aber nur 1,3 Millionen"
+    },
+    {
+      "start": 2474.62,
+      "end": 2476.62,
+      "text": "per Umfrage ermittelt."
+    },
+    {
+      "start": 2476.62,
+      "end": 2478.62,
+      "text": "Also nicht nur das, was an die Agentur geht,"
+    },
+    {
+      "start": 2478.62,
+      "end": 2480.62,
+      "text": "an die Arbeitsagentur."
+    },
+    {
+      "start": 2480.62,
+      "end": 2482.62,
+      "text": "Offene Stellen."
+    },
+    {
+      "start": 2482.62,
+      "end": 2484.62,
+      "text": "So, ist jetzt einfache Logik."
+    },
+    {
+      "start": 2484.62,
+      "end": 2486.62,
+      "text": "Selbst wenn jeder von den 3,6 Millionen bereit wäre,"
+    },
+    {
+      "start": 2486.62,
+      "end": 2488.62,
+      "text": "einen passenden Job anzunehmen,"
+    },
+    {
+      "start": 2488.62,
+      "end": 2490.62,
+      "text": "könnten die gar nicht."
+    },
+    {
+      "start": 2490.62,
+      "end": 2492.62,
+      "text": "Das heißt, jeder Einzelne kann sich selber"
+    },
+    {
+      "start": 2492.62,
+      "end": 2494.62,
+      "text": "aus der Arbeitslosigkeit befreien,"
+    },
+    {
+      "start": 2494.62,
+      "end": 2496.62,
+      "text": "wenn er Gas gibt, wenn er sich selbst optimiert"
+    },
+    {
+      "start": 2496.62,
+      "end": 2498.62,
+      "text": "und performt und bereit ist,"
+    },
+    {
+      "start": 2498.62,
+      "end": 2500.62,
+      "text": "auch für schlechte Rollöne zu arbeiten"
+    },
+    {
+      "start": 2500.62,
+      "end": 2502.62,
+      "text": "oder schlechte unpassende Arbeitsbedingungen."
+    },
+    {
+      "start": 2502.62,
+      "end": 2504.62,
+      "text": "Aber nicht alle, reine Logik."
+    },
+    {
+      "start": 2504.62,
+      "end": 2506.62,
+      "text": "Genauso wie einer kann im Kino aufstehen,"
+    },
+    {
+      "start": 2506.62,
+      "end": 2508.62,
+      "text": "um seine Sicht zu verbessern,"
+    },
+    {
+      "start": 2508.62,
+      "end": 2510.62,
+      "text": "aber eben nicht alle."
+    },
+    {
+      "start": 2510.62,
+      "end": 2512.62,
+      "text": "Wenn alle aufstehen, sieht keiner besser."
+    },
+    {
+      "start": 2512.62,
+      "end": 2514.62,
+      "text": "Und diese Logik"
+    },
+    {
+      "start": 2514.62,
+      "end": 2516.62,
+      "text": "akzeptieren wir irgendwie nicht"
+    },
+    {
+      "start": 2516.62,
+      "end": 2518.62,
+      "text": "oder kriegen die nicht rein."
+    },
+    {
+      "start": 2518.62,
+      "end": 2520.62,
+      "text": "Das ist ein bisschen das, was ich versuche,"
+    },
+    {
+      "start": 2520.62,
+      "end": 2522.62,
+      "text": "in den Diskurs zu bringen, was ein bisschen rationaler ist."
+    },
+    {
+      "start": 2522.62,
+      "end": 2524.62,
+      "text": "Eben in Bezug auf Geld"
+    },
+    {
+      "start": 2524.62,
+      "end": 2526.62,
+      "text": "und wirtschaftspolitische Themen."
+    },
+    {
+      "start": 2526.62,
+      "end": 2528.62,
+      "text": "Cool."
+    },
+    {
+      "start": 2528.62,
+      "end": 2530.62,
+      "text": "Mauriz, wir kommen dann direkt mal zu sprechen,"
+    },
+    {
+      "start": 2530.62,
+      "end": 2532.62,
+      "text": "ich sehe es schon jetzt, wir schaffen nicht alle Fragen."
+    },
+    {
+      "start": 2532.62,
+      "end": 2534.62,
+      "text": "Du musst noch ein zweites Mal kommen,"
+    },
+    {
+      "start": 2534.62,
+      "end": 2536.62,
+      "text": "egal was die Community sagt."
+    },
+    {
+      "start": 2536.62,
+      "end": 2538.62,
+      "text": "Wir schaffen es echt nicht."
+    },
+    {
+      "start": 2538.62,
+      "end": 2540.62,
+      "text": "Entschuldige dich niemals dafür,"
+    },
+    {
+      "start": 2540.62,
+      "end": 2542.62,
+      "text": "mal Qualität in diesem Podcast zu bringen."
+    },
+    {
+      "start": 2542.62,
+      "end": 2544.62,
+      "text": "Wir hatten vorhin kurz das Thema,"
+    },
+    {
+      "start": 2544.62,
+      "end": 2546.62,
+      "text": "mit dem, dass du auch was Gutes"
+    },
+    {
+      "start": 2546.62,
+      "end": 2548.62,
+      "text": "über Christian Lindner gesagt hast."
+    },
+    {
+      "start": 2548.62,
+      "end": 2550.62,
+      "text": "Ich bin mir sicher, er hat auch gerade in den Kommentaren"
+    },
+    {
+      "start": 2550.62,
+      "end": 2552.62,
+      "text": "schon was Gutes zu dir gesagt."
+    },
+    {
+      "start": 2552.62,
+      "end": 2554.62,
+      "text": "Wo siehst du denn vielleicht Schwächen der MMT?"
+    },
+    {
+      "start": 2554.62,
+      "end": 2556.62,
+      "text": "Oder vielleicht auch mal so,"
+    },
+    {
+      "start": 2556.62,
+      "end": 2558.62,
+      "text": "welche Stärken würdest du explizit hervorheben?"
+    },
+    {
+      "start": 2560.62,
+      "end": 2562.62,
+      "text": "Also ich sag mal so,"
+    },
+    {
+      "start": 2562.62,
+      "end": 2564.62,
+      "text": "was einfach ist bei der MMT,"
+    },
+    {
+      "start": 2564.62,
+      "end": 2566.62,
+      "text": "ist die Frage, kann sich Deutschland mehr leisten,"
+    },
+    {
+      "start": 2566.62,
+      "end": 2568.62,
+      "text": "geht die USA pleite?"
+    },
+    {
+      "start": 2568.62,
+      "end": 2570.62,
+      "text": "Diese Fragen sind easy."
+    },
+    {
+      "start": 2570.62,
+      "end": 2572.62,
+      "text": "Die Frage ist,"
+    },
+    {
+      "start": 2572.62,
+      "end": 2574.62,
+      "text": "wenn ich die MMT verstanden habe"
+    },
+    {
+      "start": 2574.62,
+      "end": 2576.62,
+      "text": "und weiß Geld ist nicht das Problem,"
+    },
+    {
+      "start": 2576.62,
+      "end": 2578.62,
+      "text": "wie kriege ich es dann wirklich"
+    },
+    {
+      "start": 2578.62,
+      "end": 2580.62,
+      "text": "wirtschaftspolitisch so hin,"
+    },
+    {
+      "start": 2580.62,
+      "end": 2582.62,
+      "text": "dass ich dafür sorge,"
+    },
+    {
+      "start": 2582.62,
+      "end": 2584.62,
+      "text": "dass es Vollbeschäftigung gibt,"
+    },
+    {
+      "start": 2584.62,
+      "end": 2586.62,
+      "text": "also alle Ressourcen genutzt werden,"
+    },
+    {
+      "start": 2586.62,
+      "end": 2588.62,
+      "text": "aber es keine Inflation gibt."
+    },
+    {
+      "start": 2588.62,
+      "end": 2590.62,
+      "text": "Also nicht in gewissen Bereichen"
+    },
+    {
+      "start": 2590.62,
+      "end": 2592.62,
+      "text": "irgendwelche Bottlenecks erreicht werden,"
+    },
+    {
+      "start": 2592.62,
+      "end": 2594.62,
+      "text": "es gibt keine Straßenbauer mehr"
+    },
+    {
+      "start": 2594.62,
+      "end": 2596.62,
+      "text": "oder es gibt keinen Zement mehr"
+    },
+    {
+      "start": 2596.62,
+      "end": 2598.62,
+      "text": "oder was auch immer"
+    },
+    {
+      "start": 2598.62,
+      "end": 2600.62,
+      "text": "und das ist der Sweetspot, den zu erreichen."
+    },
+    {
+      "start": 2600.62,
+      "end": 2602.62,
+      "text": "Erstens,"
+    },
+    {
+      "start": 2602.62,
+      "end": 2604.62,
+      "text": "und zweitens ist es kompliziert für Entwicklungsländer."
+    },
+    {
+      "start": 2606.62,
+      "end": 2608.62,
+      "text": "Vor allem wenn die angewiesen sind"
+    },
+    {
+      "start": 2608.62,
+      "end": 2610.62,
+      "text": "auf"
+    },
+    {
+      "start": 2610.62,
+      "end": 2612.62,
+      "text": "ganz elementare Importe,"
+    },
+    {
+      "start": 2612.62,
+      "end": 2614.62,
+      "text": "Medizin, Essen, Öl, Gas,"
+    },
+    {
+      "start": 2614.62,
+      "end": 2616.62,
+      "text": "so was."
+    },
+    {
+      "start": 2616.62,
+      "end": 2618.62,
+      "text": "Wenn die das importieren müssen"
+    },
+    {
+      "start": 2618.62,
+      "end": 2620.62,
+      "text": "und dafür dann in US-Dollar beispielsweise"
+    },
+    {
+      "start": 2620.62,
+      "end": 2622.62,
+      "text": "bezahlen müssen,"
+    },
+    {
+      "start": 2622.62,
+      "end": 2624.62,
+      "text": "dann hilft ihnen natürlich"
+    },
+    {
+      "start": 2624.62,
+      "end": 2626.62,
+      "text": "eine eigene Währung sehr viel"
+    },
+    {
+      "start": 2626.62,
+      "end": 2628.62,
+      "text": "und selber die Leute zu beschäftigen"
+    },
+    {
+      "start": 2628.62,
+      "end": 2630.62,
+      "text": "und die inländische Wirtschaft anzukurbeln,"
+    },
+    {
+      "start": 2630.62,
+      "end": 2632.62,
+      "text": "aber nicht,"
+    },
+    {
+      "start": 2632.62,
+      "end": 2634.62,
+      "text": "wenn die halt Öl, Gas, Lebensmittel"
+    },
+    {
+      "start": 2634.62,
+      "end": 2636.62,
+      "text": "und so weiter importieren wollen."
+    },
+    {
+      "start": 2636.62,
+      "end": 2638.62,
+      "text": "Das heißt, da hilft dann auch die MMT nicht."
+    },
+    {
+      "start": 2638.62,
+      "end": 2640.62,
+      "text": "Diese Länder haben halt"
+    },
+    {
+      "start": 2640.62,
+      "end": 2642.62,
+      "text": "ein Versorgungsproblem, ein Ressourcenproblem"
+    },
+    {
+      "start": 2642.62,
+      "end": 2644.62,
+      "text": "und das lässt sich nicht"
+    },
+    {
+      "start": 2644.62,
+      "end": 2646.62,
+      "text": "mit Gelddrucken lösen."
+    },
+    {
+      "start": 2646.62,
+      "end": 2648.62,
+      "text": "Deswegen, also mehr Geld"
+    },
+    {
+      "start": 2648.62,
+      "end": 2650.62,
+      "text": "ist nicht die Lösung für alles."
+    },
+    {
+      "start": 2650.62,
+      "end": 2652.62,
+      "text": "Gelddrucken macht einen nicht unbedingt reich,"
+    },
+    {
+      "start": 2652.62,
+      "end": 2654.62,
+      "text": "aber es hilft zumindest die Ressourcen,"
+    },
+    {
+      "start": 2654.62,
+      "end": 2656.62,
+      "text": "dass sie da stehen,"
+    },
+    {
+      "start": 2656.62,
+      "end": 2658.62,
+      "text": "in einer Marktwirtschaft"
+    },
+    {
+      "start": 2658.62,
+      "end": 2660.62,
+      "text": "besser zu nutzen,"
+    },
+    {
+      "start": 2660.62,
+      "end": 2662.62,
+      "text": "weil da entscheidet Geld darüber,"
+    },
+    {
+      "start": 2662.62,
+      "end": 2664.62,
+      "text": "welche Ressourcen wie genutzt werden oder nicht."
+    },
+    {
+      "start": 2664.62,
+      "end": 2666.62,
+      "text": "Das will ich einfach nur."
+    },
+    {
+      "start": 2666.62,
+      "end": 2668.62,
+      "text": "Das ist kein Allheimmittel"
+    },
+    {
+      "start": 2668.62,
+      "end": 2670.62,
+      "text": "und das ist nichts,"
+    },
+    {
+      "start": 2670.62,
+      "end": 2672.62,
+      "text": "wo dann nachher alles unkompliziert ist,"
+    },
+    {
+      "start": 2672.62,
+      "end": 2674.62,
+      "text": "sondern das sind die entscheidenden,"
+    },
+    {
+      "start": 2674.62,
+      "end": 2676.62,
+      "text": "die kniffligen Fragen"
+    },
+    {
+      "start": 2676.62,
+      "end": 2678.62,
+      "text": "und das akzeptiere ich auch,"
+    },
+    {
+      "start": 2678.62,
+      "end": 2680.62,
+      "text": "aber es gibt halt auch viel Bullshit,"
+    },
+    {
+      "start": 2680.62,
+      "end": 2682.62,
+      "text": "der zur MMT gesagt wird,"
+    },
+    {
+      "start": 2682.62,
+      "end": 2684.62,
+      "text": "da ist gleich mehr Inflation."
+    },
+    {
+      "start": 2684.62,
+      "end": 2686.62,
+      "text": "Da stellt man sich dann die Volkswirtschaft vor."
+    },
+    {
+      "start": 2686.62,
+      "end": 2688.62,
+      "text": "Es gibt zwei Apfel und zehn Euro"
+    },
+    {
+      "start": 2688.62,
+      "end": 2690.62,
+      "text": "und wenn es kostet jeder Apfel fünf Euro"
+    },
+    {
+      "start": 2690.62,
+      "end": 2692.62,
+      "text": "und wir jetzt aus den zehn Euro"
+    },
+    {
+      "start": 2692.62,
+      "end": 2694.62,
+      "text": "20 Euro machen, dann kostet jeder Apfel zehn Euro."
+    },
+    {
+      "start": 2694.62,
+      "end": 2696.62,
+      "text": "Und dann ist das die Ende der Geschichte."
+    },
+    {
+      "start": 2696.62,
+      "end": 2698.62,
+      "text": "Und dann guckt mal auf die reale Welt"
+    },
+    {
+      "start": 2698.62,
+      "end": 2700.62,
+      "text": "und fragt sich, wie kann das denn sein?"
+    },
+    {
+      "start": 2700.62,
+      "end": 2702.62,
+      "text": "Die Geldmenge wurde ja seit 2014"
+    },
+    {
+      "start": 2702.62,
+      "end": 2704.62,
+      "text": "krass ausgeweitet."
+    },
+    {
+      "start": 2704.62,
+      "end": 2706.62,
+      "text": "Die ECB hat Gas gegeben, bis zum Geht nicht mehr in Nullsinnspolitik"
+    },
+    {
+      "start": 2706.62,
+      "end": 2708.62,
+      "text": "und trotzdem nicht mal die 2% Inflationsziel erreicht."
+    },
+    {
+      "start": 2708.62,
+      "end": 2710.62,
+      "text": "Und jetzt braucht es eine Corona-Pandemie"
+    },
+    {
+      "start": 2710.62,
+      "end": 2712.62,
+      "text": "plus ein Krieg in der Ukraine,"
+    },
+    {
+      "start": 2712.62,
+      "end": 2715.62,
+      "text": "damit die Energiepreise mal alles schnell nach oben ziehen"
+    },
+    {
+      "start": 2715.62,
+      "end": 2718.62,
+      "text": "und nach aber jetzt zweieinhalb Jahren"
+    },
+    {
+      "start": 2718.62,
+      "end": 2720.62,
+      "text": "die Inflationsrate wieder bei 2% ist."
+    },
+    {
+      "start": 2720.62,
+      "end": 2722.62,
+      "text": "Jeder, der da behauptet,"
+    },
+    {
+      "start": 2722.62,
+      "end": 2724.62,
+      "text": "ihr seht ihr, ich hatte ganze Zeit recht,"
+    },
+    {
+      "start": 2724.62,
+      "end": 2726.62,
+      "text": "das ist die Geldmenge, die das Problem ist,"
+    },
+    {
+      "start": 2726.62,
+      "end": 2728.62,
+      "text": "macht sich halt in meinen Augen lächerlich,"
+    },
+    {
+      "start": 2728.62,
+      "end": 2731.62,
+      "text": "weil er die Augen vor der realen Welt verschließt."
+    },
+    {
+      "start": 2731.62,
+      "end": 2733.62,
+      "text": "Die Idee mehr Geld, gleich mehr Inflation,"
+    },
+    {
+      "start": 2733.62,
+      "end": 2735.62,
+      "text": "ist ja okay"
+    },
+    {
+      "start": 2735.62,
+      "end": 2737.62,
+      "text": "für solche..."
+    },
+    {
+      "start": 2738.62,
+      "end": 2740.62,
+      "text": "Warum?"
+    },
+    {
+      "start": 2740.62,
+      "end": 2743.62,
+      "text": "Maurice, man kann doch Bitcoin als Hedge dann einfach haben, oder?"
+    },
+    {
+      "start": 2743.62,
+      "end": 2746.62,
+      "text": "Bekanntlich war das doch das Argument damals,"
+    },
+    {
+      "start": 2746.62,
+      "end": 2748.62,
+      "text": "Bitcoin als Hedge gegen Inflation,"
+    },
+    {
+      "start": 2748.62,
+      "end": 2750.62,
+      "text": "das hat dann eben nicht funktioniert,"
+    },
+    {
+      "start": 2750.62,
+      "end": 2753.62,
+      "text": "weil es im Endeffekt einfach nur stärker war als Tech,"
+    },
+    {
+      "start": 2753.62,
+      "end": 2755.62,
+      "text": "also Tech-Aktien einfach mal mal 10 gefühlt."
+    },
+    {
+      "start": 2755.62,
+      "end": 2757.62,
+      "text": "Aber ja, dann einfach Inflation,"
+    },
+    {
+      "start": 2757.62,
+      "end": 2759.62,
+      "text": "kein Problem, wir kaufen Bitcoin."
+    },
+    {
+      "start": 2759.62,
+      "end": 2761.62,
+      "text": "Ja, aber bei die Bitcoin,"
+    },
+    {
+      "start": 2761.62,
+      "end": 2763.62,
+      "text": "es hat damals nicht funktioniert,"
+    },
+    {
+      "start": 2763.62,
+      "end": 2765.62,
+      "text": "als die Inflation am Hochpunkt war,"
+    },
+    {
+      "start": 2766.62,
+      "end": 2769.62,
+      "text": "wer vorher seine Kohle in Bitcoin investiert hatte,"
+    },
+    {
+      "start": 2769.62,
+      "end": 2771.62,
+      "text": "hatte also nicht nur die 10% Kaufkraftverlust"
+    },
+    {
+      "start": 2771.62,
+      "end": 2773.62,
+      "text": "durch die Inflation,"
+    },
+    {
+      "start": 2773.62,
+      "end": 2776.62,
+      "text": "sondern auch noch die 60-70%-Kursverlust"
+    },
+    {
+      "start": 2776.62,
+      "end": 2780.62,
+      "text": "durch den Kursverfall des Bitcoins."
+    },
+    {
+      "start": 2780.62,
+      "end": 2782.62,
+      "text": "Aber die Bitcoins würden ja immer sagen,"
+    },
+    {
+      "start": 2782.62,
+      "end": 2784.62,
+      "text": "das ist ja nicht schlimm,"
+    },
+    {
+      "start": 2784.62,
+      "end": 2786.62,
+      "text": "weil einfach halten,"
+    },
+    {
+      "start": 2786.62,
+      "end": 2789.62,
+      "text": "bis der Kurs wieder oben ist."
+    },
+    {
+      "start": 2789.62,
+      "end": 2791.62,
+      "text": "Und ich fand es ganz lustig,"
+    },
+    {
+      "start": 2791.62,
+      "end": 2793.62,
+      "text": "der Blocktrainer war zuletzt ganz verwirrt,"
+    },
+    {
+      "start": 2793.62,
+      "end": 2795.62,
+      "text": "als er konfrontiert wurde mit der Tatsache,"
+    },
+    {
+      "start": 2795.62,
+      "end": 2797.62,
+      "text": "dass er in El Salvador,"
+    },
+    {
+      "start": 2797.62,
+      "end": 2799.62,
+      "text": "wo dieser auch wir um Verrückte Präsident da"
+    },
+    {
+      "start": 2799.62,
+      "end": 2801.62,
+      "text": "den Bitcoin einführt,"
+    },
+    {
+      "start": 2801.62,
+      "end": 2803.62,
+      "text": "weil er hofft damit,"
+    },
+    {
+      "start": 2803.62,
+      "end": 2805.62,
+      "text": "seine US-Dollar schuldenlos zu werben."
+    },
+    {
+      "start": 2805.62,
+      "end": 2807.62,
+      "text": "Und da hat er sich gewundert,"
+    },
+    {
+      "start": 2807.62,
+      "end": 2809.62,
+      "text": "dass Unternehmen in El Salvador,"
+    },
+    {
+      "start": 2809.62,
+      "end": 2811.62,
+      "text": "die zwar in Bitcoin ihre Sachen verkaufen,"
+    },
+    {
+      "start": 2811.62,
+      "end": 2813.62,
+      "text": "am Tagesende,"
+    },
+    {
+      "start": 2813.62,
+      "end": 2815.62,
+      "text": "ihre ganzen Bitcoin-Einnahmen,"
+    },
+    {
+      "start": 2815.62,
+      "end": 2817.62,
+      "text": "sofort wieder verkaufen"
+    },
+    {
+      "start": 2817.62,
+      "end": 2819.62,
+      "text": "in US-Dollar dann meistens."
+    },
+    {
+      "start": 2819.62,
+      "end": 2821.62,
+      "text": "Wie kann das denn sein?"
+    },
+    {
+      "start": 2821.62,
+      "end": 2823.62,
+      "text": "Weil das wäre ja doof, von denen hat er gesagt,"
+    },
+    {
+      "start": 2823.62,
+      "end": 2825.62,
+      "text": "weil wenn die den halten würden,"
+    },
+    {
+      "start": 2825.62,
+      "end": 2827.62,
+      "text": "würde daraus ja mehr werden."
+    },
+    {
+      "start": 2827.62,
+      "end": 2829.62,
+      "text": "Dass die Unternehmen vielleicht auch so was haben,"
+    },
+    {
+      "start": 2829.62,
+      "end": 2831.62,
+      "text": "wie Rechnungen, die die bezahlen müssen,"
+    },
+    {
+      "start": 2831.62,
+      "end": 2833.62,
+      "text": "Lieferanten, die die bezahlen müssen."
+    },
+    {
+      "start": 2833.62,
+      "end": 2835.62,
+      "text": "Und dafür Bitcoin ein bisschen"
+    },
+    {
+      "start": 2835.62,
+      "end": 2837.62,
+      "text": "alle Ewigkeit halten, nicht funktioniert,"
+    },
+    {
+      "start": 2837.62,
+      "end": 2839.62,
+      "text": "war dann ein bisschen schwer für ihn."
+    },
+    {
+      "start": 2839.62,
+      "end": 2842.62,
+      "text": "Aber man muss mit den Bitcoin auch noch nachsichtig sein."
+    },
+    {
+      "start": 2842.62,
+      "end": 2844.62,
+      "text": "Wer da mitspielt,"
+    },
+    {
+      "start": 2844.62,
+      "end": 2846.62,
+      "text": "ein bisschen Kech zu machen,"
+    },
+    {
+      "start": 2846.62,
+      "end": 2848.62,
+      "text": "kriegt von mir die Hand gereicht,"
+    },
+    {
+      "start": 2848.62,
+      "end": 2850.62,
+      "text": "alles easy,"
+    },
+    {
+      "start": 2850.62,
+      "end": 2852.62,
+      "text": "ist gut,"
+    },
+    {
+      "start": 2852.62,
+      "end": 2854.62,
+      "text": "kann man ja nutzen."
+    },
+    {
+      "start": 2854.62,
+      "end": 2856.62,
+      "text": "Ein bisschen spekulieren,"
+    },
+    {
+      "start": 2856.62,
+      "end": 2858.62,
+      "text": "ist so wie Sportwetten, wer bei Typico erfolgreich ist."
+    },
+    {
+      "start": 2858.62,
+      "end": 2860.62,
+      "text": "Okay, gut,"
+    },
+    {
+      "start": 2860.62,
+      "end": 2862.62,
+      "text": "hast mein Segen."
+    },
+    {
+      "start": 2862.62,
+      "end": 2864.62,
+      "text": "Aber wer an diese Sektenerzählungen dahinter glaubt,"
+    },
+    {
+      "start": 2864.62,
+      "end": 2866.62,
+      "text": "von diesen Sektenführern,"
+    },
+    {
+      "start": 2866.62,
+      "end": 2868.62,
+      "text": "der kann ich nur sagen, gute Besserung."
+    },
+    {
+      "start": 2868.62,
+      "end": 2870.62,
+      "text": "Das heißt, wie kannst du eigentlich"
+    },
+    {
+      "start": 2870.62,
+      "end": 2872.62,
+      "text": "nicht gut bei uns ankommen?"
+    },
+    {
+      "start": 2872.62,
+      "end": 2874.62,
+      "text": "Weil Mauerstraßenwetten"
+    },
+    {
+      "start": 2874.62,
+      "end": 2876.62,
+      "text": "ist tatsächlich nicht wirklich pro Krypto,"
+    },
+    {
+      "start": 2876.62,
+      "end": 2878.62,
+      "text": "aber in der Hinsicht"
+    },
+    {
+      "start": 2878.62,
+      "end": 2880.62,
+      "text": "genauso wie du es gerade erklärt hast."
+    },
+    {
+      "start": 2880.62,
+      "end": 2882.62,
+      "text": "Wenn man ein bisschen zocken will,"
+    },
+    {
+      "start": 2882.62,
+      "end": 2884.62,
+      "text": "ein bisschen Risiko eingehen will,"
+    },
+    {
+      "start": 2884.62,
+      "end": 2886.62,
+      "text": "ist daran nichts verwerflich."
+    },
+    {
+      "start": 2886.62,
+      "end": 2888.62,
+      "text": "Wenn der Weg ins Casino zu weit ist,"
+    },
+    {
+      "start": 2888.62,
+      "end": 2890.62,
+      "text": "was ich verstehen kann,"
+    },
+    {
+      "start": 2890.62,
+      "end": 2892.62,
+      "text": "Bitcoin kannst du auch schön aus dem Kler"
+    },
+    {
+      "start": 2892.62,
+      "end": 2894.62,
+      "text": "deiner Mutter aushandeln."
+    },
+    {
+      "start": 2894.62,
+      "end": 2896.62,
+      "text": "Du musst gar nicht an die Sonne."
+    },
+    {
+      "start": 2896.62,
+      "end": 2898.62,
+      "text": "24, 7 Casino"
+    },
+    {
+      "start": 2898.62,
+      "end": 2900.62,
+      "text": "immer geöffnet."
+    },
+    {
+      "start": 2900.62,
+      "end": 2902.62,
+      "text": "Und wenn du es ordentlich machst,"
+    },
+    {
+      "start": 2902.62,
+      "end": 2904.62,
+      "text": "heißt du nicht mal steuern."
+    },
+    {
+      "start": 2904.62,
+      "end": 2906.62,
+      "text": "Du hast es gesagt."
+    },
+    {
+      "start": 2906.62,
+      "end": 2908.62,
+      "text": "Nein, Quatsch."
+    },
+    {
+      "start": 2908.62,
+      "end": 2910.62,
+      "text": "Wir haben so viel."
+    },
+    {
+      "start": 2910.62,
+      "end": 2912.62,
+      "text": "Komm, wir machen mal ein paar Schnelle."
+    },
+    {
+      "start": 2912.62,
+      "end": 2914.62,
+      "text": "Wir machen noch die Schnelle,"
+    },
+    {
+      "start": 2914.62,
+      "end": 2916.62,
+      "text": "weil du musst auf jeden Fall weiter."
+    },
+    {
+      "start": 2916.62,
+      "end": 2918.62,
+      "text": "Und wir haben noch zwei Inhaltliche,"
+    },
+    {
+      "start": 2918.62,
+      "end": 2920.62,
+      "text": "die wir angerissen haben."
+    },
+    {
+      "start": 2920.62,
+      "end": 2922.62,
+      "text": "Vielleicht kommst du einfach ein zweites Mal rein."
+    },
+    {
+      "start": 2922.62,
+      "end": 2924.62,
+      "text": "Und wenn nicht, telefonieren wir privat."
+    },
+    {
+      "start": 2924.62,
+      "end": 2926.62,
+      "text": "Ich komme gerne."
+    },
+    {
+      "start": 2926.62,
+      "end": 2928.62,
+      "text": "Wir machen die Schnellfraggerunde"
+    },
+    {
+      "start": 2928.62,
+      "end": 2930.62,
+      "text": "und wir gehen die jetzt richtig zack, zack, zack durch,"
+    },
+    {
+      "start": 2930.62,
+      "end": 2932.62,
+      "text": "damit du schnell zu deinem Termin kommst."
+    },
+    {
+      "start": 2932.62,
+      "end": 2934.62,
+      "text": "Du kannst dir eher Dirk Müller"
+    },
+    {
+      "start": 2934.62,
+      "end": 2936.62,
+      "text": "oder Chrissy Lindner deine Taler geben."
+    },
+    {
+      "start": 2936.62,
+      "end": 2938.62,
+      "text": "Oh, Chrissy Lindner."
+    },
+    {
+      "start": 2938.62,
+      "end": 2940.62,
+      "text": "Oh, oh, geil."
+    },
+    {
+      "start": 2940.62,
+      "end": 2942.62,
+      "text": "Im Dirk Müller Premiumfonds."
+    },
+    {
+      "start": 2942.62,
+      "end": 2944.62,
+      "text": "Warte, der Aggressive oder der Defensive,"
+    },
+    {
+      "start": 2944.62,
+      "end": 2946.62,
+      "text": "da gibt es erst zwei seit einem Jahr, glaube ich."
+    },
+    {
+      "start": 2946.62,
+      "end": 2948.62,
+      "text": "Echt?"
+    },
+    {
+      "start": 2948.62,
+      "end": 2950.62,
+      "text": "Der eine schützt sich noch mehr vor."
+    },
+    {
+      "start": 2950.62,
+      "end": 2952.62,
+      "text": "Das ist der Defensive, ja."
+    },
+    {
+      "start": 2952.62,
+      "end": 2954.62,
+      "text": "Der eine schützt sich mehr vor."
+    },
+    {
+      "start": 2954.62,
+      "end": 2956.62,
+      "text": "Nein, Quatsch."
+    },
+    {
+      "start": 2956.62,
+      "end": 2958.62,
+      "text": "Wie oft pro Woche gehst du ins Stream?"
+    },
+    {
+      "start": 2958.62,
+      "end": 2960.62,
+      "text": "Oh, ich spiele meistens Tennis gelaufen"
+    },
+    {
+      "start": 2960.62,
+      "end": 2962.62,
+      "text": "oder Fußball."
+    },
+    {
+      "start": 2962.62,
+      "end": 2964.62,
+      "text": "Jim höchstens einmal."
+    },
+    {
+      "start": 2964.62,
+      "end": 2966.62,
+      "text": "Ich sollte öfter."
+    },
+    {
+      "start": 2966.62,
+      "end": 2968.62,
+      "text": "Was machst du beim Tennis, wenn du FDP-Wähler dort siehst?"
+    },
+    {
+      "start": 2968.62,
+      "end": 2970.62,
+      "text": "Ja, härter zu schlagen."
+    },
+    {
+      "start": 2970.62,
+      "end": 2972.62,
+      "text": "Immer schön als Netzloggen"
+    },
+    {
+      "start": 2972.62,
+      "end": 2974.62,
+      "text": "und dann alles geben."
+    },
+    {
+      "start": 2974.62,
+      "end": 2976.62,
+      "text": "Der mag Regeln schon, nämlich."
+    },
+    {
+      "start": 2976.62,
+      "end": 2978.62,
+      "text": "Palantir oder Reinmetall."
+    },
+    {
+      "start": 2978.62,
+      "end": 2980.62,
+      "text": "Das hart."
+    },
+    {
+      "start": 2980.62,
+      "end": 2986.46,
+      "text": "Reinmetall kann ich nicht."
+    },
+    {
+      "start": 2986.46,
+      "end": 2988.46,
+      "text": "Deswegen, klar."
+    },
+    {
+      "start": 2988.46,
+      "end": 2990.46,
+      "text": "Nicht das andere nehmen."
+    },
+    {
+      "start": 2990.46,
+      "end": 2992.46,
+      "text": "Geil."
+    },
+    {
+      "start": 2992.46,
+      "end": 2994.46,
+      "text": "Ein geiler Typ."
+    },
+    {
+      "start": 2994.46,
+      "end": 2996.46,
+      "text": "Reinmetall muss man auch sagen,"
+    },
+    {
+      "start": 2996.46,
+      "end": 2998.46,
+      "text": "auch ein geiler Marketing-Move,"
+    },
+    {
+      "start": 2998.46,
+      "end": 3000.46,
+      "text": "jetzt so viel Kohle überzuhaben"
+    },
+    {
+      "start": 3000.46,
+      "end": 3002.46,
+      "text": "durch das Sondervermögen von der Bundeswehr,"
+    },
+    {
+      "start": 3002.46,
+      "end": 3004.46,
+      "text": "dass die Brussia Dortmund 20 Millionen Rachen schieben,"
+    },
+    {
+      "start": 3004.46,
+      "end": 3006.46,
+      "text": "damit die Reinmetall"
+    },
+    {
+      "start": 3006.46,
+      "end": 3008.46,
+      "text": "als Trikotsponsor."
+    },
+    {
+      "start": 3008.46,
+      "end": 3010.46,
+      "text": "Ist das Trikotsponsor?"
+    },
+    {
+      "start": 3010.46,
+      "end": 3012.46,
+      "text": "Nein, es ist nicht Trikotsponsor,"
+    },
+    {
+      "start": 3012.46,
+      "end": 3014.46,
+      "text": "sondern ein Stadionssponsor."
+    },
+    {
+      "start": 3014.46,
+      "end": 3016.46,
+      "text": "Wenn man es überlegt,"
+    },
+    {
+      "start": 3016.46,
+      "end": 3018.46,
+      "text": "wenn man es jetzt nestle oder so macht,"
+    },
+    {
+      "start": 3018.46,
+      "end": 3020.46,
+      "text": "dann kann man ja wegen davon ausgehen"
+    },
+    {
+      "start": 3020.46,
+      "end": 3022.46,
+      "text": "was man da macht."
+    },
+    {
+      "start": 3022.46,
+      "end": 3024.46,
+      "text": "Die Leute, die da im Stadion sind,"
+    },
+    {
+      "start": 3024.46,
+      "end": 3026.46,
+      "text": "kaufen das dann."
+    },
+    {
+      "start": 3026.46,
+      "end": 3028.46,
+      "text": "Bei Reinmetall,"
+    },
+    {
+      "start": 3028.46,
+      "end": 3030.46,
+      "text": "sollen die Leute jetzt dann demnächst"
+    },
+    {
+      "start": 3030.46,
+      "end": 3032.46,
+      "text": "da, weiß ich nicht,"
+    },
+    {
+      "start": 3032.46,
+      "end": 3034.46,
+      "text": "eine Acker 47"
+    },
+    {
+      "start": 3034.46,
+      "end": 3036.46,
+      "text": "und Wasser bestellen."
+    },
+    {
+      "start": 3036.46,
+      "end": 3038.46,
+      "text": "Es ist einfach nur zu viel Kohle"
+    },
+    {
+      "start": 3038.46,
+      "end": 3040.46,
+      "text": "und Image retten und das ist schon schräg."
+    },
+    {
+      "start": 3040.46,
+      "end": 3042.46,
+      "text": "Da ist Schatzkohle dann scheinbar ein bisschen verschwendet."
+    },
+    {
+      "start": 3042.46,
+      "end": 3044.46,
+      "text": "Ja, ja."
+    },
+    {
+      "start": 3044.46,
+      "end": 3046.46,
+      "text": "Vielleicht ist das ja auch wirklich so,"
+    },
+    {
+      "start": 3046.46,
+      "end": 3048.46,
+      "text": "wir hatten ja die Privatisierung"
+    },
+    {
+      "start": 3048.46,
+      "end": 3050.46,
+      "text": "und die brauchen dann die Acker."
+    },
+    {
+      "start": 3050.46,
+      "end": 3052.46,
+      "text": "Stimmt, stimmt, stimmt."
+    },
+    {
+      "start": 3052.46,
+      "end": 3054.46,
+      "text": "Wenn da jemand nicht irgendwie"
+    },
+    {
+      "start": 3054.46,
+      "end": 3056.46,
+      "text": "den Müll nach weißem"
+    },
+    {
+      "start": 3056.46,
+      "end": 3058.46,
+      "text": "und nach schwarzem Müll trennt,"
+    },
+    {
+      "start": 3058.46,
+      "end": 3060.46,
+      "text": "so recycelt man, glaube ich,"
+    },
+    {
+      "start": 3060.46,
+      "end": 3062.46,
+      "text": "dann packt man halt die Acker aus"
+    },
+    {
+      "start": 3062.46,
+      "end": 3067.14,
+      "text": "und schießt halt paar Mal."
+    },
+    {
+      "start": 3067.14,
+      "end": 3069.14,
+      "text": "Die nächste ist noch auch gut."
+    },
+    {
+      "start": 3069.14,
+      "end": 3071.14,
+      "text": "Ökonom und wissenschaftlicher Mitarbeiter"
+    },
+    {
+      "start": 3071.14,
+      "end": 3073.14,
+      "text": "für die Linke. Ist IB noch möglich für mich?"
+    },
+    {
+      "start": 3073.14,
+      "end": 3075.14,
+      "text": "Ich hoffe, du kennst den David Döbele."
+    },
+    {
+      "start": 3075.14,
+      "end": 3077.14,
+      "text": "Klar, klar, klar."
+    },
+    {
+      "start": 3077.14,
+      "end": 3079.14,
+      "text": "Wobei ich muss richtig sein,"
+    },
+    {
+      "start": 3079.14,
+      "end": 3081.14,
+      "text": "ich bin nicht Mitarbeiter bei der Linken."
+    },
+    {
+      "start": 3081.14,
+      "end": 3083.14,
+      "text": "Ich bin nicht bei der Partei angestellt"
+    },
+    {
+      "start": 3083.14,
+      "end": 3085.14,
+      "text": "und nicht bei der Fraktion."
+    },
+    {
+      "start": 3085.14,
+      "end": 3087.14,
+      "text": "Ich hatte auch nie einen Parteiamt,"
+    },
+    {
+      "start": 3087.14,
+      "end": 3089.14,
+      "text": "sondern bin nur wissenschaftlicher Mitarbeiter"
+    },
+    {
+      "start": 3089.14,
+      "end": 3091.14,
+      "text": "für einen Abgeordneten"
+    },
+    {
+      "start": 3091.14,
+      "end": 3093.14,
+      "text": "in seinem freien Mandat."
+    },
+    {
+      "start": 3093.14,
+      "end": 3095.14,
+      "text": "Der ist halt bei der Linksfraktion,"
+    },
+    {
+      "start": 3095.14,
+      "end": 3097.14,
+      "text": "aber ich selber dadurch dann nicht."
+    },
+    {
+      "start": 3097.14,
+      "end": 3099.14,
+      "text": "Ich glaube trotzdem, IB noch möglich."
+    },
+    {
+      "start": 3099.14,
+      "end": 3101.14,
+      "text": "Ich habe übrigens vorher weiße Unternehmensberater,"
+    },
+    {
+      "start": 3101.14,
+      "end": 3103.14,
+      "text": "bevor ich dir diesen ganzen VWL Kokolores gemacht habe."
+    },
+    {
+      "start": 3103.14,
+      "end": 3105.14,
+      "text": "Okay."
+    },
+    {
+      "start": 3105.14,
+      "end": 3107.14,
+      "text": "Von daher war ich ja von ja gar nicht so weit weg."
+    },
+    {
+      "start": 3107.14,
+      "end": 3109.14,
+      "text": "Hast du Geld und Wert?"
+    },
+    {
+      "start": 3109.14,
+      "end": 3111.14,
+      "text": "Ökonom?"
+    },
+    {
+      "start": 3111.14,
+      "end": 3113.14,
+      "text": "Ehrlicherweise war mein Gedanke."
+    },
+    {
+      "start": 3113.14,
+      "end": 3115.14,
+      "text": "Wenn ich jetzt für das Unternehmen,"
+    },
+    {
+      "start": 3115.14,
+      "end": 3117.14,
+      "text": "was ich hier berate,"
+    },
+    {
+      "start": 3117.14,
+      "end": 3119.14,
+      "text": "bessere Einkaufskondition rausholte,"
+    },
+    {
+      "start": 3119.14,
+      "end": 3121.14,
+      "text": "dann bringt das ja"
+    },
+    {
+      "start": 3121.14,
+      "end": 3123.14,
+      "text": "makroökonomisch-gesamtgesellschaftlich nicht viel."
+    },
+    {
+      "start": 3123.14,
+      "end": 3125.14,
+      "text": "Denn was das eine weniger zahlt,"
+    },
+    {
+      "start": 3125.14,
+      "end": 3127.14,
+      "text": "bekommt das andere weniger."
+    },
+    {
+      "start": 3127.14,
+      "end": 3129.14,
+      "text": "Und dann habe ich irgendwie mehr gekitzelt."
+    },
+    {
+      "start": 3129.14,
+      "end": 3131.14,
+      "text": "Wie kriegen wir das denn hin?"
+    },
+    {
+      "start": 3131.14,
+      "end": 3133.14,
+      "text": "Dass alle Unternehmen und nicht ein einzelnes mehr verdient."
+    },
+    {
+      "start": 3133.14,
+      "end": 3135.14,
+      "text": "Du hast den Beruf gefolgt der echten VWLer."
+    },
+    {
+      "start": 3135.14,
+      "end": 3137.14,
+      "text": "Die nächste Schnellfrage ist ein bisschen tricky."
+    },
+    {
+      "start": 3137.14,
+      "end": 3139.14,
+      "text": "Ich sage, wie es ist."
+    },
+    {
+      "start": 3139.14,
+      "end": 3141.14,
+      "text": "Aber danach hören wir auch auf."
+    },
+    {
+      "start": 3141.14,
+      "end": 3143.14,
+      "text": "Ich sage ehrlich, nach der hören wir auf,"
+    },
+    {
+      "start": 3143.14,
+      "end": 3145.14,
+      "text": "weil ich habe deine Zeit schon lange genug beansprucht."
+    },
+    {
+      "start": 3145.14,
+      "end": 3147.14,
+      "text": "Die ist echt tricky,"
+    },
+    {
+      "start": 3147.14,
+      "end": 3149.14,
+      "text": "weil ich würde dir gerne ein wenig Bedenkzeit geben um ehrlich zu sagen,"
+    },
+    {
+      "start": 3149.14,
+      "end": 3151.14,
+      "text": "weil die ist hart."
+    },
+    {
+      "start": 3151.14,
+      "end": 3153.14,
+      "text": "Und der User schreibt hier,"
+    },
+    {
+      "start": 3153.14,
+      "end": 3155.14,
+      "text": "eins davon musst du wählen."
+    },
+    {
+      "start": 3155.14,
+      "end": 3157.14,
+      "text": "Du musst quasi zwischen zwei,"
+    },
+    {
+      "start": 3157.14,
+      "end": 3159.14,
+      "text": "ich glaube, du willst zwischen Pest und Kollerer für dich."
+    },
+    {
+      "start": 3159.14,
+      "end": 3161.14,
+      "text": "Das ist eine Schlimme."
+    },
+    {
+      "start": 3161.14,
+      "end": 3163.14,
+      "text": "Okay."
+    },
+    {
+      "start": 3163.14,
+      "end": 3165.14,
+      "text": "Drei Tage Oktoberfest an Söders Bierbank."
+    },
+    {
+      "start": 3165.14,
+      "end": 3168.42,
+      "text": "Ganz ehrlich, Söders Bierbank."
+    },
+    {
+      "start": 3168.42,
+      "end": 3170.42,
+      "text": "Geil!"
+    },
+    {
+      "start": 3170.42,
+      "end": 3172.42,
+      "text": "Klar."
+    },
+    {
+      "start": 3172.42,
+      "end": 3174.42,
+      "text": "Maurice, Hammer, du bist cool."
+    },
+    {
+      "start": 3174.42,
+      "end": 3176.42,
+      "text": "Maurice, du hast es schon geschafft."
+    },
+    {
+      "start": 3176.42,
+      "end": 3178.42,
+      "text": "Ganz ehrlich, du musst weiter."
+    },
+    {
+      "start": 3178.42,
+      "end": 3180.42,
+      "text": "Ich danke dir echt für deine Zeit."
+    },
+    {
+      "start": 3180.42,
+      "end": 3182.42,
+      "text": "Hast du irgendwer als Letztes, was noch sagen willst?"
+    },
+    {
+      "start": 3182.42,
+      "end": 3184.42,
+      "text": "Du darfst so lange reden, wie du möchtest."
+    },
+    {
+      "start": 3184.42,
+      "end": 3186.42,
+      "text": "Ich habe Zeit, nur du musst weiter."
+    },
+    {
+      "start": 3186.42,
+      "end": 3188.42,
+      "text": "Letzte Worte an die Mauerstraße."
+    },
+    {
+      "start": 3188.42,
+      "end": 3190.42,
+      "text": "Ja, ich war sehr gerne hier."
+    },
+    {
+      "start": 3190.42,
+      "end": 3192.42,
+      "text": "Vielen Dank."
+    },
+    {
+      "start": 3193.42,
+      "end": 3195.42,
+      "text": "Geiler Mann."
+    },
+    {
+      "start": 3195.42,
+      "end": 3197.42,
+      "text": "Bre, vielen Dank, dass du da warst und alle die zugehört haben."
+    },
+    {
+      "start": 3197.42,
+      "end": 3199.42,
+      "text": "Vielen Dank, dass du zugehört habt."
+    },
+    {
+      "start": 3199.42,
+      "end": 3201.42,
+      "text": "Ihr wisst, jeden Donnerstag immer eine neue Folge."
+    },
+    {
+      "start": 3201.42,
+      "end": 3203.42,
+      "text": "Ich werde die Live-Dinge jetzt gleich auch mal löschen."
+    },
+    {
+      "start": 3203.42,
+      "end": 3205.42,
+      "text": "Das sollte nicht passieren."
+    },
+    {
+      "start": 3205.42,
+      "end": 3207.42,
+      "text": "Aber gut, du siehst, profen können wir."
+    },
+    {
+      "start": 3207.42,
+      "end": 3209.42,
+      "text": "Ganz ehrlich, während der Sinne ärgert sich."
+    },
+    {
+      "start": 3209.42,
+      "end": 3211.42,
+      "text": "Genau."
+    },
+    {
+      "start": 3211.42,
+      "end": 3213.42,
+      "text": "Chrissy denkt, wieso?"
+    },
+    {
+      "start": 3213.42,
+      "end": 3215.42,
+      "text": "Ich dachte, es geht jetzt erst los."
+    },
+    {
+      "start": 3215.42,
+      "end": 3217.42,
+      "text": "Jetzt wieder Barbara Salisch."
+    },
+    {
+      "start": 3217.42,
+      "end": 3219.42,
+      "text": "Geiler Typ."
+    },
+    {
+      "start": 3219.42,
+      "end": 3221.42,
+      "text": "Vielen Dank für's Zuhören."
+    },
+    {
+      "start": 3221.42,
+      "end": 3223.42,
+      "text": "Vielen Dank für's Zuhören."
+    },
+    {
+      "start": 3254.88,
+      "end": 3256.88,
+      "text": "Vielen Dank für's Zuhören."
+    }
+  ]
+}
