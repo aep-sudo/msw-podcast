@@ -57,7 +57,7 @@ PLATFORMS = [
     ("Podimo", "https://podimo.com/de/shows/mauerstrassenwetten-podcast", "#7c5cff",
      "M7 3.5h6.4A5.1 5.1 0 0 1 18.5 8.6 5.1 5.1 0 0 1 13.4 13.7H10.2V20.5H7V3.5zm3.2 3.1v4h3.1a2 2 0 0 0 0-4H10.2z"),
     ("Overcast", "https://overcast.fm/itunes6849402416", "#fc7e0f",
-     "M12 3a9 9 0 1 0 9 9h-2.4A6.6 6.6 0 1 1 12 5.4V3zm0 4.2A4.8 4.8 0 1 0 16.8 12H14.4A2.4 2.4 0 1 1 12 9.6V7.2zM11 11h2v6h-2z"),
+     "M12 2.8 14.4 9h6.6l-5.3 3.9 2 6.3L12 15.4 6.3 19.2l2-6.3L3 9h6.6L12 2.8z"),
     ("Castro", "https://castro.fm/podcast/9a6c4aba-e215-425c-9b1b-39e260f2de70", "#00b3a4",
      "M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v11a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 17.5v-11zM7 8v8h2.2l1.6-2.4L12.4 16H15V8h-2.2v4.6L11.2 10 9.6 12.6V8H7z"),
     ("Fountain", "https://fountain.fm/show/L9A1EAfxJ4K1Oo84wwXT", "#c084fc",
