@@ -1,0 +1,8337 @@
+{
+  "slug": "134-captrader-auf-der-mauerstrasse",
+  "title": "#134 Captrader auf der Mauerstrasse",
+  "language": "de",
+  "model": "small",
+  "compute_type": "int8",
+  "vad": true,
+  "audio_seconds": 3545.8,
+  "transcribe_seconds": 1028.0,
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 21.54,
+      "text": "Herzlich willkommen zum Mauerstraßenwetten Podcast. Ich bin euer Ramit und wir haben"
+    },
+    {
+      "start": 21.54,
+      "end": 27.1,
+      "text": "heute zwei spannende externe Gäste hier, beziehungsweise einen Gast, die Firma CapTrader,"
+    },
+    {
+      "start": 27.1,
+      "end": 32.54,
+      "text": "aber zwei Gründer, und zwar den Andreas und den Christian Weiß. Hallo Christian,"
+    },
+    {
+      "start": 32.54,
+      "end": 37.78,
+      "text": "hallo Andreas. Hallo Ramit, grüßt dich. Ja, hallo Ramit, grüßt dich. Schön, dass wir"
+    },
+    {
+      "start": 37.78,
+      "end": 41.86,
+      "text": "hier sein können. Ja, wir freuen uns auch, dass wir euch für den Podcast gewinnen konnten."
+    },
+    {
+      "start": 41.86,
+      "end": 46.06,
+      "text": "Das ist ja ein relativ spezieller Geschied. Ich war auch am Anfang etwas überrascht,"
+    },
+    {
+      "start": 46.06,
+      "end": 49.26,
+      "text": "als ich die Fotos gesehen habe. Ich dachte, das ist ein Double. Ihr seid zwei Zwillingsbrüder,"
+    },
+    {
+      "start": 49.26,
+      "end": 54.86,
+      "text": "richtig? Das ist richtig, genau. Das ist natürlich cool, wenn man das hinbekommt,"
+    },
+    {
+      "start": 54.86,
+      "end": 57.34,
+      "text": "als Bruder sich auch so gut zu verstehen, dass man gemeinsam eine Firma gründen kann."
+    },
+    {
+      "start": 57.34,
+      "end": 62.06,
+      "text": "Das konnte ich nicht machen können mit meinem Bruder. Ja, direkt gegründet haben wir"
+    },
+    {
+      "start": 62.06,
+      "end": 66.3,
+      "text": "dir ja nicht zusammen. Wir haben quasi die Marke zusammen aufgebaut, aber ich war ja vorher"
+    },
+    {
+      "start": 66.3,
+      "end": 71.46,
+      "text": "schon da und jetzt mittlerweile im 16. Jahr. Klar, aber dann haben wir uns überlegt,"
+    },
+    {
+      "start": 71.46,
+      "end": 74.9,
+      "text": "können wir das zusammen machen? Macht das Sinn? Macht das keinen Sinn? Aber wir haben"
+    },
+    {
+      "start": 74.9,
+      "end": 78.86,
+      "text": "vorher schon durch die Bankausbildung und so weiter, immer schon über Börse und"
+    },
+    {
+      "start": 78.86,
+      "end": 82.9,
+      "text": "so weiter gesprochen, und als Hobby quasi uns darüber auch privat unterhalten,"
+    },
+    {
+      "start": 82.9,
+      "end": 85.86,
+      "text": "und haben gesagt, ja, können wir auch eigentlich beruflich zusammen machen."
+    },
+    {
+      "start": 85.86,
+      "end": 92.96,
+      "text": "Das spricht nichts dagegen. Sehr cooles Projekt. Die Mauerstraße und"
+    },
+    {
+      "start": 92.96,
+      "end": 97.0,
+      "text": "Optionen bzw. Optionsscheine, das ist ja eine Beziehung, inwiefern kennt ihr denn"
+    },
+    {
+      "start": 97.0,
+      "end": 102.72,
+      "text": "die Mauerstraße schon? Gut, man kennt natürlich Wall Street, der Wall Street Bets"
+    },
+    {
+      "start": 102.72,
+      "end": 108.2,
+      "text": "und alles, was dazugehend Community und, ich sag mal, als Corona war und die ganzen,"
+    },
+    {
+      "start": 108.2,
+      "end": 112.8,
+      "text": "ja, als man im Homeoffice gearbeitet hat und da kam natürlich nochmal so ein"
+    },
+    {
+      "start": 112.8,
+      "end": 118.92,
+      "text": "richtiger Schwung quasi auch in diesen Foren und so weiter. Und ja, durch"
+    },
+    {
+      "start": 118.92,
+      "end": 123.48,
+      "text": "diese ganzen Memes und Gamestop-Hype, sag ich mal, der da entstanden ist,"
+    },
+    {
+      "start": 123.48,
+      "end": 127.4,
+      "text": "das hat man schon alles mit verfolgt. Das haben wir auch gesehen bei uns, bei unseren"
+    },
+    {
+      "start": 127.4,
+      "end": 131.16,
+      "text": "Kunden, die dann auch plötzlich natürlich ein bisschen stärker gehandelt haben als"
+    },
+    {
+      "start": 131.16,
+      "end": 135.24,
+      "text": "vorher oder auch viele junge Leute, die neu dazugekommen sind. Also von daher"
+    },
+    {
+      "start": 135.24,
+      "end": 138.92,
+      "text": "sind wir schon sehr nah dran an dem ganzen Thema."
+    },
+    {
+      "start": 138.92,
+      "end": 144.04,
+      "text": "Sehr cool. Das ist vielleicht auch ein ganz gutes Einstiegsthema. Ich meine, wir von der"
+    },
+    {
+      "start": 144.04,
+      "end": 148.0,
+      "text": "Mauerstraße, wir kennen den Margarine-Anruf, den Margincall, immer von der"
+    },
+    {
+      "start": 148.0,
+      "end": 151.72,
+      "text": "Seite des gescheiterten Investors, aber was mich natürlich interessieren würde"
+    },
+    {
+      "start": 151.72,
+      "end": 155.32,
+      "text": "und die Community, die Branche, ein bisschen von der anderen Seite zu sehen. Also"
+    },
+    {
+      "start": 155.32,
+      "end": 160.24,
+      "text": "welche Themen beschäftigen denn aktuell, sag ich mal, die Brokerage-Branche im Moment?"
+    },
+    {
+      "start": 160.24,
+      "end": 166.08,
+      "text": "Ja, es sind eigentlich zur Zeit verschiedene Themen. Also ich meine, dadurch, dass wir bei"
+    },
+    {
+      "start": 166.08,
+      "end": 169.88,
+      "text": "Capture ja auch den Handeln mit allen Produkten weltweit anbieten, ja,"
+    },
+    {
+      "start": 169.88,
+      "end": 172.96,
+      "text": "interessieren uns natürlich jetzt nicht nur Optionen, sondern auch noch"
+    },
+    {
+      "start": 172.96,
+      "end": 176.48,
+      "text": "Aktien, Futures, Anleihen, ETFs, also alles, was irgendwie an der Börse"
+    },
+    {
+      "start": 176.48,
+      "end": 180.6,
+      "text": "gehandelt werden kann. Und was aber natürlich gerade spannend ist,"
+    },
+    {
+      "start": 180.64,
+      "end": 188.84,
+      "text": "ist das Thema hier die Verlustverrechnung, die wurde ja begrenzt, ja. Also es ist"
+    },
+    {
+      "start": 188.84,
+      "end": 194.16,
+      "text": "ein steuerliches Thema auch. Und dieses Gesetz, was vor paar Jahren halt"
+    },
+    {
+      "start": 194.16,
+      "end": 201.84,
+      "text": "veröffentlicht wurde, das wurde jetzt im letzten, ja, im letzten Jahr"
+    },
+    {
+      "start": 201.84,
+      "end": 206.28,
+      "text": "als Steuergesetz 2024, wurde dieses Gesetz aufgehoben. Das heißt, man kann"
+    },
+    {
+      "start": 206.28,
+      "end": 209.08,
+      "text": "jetzt wieder, wenn man Derivate handelt, halt diese Verluste auch wieder"
+    },
+    {
+      "start": 209.2,
+      "end": 214.24,
+      "text": "komplett mit den Gewinnen verrechnen. Und ja, das ist natürlich eine große"
+    },
+    {
+      "start": 214.24,
+      "end": 217.88,
+      "text": "Erleichterung für alle Trader. Das heißt, man ist jetzt nicht mehr gezwungen,"
+    },
+    {
+      "start": 217.88,
+      "end": 223.44,
+      "text": "irgendwie eine GmbH zu gründen, um Optionen, Futures oder andere Produkte"
+    },
+    {
+      "start": 223.44,
+      "end": 227.24,
+      "text": "zu handeln, sondern kann als Privatperson jetzt auch wieder die"
+    },
+    {
+      "start": 227.24,
+      "end": 229.2,
+      "text": "Freiheit des Tradings genießen, so zu sagen."
+    },
+    {
+      "start": 231.0,
+      "end": 235.08,
+      "text": "Das ist mal ganz kurz dazu. Da muss man sich vorstellen, das wurde ja irgendwann"
+    },
+    {
+      "start": 235.08,
+      "end": 238.36,
+      "text": "zwischen Weihnachten und Neujahr beschlossen, dieses Gesetz. Ja, als"
+    },
+    {
+      "start": 238.36,
+      "end": 242.96,
+      "text": "sage ich mal die meisten Politiker schon im Winterurlaub waren und dann weiß"
+    },
+    {
+      "start": 242.96,
+      "end": 245.96,
+      "text": "nicht, ich übertreibe jetzt mal, gab es vielleicht nur eine Gegenstimme oder"
+    },
+    {
+      "start": 245.96,
+      "end": 249.76,
+      "text": "was auch immer, und plötzlich war das Gesetz durch. Und ja, verstanden hat"
+    },
+    {
+      "start": 249.76,
+      "end": 250.72,
+      "text": "das im Endeffekt keiner."
+    },
+    {
+      "start": 253.12,
+      "end": 254.56,
+      "text": "Gut, ist ja erstmal Akkrakter."
+    },
+    {
+      "start": 255.12,
+      "end": 259.4,
+      "text": "Aber ich sage, es sind verschiedene Themen, also natürlich ist auch das Thema"
+    },
+    {
+      "start": 259.4,
+      "end": 262.28,
+      "text": "KI-Aktien interessant, aber nicht erst seit heute, sondern ja schon"
+    },
+    {
+      "start": 262.44,
+      "end": 271.28,
+      "text": "länger. Der Null-DTE-Handel bei Optionen, also Null-DTE, zero days till"
+    },
+    {
+      "start": 271.28,
+      "end": 276.2,
+      "text": "expiry heißt das ja, also die Null-Tage-Restlaufzeit, wird wahrscheinlich"
+    },
+    {
+      "start": 276.2,
+      "end": 279.6,
+      "text": "bei euch ja in der Community auch schon mal darüber diskutiert. Das"
+    },
+    {
+      "start": 279.6,
+      "end": 281.88,
+      "text": "sind natürlich gerade auch spannende Themen, die uns als Broker"
+    },
+    {
+      "start": 281.88,
+      "end": 283.96,
+      "text": "natürlich auch beschäftigen."
+    },
+    {
+      "start": 285.36,
+      "end": 289.32,
+      "text": "Warte, es gibt Optionen und Optionscheine, die auch eine längere"
+    },
+    {
+      "start": 289.32,
+      "end": 292.88,
+      "text": "Raufzeit haben als ein halben Tag. Das wäre mir neu."
+    },
+    {
+      "start": 295.88,
+      "end": 298.92,
+      "text": "Aber das seht ihr auch, also das wirklich, sagen wir mal, diese Strategien"
+    },
+    {
+      "start": 298.92,
+      "end": 301.28,
+      "text": "jetzt, also wenn man das eine Strategie nennen kann, aus den"
+    },
+    {
+      "start": 301.28,
+      "end": 304.16,
+      "text": "Forens euch mit rüber schwappen als Anbieter und dann sagen wir mal"
+    },
+    {
+      "start": 304.16,
+      "end": 307.6,
+      "text": "die Nachfrage nach solchen Produkten steigt oder ist das, sieht man"
+    },
+    {
+      "start": 307.6,
+      "end": 308.88,
+      "text": "das statistisch, kann man das sehen?"
+    },
+    {
+      "start": 309.04,
+      "end": 310.92,
+      "text": "Definitiv, das sieht man ja."
+    },
+    {
+      "start": 311.68,
+      "end": 316.76,
+      "text": "Gut, wir sind jetzt kein großer Riesen Broker, wo jetzt, die man"
+    },
+    {
+      "start": 316.76,
+      "end": 319.44,
+      "text": "jetzt im Wall Street vergleichen kann natürlich, da sieht man"
+    },
+    {
+      "start": 319.44,
+      "end": 323.52,
+      "text": "natürlich die Bewegung viel deutlicher in USA, aber nicht"
+    },
+    {
+      "start": 323.52,
+      "end": 326.2,
+      "text": "dass so trotz die Trends, die kommen ja, schwappen ja hier"
+    },
+    {
+      "start": 326.2,
+      "end": 328.68,
+      "text": "auch rüber und das merken wir dann auch."
+    },
+    {
+      "start": 329.8,
+      "end": 333.72,
+      "text": "Okay, aber vielleicht noch mal einen kleinen Schritt zurück,"
+    },
+    {
+      "start": 333.72,
+      "end": 336.96,
+      "text": "du sagst es gerade Größe, natürlich nicht so groß wie Wall"
+    },
+    {
+      "start": 336.96,
+      "end": 339.64,
+      "text": "Street, das ist glaube ich schon klar, aber vielleicht ein paar"
+    },
+    {
+      "start": 339.64,
+      "end": 343.28,
+      "text": "Eckdaten zu Cap Trader, wie lang gibt es euch schon, was macht"
+    },
+    {
+      "start": 343.28,
+      "end": 345.84,
+      "text": "ihr umsatztechnisch, wie viele, wie viele Scheine handelt ihr"
+    },
+    {
+      "start": 345.84,
+      "end": 348.28,
+      "text": "pro Tag, pro Jahr mit einfach ein paar Eckdaten, damit unsere"
+    },
+    {
+      "start": 348.28,
+      "end": 350.08,
+      "text": "Hörer noch ein bisschen mehr darüber erfahren können?"
+    },
+    {
+      "start": 351.8,
+      "end": 356.64,
+      "text": "Also, uns gibt es ja schon seit, seit, ja knapp 15, 16 Jahren,"
+    },
+    {
+      "start": 356.64,
+      "end": 359.36,
+      "text": "sag ich jetzt mal, da haben wir angefangen wirklich den"
+    },
+    {
+      "start": 359.36,
+      "end": 363.76,
+      "text": "deutschen Support aufzubauen und wir arbeiten ja hier mit"
+    },
+    {
+      "start": 363.76,
+      "end": 365.84,
+      "text": "Interactive Brokers zusammen, das ist ja einer der größten"
+    },
+    {
+      "start": 365.84,
+      "end": 370.2,
+      "text": "Broker in den USA und ja, wie sage ich mal, da machen wir"
+    },
+    {
+      "start": 370.2,
+      "end": 374.56,
+      "text": "hier die Unterstützung der Kunden in der Konteröffnung im"
+    },
+    {
+      "start": 374.6,
+      "end": 377.0,
+      "text": "Support, im fachlichen Support, in einer mal jetzt einen"
+    },
+    {
+      "start": 377.0,
+      "end": 381.92,
+      "text": "margarine Anruf, sag ich mal, ermachten sollte, ja, oder wie auch"
+    },
+    {
+      "start": 381.92,
+      "end": 385.24,
+      "text": "immer oder hat Fragen zu solchen Themen, dann stehen wir"
+    },
+    {
+      "start": 385.24,
+      "end": 389.68,
+      "text": "eigentlich zur Verfügung und ja, das Ganze ist nach und nach"
+    },
+    {
+      "start": 389.68,
+      "end": 394.36,
+      "text": "gewachsen und mittlerweile haben wir jetzt 50, 60.000 Kunden"
+    },
+    {
+      "start": 394.36,
+      "end": 398.44,
+      "text": "in den Dreh und ja, die meisten handeln bei uns hauptsächlich"
+    },
+    {
+      "start": 398.44,
+      "end": 402.32,
+      "text": "US-Aktien und auch Optionen, also keine Optionen, Scheine,"
+    },
+    {
+      "start": 402.44,
+      "end": 406.08,
+      "text": "nicht, da kann man direkt mal von Anfang an anfangen, dass,"
+    },
+    {
+      "start": 406.08,
+      "end": 409.28,
+      "text": "das ist ein großer Unterschied, die meisten, sag ich mal, die"
+    },
+    {
+      "start": 409.28,
+      "end": 412.76,
+      "text": "Optionen, Scheine handeln, die kaufen diese ja und Optionen"
+    },
+    {
+      "start": 412.76,
+      "end": 415.4,
+      "text": "ist noch mal etwas ganz anderes, ist es wirklich ohne"
+    },
+    {
+      "start": 415.4,
+      "end": 419.0,
+      "text": "Emittent, ja, also ohne irgendeine Bank oder sonst was, die"
+    },
+    {
+      "start": 419.0,
+      "end": 422.04,
+      "text": "den Schein raus gibt, sondern es wirklich Angebot Nachfrage"
+    },
+    {
+      "start": 422.04,
+      "end": 425.88,
+      "text": "an der Börse und ja, man gibt es, man hat da viel mehr"
+    },
+    {
+      "start": 425.88,
+      "end": 429.32,
+      "text": "Möglichkeiten auch. Also quasi die Erwachsenenvariante von"
+    },
+    {
+      "start": 429.32,
+      "end": 431.0,
+      "text": "den langweiligen Scheinen, denen wir hier sonst im"
+    },
+    {
+      "start": 431.0,
+      "end": 433.64,
+      "text": "deutschsprachigen Raum ausgesetzt sind. Ja, man muss"
+    },
+    {
+      "start": 433.64,
+      "end": 435.56,
+      "text": "halt überlegen, dann will man einfach nur kurzfristig"
+    },
+    {
+      "start": 435.56,
+      "end": 438.24,
+      "text": "zocken und drei Monate, dann dann ist das Geld weg oder"
+    },
+    {
+      "start": 438.24,
+      "end": 440.76,
+      "text": "schneller, nach einem halben Tag, wie du eben schon gesagt"
+    },
+    {
+      "start": 440.76,
+      "end": 444.2,
+      "text": "hast oder möchte man langfristig wirklich Vermögen"
+    },
+    {
+      "start": 444.2,
+      "end": 449.4,
+      "text": "aufbauen und ein bisschen länger, was davon haben. Sonst kann man"
+    },
+    {
+      "start": 449.4,
+      "end": 451.92,
+      "text": "halt auch ins Casino gehen, setzt alles auf Rot, hat fünfmal"
+    },
+    {
+      "start": 451.92,
+      "end": 454.92,
+      "text": "Glück, beim sechsten Mal ist alles weg, ja, aber gut,"
+    },
+    {
+      "start": 454.92,
+      "end": 457.8,
+      "text": "da muss jeder selber wissen, was, was seine Strategie ist."
+    },
+    {
+      "start": 457.8,
+      "end": 461.64,
+      "text": "Also erklärst du mir gerade, dass man Optionen auch zum"
+    },
+    {
+      "start": 461.64,
+      "end": 464.0,
+      "text": "langfristigen Vermögensaufbau verwenden kann und nicht"
+    },
+    {
+      "start": 464.0,
+      "end": 468.56,
+      "text": "nur um irgendwelche retarded Zero-Datel-Expiry-Trades"
+    },
+    {
+      "start": 468.56,
+      "end": 472.72,
+      "text": "damit zu machen. Also, vielleicht gibt mir mal ein Case,"
+    },
+    {
+      "start": 472.72,
+      "end": 476.52,
+      "text": "wo Optionen, sagen wir mal, eine sinnvolle, sinnvolle"
+    },
+    {
+      "start": 476.52,
+      "end": 478.24,
+      "text": "Beimischung sind zu einem Portfolio. Ich meine,"
+    },
+    {
+      "start": 478.24,
+      "end": 480.36,
+      "text": "wir haben viele Hörer, die das noch gar nicht"
+    },
+    {
+      "start": 480.36,
+      "end": 482.12,
+      "text": "verstanden haben, was man meinen möchte."
+    },
+    {
+      "start": 482.12,
+      "end": 484.92,
+      "text": "Und jetzt, ich sage mal, der Name kommt ja"
+    },
+    {
+      "start": 485.0,
+      "end": 486.92,
+      "text": "ich wollte ungefähr Hedge von Henning sage jetzt mal,"
+    },
+    {
+      "start": 486.92,
+      "end": 490.04,
+      "text": "also zum Hetschen, ist ja schon mal eine Möglichkeit,"
+    },
+    {
+      "start": 490.04,
+      "end": 493.08,
+      "text": "Optionen einzusetzen, ja, ich sag mal, kauf mal einfach"
+    },
+    {
+      "start": 493.08,
+      "end": 495.24,
+      "text": "ein Put, dann hat man eine Absicherung gegen Fall,"
+    },
+    {
+      "start": 495.24,
+      "end": 497.64,
+      "text": "eine Kurse, jetzt mal ganz einfach so gesprochen."
+    },
+    {
+      "start": 497.64,
+      "end": 502.2,
+      "text": "Es gibt aber auch ganz andere Rangensweise, ich hab eben"
+    },
+    {
+      "start": 502.2,
+      "end": 504.64,
+      "text": "Casino gesagt, also man kann ja auch das ganze umdrehen."
+    },
+    {
+      "start": 504.64,
+      "end": 508.28,
+      "text": "Wenn du selber jetzt das Casino sein möchtest,"
+    },
+    {
+      "start": 508.28,
+      "end": 511.92,
+      "text": "das heißt, alle kommen rein und setzen ihre Einsätze"
+    },
+    {
+      "start": 512.52,
+      "end": 516.16,
+      "text": "und du kannst diese Einsätze behalten, dann drehst"
+    },
+    {
+      "start": 516.16,
+      "end": 518.88,
+      "text": "das Blatt einfach um, das heißt, du verkaufst Optionen,"
+    },
+    {
+      "start": 518.88,
+      "end": 522.88,
+      "text": "du bekommst dann die Prämien, muss man jetzt nicht"
+    },
+    {
+      "start": 522.88,
+      "end": 524.76,
+      "text": "mit Casino vergleichen, kann man auch mit Versicherungen"
+    },
+    {
+      "start": 524.76,
+      "end": 527.16,
+      "text": "vergleichen. Also jeder kauft eine Versicherung,"
+    },
+    {
+      "start": 527.16,
+      "end": 530.48,
+      "text": "Autoverseicherung und du hast ja nicht jeden"
+    },
+    {
+      "start": 530.48,
+      "end": 533.36,
+      "text": "Tag jedes Jahr einen Totalschaden mit deinem Auto,"
+    },
+    {
+      "start": 533.36,
+      "end": 536.32,
+      "text": "aber trotzdem musst du dich ja absichern, falls"
+    },
+    {
+      "start": 536.32,
+      "end": 538.44,
+      "text": "mal so einen Schaden eintrifft. Aber die"
+    },
+    {
+      "start": 538.44,
+      "end": 541.4,
+      "text": "Versicherung bekommt die Prämien, kassiert die"
+    },
+    {
+      "start": 541.4,
+      "end": 545.28,
+      "text": "Prämien von allen, die da einzahlen und so ähnlich"
+    },
+    {
+      "start": 545.28,
+      "end": 547.4,
+      "text": "ist das auch eine Börse, du kannst die Option"
+    },
+    {
+      "start": 547.4,
+      "end": 549.64,
+      "text": "verkaufen, bekommst dafür eine Prämie,"
+    },
+    {
+      "start": 549.64,
+      "end": 552.04,
+      "text": "das heißt, der Käufer dieser Option, der zahlt dir"
+    },
+    {
+      "start": 552.04,
+      "end": 554.88,
+      "text": "die Prämie und das machst du halt, wie so ein"
+    },
+    {
+      "start": 554.88,
+      "end": 556.72,
+      "text": "Eichhörnchen, was irgendwelche Nüsse sammelt,"
+    },
+    {
+      "start": 556.72,
+      "end": 559.04,
+      "text": "machst du halt und sammels die Prämien ein und"
+    },
+    {
+      "start": 559.04,
+      "end": 560.72,
+      "text": "das nach und nach und über einen längeren"
+    },
+    {
+      "start": 560.72,
+      "end": 563.6,
+      "text": "Zeitraum. Eine Möglichkeit."
+    },
+    {
+      "start": 563.6,
+      "end": 565.8,
+      "text": "Genau, das ist, man sagt im Deutschen dazu"
+    },
+    {
+      "start": 565.8,
+      "end": 567.2,
+      "text": "ja Stillhalter, jetzt könnte man es ja"
+    },
+    {
+      "start": 567.2,
+      "end": 569.12,
+      "text": "umgekehrt witzigerweise ins Englische"
+    },
+    {
+      "start": 569.16,
+      "end": 572.0,
+      "text": "übersetzen und dazu Quiet Holder sagen,"
+    },
+    {
+      "start": 572.0,
+      "end": 575.56,
+      "text": "das ist natürlich die Strategie des"
+    },
+    {
+      "start": 575.56,
+      "end": 577.16,
+      "text": "Stillhalters, das ist natürlich das, um"
+    },
+    {
+      "start": 577.16,
+      "end": 579.92,
+      "text": "wirklich eine Zusatzrendite für das"
+    },
+    {
+      "start": 579.92,
+      "end": 582.24,
+      "text": "Portfolio zu vereinnahmen. Und das ist"
+    },
+    {
+      "start": 582.24,
+      "end": 584.16,
+      "text": "sehr, sehr interessant, weil man hat"
+    },
+    {
+      "start": 584.16,
+      "end": 586.72,
+      "text": "statistische Vorteile auch im"
+    },
+    {
+      "start": 586.72,
+      "end": 588.44,
+      "text": "Gegensatz zu malen Aktienhandel als"
+    },
+    {
+      "start": 588.44,
+      "end": 590.48,
+      "text": "Beispiel. Bei einer Aktie, wenn ich eine"
+    },
+    {
+      "start": 590.48,
+      "end": 592.6,
+      "text": "Aktie kaufe, dann muss die Aktie steigen,"
+    },
+    {
+      "start": 592.6,
+      "end": 595.28,
+      "text": "damit ich Gewinne mache. Es gibt aber"
+    },
+    {
+      "start": 595.28,
+      "end": 597.32,
+      "text": "noch zwei weitere Marktphasen, es gibt"
+    },
+    {
+      "start": 597.32,
+      "end": 598.84,
+      "text": "Seitwärtsphasen und natürlich auch"
+    },
+    {
+      "start": 598.84,
+      "end": 601.28,
+      "text": "fallende Kurse. Und in den beiden"
+    },
+    {
+      "start": 601.28,
+      "end": 603.68,
+      "text": "anderen Marktphasen verdiene ich mit dem"
+    },
+    {
+      "start": 603.68,
+      "end": 606.2,
+      "text": "Kauf einer Aktie kein Geld. Wenn die"
+    },
+    {
+      "start": 606.2,
+      "end": 607.72,
+      "text": "Seitwärts läuft, verdiene ich nichts."
+    },
+    {
+      "start": 607.72,
+      "end": 609.92,
+      "text": "Wenn die Aktie fällt, verliere ich sogar"
+    },
+    {
+      "start": 609.92,
+      "end": 612.92,
+      "text": "Geld. Und bei einer Option, wenn ich"
+    },
+    {
+      "start": 612.92,
+      "end": 614.52,
+      "text": "eine Option verkaufe, also wenn ich"
+    },
+    {
+      "start": 614.52,
+      "end": 616.68,
+      "text": "Stillhalter bin, kann ich genau in den"
+    },
+    {
+      "start": 616.68,
+      "end": 618.6,
+      "text": "zwei von drei Phasen halt Geld"
+    },
+    {
+      "start": 618.6,
+      "end": 621.36,
+      "text": "verdienen. Und das ist halt das"
+    },
+    {
+      "start": 621.36,
+      "end": 622.8,
+      "text": "Interessante, das ist das Spannende."
+    },
+    {
+      "start": 622.8,
+      "end": 625.8,
+      "text": "Und wie wir schon gesagt haben, man kann"
+    },
+    {
+      "start": 625.8,
+      "end": 627.6,
+      "text": "damit halt auch ein Zusatzeinkommen"
+    },
+    {
+      "start": 627.6,
+      "end": 629.12,
+      "text": "jetzt vereinnahmen. Das ist also kein"
+    },
+    {
+      "start": 629.12,
+      "end": 631.88,
+      "text": "reines Zocken, sondern es gibt da"
+    },
+    {
+      "start": 631.88,
+      "end": 634.0,
+      "text": "ganz einfache Strategien, wie z.B."
+    },
+    {
+      "start": 634.0,
+      "end": 636.88,
+      "text": "Cash Secured Puts. Also beispielsweise ich"
+    },
+    {
+      "start": 636.88,
+      "end": 638.32,
+      "text": "möchte eine Aktie kaufen, die mir jetzt"
+    },
+    {
+      "start": 638.32,
+      "end": 640.72,
+      "text": "viel zu teuer ist. Da kann ich natürlich"
+    },
+    {
+      "start": 640.72,
+      "end": 643.0,
+      "text": "sagen, ja nee, da warte ich bis die"
+    },
+    {
+      "start": 643.0,
+      "end": 644.4,
+      "text": "fällt, dann kaufe ich die mit einer"
+    },
+    {
+      "start": 644.4,
+      "end": 647.16,
+      "text": "normalen Limit Order. Oder ich gehe"
+    },
+    {
+      "start": 647.16,
+      "end": 648.84,
+      "text": "einfach hin und sage, beispielsweise die"
+    },
+    {
+      "start": 648.84,
+      "end": 651.92,
+      "text": "Aktie steht bei 100 Dollar. Ich möchte es"
+    },
+    {
+      "start": 651.92,
+      "end": 654.28,
+      "text": "aber für 80 Dollar kaufen, dass ich"
+    },
+    {
+      "start": 654.28,
+      "end": 657.52,
+      "text": "bei 80 Dollar einen Put verkaufe. So, was"
+    },
+    {
+      "start": 657.52,
+      "end": 660.6,
+      "text": "passiert dann? Sollte die Aktie halt auf die"
+    },
+    {
+      "start": 660.6,
+      "end": 662.56,
+      "text": "80 oder unter 80 fallen, dann bin ich"
+    },
+    {
+      "start": 662.56,
+      "end": 664.96,
+      "text": "verpflichtet, die Aktie zu kaufen, was ich"
+    },
+    {
+      "start": 664.96,
+      "end": 667.84,
+      "text": "auch möchte. Passiert das aber nicht und"
+    },
+    {
+      "start": 667.84,
+      "end": 669.52,
+      "text": "die Aktie bleibt oberhalb von 80,"
+    },
+    {
+      "start": 669.52,
+      "end": 672.12,
+      "text": "kassiere ich die Prämie. Ja, und dann"
+    },
+    {
+      "start": 672.12,
+      "end": 674.56,
+      "text": "bin ich im Prinzip der Versicherer, der"
+    },
+    {
+      "start": 674.56,
+      "end": 678.6,
+      "text": "eine Prämie kassiert und ja, das ist"
+    },
+    {
+      "start": 678.6,
+      "end": 680.48,
+      "text": "halt schon sehr, sehr interessant. Und"
+    },
+    {
+      "start": 680.48,
+      "end": 682.0,
+      "text": "das geht z.B. Optionen scheinen ja gar"
+    },
+    {
+      "start": 682.0,
+      "end": 683.28,
+      "text": "nicht. Optionen scheinen kann man nur"
+    },
+    {
+      "start": 683.28,
+      "end": 685.96,
+      "text": "kaufen, aber man kann nicht als"
+    },
+    {
+      "start": 685.96,
+      "end": 687.8,
+      "text": "Verkäufer auftreten und da auch Prämien"
+    },
+    {
+      "start": 687.8,
+      "end": 690.48,
+      "text": "kassieren. Ja, das ist richtig. Also ich"
+    },
+    {
+      "start": 690.48,
+      "end": 691.92,
+      "text": "meine, die Optionen scheinen, wir haben es"
+    },
+    {
+      "start": 691.92,
+      "end": 694.0,
+      "text": "regelmäßig auch bei uns im Untergehabt."
+    },
+    {
+      "start": 694.0,
+      "end": 695.8,
+      "text": "Also wir wetten ja regelmäßig auch auf"
+    },
+    {
+      "start": 695.8,
+      "end": 697.68,
+      "text": "bestimmte, dass wir bei uns ernten, auf"
+    },
+    {
+      "start": 697.68,
+      "end": 699.0,
+      "text": "Earnings, also auch dann mit sehr kurz"
+    },
+    {
+      "start": 699.0,
+      "end": 700.88,
+      "text": "laufenden Optionen scheinen. Da gibt es"
+    },
+    {
+      "start": 700.88,
+      "end": 702.56,
+      "text": "die sogenannten Ehrenemitenten, das ist"
+    },
+    {
+      "start": 702.56,
+      "end": 704.44,
+      "text": "dann z.B. eine HSBC, die einfach sehr"
+    },
+    {
+      "start": 704.44,
+      "end": 706.68,
+      "text": "zuverlässig Kurse stellt und so sagen"
+    },
+    {
+      "start": 706.68,
+      "end": 707.44,
+      "text": "wir auch mal, der Spread der"
+    },
+    {
+      "start": 707.44,
+      "end": 709.16,
+      "text": "Spreiz nicht ganz so krass ist. Und"
+    },
+    {
+      "start": 709.16,
+      "end": 710.16,
+      "text": "dann gibt es solche Leute wie die"
+    },
+    {
+      "start": 710.16,
+      "end": 711.4,
+      "text": "Liebesfußvertät General, den"
+    },
+    {
+      "start": 711.4,
+      "end": 712.88,
+      "text": "Sozialgeneral, die uns regelmäßig"
+    },
+    {
+      "start": 712.88,
+      "end": 716.52,
+      "text": "irgendwie ins Ausfischt. Da kann man ja"
+    },
+    {
+      "start": 716.52,
+      "end": 717.52,
+      "text": "teilweise recht haben, aber das ist"
+    },
+    {
+      "start": 717.52,
+      "end": 719.16,
+      "text": "natürlich dann der Vorteil von der"
+    },
+    {
+      "start": 719.16,
+      "end": 720.32,
+      "text": "Erwachsenebörse von richtigen Scheinen."
+    },
+    {
+      "start": 720.32,
+      "end": 722.04,
+      "text": "Das heißt, ihr seid quasi der"
+    },
+    {
+      "start": 722.04,
+      "end": 723.36,
+      "text": "Ermittelsmann hier im deutschsprachigen"
+    },
+    {
+      "start": 723.36,
+      "end": 730.12,
+      "text": "Raum, um via IBKR am US-Markt Optionen"
+    },
+    {
+      "start": 730.12,
+      "end": 732.96,
+      "text": "handeln zu können, richtig? Genau, das"
+    },
+    {
+      "start": 732.96,
+      "end": 734.0,
+      "text": "eine schließt das andere ja nicht"
+    },
+    {
+      "start": 734.0,
+      "end": 735.4,
+      "text": "aus. Natürlich kann man auch"
+    },
+    {
+      "start": 735.4,
+      "end": 736.88,
+      "text": "Optionen scheinen handeln oder"
+    },
+    {
+      "start": 736.88,
+      "end": 739.76,
+      "text": "zusätzlich dazu noch oder auch mit"
+    },
+    {
+      "start": 739.76,
+      "end": 741.84,
+      "text": "Long Optionen, also indem man Optionen"
+    },
+    {
+      "start": 741.84,
+      "end": 744.72,
+      "text": "kauft, vielleicht wetten auf stark"
+    },
+    {
+      "start": 744.72,
+      "end": 746.4,
+      "text": "steigende Kurse oder auf stark fallende"
+    },
+    {
+      "start": 746.4,
+      "end": 748.92,
+      "text": "Kurse, die die Verdienstmöglichkeiten"
+    },
+    {
+      "start": 748.92,
+      "end": 750.8,
+      "text": "sind da natürlich auch interessant, wenn"
+    },
+    {
+      "start": 750.8,
+      "end": 752.64,
+      "text": "man es richtig macht oder die richtigen"
+    },
+    {
+      "start": 752.64,
+      "end": 754.36,
+      "text": "Aktien ausgewählt hat, also mit Long"
+    },
+    {
+      "start": 754.36,
+      "end": 756.64,
+      "text": "Calls auf Nvidia hat man in den"
+    },
+    {
+      "start": 756.64,
+      "end": 758.04,
+      "text": "letzten Jahren bestimmt nichts falsch"
+    },
+    {
+      "start": 758.04,
+      "end": 760.12,
+      "text": "gemacht. Da werden wir als"
+    },
+    {
+      "start": 760.12,
+      "end": 762.0,
+      "text": "Stillhalter, hätte man ein paar"
+    },
+    {
+      "start": 762.0,
+      "end": 763.32,
+      "text": "Prämien natürlich vereinnahmt, aber"
+    },
+    {
+      "start": 763.32,
+      "end": 765.12,
+      "text": "das richtig große Geld machst du"
+    },
+    {
+      "start": 765.12,
+      "end": 766.2,
+      "text": "natürlich dann, wenn du auf der Long"
+    },
+    {
+      "start": 766.2,
+      "end": 768.04,
+      "text": "Seite unterwegs bist und richtig liegst."
+    },
+    {
+      "start": 768.04,
+      "end": 770.48,
+      "text": "Nur die Statistik und die"
+    },
+    {
+      "start": 770.48,
+      "end": 771.8,
+      "text": "Wahrscheinlichkeit sagt halt immer,"
+    },
+    {
+      "start": 771.8,
+      "end": 773.6,
+      "text": "das ist halt auch bewiesen, dass man"
+    },
+    {
+      "start": 773.6,
+      "end": 775.76,
+      "text": "halt in der Regel hat nicht immer"
+    },
+    {
+      "start": 775.76,
+      "end": 777.04,
+      "text": "richtig liegt, sondern auch paar Mal"
+    },
+    {
+      "start": 777.04,
+      "end": 779.8,
+      "text": "falsch liegt und mit dem Verkauf der"
+    },
+    {
+      "start": 779.8,
+      "end": 781.44,
+      "text": "Optionen ist man eher bei der"
+    },
+    {
+      "start": 781.44,
+      "end": 783.6,
+      "text": "Wahrscheinlichkeit auf der"
+    },
+    {
+      "start": 783.6,
+      "end": 785.88,
+      "text": "Gewinnerseite. Von welchen"
+    },
+    {
+      "start": 785.88,
+      "end": 787.36,
+      "text": "Renditen redet man denn da, also als"
+    },
+    {
+      "start": 787.36,
+      "end": 788.88,
+      "text": "Quiet Holder, wenn ich sage, es ist"
+    },
+    {
+      "start": 788.88,
+      "end": 789.92,
+      "text": "wahrscheinlich jetzt schwierig, aus dem"
+    },
+    {
+      "start": 789.92,
+      "end": 790.96,
+      "text": "Steglauf zu sagen, aber was sind"
+    },
+    {
+      "start": 790.96,
+      "end": 792.56,
+      "text": "denn da so die Prämien, die da"
+    },
+    {
+      "start": 792.56,
+      "end": 794.2,
+      "text": "gängig sind auf die, sagen wir mal,"
+    },
+    {
+      "start": 794.2,
+      "end": 795.8,
+      "text": "meist gehandelten Produkte, die ihr"
+    },
+    {
+      "start": 795.8,
+      "end": 798.6,
+      "text": "da habt? Ja, das mag jetzt für"
+    },
+    {
+      "start": 798.64,
+      "end": 800.2,
+      "text": "dann ein oder anderen langweilig"
+    },
+    {
+      "start": 800.2,
+      "end": 802.36,
+      "text": "sein, weil die meisten wollen ja in"
+    },
+    {
+      "start": 802.36,
+      "end": 804.28,
+      "text": "zwei Tagen zum Millionär, das ist"
+    },
+    {
+      "start": 804.28,
+      "end": 806.92,
+      "text": "natürlich damit nicht wahr. Klar,"
+    },
+    {
+      "start": 806.92,
+      "end": 808.0,
+      "text": "wer möchte das natürlich nicht,"
+    },
+    {
+      "start": 808.0,
+      "end": 809.88,
+      "text": "aber wenn man jetzt, sag ich mal, man"
+    },
+    {
+      "start": 809.88,
+      "end": 812.48,
+      "text": "hat eine Aktiemarkt, hat man in"
+    },
+    {
+      "start": 812.48,
+      "end": 813.4,
+      "text": "den letzten Jahren, da ich mal"
+    },
+    {
+      "start": 813.4,
+      "end": 815.16,
+      "text": "durchschnittliche Rendite von über"
+    },
+    {
+      "start": 815.16,
+      "end": 816.6,
+      "text": "zehn Prozent schon gehabt pro Jahr"
+    },
+    {
+      "start": 816.6,
+      "end": 819.6,
+      "text": "mit einem einfachen ETF, wenn man"
+    },
+    {
+      "start": 819.6,
+      "end": 821.16,
+      "text": "das jetzt über 20, 30 Jahre sieht,"
+    },
+    {
+      "start": 821.16,
+      "end": 822.52,
+      "text": "dann zum Beispiel bei sechs bis acht"
+    },
+    {
+      "start": 822.52,
+      "end": 824.64,
+      "text": "Prozent oder mittlerweile natürlich"
+    },
+    {
+      "start": 824.64,
+      "end": 826.6,
+      "text": "etwas höher, so wenn man diese"
+    },
+    {
+      "start": 826.6,
+      "end": 828.6,
+      "text": "Prozent aber dann noch mal mit"
+    },
+    {
+      "start": 828.6,
+      "end": 830.6,
+      "text": "drei, vier, fünf Prozent noch mal,"
+    },
+    {
+      "start": 830.6,
+      "end": 832.72,
+      "text": "sag ich mal, ein bisschen auffrischen"
+    },
+    {
+      "start": 832.72,
+      "end": 833.6,
+      "text": "kann durch, durch"
+    },
+    {
+      "start": 833.6,
+      "end": 836.16,
+      "text": "Stillhalterprämien, ja, dann macht"
+    },
+    {
+      "start": 836.16,
+      "end": 837.56,
+      "text": "das natürlich über einen längeren"
+    },
+    {
+      "start": 837.56,
+      "end": 838.96,
+      "text": "Freitraum noch mal komplett"
+    },
+    {
+      "start": 838.96,
+      "end": 841.6,
+      "text": "besseren Zins-Zins-Effekt, ja, und"
+    },
+    {
+      "start": 841.6,
+      "end": 843.12,
+      "text": "das ist die Idee dahinter, also"
+    },
+    {
+      "start": 843.12,
+      "end": 844.92,
+      "text": "noch mal, sag ich mal, so fünf bis"
+    },
+    {
+      "start": 844.92,
+      "end": 847.56,
+      "text": "zehn Prozent per Anno zusätzlich"
+    },
+    {
+      "start": 847.56,
+      "end": 851.56,
+      "text": "einzunehmen. Das ist cool. Oder"
+    },
+    {
+      "start": 851.56,
+      "end": 853.0,
+      "text": "halt, Entschuldigung, wenn ich jetzt"
+    },
+    {
+      "start": 853.0,
+      "end": 855.48,
+      "text": "Null-DTE-Handel betreibe, ist es"
+    },
+    {
+      "start": 855.48,
+      "end": 857.76,
+      "text": "natürlich auch möglich, dass wir"
+    },
+    {
+      "start": 857.76,
+      "end": 860.24,
+      "text": "eben auch halt bei vielen Kunden"
+    },
+    {
+      "start": 860.24,
+      "end": 862.04,
+      "text": "auch 20 Prozent im Jahr zu verdienen,"
+    },
+    {
+      "start": 862.04,
+      "end": 863.24,
+      "text": "wenn man es richtig macht."
+    },
+    {
+      "start": 865.04,
+      "end": 866.32,
+      "text": "Okay, also tatsächlich wäre das"
+    },
+    {
+      "start": 866.32,
+      "end": 867.44,
+      "text": "also das erste Null-DTE ist"
+    },
+    {
+      "start": 867.44,
+      "end": 869.28,
+      "text": "natürlich automatisch sehr risikoreich."
+    },
+    {
+      "start": 869.28,
+      "end": 869.96,
+      "text": "Wir haben, das gibt ja noch einen"
+    },
+    {
+      "start": 869.96,
+      "end": 872.16,
+      "text": "zweiten großen Unterauf im"
+    },
+    {
+      "start": 872.16,
+      "end": 873.36,
+      "text": "deutsch-warigen Gradetraum, der sich"
+    },
+    {
+      "start": 873.36,
+      "end": 874.4,
+      "text": "sagen muss, wo das Thema Finanzen"
+    },
+    {
+      "start": 874.4,
+      "end": 876.48,
+      "text": "geht, der heißt auch Erfinanzen."
+    },
+    {
+      "start": 876.48,
+      "end": 877.6,
+      "text": "Also das wäre dann quasi die"
+    },
+    {
+      "start": 877.6,
+      "end": 879.4,
+      "text": "quiet holderer Strategie wäre auch"
+    },
+    {
+      "start": 879.4,
+      "end": 880.56,
+      "text": "für unsere Vogelisten von"
+    },
+    {
+      "start": 880.56,
+      "end": 882.16,
+      "text": "Finanzen eventuell eine"
+    },
+    {
+      "start": 882.16,
+      "end": 883.6,
+      "text": "gangbare und halbwegs risiko"
+    },
+    {
+      "start": 883.6,
+      "end": 886.24,
+      "text": "überschaubare Strategie, habe ich"
+    },
+    {
+      "start": 886.24,
+      "end": 887.32,
+      "text": "verstanden."
+    },
+    {
+      "start": 887.32,
+      "end": 889.28,
+      "text": "Ja, man muss halt wissen, was man tut."
+    },
+    {
+      "start": 889.28,
+      "end": 890.72,
+      "text": "Ist klar, dass man als stillhalter"
+    },
+    {
+      "start": 890.72,
+      "end": 893.92,
+      "text": "ja natürlich theoretisch fast"
+    },
+    {
+      "start": 893.92,
+      "end": 895.68,
+      "text": "unbegrenztes Verlust-Risiko hat,"
+    },
+    {
+      "start": 895.68,
+      "end": 898.64,
+      "text": "bei einem begrenzten Gewinn,"
+    },
+    {
+      "start": 898.64,
+      "end": 900.72,
+      "text": "also genau umgekehrt wie auf der"
+    },
+    {
+      "start": 900.72,
+      "end": 903.24,
+      "text": "longen Seite und deswegen ist da"
+    },
+    {
+      "start": 903.24,
+      "end": 904.88,
+      "text": "Risikomanagement und die richtige"
+    },
+    {
+      "start": 904.88,
+      "end": 907.84,
+      "text": "Positionsgröße und das Verstehen"
+    },
+    {
+      "start": 907.84,
+      "end": 909.92,
+      "text": "der Margin ist natürlich da das A und O."
+    },
+    {
+      "start": 909.92,
+      "end": 912.56,
+      "text": "Und deswegen klar, machen wir sehr"
+    },
+    {
+      "start": 912.68,
+      "end": 913.84,
+      "text": "viel im Bereich Education und"
+    },
+    {
+      "start": 913.84,
+      "end": 915.12,
+      "text": "Veranstalten unter anderem jetzt"
+    },
+    {
+      "start": 915.12,
+      "end": 917.64,
+      "text": "die Optionstage im Februar, wo sich"
+    },
+    {
+      "start": 917.64,
+      "end": 919.08,
+      "text": "jeder über das Thema informieren kann."
+    },
+    {
+      "start": 920.36,
+      "end": 921.2,
+      "text": "Das ist natürlich spannend."
+    },
+    {
+      "start": 921.2,
+      "end": 921.96,
+      "text": "Das ist vielleicht auch eines der"
+    },
+    {
+      "start": 921.96,
+      "end": 923.0,
+      "text": "nächsten Punkte."
+    },
+    {
+      "start": 923.0,
+      "end": 925.12,
+      "text": "Ich meine, ihr seid natürlich"
+    },
+    {
+      "start": 925.12,
+      "end": 926.0,
+      "text": "das Thema Optionen."
+    },
+    {
+      "start": 926.0,
+      "end": 927.28,
+      "text": "Also insgesamt Aktienkultur ist ja"
+    },
+    {
+      "start": 927.28,
+      "end": 928.2,
+      "text": "natürlich in Deutschland."
+    },
+    {
+      "start": 928.2,
+      "end": 929.24,
+      "text": "Nach wie vor, auch wenn der jetzt"
+    },
+    {
+      "start": 929.24,
+      "end": 929.96,
+      "text": "langsam ein bisschen frischer"
+    },
+    {
+      "start": 929.96,
+      "end": 931.36,
+      "text": "Winter reinkommt, ein schwieriges"
+    },
+    {
+      "start": 931.36,
+      "end": 932.44,
+      "text": "Thema. Es gibt viele Leute, die"
+    },
+    {
+      "start": 932.44,
+      "end": 933.24,
+      "text": "sich gar nicht mehr mit dem Thema"
+    },
+    {
+      "start": 933.24,
+      "end": 934.52,
+      "text": "befassen oder wo es dann immer"
+    },
+    {
+      "start": 934.52,
+      "end": 936.12,
+      "text": "nur heißt Huhu, böse Zauberai"
+    },
+    {
+      "start": 936.12,
+      "end": 937.24,
+      "text": "und irgendwie Geld verlieren."
+    },
+    {
+      "start": 939.08,
+      "end": 940.32,
+      "text": "Also ihr tut ja auch etwas für"
+    },
+    {
+      "start": 940.32,
+      "end": 941.4,
+      "text": "positives für die Aktienkultur,"
+    },
+    {
+      "start": 941.4,
+      "end": 942.6,
+      "text": "das Aktienkultur finde ich gut."
+    },
+    {
+      "start": 943.2,
+      "end": 945.72,
+      "text": "Wo seht ihr denn aktuell, sagen"
+    },
+    {
+      "start": 945.72,
+      "end": 947.16,
+      "text": "wir mal, das Thema Optionen in den"
+    },
+    {
+      "start": 947.16,
+      "end": 947.88,
+      "text": "nächsten Jahren auch im"
+    },
+    {
+      "start": 947.88,
+      "end": 948.56,
+      "text": "Deutschsprachengraum?"
+    },
+    {
+      "start": 948.56,
+      "end": 950.24,
+      "text": "Ich meine, bleiben wir auf ewig"
+    },
+    {
+      "start": 950.24,
+      "end": 951.8,
+      "text": "auf diesen Optionsscheinen"
+    },
+    {
+      "start": 951.8,
+      "end": 952.92,
+      "text": "gefesselt oder glaubt ihr, dass"
+    },
+    {
+      "start": 952.92,
+      "end": 953.92,
+      "text": "das Thema Optionen irgendwann"
+    },
+    {
+      "start": 953.92,
+      "end": 955.32,
+      "text": "auch im Deutschsprachengraum wieder"
+    },
+    {
+      "start": 956.08,
+      "end": 957.32,
+      "text": "etwas mehr Fahrt aufnehmen wird?"
+    },
+    {
+      "start": 957.84,
+      "end": 958.88,
+      "text": "Deutschland ist natürlich schon die"
+    },
+    {
+      "start": 958.88,
+      "end": 960.64,
+      "text": "Lobby sehr groß, was jetzt die"
+    },
+    {
+      "start": 960.64,
+      "end": 961.96,
+      "text": "ganzen Emittenten und so weiter"
+    },
+    {
+      "start": 961.96,
+      "end": 963.08,
+      "text": "angeht durch die Banken und"
+    },
+    {
+      "start": 963.08,
+      "end": 966.0,
+      "text": "Zertifikate und Optionsscheinen."
+    },
+    {
+      "start": 967.12,
+      "end": 968.88,
+      "text": "Das wird jetzt nicht von heute"
+    },
+    {
+      "start": 968.88,
+      "end": 970.28,
+      "text": "auf morgen aufhören und alle"
+    },
+    {
+      "start": 970.28,
+      "end": 972.04,
+      "text": "wechseln jetzt zum Optionen"
+    },
+    {
+      "start": 972.04,
+      "end": 974.08,
+      "text": "und handeln an der Börse direkt,"
+    },
+    {
+      "start": 974.6,
+      "end": 975.96,
+      "text": "aber nicht erst so trotz ist,"
+    },
+    {
+      "start": 976.56,
+      "end": 977.96,
+      "text": "ich sag mal, dieser Retail-Markt"
+    },
+    {
+      "start": 978.56,
+      "end": 979.76,
+      "text": "wächst immer mehr."
+    },
+    {
+      "start": 980.0,
+      "end": 981.68,
+      "text": "Ja, das haben wir auch gesehen."
+    },
+    {
+      "start": 981.68,
+      "end": 984.28,
+      "text": "Wir haben mit der Eurex gesprochen"
+    },
+    {
+      "start": 984.28,
+      "end": 986.96,
+      "text": "oder mit der CMI aus Chicago,"
+    },
+    {
+      "start": 987.2,
+      "end": 988.72,
+      "text": "die fokussieren sich jetzt immer"
+    },
+    {
+      "start": 988.72,
+      "end": 989.96,
+      "text": "mehr auf den Retail-Markt."
+    },
+    {
+      "start": 990.2,
+      "end": 991.16,
+      "text": "Ja, das war halt vor zehn"
+    },
+    {
+      "start": 991.16,
+      "end": 992.6,
+      "text": "Jahren noch nicht so extrem,"
+    },
+    {
+      "start": 993.04,
+      "end": 994.32,
+      "text": "weil die schon merken, dass das"
+    },
+    {
+      "start": 994.32,
+      "end": 997.12,
+      "text": "schon eine große Community"
+    },
+    {
+      "start": 997.6,
+      "end": 998.96,
+      "text": "gewachsen ist, die jetzt auch"
+    },
+    {
+      "start": 999.8,
+      "end": 1001.76,
+      "text": "dementsprechend Produkte braucht,"
+    },
+    {
+      "start": 1001.92,
+      "end": 1002.72,
+      "text": "was das angeht."
+    },
+    {
+      "start": 1002.72,
+      "end": 1003.92,
+      "text": "Also nicht so trotz sind die,"
+    },
+    {
+      "start": 1004.2,
+      "end": 1005.72,
+      "text": "also genau deswegen sind die"
+    },
+    {
+      "start": 1005.72,
+      "end": 1007.88,
+      "text": "Kontrakte immer kleiner geworden."
+    },
+    {
+      "start": 1007.88,
+      "end": 1010.72,
+      "text": "Ja, es gibt Mini, Micro, Futures,"
+    },
+    {
+      "start": 1010.92,
+      "end": 1012.56,
+      "text": "das Ganze gibt es auch auf den Optionen"
+    },
+    {
+      "start": 1013.52,
+      "end": 1014.84,
+      "text": "und das merkt man schon."
+    },
+    {
+      "start": 1014.84,
+      "end": 1016.0,
+      "text": "Ja, also das wird schon,"
+    },
+    {
+      "start": 1017.24,
+      "end": 1018.24,
+      "text": "hoffe ich, natürlich auch"
+    },
+    {
+      "start": 1018.8,
+      "end": 1020.12,
+      "text": "noch weiter verbreitet werden."
+    },
+    {
+      "start": 1022.78,
+      "end": 1024.02,
+      "text": "Cool, ja, also was sind denn so,"
+    },
+    {
+      "start": 1024.14,
+      "end": 1025.5,
+      "text": "sagen wir die, die, die,"
+    },
+    {
+      "start": 1025.5,
+      "end": 1026.54,
+      "text": "ihr seid ja jetzt dafür bekannt,"
+    },
+    {
+      "start": 1026.54,
+      "end": 1027.82,
+      "text": "dass ihr das Thema Optionen in"
+    },
+    {
+      "start": 1027.82,
+      "end": 1029.74,
+      "text": "Deutschland ein bisschen bekannter macht."
+    },
+    {
+      "start": 1029.9,
+      "end": 1031.02,
+      "text": "Was sind jetzt die nächsten Projekte,"
+    },
+    {
+      "start": 1031.02,
+      "end": 1032.22,
+      "text": "die bei euch anstehen auf der,"
+    },
+    {
+      "start": 1032.22,
+      "end": 1033.02,
+      "text": "auf der Plattform ist?"
+    },
+    {
+      "start": 1033.02,
+      "end": 1034.22,
+      "text": "Das geht das in Richtung Krypto"
+    },
+    {
+      "start": 1034.22,
+      "end": 1035.54,
+      "text": "vielleicht oder seid ihr wirklich"
+    },
+    {
+      "start": 1035.54,
+      "end": 1036.7,
+      "text": "fokussiert auf das Thema Börse?"
+    },
+    {
+      "start": 1037.86,
+      "end": 1039.1,
+      "text": "Ja, so zunächst muss man vielleicht"
+    },
+    {
+      "start": 1039.1,
+      "end": 1040.38,
+      "text": "sagen, dass wir generell natürlich"
+    },
+    {
+      "start": 1040.38,
+      "end": 1041.94,
+      "text": "auch wollen, dass die finanzielle"
+    },
+    {
+      "start": 1041.94,
+      "end": 1043.42,
+      "text": "Bildung in Deutschland halt auch"
+    },
+    {
+      "start": 1043.7,
+      "end": 1044.5,
+      "text": "gestärkt wird."
+    },
+    {
+      "start": 1044.5,
+      "end": 1045.94,
+      "text": "Ja, also wir haben da auch"
+    },
+    {
+      "start": 1045.94,
+      "end": 1047.06,
+      "text": "Kooperationen, unter anderem"
+    },
+    {
+      "start": 1047.06,
+      "end": 1048.02,
+      "text": "mit der Fachhochschildel"
+    },
+    {
+      "start": 1048.38,
+      "end": 1049.7,
+      "text": "für Ökonomie und Management,"
+    },
+    {
+      "start": 1049.7,
+      "end": 1052.02,
+      "text": "wo wir auch die Studierenden"
+    },
+    {
+      "start": 1052.02,
+      "end": 1053.34,
+      "text": "unterstützen mit sogenannten"
+    },
+    {
+      "start": 1053.34,
+      "end": 1054.98,
+      "text": "Paper Trading-Konten, wo man also"
+    },
+    {
+      "start": 1054.98,
+      "end": 1056.18,
+      "text": "mit Spielgeld auch schon mal"
+    },
+    {
+      "start": 1056.18,
+      "end": 1057.58,
+      "text": "sich der Materie nähern kann."
+    },
+    {
+      "start": 1058.06,
+      "end": 1059.1,
+      "text": "Also das Ganze ist auch"
+    },
+    {
+      "start": 1059.98,
+      "end": 1061.3,
+      "text": "Teil des Studiengangs"
+    },
+    {
+      "start": 1061.3,
+      "end": 1062.26,
+      "text": "Finance and Banking."
+    },
+    {
+      "start": 1062.82,
+      "end": 1064.38,
+      "text": "Also da tun wir natürlich"
+    },
+    {
+      "start": 1064.38,
+      "end": 1066.42,
+      "text": "schon einiges und wollen"
+    },
+    {
+      "start": 1066.42,
+      "end": 1067.42,
+      "text": "natürlich, natürlich"
+    },
+    {
+      "start": 1068.22,
+      "end": 1069.58,
+      "text": "die breite Masse für das Thema"
+    },
+    {
+      "start": 1069.58,
+      "end": 1071.34,
+      "text": "Börse oder generell für die"
+    },
+    {
+      "start": 1071.34,
+      "end": 1072.62,
+      "text": "Aktienkultur hier in Deutschland"
+    },
+    {
+      "start": 1072.94,
+      "end": 1073.98,
+      "text": "das Ganze ein bisschen pushen."
+    },
+    {
+      "start": 1076.02,
+      "end": 1077.18,
+      "text": "Jeder soll im Prinzip,"
+    },
+    {
+      "start": 1078.14,
+      "end": 1079.66,
+      "text": "dass die Themen verstehen,"
+    },
+    {
+      "start": 1079.66,
+      "end": 1081.26,
+      "text": "die Produkte verstehen und"
+    },
+    {
+      "start": 1081.26,
+      "end": 1082.46,
+      "text": "auch dann natürlich die"
+    },
+    {
+      "start": 1082.46,
+      "end": 1083.98,
+      "text": "Finanzen irgendwie in die"
+    },
+    {
+      "start": 1083.98,
+      "end": 1084.82,
+      "text": "eigene Hand nehmen."
+    },
+    {
+      "start": 1084.82,
+      "end": 1085.9,
+      "text": "Und in der Schule wird das"
+    },
+    {
+      "start": 1085.9,
+      "end": 1086.9,
+      "text": "halt leider nicht gelernt."
+    },
+    {
+      "start": 1087.74,
+      "end": 1089.54,
+      "text": "Da, gut, da müssten wir jetzt"
+    },
+    {
+      "start": 1089.54,
+      "end": 1090.46,
+      "text": "müssen wir uns unser"
+    },
+    {
+      "start": 1090.46,
+      "end": 1092.1,
+      "text": "übers Bildungssystem unterhalten."
+    },
+    {
+      "start": 1092.1,
+      "end": 1093.1,
+      "text": "Das ist ein anderes Thema."
+    },
+    {
+      "start": 1093.98,
+      "end": 1095.46,
+      "text": "Aber wenn man sieht,"
+    },
+    {
+      "start": 1095.46,
+      "end": 1097.46,
+      "text": "wie viele, du machst"
+    },
+    {
+      "start": 1097.46,
+      "end": 1098.54,
+      "text": "ein Abitur,"
+    },
+    {
+      "start": 1098.54,
+      "end": 1099.86,
+      "text": "gehst von der Schule runter"
+    },
+    {
+      "start": 1100.38,
+      "end": 1101.42,
+      "text": "und weißt aber gar nicht,"
+    },
+    {
+      "start": 1101.42,
+      "end": 1102.66,
+      "text": "wie du mit Geld umgehen sollst."
+    },
+    {
+      "start": 1102.66,
+      "end": 1103.62,
+      "text": "Ja, du weißt noch nicht mal,"
+    },
+    {
+      "start": 1103.62,
+      "end": 1105.66,
+      "text": "wie du ein Mietvertrag unterschreiben"
+    },
+    {
+      "start": 1105.66,
+      "end": 1107.14,
+      "text": "sollst oder auf was man achten"
+    },
+    {
+      "start": 1107.14,
+      "end": 1109.26,
+      "text": "sollte oder wie viele Jugendliche"
+    },
+    {
+      "start": 1109.26,
+      "end": 1110.98,
+      "text": "haben irgendwelche Handy-Verträge"
+    },
+    {
+      "start": 1110.98,
+      "end": 1112.46,
+      "text": "und sind schon verschuldet."
+    },
+    {
+      "start": 1112.46,
+      "end": 1113.82,
+      "text": "Also das ist natürlich"
+    },
+    {
+      "start": 1113.82,
+      "end": 1115.38,
+      "text": "erstmal das erste Thema mit"
+    },
+    {
+      "start": 1115.46,
+      "end": 1116.98,
+      "text": "Geld umgehen und dann sich"
+    },
+    {
+      "start": 1116.98,
+      "end": 1118.38,
+      "text": "natürlich nach und nach"
+    },
+    {
+      "start": 1118.38,
+      "end": 1119.9,
+      "text": "über Aktien, das ist ein guter"
+    },
+    {
+      "start": 1119.9,
+      "end": 1121.34,
+      "text": "Einstieg oder ETFs,"
+    },
+    {
+      "start": 1121.34,
+      "end": 1122.78,
+      "text": "sich dann auch den"
+    },
+    {
+      "start": 1122.78,
+      "end": 1124.1,
+      "text": "interessanten Produkten wie"
+    },
+    {
+      "start": 1124.1,
+      "end": 1125.1,
+      "text": "Optionen oder so zu nähern."
+    },
+    {
+      "start": 1125.98,
+      "end": 1126.98,
+      "text": "Aber es ist natürlich auch"
+    },
+    {
+      "start": 1126.98,
+      "end": 1128.38,
+      "text": "schwierig, wenn man natürlich"
+    },
+    {
+      "start": 1128.38,
+      "end": 1129.66,
+      "text": "ein, ich sage mal,"
+    },
+    {
+      "start": 1129.66,
+      "end": 1131.22,
+      "text": "Sparbuch-Katzler hat,"
+    },
+    {
+      "start": 1131.22,
+      "end": 1132.46,
+      "text": "der dem entsprechend natürlich"
+    },
+    {
+      "start": 1132.46,
+      "end": 1133.74,
+      "text": "nichts anderes erzählt,"
+    },
+    {
+      "start": 1133.74,
+      "end": 1134.86,
+      "text": "dann ist das Ganze natürlich"
+    },
+    {
+      "start": 1134.86,
+      "end": 1135.86,
+      "text": "auch schwierig."
+    },
+    {
+      "start": 1135.86,
+      "end": 1136.86,
+      "text": "Ja, aber gut."
+    },
+    {
+      "start": 1137.86,
+      "end": 1138.86,
+      "text": "Wir versuchen natürlich das"
+    },
+    {
+      "start": 1138.86,
+      "end": 1139.86,
+      "text": "Ganze ein bisschen,"
+    },
+    {
+      "start": 1139.86,
+      "end": 1140.86,
+      "text": "ja."
+    },
+    {
+      "start": 1142.86,
+      "end": 1144.34,
+      "text": "Ja, wir haben schon ein"
+    },
+    {
+      "start": 1144.34,
+      "end": 1145.58,
+      "text": "nervt, haben schon recht,"
+    },
+    {
+      "start": 1145.58,
+      "end": 1146.7,
+      "text": "aber grüße an der Stelle"
+    },
+    {
+      "start": 1146.7,
+      "end": 1148.1,
+      "text": "im Ruf aus, an den Kollegen Giro"
+    },
+    {
+      "start": 1148.1,
+      "end": 1149.54,
+      "text": "Laff aus unserem Unter."
+    },
+    {
+      "start": 1150.42,
+      "end": 1151.82,
+      "text": "Er ist bei uns immer im"
+    },
+    {
+      "start": 1151.82,
+      "end": 1152.82,
+      "text": "täglichen mit dabei."
+    },
+    {
+      "start": 1153.58,
+      "end": 1155.98,
+      "text": "Er ist allerdings witzigerweise"
+    },
+    {
+      "start": 1155.98,
+      "end": 1157.46,
+      "text": "politisch, also äußert er sich"
+    },
+    {
+      "start": 1157.46,
+      "end": 1158.66,
+      "text": "immer sehr positiv zu Sparbüchern"
+    },
+    {
+      "start": 1158.66,
+      "end": 1159.66,
+      "text": "oder so, aber wir uns im"
+    },
+    {
+      "start": 1159.66,
+      "end": 1161.1,
+      "text": "Untersehmer regelmäßig ziemlich"
+    },
+    {
+      "start": 1161.1,
+      "end": 1162.5,
+      "text": "ziemlich komische Trades, die"
+    },
+    {
+      "start": 1162.5,
+      "end": 1163.54,
+      "text": "überhaupt nicht viel Sparbuch"
+    },
+    {
+      "start": 1163.54,
+      "end": 1164.54,
+      "text": "zu tun haben."
+    },
+    {
+      "start": 1164.94,
+      "end": 1165.58,
+      "text": "Ich weiß aber auch nicht, ob"
+    },
+    {
+      "start": 1165.58,
+      "end": 1166.78,
+      "text": "das das offizielle Konto von"
+    },
+    {
+      "start": 1166.78,
+      "end": 1167.78,
+      "text": "Olaf Scholz ist, tatsächlich."
+    },
+    {
+      "start": 1167.78,
+      "end": 1169.94,
+      "text": "Das ist ja immer so"
+    },
+    {
+      "start": 1169.94,
+      "end": 1170.74,
+      "text": "ein bisschen die Grauzwunde bei"
+    },
+    {
+      "start": 1170.74,
+      "end": 1171.82,
+      "text": "Reddit, ob das dann wirklich"
+    },
+    {
+      "start": 1171.82,
+      "end": 1173.34,
+      "text": "ob der User Name"
+    },
+    {
+      "start": 1173.34,
+      "end": 1174.78,
+      "text": "wird dann auch die richtige"
+    },
+    {
+      "start": 1174.78,
+      "end": 1175.78,
+      "text": "Person ist."
+    },
+    {
+      "start": 1175.78,
+      "end": 1176.78,
+      "text": "Aber das bleibt, glaube ich,"
+    },
+    {
+      "start": 1176.78,
+      "end": 1177.78,
+      "text": "auf ewig ein Mysterium."
+    },
+    {
+      "start": 1178.54,
+      "end": 1179.54,
+      "text": "Spannendes Thema finde ich"
+    },
+    {
+      "start": 1179.54,
+      "end": 1180.54,
+      "text": "insgesamt."
+    },
+    {
+      "start": 1180.54,
+      "end": 1181.54,
+      "text": "Also das Thema Aktionärskultur,"
+    },
+    {
+      "start": 1181.54,
+      "end": 1182.54,
+      "text": "da kann man ja sehr lange"
+    },
+    {
+      "start": 1182.54,
+      "end": 1183.54,
+      "text": "drüber sprechen."
+    },
+    {
+      "start": 1183.54,
+      "end": 1184.54,
+      "text": "Wir versuchen ja bei uns auch,"
+    },
+    {
+      "start": 1184.54,
+      "end": 1186.54,
+      "text": "auch wenn es über Memes ist,"
+    },
+    {
+      "start": 1186.54,
+      "end": 1187.54,
+      "text": "einfach die Leute an das"
+    },
+    {
+      "start": 1187.54,
+      "end": 1188.54,
+      "text": "Thema ranzubringen, obwohl"
+    },
+    {
+      "start": 1188.54,
+      "end": 1189.54,
+      "text": "häufig ist das dann eher"
+    },
+    {
+      "start": 1189.54,
+      "end": 1190.54,
+      "text": "der Schritt in den,"
+    },
+    {
+      "start": 1191.54,
+      "end": 1192.54,
+      "text": "ja, in den Schluck der"
+    },
+    {
+      "start": 1192.54,
+      "end": 1193.54,
+      "text": "Hölle bei uns."
+    },
+    {
+      "start": 1194.06,
+      "end": 1195.18,
+      "text": "Aber Thema Education ist,"
+    },
+    {
+      "start": 1195.18,
+      "end": 1196.18,
+      "text": "glaube ich, ein ganz spannender"
+    },
+    {
+      "start": 1196.18,
+      "end": 1197.18,
+      "text": "Punkt, weil das Thema"
+    },
+    {
+      "start": 1198.38,
+      "end": 1199.38,
+      "text": "Optionen ist ja schon"
+    },
+    {
+      "start": 1199.38,
+      "end": 1200.38,
+      "text": "etwas, damit kann man, wie"
+    },
+    {
+      "start": 1200.38,
+      "end": 1201.82,
+      "text": "man sagt, eine extrem schnelle,"
+    },
+    {
+      "start": 1201.82,
+      "end": 1203.82,
+      "text": "hohe Beträge gewinnen."
+    },
+    {
+      "start": 1203.82,
+      "end": 1204.82,
+      "text": "Wie ich sage, bewusst gewinnen,"
+    },
+    {
+      "start": 1204.82,
+      "end": 1206.82,
+      "text": "nicht verdienen, weil, ja,"
+    },
+    {
+      "start": 1206.82,
+      "end": 1208.82,
+      "text": "hat, ist schon Arbeit, aber"
+    },
+    {
+      "start": 1208.82,
+      "end": 1209.82,
+      "text": "natürlich ist es auch, ist"
+    },
+    {
+      "start": 1209.82,
+      "end": 1210.82,
+      "text": "es auch irgendwie, wie"
+    },
+    {
+      "start": 1210.82,
+      "end": 1211.82,
+      "text": "man sagt, ein Glücksfaktor."
+    },
+    {
+      "start": 1212.82,
+      "end": 1213.82,
+      "text": "Verlieren auch."
+    },
+    {
+      "start": 1213.82,
+      "end": 1214.82,
+      "text": "Vielleicht zum Thema Margin"
+    },
+    {
+      "start": 1214.82,
+      "end": 1215.82,
+      "text": "Call mal direkt."
+    },
+    {
+      "start": 1216.82,
+      "end": 1217.82,
+      "text": "Der Vorteil an Optionen"
+    },
+    {
+      "start": 1217.82,
+      "end": 1218.82,
+      "text": "ist ja, wenn ich das richtig"
+    },
+    {
+      "start": 1218.82,
+      "end": 1219.82,
+      "text": "verstanden habe,"
+    },
+    {
+      "start": 1220.82,
+      "end": 1221.82,
+      "text": "das Risiko ist auf den"
+    },
+    {
+      "start": 1221.82,
+      "end": 1222.82,
+      "text": "Einsatz begrenzt."
+    },
+    {
+      "start": 1222.82,
+      "end": 1223.82,
+      "text": "Wie ist es denn bei,"
+    },
+    {
+      "start": 1223.82,
+      "end": 1224.82,
+      "text": "bei Optionen?"
+    },
+    {
+      "start": 1224.82,
+      "end": 1225.82,
+      "text": "Gut, bei einer Long Option"
+    },
+    {
+      "start": 1225.82,
+      "end": 1226.82,
+      "text": "ist das ja genauso."
+    },
+    {
+      "start": 1226.82,
+      "end": 1227.82,
+      "text": "Wenn ich jetzt ein Call"
+    },
+    {
+      "start": 1227.82,
+      "end": 1228.82,
+      "text": "oder kauf, dann zahle ich"
+    },
+    {
+      "start": 1228.82,
+      "end": 1229.82,
+      "text": "die Prämie und kann"
+    },
+    {
+      "start": 1229.82,
+      "end": 1230.82,
+      "text": "maximal diese Prämie"
+    },
+    {
+      "start": 1230.82,
+      "end": 1231.82,
+      "text": "verlieren."
+    },
+    {
+      "start": 1231.82,
+      "end": 1232.82,
+      "text": "Okay."
+    },
+    {
+      "start": 1232.82,
+      "end": 1233.82,
+      "text": "Das ist ja, das ist"
+    },
+    {
+      "start": 1233.82,
+      "end": 1234.82,
+      "text": "vergleichbar."
+    },
+    {
+      "start": 1234.82,
+      "end": 1236.82,
+      "text": "Und glaube ich ein Hebel,"
+    },
+    {
+      "start": 1236.82,
+      "end": 1237.82,
+      "text": "wenn ihr nachdem, dann"
+    },
+    {
+      "start": 1237.82,
+      "end": 1238.82,
+      "text": "profitiere ich natürlich"
+    },
+    {
+      "start": 1238.82,
+      "end": 1239.82,
+      "text": "überproportional, wenn es,"
+    },
+    {
+      "start": 1239.82,
+      "end": 1240.82,
+      "text": "wenn es dann den"
+    },
+    {
+      "start": 1240.82,
+      "end": 1241.82,
+      "text": "Besprechen beim Call"
+    },
+    {
+      "start": 1241.82,
+      "end": 1242.82,
+      "text": "nach oben geht."
+    },
+    {
+      "start": 1242.82,
+      "end": 1243.82,
+      "text": "Wenn ich natürlich"
+    },
+    {
+      "start": 1243.82,
+      "end": 1245.82,
+      "text": "ein Stillhalter bin"
+    },
+    {
+      "start": 1245.82,
+      "end": 1246.82,
+      "text": "und hab dir nicht"
+    },
+    {
+      "start": 1246.82,
+      "end": 1248.82,
+      "text": "abgesichert, diese Option,"
+    },
+    {
+      "start": 1248.82,
+      "end": 1249.82,
+      "text": "ich kann natürlich"
+    },
+    {
+      "start": 1249.82,
+      "end": 1250.82,
+      "text": "Spreads handeln."
+    },
+    {
+      "start": 1250.82,
+      "end": 1251.82,
+      "text": "Ich will es nicht"
+    },
+    {
+      "start": 1251.82,
+      "end": 1252.82,
+      "text": "zu sehr ins Detail gehen,"
+    },
+    {
+      "start": 1252.82,
+      "end": 1253.82,
+      "text": "aber ich kann mich absichern,"
+    },
+    {
+      "start": 1253.82,
+      "end": 1254.82,
+      "text": "dann kann ich maximal"
+    },
+    {
+      "start": 1254.82,
+      "end": 1255.82,
+      "text": "die, die Differenz"
+    },
+    {
+      "start": 1255.82,
+      "end": 1256.82,
+      "text": "zwischen, zwischen"
+    },
+    {
+      "start": 1256.82,
+      "end": 1257.82,
+      "text": "meine Absicherung"
+    },
+    {
+      "start": 1257.82,
+      "end": 1258.82,
+      "text": "und der gehandelten Option"
+    },
+    {
+      "start": 1258.82,
+      "end": 1259.82,
+      "text": "quasi verlieren."
+    },
+    {
+      "start": 1259.82,
+      "end": 1260.82,
+      "text": "Wenn ich das nicht mache,"
+    },
+    {
+      "start": 1260.82,
+      "end": 1262.82,
+      "text": "wenn ich nackte Optionen,"
+    },
+    {
+      "start": 1262.82,
+      "end": 1264.82,
+      "text": "so nennt man das, Naked"
+    },
+    {
+      "start": 1264.82,
+      "end": 1265.82,
+      "text": "Calls"
+    },
+    {
+      "start": 1265.82,
+      "end": 1266.82,
+      "text": "oder Putzhandel,"
+    },
+    {
+      "start": 1266.82,
+      "end": 1268.82,
+      "text": "dann kann ich theoretisch,"
+    },
+    {
+      "start": 1268.82,
+      "end": 1269.82,
+      "text": "ja, bis auf den Will"
+    },
+    {
+      "start": 1269.82,
+      "end": 1270.82,
+      "text": "oder sogar bis in die"
+    },
+    {
+      "start": 1270.82,
+      "end": 1271.82,
+      "text": "Nachschrusspflicht natürlich"
+    },
+    {
+      "start": 1271.82,
+      "end": 1272.82,
+      "text": "kommen oder bekommen"
+    },
+    {
+      "start": 1272.82,
+      "end": 1273.82,
+      "text": "Margin Call"
+    },
+    {
+      "start": 1273.82,
+      "end": 1274.82,
+      "text": "dann auf gut Deutsch."
+    },
+    {
+      "start": 1274.82,
+      "end": 1276.82,
+      "text": "Das ist aber so,"
+    },
+    {
+      "start": 1276.82,
+      "end": 1277.82,
+      "text": "dass natürlich die,"
+    },
+    {
+      "start": 1277.82,
+      "end": 1280.82,
+      "text": "der Broker berechnet."
+    },
+    {
+      "start": 1280.82,
+      "end": 1281.82,
+      "text": "Groß ist das Risiko"
+    },
+    {
+      "start": 1281.82,
+      "end": 1282.82,
+      "text": "und so weiter und so fort."
+    },
+    {
+      "start": 1282.82,
+      "end": 1283.82,
+      "text": "Und die Position"
+    },
+    {
+      "start": 1283.82,
+      "end": 1284.82,
+      "text": "dann frühzeitig"
+    },
+    {
+      "start": 1284.82,
+      "end": 1285.82,
+      "text": "automatisch schließt."
+    },
+    {
+      "start": 1285.82,
+      "end": 1286.82,
+      "text": "Also, das ist,"
+    },
+    {
+      "start": 1286.82,
+      "end": 1287.82,
+      "text": "da gibt es ja schon"
+    },
+    {
+      "start": 1287.82,
+      "end": 1288.82,
+      "text": "Regelwerke,"
+    },
+    {
+      "start": 1288.82,
+      "end": 1290.82,
+      "text": "die dahinter stehen."
+    },
+    {
+      "start": 1290.82,
+      "end": 1291.82,
+      "text": "Also im Klartext,"
+    },
+    {
+      "start": 1291.82,
+      "end": 1292.82,
+      "text": "wenn der Martin"
+    },
+    {
+      "start": 1292.82,
+      "end": 1294.82,
+      "text": "der Margarine Anruf kommt,"
+    },
+    {
+      "start": 1294.82,
+      "end": 1295.82,
+      "text": "App deinstallieren"
+    },
+    {
+      "start": 1295.82,
+      "end": 1296.82,
+      "text": "und ich bin auf der sicheren"
+    },
+    {
+      "start": 1296.82,
+      "end": 1297.82,
+      "text": "Seite als,"
+    },
+    {
+      "start": 1297.82,
+      "end": 1300.82,
+      "text": "als Handelsteilnehmer."
+    },
+    {
+      "start": 1300.82,
+      "end": 1301.82,
+      "text": "Ein Anruf"
+    },
+    {
+      "start": 1301.82,
+      "end": 1303.82,
+      "text": "im klassischen Sinne gibt es"
+    },
+    {
+      "start": 1303.82,
+      "end": 1304.82,
+      "text": "ja nicht mehr."
+    },
+    {
+      "start": 1304.82,
+      "end": 1305.82,
+      "text": "Ich meine, das kennt man"
+    },
+    {
+      "start": 1305.82,
+      "end": 1306.82,
+      "text": "natürlich aus den ganzen"
+    },
+    {
+      "start": 1306.82,
+      "end": 1307.82,
+      "text": "Minofilmen,"
+    },
+    {
+      "start": 1307.82,
+      "end": 1308.82,
+      "text": "wo dann wirklich"
+    },
+    {
+      "start": 1308.82,
+      "end": 1309.82,
+      "text": "einer zum Hörer greift"
+    },
+    {
+      "start": 1309.82,
+      "end": 1310.82,
+      "text": "und sagt,"
+    },
+    {
+      "start": 1310.82,
+      "end": 1311.82,
+      "text": "hier, du musst Geld überweisen."
+    },
+    {
+      "start": 1311.82,
+      "end": 1312.82,
+      "text": "Also so billtig gesprochen"
+    },
+    {
+      "start": 1312.82,
+      "end": 1313.82,
+      "text": "ist es natürlich nicht."
+    },
+    {
+      "start": 1313.82,
+      "end": 1314.82,
+      "text": "Du kriegst vorher schon"
+    },
+    {
+      "start": 1314.82,
+      "end": 1315.82,
+      "text": "warme Meldung"
+    },
+    {
+      "start": 1315.82,
+      "end": 1316.82,
+      "text": "im System"
+    },
+    {
+      "start": 1316.82,
+      "end": 1317.82,
+      "text": "und die Position"
+    },
+    {
+      "start": 1317.82,
+      "end": 1318.82,
+      "text": "nach und nach abgebaut."
+    },
+    {
+      "start": 1318.82,
+      "end": 1319.82,
+      "text": "Und das größte Risiko"
+    },
+    {
+      "start": 1319.82,
+      "end": 1320.82,
+      "text": "wird dann geschlossen."
+    },
+    {
+      "start": 1320.82,
+      "end": 1322.82,
+      "text": "Damit diese Sachen"
+    },
+    {
+      "start": 1322.82,
+      "end": 1323.82,
+      "text": "nicht eintreffen."
+    },
+    {
+      "start": 1323.82,
+      "end": 1324.82,
+      "text": "Aber es gibt natürlich immer Ereignisse,"
+    },
+    {
+      "start": 1324.82,
+      "end": 1325.82,
+      "text": "wo du jetzt, sagen wir,"
+    },
+    {
+      "start": 1325.82,
+      "end": 1326.82,
+      "text": "über Nacht im,"
+    },
+    {
+      "start": 1326.82,
+      "end": 1328.82,
+      "text": "im Markt bist"
+    },
+    {
+      "start": 1328.82,
+      "end": 1330.82,
+      "text": "und Montags morgens"
+    },
+    {
+      "start": 1330.82,
+      "end": 1332.82,
+      "text": "öffnet die Börse ganz woanders."
+    },
+    {
+      "start": 1332.82,
+      "end": 1333.82,
+      "text": "Und dann kann es natürlich"
+    },
+    {
+      "start": 1333.82,
+      "end": 1335.82,
+      "text": "Glück oder Pech haben."
+    },
+    {
+      "start": 1335.82,
+      "end": 1337.82,
+      "text": "Wir haben gleich noch"
+    },
+    {
+      "start": 1337.82,
+      "end": 1338.82,
+      "text": "ein Thema,"
+    },
+    {
+      "start": 1338.82,
+      "end": 1339.82,
+      "text": "da geht es ein bisschen mehr um"
+    },
+    {
+      "start": 1339.82,
+      "end": 1340.82,
+      "text": "das persönliche,"
+    },
+    {
+      "start": 1340.82,
+      "end": 1341.82,
+      "text": "sagen wir mal das Thema live,"
+    },
+    {
+      "start": 1341.82,
+      "end": 1342.82,
+      "text": "also Twins,"
+    },
+    {
+      "start": 1342.82,
+      "end": 1343.82,
+      "text": "aber ich hatte jetzt noch eine Frage,"
+    },
+    {
+      "start": 1343.82,
+      "end": 1344.82,
+      "text": "weil du es gerade angesprochen hattest,"
+    },
+    {
+      "start": 1344.82,
+      "end": 1345.82,
+      "text": "zum Thema Optionstage."
+    },
+    {
+      "start": 1345.82,
+      "end": 1346.82,
+      "text": "Sag mir da noch ein bisschen mehr zu."
+    },
+    {
+      "start": 1346.82,
+      "end": 1347.82,
+      "text": "Was ist das Event?"
+    },
+    {
+      "start": 1347.82,
+      "end": 1349.82,
+      "text": "Gibt es für die Leute, die es interessiert?"
+    },
+    {
+      "start": 1349.82,
+      "end": 1350.82,
+      "text": "Wo muss man hin?"
+    },
+    {
+      "start": 1350.82,
+      "end": 1354.36,
+      "text": "Wo kann man sich da informieren?"
+    },
+    {
+      "start": 1354.36,
+      "end": 1355.36,
+      "text": "Ja, so wir haben eine Webseite"
+    },
+    {
+      "start": 1355.36,
+      "end": 1356.36,
+      "text": "auch angelegt."
+    },
+    {
+      "start": 1356.36,
+      "end": 1359.36,
+      "text": "Deutsche-Optionstage.de"
+    },
+    {
+      "start": 1359.36,
+      "end": 1360.36,
+      "text": "oder auch von unserer"
+    },
+    {
+      "start": 1360.36,
+      "end": 1361.36,
+      "text": "CapTrader-Seite"
+    },
+    {
+      "start": 1361.36,
+      "end": 1362.36,
+      "text": "verlinken wir dahin."
+    },
+    {
+      "start": 1362.36,
+      "end": 1363.36,
+      "text": "Das ist am 1."
+    },
+    {
+      "start": 1363.36,
+      "end": 1364.36,
+      "text": "und 2. Februar,"
+    },
+    {
+      "start": 1364.36,
+      "end": 1365.36,
+      "text": "also jetzt schon"
+    },
+    {
+      "start": 1365.36,
+      "end": 1367.36,
+      "text": "in ja, 10, 11 Tagen."
+    },
+    {
+      "start": 1367.36,
+      "end": 1368.36,
+      "text": "Wir haben heute"
+    },
+    {
+      "start": 1368.36,
+      "end": 1370.36,
+      "text": "im 20. Januar,"
+    },
+    {
+      "start": 1370.36,
+      "end": 1372.36,
+      "text": "wo wir uns gerade unterhalten."
+    },
+    {
+      "start": 1372.36,
+      "end": 1374.36,
+      "text": "Und ja, es gibt noch Tickets."
+    },
+    {
+      "start": 1374.36,
+      "end": 1375.36,
+      "text": "Es ist in Düsseldorf,"
+    },
+    {
+      "start": 1375.36,
+      "end": 1376.36,
+      "text": "direkt an der Messe"
+    },
+    {
+      "start": 1376.36,
+      "end": 1377.36,
+      "text": "am Kongresscenter."
+    },
+    {
+      "start": 1377.36,
+      "end": 1379.36,
+      "text": "Ja, und es sind zwei Tage"
+    },
+    {
+      "start": 1379.36,
+      "end": 1381.36,
+      "text": "rund um das Thema Option"
+    },
+    {
+      "start": 1381.36,
+      "end": 1383.36,
+      "text": "mit über 20 Speekern,"
+    },
+    {
+      "start": 1383.36,
+      "end": 1384.36,
+      "text": "die aus ganz Deutschland"
+    },
+    {
+      "start": 1384.36,
+      "end": 1386.36,
+      "text": "oder zum Teil auch aus Dubai"
+    },
+    {
+      "start": 1386.36,
+      "end": 1387.36,
+      "text": "und so kommen."
+    },
+    {
+      "start": 1387.36,
+      "end": 1389.36,
+      "text": "Und ja, es ist so für jeden,"
+    },
+    {
+      "start": 1389.36,
+      "end": 1390.36,
+      "text": "der sich für das Thema interessiert,"
+    },
+    {
+      "start": 1390.36,
+      "end": 1391.36,
+      "text": "der Option handelt"
+    },
+    {
+      "start": 1391.36,
+      "end": 1392.36,
+      "text": "oder auch vor hat,"
+    },
+    {
+      "start": 1392.36,
+      "end": 1393.36,
+      "text": "vielleicht mal Option zu handeln,"
+    },
+    {
+      "start": 1393.36,
+      "end": 1395.36,
+      "text": "ist da herzlich eingeladen"
+    },
+    {
+      "start": 1395.36,
+      "end": 1396.36,
+      "text": "und sind in Düsseldorf"
+    },
+    {
+      "start": 1396.36,
+      "end": 1397.36,
+      "text": "dazu gesucht"
+    },
+    {
+      "start": 1397.36,
+      "end": 1399.36,
+      "text": "und an den Optionstangen."
+    },
+    {
+      "start": 1399.36,
+      "end": 1401.36,
+      "text": "Anmeldung erfolgt also über eure Webseite."
+    },
+    {
+      "start": 1401.36,
+      "end": 1402.36,
+      "text": "Muss man sich schon irgendwie"
+    },
+    {
+      "start": 1402.36,
+      "end": 1403.36,
+      "text": "ein Anmeldekot besorgen"
+    },
+    {
+      "start": 1403.36,
+      "end": 1404.36,
+      "text": "und dann kommt man da,"
+    },
+    {
+      "start": 1404.36,
+      "end": 1405.36,
+      "text": "kommt man da rein."
+    },
+    {
+      "start": 1405.36,
+      "end": 1406.36,
+      "text": "Alles klar."
+    },
+    {
+      "start": 1406.36,
+      "end": 1407.36,
+      "text": "Ja, spannendes Thema."
+    },
+    {
+      "start": 1407.36,
+      "end": 1408.36,
+      "text": "Ich glaube auf jeden Fall,"
+    },
+    {
+      "start": 1408.36,
+      "end": 1409.36,
+      "text": "wir müssen mal gucken,"
+    },
+    {
+      "start": 1409.36,
+      "end": 1410.36,
+      "text": "wann die Folge jetzt genau rauskommt."
+    },
+    {
+      "start": 1410.36,
+      "end": 1411.36,
+      "text": "Ich weiß nicht,"
+    },
+    {
+      "start": 1411.36,
+      "end": 1412.36,
+      "text": "ob wir jetzt diesen Donnerstag"
+    },
+    {
+      "start": 1412.36,
+      "end": 1413.36,
+      "text": "schon auskriegen oder erst nächste Woche,"
+    },
+    {
+      "start": 1413.36,
+      "end": 1415.36,
+      "text": "aber wir werden das auf jeden Fall"
+    },
+    {
+      "start": 1415.36,
+      "end": 1416.36,
+      "text": "der Community entsprechend mitteilen."
+    },
+    {
+      "start": 1416.36,
+      "end": 1417.36,
+      "text": "Dann müssen die Kollegen,"
+    },
+    {
+      "start": 1417.36,
+      "end": 1418.36,
+      "text": "die vielleicht aus der Gegend kommen,"
+    },
+    {
+      "start": 1418.36,
+      "end": 1419.36,
+      "text": "die Lust haben, vorbei zu schauen."
+    },
+    {
+      "start": 1419.36,
+      "end": 1420.36,
+      "text": "Es gibt für den Samstag"
+    },
+    {
+      "start": 1420.36,
+      "end": 1422.36,
+      "text": "sonst noch ein Streaming-Ticket."
+    },
+    {
+      "start": 1422.36,
+      "end": 1423.36,
+      "text": "Das heißt für die,"
+    },
+    {
+      "start": 1423.36,
+      "end": 1424.36,
+      "text": "wo es vielleicht so knapp ist,"
+    },
+    {
+      "start": 1424.36,
+      "end": 1425.36,
+      "text": "kann man an den Samstag"
+    },
+    {
+      "start": 1425.36,
+      "end": 1426.36,
+      "text": "sich auch per Stream anschauen"
+    },
+    {
+      "start": 1426.36,
+      "end": 1428.36,
+      "text": "und einfach mal reinschnuppern"
+    },
+    {
+      "start": 1428.36,
+      "end": 1429.36,
+      "text": "und schauen,"
+    },
+    {
+      "start": 1429.36,
+      "end": 1431.36,
+      "text": "was gibt es denn zum Thema Option"
+    },
+    {
+      "start": 1431.36,
+      "end": 1433.36,
+      "text": "und mal auch die Seite"
+    },
+    {
+      "start": 1433.36,
+      "end": 1435.36,
+      "text": "sich mal genauer anzuschauen."
+    },
+    {
+      "start": 1435.36,
+      "end": 1436.36,
+      "text": "Sehr gut."
+    },
+    {
+      "start": 1436.36,
+      "end": 1438.36,
+      "text": "Wir haben noch ein weiteres Thema."
+    },
+    {
+      "start": 1438.36,
+      "end": 1439.36,
+      "text": "Da kommen wir jetzt drauf."
+    },
+    {
+      "start": 1439.36,
+      "end": 1441.36,
+      "text": "Ich meine, das ist natürlich immer spannend."
+    },
+    {
+      "start": 1441.36,
+      "end": 1443.36,
+      "text": "Das Thema Zwillinge"
+    },
+    {
+      "start": 1443.36,
+      "end": 1444.36,
+      "text": "hat viel interessiert"
+    },
+    {
+      "start": 1444.36,
+      "end": 1446.36,
+      "text": "und da gab es auch ein paar Fragen zu so."
+    },
+    {
+      "start": 1446.36,
+      "end": 1447.36,
+      "text": "Wir haben es hier zusammengefasst"
+    },
+    {
+      "start": 1447.36,
+      "end": 1449.36,
+      "text": "in dem Themenblock Live as Twins."
+    },
+    {
+      "start": 1449.36,
+      "end": 1450.36,
+      "text": "Wie ist es,"
+    },
+    {
+      "start": 1450.36,
+      "end": 1451.36,
+      "text": "dass ihr das selbe Leben zu leben?"
+    },
+    {
+      "start": 1451.36,
+      "end": 1452.36,
+      "text": "Ich meine, die erste Frage,"
+    },
+    {
+      "start": 1452.36,
+      "end": 1454.36,
+      "text": "die man häufig kriegt,"
+    },
+    {
+      "start": 1454.36,
+      "end": 1455.36,
+      "text": "worin unterscheidet ihr euch"
+    },
+    {
+      "start": 1455.36,
+      "end": 1456.36,
+      "text": "und in welchen Bereichen"
+    },
+    {
+      "start": 1456.36,
+      "end": 1458.36,
+      "text": "seid ihr vielleicht sehr ähnlich?"
+    },
+    {
+      "start": 1458.36,
+      "end": 1459.36,
+      "text": "Ja, ich finde es ja immer lustig,"
+    },
+    {
+      "start": 1459.36,
+      "end": 1461.36,
+      "text": "wenn wir irgendwo mal unterwegs sind"
+    },
+    {
+      "start": 1461.36,
+      "end": 1462.36,
+      "text": "und dann werden wir angesprochen,"
+    },
+    {
+      "start": 1462.36,
+      "end": 1464.36,
+      "text": "ja, seid ihr eigentlich Brüder oder so"
+    },
+    {
+      "start": 1464.36,
+      "end": 1466.36,
+      "text": "und dann würde ich dann immer sagen,"
+    },
+    {
+      "start": 1466.36,
+      "end": 1468.36,
+      "text": "ne, wir sind schon Zwillinge."
+    },
+    {
+      "start": 1468.36,
+      "end": 1470.36,
+      "text": "Ganz so klar ist das nicht immer"
+    },
+    {
+      "start": 1470.36,
+      "end": 1471.36,
+      "text": "auf dem ersten Blick."
+    },
+    {
+      "start": 1471.36,
+      "end": 1473.36,
+      "text": "Ich meine, gut, wir sind ein eigenes Zwillinge."
+    },
+    {
+      "start": 1473.36,
+      "end": 1476.36,
+      "text": "Da sieht man sich natürlich ähnlicher als sonst."
+    },
+    {
+      "start": 1476.36,
+      "end": 1479.36,
+      "text": "Aber ja, gut, das ist das gleiche Leben zu."
+    },
+    {
+      "start": 1479.36,
+      "end": 1482.36,
+      "text": "Das hört sich natürlich immer so krass an."
+    },
+    {
+      "start": 1482.36,
+      "end": 1484.36,
+      "text": "Aber ich kenne es natürlich nicht anders."
+    },
+    {
+      "start": 1484.36,
+      "end": 1486.36,
+      "text": "Ich bin als Zwillinge geboren"
+    },
+    {
+      "start": 1486.36,
+      "end": 1488.36,
+      "text": "und bin immer noch Zwillinge."
+    },
+    {
+      "start": 1488.36,
+      "end": 1489.36,
+      "text": "Deswegen kann ich nicht sagen,"
+    },
+    {
+      "start": 1489.36,
+      "end": 1490.36,
+      "text": "wie es anders ist."
+    },
+    {
+      "start": 1490.36,
+      "end": 1492.36,
+      "text": "Aber es ist natürlich schon ein Unterschied,"
+    },
+    {
+      "start": 1492.36,
+      "end": 1494.36,
+      "text": "ob man es als Zwilling durch die Straßen läuft"
+    },
+    {
+      "start": 1494.36,
+      "end": 1496.36,
+      "text": "oder halt alleine."
+    },
+    {
+      "start": 1496.36,
+      "end": 1498.36,
+      "text": "Das macht schon einen Unterschied."
+    },
+    {
+      "start": 1498.36,
+      "end": 1500.36,
+      "text": "Ja, aber gut, wir haben das gleiche Hobby."
+    },
+    {
+      "start": 1500.36,
+      "end": 1502.36,
+      "text": "Wir haben früher Handball gespielt"
+    },
+    {
+      "start": 1502.36,
+      "end": 1504.36,
+      "text": "in einer Mannschaft, auch mal gegeneinander später."
+    },
+    {
+      "start": 1504.36,
+      "end": 1506.36,
+      "text": "Aber da sind wir natürlich schon immer"
+    },
+    {
+      "start": 1506.36,
+      "end": 1508.36,
+      "text": "als Zwillinge aufgetreten."
+    },
+    {
+      "start": 1508.36,
+      "end": 1511.36,
+      "text": "Und ja, gut, man kennt es halt gar nicht anders"
+    },
+    {
+      "start": 1511.36,
+      "end": 1513.36,
+      "text": "und dass das jetzt beruflich noch passt"
+    },
+    {
+      "start": 1513.36,
+      "end": 1516.36,
+      "text": "und es natürlich noch schöner,"
+    },
+    {
+      "start": 1516.36,
+      "end": 1518.36,
+      "text": "dass es dann auch so gut funktioniert."
+    },
+    {
+      "start": 1518.36,
+      "end": 1520.36,
+      "text": "Aber das gleiche Leben"
+    },
+    {
+      "start": 1520.36,
+      "end": 1523.36,
+      "text": "führen wir natürlich dennoch nicht."
+    },
+    {
+      "start": 1523.36,
+      "end": 1526.36,
+      "text": "Genau, es ist ja so sehr ähnlich bei Zwillingen."
+    },
+    {
+      "start": 1526.36,
+      "end": 1528.36,
+      "text": "Also auch wir denken halt auch sehr ähnlich."
+    },
+    {
+      "start": 1528.36,
+      "end": 1530.36,
+      "text": "Es ist jetzt auch nicht so,"
+    },
+    {
+      "start": 1530.36,
+      "end": 1534.36,
+      "text": "dass jetzt der Christian nur ein Sparbuch hat"
+    },
+    {
+      "start": 1534.36,
+      "end": 1536.36,
+      "text": "und ich tradee Optionen,"
+    },
+    {
+      "start": 1536.36,
+      "end": 1539.36,
+      "text": "sondern wir haben beide schon alles gehandelt,"
+    },
+    {
+      "start": 1539.36,
+      "end": 1541.36,
+      "text": "was man irgendwie an der Börse handeln kann."
+    },
+    {
+      "start": 1541.36,
+      "end": 1544.36,
+      "text": "Aber natürlich gibt es da auch Unterschiede."
+    },
+    {
+      "start": 1544.36,
+      "end": 1549.36,
+      "text": "Die Ausbildung haben wir bei verschiedenen Banken gemacht."
+    },
+    {
+      "start": 1549.36,
+      "end": 1552.36,
+      "text": "Wir haben studiert an verschiedenen Universitäten."
+    },
+    {
+      "start": 1552.36,
+      "end": 1554.36,
+      "text": "Also nicht alles jetzt parallel"
+    },
+    {
+      "start": 1554.36,
+      "end": 1557.36,
+      "text": "und irgendwie nebeneinander am Hörsaal gesessen."
+    },
+    {
+      "start": 1557.36,
+      "end": 1559.36,
+      "text": "Sondern auch bei der Bundeswehr"
+    },
+    {
+      "start": 1559.36,
+      "end": 1561.36,
+      "text": "waren wir bei verschiedenen Einheiten und so."
+    },
+    {
+      "start": 1561.36,
+      "end": 1565.36,
+      "text": "Ähnlich, aber nicht alles komplett gleich."
+    },
+    {
+      "start": 1565.36,
+      "end": 1567.36,
+      "text": "Nicht alles komplett gleich."
+    },
+    {
+      "start": 1567.36,
+      "end": 1569.36,
+      "text": "Ich verstehe, ich finde es toll,"
+    },
+    {
+      "start": 1569.36,
+      "end": 1571.36,
+      "text": "dass man das irgendwie auch,"
+    },
+    {
+      "start": 1571.36,
+      "end": 1572.36,
+      "text": "das hört man ja häufig,"
+    },
+    {
+      "start": 1572.36,
+      "end": 1574.36,
+      "text": "dass Zwillinge sich entweder sehr ähnlich sind"
+    },
+    {
+      "start": 1574.36,
+      "end": 1576.36,
+      "text": "oder irgendwie das auch gemeinsam,"
+    },
+    {
+      "start": 1576.36,
+      "end": 1578.36,
+      "text": "wie du es gesagt hast, wie denken."
+    },
+    {
+      "start": 1578.36,
+      "end": 1580.36,
+      "text": "Also das Gegenteil,"
+    },
+    {
+      "start": 1580.36,
+      "end": 1582.36,
+      "text": "irgendwo dazwischen habe ich bisher die Zwillinge"
+    },
+    {
+      "start": 1582.36,
+      "end": 1584.36,
+      "text": "oder einige Zwillinge, die ich keine habe."
+    },
+    {
+      "start": 1584.36,
+      "end": 1586.36,
+      "text": "Ich habe jetzt zumindest noch nichts gesehen."
+    },
+    {
+      "start": 1586.36,
+      "end": 1588.36,
+      "text": "Das ist der Kraft irgendwie,"
+    },
+    {
+      "start": 1588.36,
+      "end": 1591.36,
+      "text": "die Kraft und die Differenz dann irgendwie sehr auseinander."
+    },
+    {
+      "start": 1591.36,
+      "end": 1593.36,
+      "text": "Ganz gut, das ganz guter Stichpunkt."
+    },
+    {
+      "start": 1593.36,
+      "end": 1595.36,
+      "text": "Wer ist von euch bei Lessen damals"
+    },
+    {
+      "start": 1595.36,
+      "end": 1598.36,
+      "text": "auf die Dinge gekommen mit dem Thema Capt Trailer?"
+    },
+    {
+      "start": 1598.36,
+      "end": 1601.36,
+      "text": "Ja, also das war, ich war zuerst dementsprechend"
+    },
+    {
+      "start": 1601.36,
+      "end": 1603.36,
+      "text": "an Bord hier"
+    },
+    {
+      "start": 1603.36,
+      "end": 1606.36,
+      "text": "und hab das ja natürlich mit noch anderen Kollegen zusammen gemacht"
+    },
+    {
+      "start": 1606.36,
+      "end": 1608.36,
+      "text": "hier den deutschen Support anzubieten,"
+    },
+    {
+      "start": 1608.36,
+      "end": 1612.36,
+      "text": "so wie wir es schon mit einem CFD Broker auch gemacht haben."
+    },
+    {
+      "start": 1612.36,
+      "end": 1614.36,
+      "text": "Und da haben wir gerade,"
+    },
+    {
+      "start": 1614.36,
+      "end": 1617.36,
+      "text": "das können wir eigentlich genauso aus Parallel da auch aufbauen"
+    },
+    {
+      "start": 1617.36,
+      "end": 1620.36,
+      "text": "und so hat sich das ganze nach und nach entwickelt."
+    },
+    {
+      "start": 1620.36,
+      "end": 1623.36,
+      "text": "Und ja, dann ist halt mein Bruder noch dazugekommen"
+    },
+    {
+      "start": 1623.36,
+      "end": 1626.36,
+      "text": "und seitdem sind wir zusammen am Bord."
+    },
+    {
+      "start": 1626.36,
+      "end": 1628.36,
+      "text": "Sehr cool."
+    },
+    {
+      "start": 1628.36,
+      "end": 1631.36,
+      "text": "Thema Börsen-Kultur beziehungsweise jetzt"
+    },
+    {
+      "start": 1631.36,
+      "end": 1633.36,
+      "text": "Finanzen bei euch jeweils,"
+    },
+    {
+      "start": 1633.36,
+      "end": 1635.36,
+      "text": "welcher ist spannend als Zwillinge?"
+    },
+    {
+      "start": 1635.36,
+      "end": 1637.36,
+      "text": "Wie trainet ihr denn jeweils?"
+    },
+    {
+      "start": 1637.36,
+      "end": 1638.36,
+      "text": "Seid ihr beide da sehr ähnlich"
+    },
+    {
+      "start": 1638.36,
+      "end": 1640.36,
+      "text": "oder seid ihr da sehr unterschiedlich?"
+    },
+    {
+      "start": 1640.36,
+      "end": 1642.36,
+      "text": "Ja, also ich hatte ja gerade gesagt,"
+    },
+    {
+      "start": 1642.36,
+      "end": 1644.36,
+      "text": "dass wir natürlich auch schon alle Produkte,"
+    },
+    {
+      "start": 1644.36,
+      "end": 1646.36,
+      "text": "sag ich mal die Börsen gehandelt sind,"
+    },
+    {
+      "start": 1646.36,
+      "end": 1649.36,
+      "text": "auch schon jeweils gehandelt haben."
+    },
+    {
+      "start": 1649.36,
+      "end": 1653.36,
+      "text": "Wir haben auch ähnliche, ja ich sag mal Strategien,"
+    },
+    {
+      "start": 1653.36,
+      "end": 1655.36,
+      "text": "auch über die wir uns natürlich auch im Laufe der Jahre"
+    },
+    {
+      "start": 1655.36,
+      "end": 1657.36,
+      "text": "so unterhalten haben."
+    },
+    {
+      "start": 1657.36,
+      "end": 1659.36,
+      "text": "Also angefangen hat das Ganze bei uns ja schon,"
+    },
+    {
+      "start": 1659.36,
+      "end": 1661.36,
+      "text": "ich glaube es ist jetzt 28 Jahre her,"
+    },
+    {
+      "start": 1661.36,
+      "end": 1663.36,
+      "text": "also damals mit der Bankausbildung."
+    },
+    {
+      "start": 1663.36,
+      "end": 1667.36,
+      "text": "Also da waren wir mittendrin im neuen Markt sozusagen"
+    },
+    {
+      "start": 1667.36,
+      "end": 1669.36,
+      "text": "oder auch zu Beginn des neuen Marktes"
+    },
+    {
+      "start": 1669.36,
+      "end": 1671.36,
+      "text": "sind vom Prinzip zur Börse gekommen."
+    },
+    {
+      "start": 1671.36,
+      "end": 1673.36,
+      "text": "Und da war es auch so, es gab jetzt Azubi-Gehalt"
+    },
+    {
+      "start": 1673.36,
+      "end": 1675.36,
+      "text": "und dann haben wir uns unterhalten,"
+    },
+    {
+      "start": 1675.36,
+      "end": 1677.36,
+      "text": "welche Aktien können wir denn jetzt zeichnen?"
+    },
+    {
+      "start": 1677.36,
+      "end": 1679.36,
+      "text": "Oder wo kann man die zeichnen?"
+    },
+    {
+      "start": 1679.36,
+      "end": 1681.36,
+      "text": "Weil das war praktisch safe,"
+    },
+    {
+      "start": 1681.36,
+      "end": 1684.36,
+      "text": "dass man da direkt ein hundertprozentiger,"
+    },
+    {
+      "start": 1684.36,
+      "end": 1686.36,
+      "text": "hundertprozentig damit gemacht hat,"
+    },
+    {
+      "start": 1686.36,
+      "end": 1688.36,
+      "text": "weil wenn man Aktien zugeteilt bekommen hatte,"
+    },
+    {
+      "start": 1688.36,
+      "end": 1690.36,
+      "text": "war es damals so, war die ersten Notiz"
+    },
+    {
+      "start": 1690.36,
+      "end": 1694.36,
+      "text": "immer doppelt so hoch, wie der vorbörstliche Kurs."
+    },
+    {
+      "start": 1694.36,
+      "end": 1697.36,
+      "text": "Und das war natürlich echt eine spannende Zeit."
+    },
+    {
+      "start": 1697.36,
+      "end": 1701.36,
+      "text": "Das heißt, da haben wir uns natürlich schon ausgetauscht."
+    },
+    {
+      "start": 1701.36,
+      "end": 1703.36,
+      "text": "Ja, über die Jahre entwickelt natürlich auch jeder"
+    },
+    {
+      "start": 1703.36,
+      "end": 1705.36,
+      "text": "so seine eigenen Strategien."
+    },
+    {
+      "start": 1705.36,
+      "end": 1707.36,
+      "text": "Also ich kaufe jetzt nicht direkt immer automatisch"
+    },
+    {
+      "start": 1707.36,
+      "end": 1709.36,
+      "text": "die gleichen Aktien wie Christian,"
+    },
+    {
+      "start": 1709.36,
+      "end": 1711.36,
+      "text": "weil er hat seine Tools, seine Scanner,"
+    },
+    {
+      "start": 1711.36,
+      "end": 1713.36,
+      "text": "seine Herangehensweise."
+    },
+    {
+      "start": 1713.36,
+      "end": 1715.36,
+      "text": "Und bei mir ist das dann bei mir natürlich"
+    },
+    {
+      "start": 1715.36,
+      "end": 1717.36,
+      "text": "mit meinen Strategien auch etwas anders."
+    },
+    {
+      "start": 1717.36,
+      "end": 1721.36,
+      "text": "Aber Aktien und Optionen sind schon bei uns beiden"
+    },
+    {
+      "start": 1721.36,
+      "end": 1724.36,
+      "text": "eigentlich der Schwerpunkt."
+    },
+    {
+      "start": 1724.36,
+      "end": 1728.36,
+      "text": "Cool. Und was das Thema, sagen wir mal, Strategie betrifft,"
+    },
+    {
+      "start": 1728.36,
+      "end": 1730.36,
+      "text": "habt ihr Lust, ein bisschen mehr darüber zu erzählen?"
+    },
+    {
+      "start": 1730.36,
+      "end": 1732.36,
+      "text": "Seid ihr eher long of tech?"
+    },
+    {
+      "start": 1732.36,
+      "end": 1734.36,
+      "text": "Oder was sind eure Strategien?"
+    },
+    {
+      "start": 1734.36,
+      "end": 1736.36,
+      "text": "Geht ihr eher auf Undervalued?"
+    },
+    {
+      "start": 1736.36,
+      "end": 1740.36,
+      "text": "Ja, also das hat sie natürlich über die Jahre auch gewandelt."
+    },
+    {
+      "start": 1740.36,
+      "end": 1743.36,
+      "text": "Also ich sag mal, man hat natürlich mal angefangen"
+    },
+    {
+      "start": 1743.36,
+      "end": 1746.36,
+      "text": "und dann hat man auch mal Future gehandelt"
+    },
+    {
+      "start": 1746.36,
+      "end": 1748.36,
+      "text": "oder dergleichen und ist dann mehr oder weniger"
+    },
+    {
+      "start": 1748.36,
+      "end": 1751.36,
+      "text": "den ganzen Tag vor dem Rechner gesessen."
+    },
+    {
+      "start": 1751.36,
+      "end": 1753.36,
+      "text": "Die Zeiten haben sich jetzt geändert"
+    },
+    {
+      "start": 1753.36,
+      "end": 1755.36,
+      "text": "und die Zeit haben wir auch nicht."
+    },
+    {
+      "start": 1755.36,
+      "end": 1758.36,
+      "text": "Und dafür ist halt auch der Optionshandel ein gutes Mittel."
+    },
+    {
+      "start": 1758.36,
+      "end": 1762.36,
+      "text": "Man kann halt wirklich da 1, 2, 3 Optionen raussuchen"
+    },
+    {
+      "start": 1762.36,
+      "end": 1765.36,
+      "text": "und dann stillhalten, wie man so schön sagt."
+    },
+    {
+      "start": 1765.36,
+      "end": 1766.36,
+      "text": "Also dann braucht man nicht viel machen,"
+    },
+    {
+      "start": 1766.36,
+      "end": 1768.36,
+      "text": "sondern guckt mehr weniger zu"
+    },
+    {
+      "start": 1768.36,
+      "end": 1770.36,
+      "text": "und muss vielleicht einmal pro Tag reinschauen,"
+    },
+    {
+      "start": 1770.36,
+      "end": 1772.36,
+      "text": "ob alles noch in Ordnung ist"
+    },
+    {
+      "start": 1772.36,
+      "end": 1774.36,
+      "text": "oder dann gegebenfalls eingreifen."
+    },
+    {
+      "start": 1774.36,
+      "end": 1777.36,
+      "text": "Aber man muss jetzt nicht im Sekundenchart"
+    },
+    {
+      "start": 1777.36,
+      "end": 1779.36,
+      "text": "vor dem Monitor sitzen und gucken,"
+    },
+    {
+      "start": 1779.36,
+      "end": 1782.36,
+      "text": "wie jeder Tick sich verändert."
+    },
+    {
+      "start": 1782.36,
+      "end": 1784.36,
+      "text": "Also die Zeiten haben sich da schon geändert."
+    },
+    {
+      "start": 1784.36,
+      "end": 1786.36,
+      "text": "Deswegen hat sich auch die herangehensweise"
+    },
+    {
+      "start": 1786.36,
+      "end": 1790.36,
+      "text": "und das Traden verändert."
+    },
+    {
+      "start": 1790.36,
+      "end": 1794.36,
+      "text": "Aber es ist natürlich auch alles schneller geworden."
+    },
+    {
+      "start": 1794.36,
+      "end": 1796.36,
+      "text": "Ich weiß noch zu Beginn der Ausbildung,"
+    },
+    {
+      "start": 1796.36,
+      "end": 1799.36,
+      "text": "da hat man keine Echtzeitkurse gehabt."
+    },
+    {
+      "start": 1799.36,
+      "end": 1802.36,
+      "text": "Das war, weiß ich nicht, wie teuer."
+    },
+    {
+      "start": 1802.36,
+      "end": 1804.36,
+      "text": "Die gab es zwar schon, aber da gab es vielleicht"
+    },
+    {
+      "start": 1804.36,
+      "end": 1806.36,
+      "text": "einen Arbeitsplatz von 10 Leuten."
+    },
+    {
+      "start": 1806.36,
+      "end": 1808.36,
+      "text": "Und jetzt mittlerweile hat jeder Internet,"
+    },
+    {
+      "start": 1808.36,
+      "end": 1810.36,
+      "text": "jeder hat irgendwo ein Handy"
+    },
+    {
+      "start": 1810.36,
+      "end": 1812.36,
+      "text": "und kann dann eine Börse schon handeln."
+    },
+    {
+      "start": 1812.36,
+      "end": 1814.36,
+      "text": "Also das hat sich schon geändert."
+    },
+    {
+      "start": 1814.36,
+      "end": 1818.36,
+      "text": "Man handelt viel mehr, viel schneller auch."
+    },
+    {
+      "start": 1818.36,
+      "end": 1820.36,
+      "text": "Und von daher..."
+    },
+    {
+      "start": 1820.36,
+      "end": 1824.36,
+      "text": "Und auch viel kostengünstiger als noch vor 25 Jahren."
+    },
+    {
+      "start": 1824.36,
+      "end": 1826.36,
+      "text": "Ja klar, das kommt natürlich auch noch dazu."
+    },
+    {
+      "start": 1826.36,
+      "end": 1828.36,
+      "text": "Das ist Wahnsinn, das Thema Kosten."
+    },
+    {
+      "start": 1828.36,
+      "end": 1830.36,
+      "text": "Ich habe früher damals,"
+    },
+    {
+      "start": 1830.36,
+      "end": 1832.36,
+      "text": "in den ersten Aktien gehandelt,"
+    },
+    {
+      "start": 1832.36,
+      "end": 1835.36,
+      "text": "aber haben wir auch einige im Untergang vor 10, 15 Jahren"
+    },
+    {
+      "start": 1835.36,
+      "end": 1837.36,
+      "text": "irgendwo noch mit der Commerzbank"
+    },
+    {
+      "start": 1837.36,
+      "end": 1839.36,
+      "text": "oder sonst wie im Sparkasse, keine Ahnung,"
+    },
+    {
+      "start": 1839.36,
+      "end": 1841.36,
+      "text": "da hat es so eine Transaktionsgebühr,"
+    },
+    {
+      "start": 1841.36,
+      "end": 1843.36,
+      "text": "alleine 15 Euro gekostet oder so."
+    },
+    {
+      "start": 1843.36,
+      "end": 1846.36,
+      "text": "Ja, teilweise gibt es das immer noch."
+    },
+    {
+      "start": 1846.36,
+      "end": 1849.36,
+      "text": "Wenn wir jetzt in einem Ausland eine Aktie kaufen,"
+    },
+    {
+      "start": 1849.36,
+      "end": 1851.36,
+      "text": "direkt an der Heimatbörse,"
+    },
+    {
+      "start": 1851.36,
+      "end": 1853.36,
+      "text": "ich sage mal in Norwegen, in Oslo,"
+    },
+    {
+      "start": 1853.36,
+      "end": 1855.36,
+      "text": "dann entweder wird es gar nicht angeboten"
+    },
+    {
+      "start": 1855.36,
+      "end": 1857.36,
+      "text": "oder die Gebühren sind so hoch,"
+    },
+    {
+      "start": 1857.36,
+      "end": 1859.36,
+      "text": "dass es sich nicht lohnt."
+    },
+    {
+      "start": 1859.36,
+      "end": 1861.36,
+      "text": "Da sind wir natürlich da, wo wir sagen,"
+    },
+    {
+      "start": 1861.36,
+      "end": 1864.36,
+      "text": "wir bieten den weltweiten Handel an zur günstigen Kondition."
+    },
+    {
+      "start": 1864.36,
+      "end": 1866.36,
+      "text": "Das macht schon einen Unterschied."
+    },
+    {
+      "start": 1866.36,
+      "end": 1871.36,
+      "text": "Wie nennt ihr die Schlaubrecher?"
+    },
+    {
+      "start": 1871.36,
+      "end": 1873.36,
+      "text": "Die ganzen Schlaubrecher."
+    },
+    {
+      "start": 1873.36,
+      "end": 1875.36,
+      "text": "Das ist bis jetzt fließend top."
+    },
+    {
+      "start": 1875.36,
+      "end": 1878.36,
+      "text": "Die, ja, ein bisschen vorbereitet haben wir es schon."
+    },
+    {
+      "start": 1878.36,
+      "end": 1883.36,
+      "text": "Die verschenken ja jetzt auch nichts."
+    },
+    {
+      "start": 1883.36,
+      "end": 1885.36,
+      "text": "Ich meine, das ist ja auch bekannt."
+    },
+    {
+      "start": 1885.36,
+      "end": 1888.36,
+      "text": "Die handeln für null Gebühren."
+    },
+    {
+      "start": 1888.36,
+      "end": 1890.36,
+      "text": "Ja, aber dann werden ja alle pleite."
+    },
+    {
+      "start": 1890.36,
+      "end": 1893.36,
+      "text": "Das heißt Payment for Order Flow."
+    },
+    {
+      "start": 1893.36,
+      "end": 1896.36,
+      "text": "Das heißt, es wird wirklich die Liquidität dann bezahlt,"
+    },
+    {
+      "start": 1896.36,
+      "end": 1898.36,
+      "text": "die die in den Markt bringen."
+    },
+    {
+      "start": 1898.36,
+      "end": 1901.36,
+      "text": "Aber das wird sich auch ändern jetzt in den nächsten Jahren."
+    },
+    {
+      "start": 1901.36,
+      "end": 1903.36,
+      "text": "Da gibt es ja gar nicht ein Gesetz zu."
+    },
+    {
+      "start": 1903.36,
+      "end": 1905.36,
+      "text": "Da wurde von der EU gesagt,"
+    },
+    {
+      "start": 1905.36,
+      "end": 1907.36,
+      "text": "P-Foff oder wie das auf kurzer heißt,"
+    },
+    {
+      "start": 1907.36,
+      "end": 1909.36,
+      "text": "Payment for Order Flow, das soll verboten werden."
+    },
+    {
+      "start": 1909.36,
+      "end": 1910.36,
+      "text": "Genau."
+    },
+    {
+      "start": 1910.36,
+      "end": 1912.36,
+      "text": "Da gibt es schon Änderungen nach und nach."
+    },
+    {
+      "start": 1912.36,
+      "end": 1916.36,
+      "text": "Man hat Internet, man hat günstige Gebühren."
+    },
+    {
+      "start": 1916.36,
+      "end": 1918.36,
+      "text": "Deswegen kann man halt vielleicht noch ein bisschen mehr handeln."
+    },
+    {
+      "start": 1918.36,
+      "end": 1920.36,
+      "text": "Ob das immer sinnvoll ist, ist auch die Frage."
+    },
+    {
+      "start": 1920.36,
+      "end": 1925.36,
+      "text": "Aber die Strategien haben sich natürlich dann bei uns privat auch geändert."
+    },
+    {
+      "start": 1925.36,
+      "end": 1928.36,
+      "text": "Aber es ist schon so natürlich, dass wir zum Beispiel beide,"
+    },
+    {
+      "start": 1928.36,
+      "end": 1931.36,
+      "text": "auch ich sag mal, Fans der technischen Analyse sind,"
+    },
+    {
+      "start": 1931.36,
+      "end": 1933.36,
+      "text": "dass wir uns Schad angucken,"
+    },
+    {
+      "start": 1933.36,
+      "end": 1935.36,
+      "text": "dass wir aber auch ein paar, ich sag mal,"
+    },
+    {
+      "start": 1935.36,
+      "end": 1937.36,
+      "text": "Screening Tools nutzen."
+    },
+    {
+      "start": 1937.36,
+      "end": 1940.36,
+      "text": "Also teilweise auch von Partnern, mit denen wir zusammenarbeiten,"
+    },
+    {
+      "start": 1940.36,
+      "end": 1942.36,
+      "text": "sei es jetzt Trader Fox"
+    },
+    {
+      "start": 1942.36,
+      "end": 1945.36,
+      "text": "oder halt auch Tools von Trading View zum Beispiel."
+    },
+    {
+      "start": 1945.36,
+      "end": 1947.36,
+      "text": "Und uns da natürlich austauschen."
+    },
+    {
+      "start": 1947.36,
+      "end": 1950.36,
+      "text": "Aber dann erstellt natürlich jeder so seine eigenen"
+    },
+    {
+      "start": 1950.36,
+      "end": 1953.36,
+      "text": "Screener-Einstellungen oder seine eigenen Indikatoren"
+    },
+    {
+      "start": 1953.36,
+      "end": 1958.36,
+      "text": "und probiert für sich selbst natürlich seine Sachen dann auch aus."
+    },
+    {
+      "start": 1958.36,
+      "end": 1960.36,
+      "text": "Das ist vielleicht eine fiese Frage,"
+    },
+    {
+      "start": 1960.36,
+      "end": 1962.36,
+      "text": "aber wer von euch hat denn die bessere Performance"
+    },
+    {
+      "start": 1962.36,
+      "end": 1966.36,
+      "text": "mit seiner Strategie, wenn man das jetzt langfristig betrachtet bisher?"
+    },
+    {
+      "start": 1966.36,
+      "end": 1969.36,
+      "text": "Ja, es ist ja immer, also es wechselt sich ein bisschen ab,"
+    },
+    {
+      "start": 1969.36,
+      "end": 1970.36,
+      "text": "würde ich sagen."
+    },
+    {
+      "start": 1970.36,
+      "end": 1973.36,
+      "text": "Also weil wir handeln jetzt auch nicht nur auf einem Konto,"
+    },
+    {
+      "start": 1973.36,
+      "end": 1977.36,
+      "text": "sondern ich handle zwar für Strategien auf verschiedenen Konten."
+    },
+    {
+      "start": 1977.36,
+      "end": 1979.36,
+      "text": "Und dann muss man natürlich eigentlich strenger noch alles"
+    },
+    {
+      "start": 1979.36,
+      "end": 1981.36,
+      "text": "in einen Pot werfen"
+    },
+    {
+      "start": 1981.36,
+      "end": 1983.36,
+      "text": "und dann irgendwie in so eine Gesamtperformance"
+    },
+    {
+      "start": 1983.36,
+      "end": 1985.36,
+      "text": "vielleicht ausrechnen und immer vergleichen."
+    },
+    {
+      "start": 1985.36,
+      "end": 1987.36,
+      "text": "Das haben wir jetzt so detailliert gar nicht gemacht."
+    },
+    {
+      "start": 1987.36,
+      "end": 1990.36,
+      "text": "Aber man kann schon sagen,"
+    },
+    {
+      "start": 1990.36,
+      "end": 1993.36,
+      "text": "Performance ist schon immer recht ähnlich."
+    },
+    {
+      "start": 1993.36,
+      "end": 1995.36,
+      "text": "Also es ist selten, dass einer irgendwie in einem Jahr"
+    },
+    {
+      "start": 1995.36,
+      "end": 1998.36,
+      "text": "20% plus macht und der andere 20% minus."
+    },
+    {
+      "start": 1998.36,
+      "end": 2001.36,
+      "text": "Das gab es also bisher noch nie."
+    },
+    {
+      "start": 2001.36,
+      "end": 2005.36,
+      "text": "Ja, und du hast eben gefragt, ob wir da unten bestimmte Strategien"
+    },
+    {
+      "start": 2005.36,
+      "end": 2007.36,
+      "text": "oder Bevorzug, also ich meine klar,"
+    },
+    {
+      "start": 2007.36,
+      "end": 2011.36,
+      "text": "Tech-Werte sind bei uns aktuell natürlich auch hoch im Kurs,"
+    },
+    {
+      "start": 2011.36,
+      "end": 2014.36,
+      "text": "im wahrsten Sinne des Wortes."
+    },
+    {
+      "start": 2014.36,
+      "end": 2017.36,
+      "text": "Deswegen, also ich meine auch für meine Kinder habe ich auch"
+    },
+    {
+      "start": 2017.36,
+      "end": 2020.36,
+      "text": "ETF-Sparpläne, da geht es halt hauptsächlich auch in die"
+    },
+    {
+      "start": 2020.36,
+      "end": 2024.36,
+      "text": "NASDAQ ETFs, weil die haben halt noch ein paar jährchen vor sich."
+    },
+    {
+      "start": 2024.36,
+      "end": 2028.36,
+      "text": "Und ich sage mal, da kann man da ein bisschen mehr Risiko gehen."
+    },
+    {
+      "start": 2029.36,
+      "end": 2031.36,
+      "text": "Was heißt die Seite? Ich habe das jetzt rausgehört,"
+    },
+    {
+      "start": 2031.36,
+      "end": 2033.36,
+      "text": "ihr sagt auch Fans von Leveraged ETFs."
+    },
+    {
+      "start": 2033.36,
+      "end": 2036.7,
+      "text": "Ja, habe ich auch schon mal gemacht."
+    },
+    {
+      "start": 2036.7,
+      "end": 2039.7,
+      "text": "Es gibt ja auch auf NASDAQ gehibbelte ETFs."
+    },
+    {
+      "start": 2039.7,
+      "end": 2042.7,
+      "text": "Die habe ich auch ein paar Mal getradet."
+    },
+    {
+      "start": 2042.7,
+      "end": 2045.7,
+      "text": "Aber ich sage mal bei uns mal Capturator braucht man das eigentlich"
+    },
+    {
+      "start": 2045.7,
+      "end": 2048.7,
+      "text": "gar nicht so um, also da kann man natürlich nutzen."
+    },
+    {
+      "start": 2048.7,
+      "end": 2051.7,
+      "text": "Man hat beim Aktienhandel direkt schon im Prinzip"
+    },
+    {
+      "start": 2051.7,
+      "end": 2053.7,
+      "text": "im Marginkonto ein eingebauten Hebel,"
+    },
+    {
+      "start": 2053.7,
+      "end": 2055.7,
+      "text": "wenn man den nutzen möchte."
+    },
+    {
+      "start": 2055.7,
+      "end": 2057.7,
+      "text": "Also es steht einem schon direkt,"
+    },
+    {
+      "start": 2057.7,
+      "end": 2062.7,
+      "text": "ich glaube bis zur sechsfache Kaufkraft zur Verfügung,"
+    },
+    {
+      "start": 2062.7,
+      "end": 2065.7,
+      "text": "je nachdem, was es für Aktien sind."
+    },
+    {
+      "start": 2065.7,
+      "end": 2068.7,
+      "text": "Es gibt natürlich auch Aktien, die muss man zu 100% bezahlen,"
+    },
+    {
+      "start": 2068.7,
+      "end": 2071.7,
+      "text": "aber andere halt auch dementsprechend weniger."
+    },
+    {
+      "start": 2071.7,
+      "end": 2075.7,
+      "text": "Das heißt, wenn man gehebelt im Aktienhandel beispielsweise"
+    },
+    {
+      "start": 2075.7,
+      "end": 2078.7,
+      "text": "einsteigen möchte, ist das bei uns bei Capturator"
+    },
+    {
+      "start": 2078.7,
+      "end": 2081.7,
+      "text": "mit Marginkonto ohne weiteres möglich."
+    },
+    {
+      "start": 2081.7,
+      "end": 2084.7,
+      "text": "Okay, vielleicht für die Kollegen in der Community,"
+    },
+    {
+      "start": 2084.7,
+      "end": 2086.7,
+      "text": "die jetzt nicht, also ich persönlich wohne auch nicht in Deutschland,"
+    },
+    {
+      "start": 2086.7,
+      "end": 2088.7,
+      "text": "sondern in Frankreich steuerlich ansässig"
+    },
+    {
+      "start": 2088.7,
+      "end": 2090.7,
+      "text": "und wohne ja auch mit meinem ersten Wohnsitz."
+    },
+    {
+      "start": 2090.7,
+      "end": 2093.7,
+      "text": "Seid ihr sozusagen nur im deutschsprachigen Raum zugänglich"
+    },
+    {
+      "start": 2093.7,
+      "end": 2096.7,
+      "text": "oder kann man das sagen wir auch aus der EU aus Land nutzen,"
+    },
+    {
+      "start": 2096.7,
+      "end": 2098.7,
+      "text": "euer Angebot?"
+    },
+    {
+      "start": 2098.7,
+      "end": 2101.7,
+      "text": "Theoretisch, ja also nicht nur theoretisch,"
+    },
+    {
+      "start": 2101.7,
+      "end": 2103.7,
+      "text": "auch praktisch kann man halt auch aus der EU"
+    },
+    {
+      "start": 2103.7,
+      "end": 2106.7,
+      "text": "Kunden bei uns veröffnen, auch außerhalb der EU."
+    },
+    {
+      "start": 2106.7,
+      "end": 2110.7,
+      "text": "Also wir haben auch Schweizer Kunden, die dann"
+    },
+    {
+      "start": 2110.7,
+      "end": 2114.7,
+      "text": "oder auch nach dem Brexit die Kunden aus Großbritannien"
+    },
+    {
+      "start": 2114.7,
+      "end": 2116.7,
+      "text": "auch bei uns geblieben, das wird dann halt auf verschiedenen"
+    },
+    {
+      "start": 2116.7,
+      "end": 2120.7,
+      "text": "Konten geführt, aber theoretisch haben wir weltweit"
+    },
+    {
+      "start": 2120.7,
+      "end": 2122.7,
+      "text": "die Möglichkeit, Konten bei uns zu eröffnen."
+    },
+    {
+      "start": 2122.7,
+      "end": 2126.7,
+      "text": "Es gibt nur ein paar Einschränkungen, z.B. US-Amerikaner,"
+    },
+    {
+      "start": 2126.7,
+      "end": 2129.7,
+      "text": "die müssten dann direkt zu Intect of Brokers in den USA gehen,"
+    },
+    {
+      "start": 2129.7,
+      "end": 2133.7,
+      "text": "weil wir da jetzt keine Lizenz in den USA haben."
+    },
+    {
+      "start": 2133.7,
+      "end": 2135.7,
+      "text": "Okay, verstehe, also da geht es dann,"
+    },
+    {
+      "start": 2135.7,
+      "end": 2138.7,
+      "text": "Thema Lizenz natürlich, wahrscheinlich auch Steuer,"
+    },
+    {
+      "start": 2138.7,
+      "end": 2140.7,
+      "text": "aber das bedeutet, ihr macht dann das Thema Steuern"
+    },
+    {
+      "start": 2140.7,
+      "end": 2142.7,
+      "text": "auch für eure Kunden schon mit,"
+    },
+    {
+      "start": 2142.7,
+      "end": 2144.7,
+      "text": "weil das ist ja bei IBKR zumindest, ich habe jetzt"
+    },
+    {
+      "start": 2144.7,
+      "end": 2146.7,
+      "text": "ein bisschen damit mal gearbeitet, wir haben"
+    },
+    {
+      "start": 2146.7,
+      "end": 2148.7,
+      "text": "viele in der Community, die das benutzen,"
+    },
+    {
+      "start": 2148.7,
+      "end": 2150.7,
+      "text": "da ist natürlich das Thema steuerliche Veranlagung"
+    },
+    {
+      "start": 2150.7,
+      "end": 2152.7,
+      "text": "immer ein riesen Thema, wenn man US-Titel handelt"
+    },
+    {
+      "start": 2152.7,
+      "end": 2154.7,
+      "text": "mit IBKR, hier aus Europa ist das immer ein"
+    },
+    {
+      "start": 2154.7,
+      "end": 2156.7,
+      "text": "ziemliches EK-Kinderher."
+    },
+    {
+      "start": 2156.7,
+      "end": 2158.7,
+      "text": "Macht ihr das für eure Kundschaft schon?"
+    },
+    {
+      "start": 2158.7,
+      "end": 2160.7,
+      "text": "Also wir sind keine Steuerberatung,"
+    },
+    {
+      "start": 2160.7,
+      "end": 2162.7,
+      "text": "natürlich dürfen wir auch gar nicht,"
+    },
+    {
+      "start": 2162.7,
+      "end": 2164.7,
+      "text": "möchten wir auch nicht, was wir anbieten,"
+    },
+    {
+      "start": 2164.7,
+      "end": 2166.7,
+      "text": "ist jetzt ein sogenannten Performance-Bericht"
+    },
+    {
+      "start": 2166.7,
+      "end": 2168.7,
+      "text": "seit letztem Jahr schon."
+    },
+    {
+      "start": 2168.7,
+      "end": 2171.7,
+      "text": "Da bekommen unsere Kunden quasi ein Bericht,"
+    },
+    {
+      "start": 2171.7,
+      "end": 2173.7,
+      "text": "den sie dann für die Steuererklärung"
+    },
+    {
+      "start": 2173.7,
+      "end": 2175.7,
+      "text": "auch nutzen können, weil es gibt ja keine"
+    },
+    {
+      "start": 2175.7,
+      "end": 2177.7,
+      "text": "Steuerbescheidigung, wie man es jetzt kennt,"
+    },
+    {
+      "start": 2177.7,
+      "end": 2179.7,
+      "text": "wenn man bei einer Goldschirmbank oder so"
+    },
+    {
+      "start": 2179.7,
+      "end": 2181.7,
+      "text": "Kunde ist, das gibt es so gesehen nicht,"
+    },
+    {
+      "start": 2181.7,
+      "end": 2185.7,
+      "text": "aber ich meine, dafür gibt es den Vorteil,"
+    },
+    {
+      "start": 2185.7,
+      "end": 2187.7,
+      "text": "dass man halt direkt mit dem Geld auch"
+    },
+    {
+      "start": 2187.7,
+      "end": 2189.7,
+      "text": "arbeiten kann unterjährig, wird keine"
+    },
+    {
+      "start": 2189.7,
+      "end": 2191.7,
+      "text": "Abgeltungsteuer immer einbehalten, sondern"
+    },
+    {
+      "start": 2191.7,
+      "end": 2193.7,
+      "text": "man macht das halt dann am Ende des Jahres"
+    },
+    {
+      "start": 2193.7,
+      "end": 2195.7,
+      "text": "über die eigene Steuererklärung."
+    },
+    {
+      "start": 2195.7,
+      "end": 2197.7,
+      "text": "Und da gibt es ein Bericht, wo wir unsere Kunden"
+    },
+    {
+      "start": 2197.7,
+      "end": 2199.7,
+      "text": "unterstützen, den so bei IBKR nicht gibt."
+    },
+    {
+      "start": 2199.7,
+      "end": 2201.7,
+      "text": "Meine andere Frage,"
+    },
+    {
+      "start": 2201.7,
+      "end": 2203.7,
+      "text": "was sind denn eure Lieblingskunden?"
+    },
+    {
+      "start": 2203.7,
+      "end": 2205.7,
+      "text": "Das geht schon langsam in Richtung"
+    },
+    {
+      "start": 2205.7,
+      "end": 2207.7,
+      "text": "Community-Fragen, das sind aber noch die,"
+    },
+    {
+      "start": 2207.7,
+      "end": 2209.7,
+      "text": "sagen wir mal, die sehr soften. Was sind"
+    },
+    {
+      "start": 2209.7,
+      "end": 2211.7,
+      "text": "eure Lieblingskunden? Sind das eher Leute,"
+    },
+    {
+      "start": 2211.7,
+      "end": 2213.7,
+      "text": "die Field-Traden? Sind das Leute, die wenig"
+    },
+    {
+      "start": 2213.7,
+      "end": 2215.7,
+      "text": "Traden und dafür sehr hohe Volumina?"
+    },
+    {
+      "start": 2215.7,
+      "end": 2217.7,
+      "text": "Was habt ihr am liebsten?"
+    },
+    {
+      "start": 2217.7,
+      "end": 2219.7,
+      "text": "Also ich würde sagen, am liebsten"
+    },
+    {
+      "start": 2219.7,
+      "end": 2221.7,
+      "text": "habe ich einen Kunden, der lange"
+    },
+    {
+      "start": 2221.7,
+      "end": 2223.7,
+      "text": "Kunden bei uns bleibt."
+    },
+    {
+      "start": 2223.7,
+      "end": 2225.7,
+      "text": "Und wenn man jetzt Field-Traded"
+    },
+    {
+      "start": 2225.7,
+      "end": 2227.7,
+      "text": "und ist erfolgreich, ist das"
+    },
+    {
+      "start": 2227.7,
+      "end": 2229.7,
+      "text": "natürlich noch lieber."
+    },
+    {
+      "start": 2229.7,
+      "end": 2231.7,
+      "text": "Aber wir sehen natürlich auch, dass die Zocker"
+    },
+    {
+      "start": 2231.7,
+      "end": 2233.7,
+      "text": "oder die, die extrem Field-Traden"
+    },
+    {
+      "start": 2233.7,
+      "end": 2235.7,
+      "text": "auch nicht immer die erfolgreichsten"
+    },
+    {
+      "start": 2235.7,
+      "end": 2237.7,
+      "text": "sind. Also dass man da"
+    },
+    {
+      "start": 2237.7,
+      "end": 2239.7,
+      "text": "vielleicht auch ein bisschen konservativer"
+    },
+    {
+      "start": 2239.7,
+      "end": 2241.7,
+      "text": "herangehen sollte teilweise."
+    },
+    {
+      "start": 2243.7,
+      "end": 2245.7,
+      "text": "Weil da haben wir auch nichts von, wenn"
+    },
+    {
+      "start": 2245.7,
+      "end": 2247.7,
+      "text": "einer extrem Field-Traded und nach"
+    },
+    {
+      "start": 2247.7,
+      "end": 2249.7,
+      "text": "einem Jahr oder so ist das Konto vielleicht platt."
+    },
+    {
+      "start": 2251.7,
+      "end": 2253.7,
+      "text": "Lieblingskunde sind die, die erfolgreich"
+    },
+    {
+      "start": 2253.7,
+      "end": 2255.7,
+      "text": "sind beim Traden, eine klare"
+    },
+    {
+      "start": 2255.7,
+      "end": 2257.7,
+      "text": "Strategie haben und"
+    },
+    {
+      "start": 2257.7,
+      "end": 2259.7,
+      "text": "die sie auch mit uns austauschen"
+    },
+    {
+      "start": 2259.7,
+      "end": 2261.7,
+      "text": "und vielleicht mal hier und"
+    },
+    {
+      "start": 2261.7,
+      "end": 2263.7,
+      "text": "da eine Unterstützung brauchen oder Fragen"
+    },
+    {
+      "start": 2263.7,
+      "end": 2265.7,
+      "text": "haben. Ja, das sind eigentlich die"
+    },
+    {
+      "start": 2265.7,
+      "end": 2267.7,
+      "text": "Top-Kunden, die Lieblingskunden von"
+    },
+    {
+      "start": 2267.7,
+      "end": 2269.7,
+      "text": "uns, würde ich sagen."
+    },
+    {
+      "start": 2269.7,
+      "end": 2271.7,
+      "text": "Cool."
+    },
+    {
+      "start": 2271.7,
+      "end": 2273.7,
+      "text": "Wir gehen langsam in Richtung Community-Fragen."
+    },
+    {
+      "start": 2273.7,
+      "end": 2275.7,
+      "text": "Da haben wir ein paar Sachen zusammengetragen"
+    },
+    {
+      "start": 2275.7,
+      "end": 2277.7,
+      "text": "und zwar wäre die erste Frage,"
+    },
+    {
+      "start": 2277.7,
+      "end": 2279.7,
+      "text": "die finde ich eine sehr spannende"
+    },
+    {
+      "start": 2279.7,
+      "end": 2281.7,
+      "text": "Frage auch persönlich,"
+    },
+    {
+      "start": 2281.7,
+      "end": 2283.7,
+      "text": "ein bisschen länger. Ihr habt kurz vor der"
+    },
+    {
+      "start": 2283.7,
+      "end": 2285.7,
+      "text": "Finanzkrise den Online-Broker"
+    },
+    {
+      "start": 2285.7,
+      "end": 2287.7,
+      "text": "gelauncht. Was war für euch"
+    },
+    {
+      "start": 2287.7,
+      "end": 2289.7,
+      "text": "unternehmerisch die anstrengendste"
+    },
+    {
+      "start": 2289.7,
+      "end": 2291.7,
+      "text": "und was die spannendste Zeit?"
+    },
+    {
+      "start": 2291.7,
+      "end": 2296.42,
+      "text": "Ja, es ist gar nicht so einfach, direkt so"
+    },
+    {
+      "start": 2296.42,
+      "end": 2298.42,
+      "text": "spontan zu beantworten. Aber"
+    },
+    {
+      "start": 2298.42,
+      "end": 2300.42,
+      "text": "es gab also viele Herausforderungen."
+    },
+    {
+      "start": 2300.42,
+      "end": 2302.42,
+      "text": "Also, da wurde jetzt"
+    },
+    {
+      "start": 2302.42,
+      "end": 2304.42,
+      "text": "Dotcom-Blase und so wurde schon angesprochen."
+    },
+    {
+      "start": 2304.42,
+      "end": 2306.42,
+      "text": "Es gab natürlich auch"
+    },
+    {
+      "start": 2306.42,
+      "end": 2308.42,
+      "text": "dann die Finanzkrise 2008"
+    },
+    {
+      "start": 2308.42,
+      "end": 2310.42,
+      "text": "und so oder später"
+    },
+    {
+      "start": 2310.42,
+      "end": 2312.42,
+      "text": "Griechenland-Krise noch und so weiter und so fort."
+    },
+    {
+      "start": 2312.42,
+      "end": 2314.42,
+      "text": "Also, es gab viele Höhen und Tiefen."
+    },
+    {
+      "start": 2314.42,
+      "end": 2316.42,
+      "text": "Auch viele"
+    },
+    {
+      "start": 2316.42,
+      "end": 2318.42,
+      "text": "regulatorische"
+    },
+    {
+      "start": 2318.42,
+      "end": 2320.42,
+      "text": "Hürden, die man"
+    },
+    {
+      "start": 2320.42,
+      "end": 2322.42,
+      "text": "dann umschiffen musste."
+    },
+    {
+      "start": 2322.42,
+      "end": 2324.42,
+      "text": "Also, Herausforderungen"
+    },
+    {
+      "start": 2324.42,
+      "end": 2326.42,
+      "text": "sag ich einfach mal dazu."
+    },
+    {
+      "start": 2326.42,
+      "end": 2328.42,
+      "text": "Aber das ist halt auch das Spannende."
+    },
+    {
+      "start": 2328.42,
+      "end": 2330.42,
+      "text": "Man schaut ja dann immer, wie kann es irgendwie weitergehen,"
+    },
+    {
+      "start": 2330.42,
+      "end": 2332.42,
+      "text": "wie kann man vielleicht das Business"
+    },
+    {
+      "start": 2332.42,
+      "end": 2334.42,
+      "text": "noch ein bisschen optimieren"
+    },
+    {
+      "start": 2334.42,
+      "end": 2336.42,
+      "text": "oder umgestalten. Du hast eben mal kurz"
+    },
+    {
+      "start": 2336.42,
+      "end": 2338.42,
+      "text": "am Nebensatz, glaube ich, auch mal das Thema Krypto"
+    },
+    {
+      "start": 2338.42,
+      "end": 2340.42,
+      "text": "angesprochen. Das ist natürlich auch ein spannendes Thema"
+    },
+    {
+      "start": 2340.42,
+      "end": 2342.42,
+      "text": "was wir jetzt auch nicht"
+    },
+    {
+      "start": 2342.42,
+      "end": 2344.42,
+      "text": "irgendwie"
+    },
+    {
+      "start": 2344.42,
+      "end": 2346.42,
+      "text": "vernachlässigen wollen, sondern auch ein Gegenteil"
+    },
+    {
+      "start": 2346.42,
+      "end": 2348.42,
+      "text": "weiter ausbauen wollen im Bereich."
+    },
+    {
+      "start": 2348.42,
+      "end": 2350.42,
+      "text": "Ja, also, da muss man sich"
+    },
+    {
+      "start": 2350.42,
+      "end": 2352.42,
+      "text": "halt immer schauen. Es verändert sich die Welt."
+    },
+    {
+      "start": 2352.42,
+      "end": 2354.42,
+      "text": "Es kommt immer was Neues dazu."
+    },
+    {
+      "start": 2354.42,
+      "end": 2356.42,
+      "text": "Neue Tools jetzt mit KI,"
+    },
+    {
+      "start": 2356.42,
+      "end": 2358.42,
+      "text": "was da alles möglich ist. Also, du kannst"
+    },
+    {
+      "start": 2358.42,
+      "end": 2360.42,
+      "text": "wenn eine Chatchibitie richtig nutzt"
+    },
+    {
+      "start": 2360.42,
+      "end": 2362.42,
+      "text": "oder andere Tools,"
+    },
+    {
+      "start": 2362.42,
+      "end": 2364.42,
+      "text": "die schon automatisch irgendwelche Analyse"
+    },
+    {
+      "start": 2364.42,
+      "end": 2366.42,
+      "text": "erstellen lassen, also Chart-Analysen"
+    },
+    {
+      "start": 2366.42,
+      "end": 2368.42,
+      "text": "oder auch Fundamental-Analysen,"
+    },
+    {
+      "start": 2368.42,
+      "end": 2370.42,
+      "text": "einfach nur das"
+    },
+    {
+      "start": 2370.42,
+      "end": 2372.42,
+      "text": "einen richtigen Prom programmiert und dann kürzlein"
+    },
+    {
+      "start": 2372.42,
+      "end": 2374.42,
+      "text": "tippt und dann hat man schon direkt alles, was man braucht."
+    },
+    {
+      "start": 2374.42,
+      "end": 2376.42,
+      "text": "Also"
+    },
+    {
+      "start": 2376.42,
+      "end": 2378.42,
+      "text": "so ein KI als persönlichen"
+    },
+    {
+      "start": 2378.42,
+      "end": 2380.42,
+      "text": "Trading-Assistenten zu nutzen, das finde ich also"
+    },
+    {
+      "start": 2380.42,
+      "end": 2382.42,
+      "text": "auch persönlich sehr spannend. Es gibt auch schon"
+    },
+    {
+      "start": 2382.42,
+      "end": 2384.42,
+      "text": "die einen oder anderen KI Tools,"
+    },
+    {
+      "start": 2384.42,
+      "end": 2386.42,
+      "text": "also zum Beispiel Tools, wo du"
+    },
+    {
+      "start": 2386.42,
+      "end": 2388.42,
+      "text": "per Spracheingabe"
+    },
+    {
+      "start": 2388.42,
+      "end": 2390.42,
+      "text": "deine"
+    },
+    {
+      "start": 2390.42,
+      "end": 2392.42,
+      "text": "Trading-Strategie umsetzen kannst."
+    },
+    {
+      "start": 2392.42,
+      "end": 2394.42,
+      "text": "Also du gibst natürlich die Befehle"
+    },
+    {
+      "start": 2394.42,
+      "end": 2396.42,
+      "text": "per Sprache irgendwie ein und dann programmiert"
+    },
+    {
+      "start": 2396.42,
+      "end": 2398.42,
+      "text": "du raus direkt eine Strategie."
+    },
+    {
+      "start": 2398.42,
+      "end": 2400.42,
+      "text": "Konzentriert das gut?"
+    },
+    {
+      "start": 2400.42,
+      "end": 2402.42,
+      "text": "Das ist eine Zwischenfrage, aber"
+    },
+    {
+      "start": 2402.42,
+      "end": 2404.42,
+      "text": "wenn ich versuche, in meinem Auto die Heizung"
+    },
+    {
+      "start": 2404.42,
+      "end": 2406.42,
+      "text": "hochzufahren, dann sagt er mir teilweise,"
+    },
+    {
+      "start": 2406.42,
+      "end": 2408.42,
+      "text": "navigiert mich irgendwo nach, keine Ahnung,"
+    },
+    {
+      "start": 2408.42,
+      "end": 2410.42,
+      "text": "Bucharest oder so. Also es ist"
+    },
+    {
+      "start": 2410.42,
+      "end": 2412.42,
+      "text": "ziemlich random."
+    },
+    {
+      "start": 2412.42,
+      "end": 2414.42,
+      "text": "Ja, diese Tools kann man natürlich auch testen"
+    },
+    {
+      "start": 2414.42,
+      "end": 2416.42,
+      "text": "oder auch zum Teil durch"
+    },
+    {
+      "start": 2416.42,
+      "end": 2418.42,
+      "text": "Back-Testings versuchen"
+    },
+    {
+      "start": 2418.42,
+      "end": 2420.42,
+      "text": "zu optimieren, die so Möglichkeiten bestehen."
+    },
+    {
+      "start": 2420.42,
+      "end": 2422.42,
+      "text": "Ja,"
+    },
+    {
+      "start": 2422.42,
+      "end": 2424.42,
+      "text": "es ist auf jeden Fall spannend, was da gerade"
+    },
+    {
+      "start": 2424.42,
+      "end": 2426.42,
+      "text": "passiert und ja, da versuchen wir"
+    },
+    {
+      "start": 2426.42,
+      "end": 2428.42,
+      "text": "natürlich auch immer ab-to-date zu bleiben."
+    },
+    {
+      "start": 2428.42,
+      "end": 2430.42,
+      "text": "Sehr cool."
+    },
+    {
+      "start": 2430.42,
+      "end": 2432.42,
+      "text": "Ich versuche mir das gerade bildlich vorzustellen."
+    },
+    {
+      "start": 2432.42,
+      "end": 2434.42,
+      "text": "Ich bin so jemand, ich gehe manchmal"
+    },
+    {
+      "start": 2434.42,
+      "end": 2436.42,
+      "text": "irgendwie einfach nochmal an einem Abend"
+    },
+    {
+      "start": 2436.42,
+      "end": 2438.42,
+      "text": "oder so nochmal irgendwie länger auf"
+    },
+    {
+      "start": 2438.42,
+      "end": 2440.42,
+      "text": "stille Örtchen oder auf Sofa und weiß"
+    },
+    {
+      "start": 2440.42,
+      "end": 2442.42,
+      "text": "nicht, handelt nochmal irgendwie ein Schein oder so."
+    },
+    {
+      "start": 2442.42,
+      "end": 2444.42,
+      "text": "Und wenn ich das jetzt gar nicht, ich muss jetzt gar nicht"
+    },
+    {
+      "start": 2444.42,
+      "end": 2446.42,
+      "text": "mein Handy rausholen, ich kann jetzt einfach"
+    },
+    {
+      "start": 2446.42,
+      "end": 2448.42,
+      "text": "Sprache kennen und dann quasi"
+    },
+    {
+      "start": 2448.42,
+      "end": 2450.42,
+      "text": "das verfügbare Einkommen verhebeln."
+    },
+    {
+      "start": 2450.42,
+      "end": 2452.42,
+      "text": "Das ist ein sehr, sehr schönes, ich glaube,"
+    },
+    {
+      "start": 2452.42,
+      "end": 2454.42,
+      "text": "das Meme-Potenzial."
+    },
+    {
+      "start": 2454.42,
+      "end": 2456.42,
+      "text": "Ja,"
+    },
+    {
+      "start": 2456.42,
+      "end": 2458.42,
+      "text": "da muss man natürlich auch die Hose gehen."
+    },
+    {
+      "start": 2458.42,
+      "end": 2460.42,
+      "text": "Im wahrsten Sinne des Wortes."
+    },
+    {
+      "start": 2460.42,
+      "end": 2462.42,
+      "text": "Ja, bzw. wenn man jetzt nur"
+    },
+    {
+      "start": 2462.42,
+      "end": 2464.42,
+      "text": "per Sprache eine Order aufgibt, da muss man"
+    },
+    {
+      "start": 2464.42,
+      "end": 2466.42,
+      "text": "natürlich schon ein paar"
+    },
+    {
+      "start": 2466.42,
+      "end": 2468.42,
+      "text": "Sicherheit einhalten."
+    },
+    {
+      "start": 2468.42,
+      "end": 2470.42,
+      "text": "Nicht, dass plötzlich der, also ich habe"
+    },
+    {
+      "start": 2470.42,
+      "end": 2472.42,
+      "text": "einen 6-jährigen Sohn,"
+    },
+    {
+      "start": 2472.42,
+      "end": 2474.42,
+      "text": "dass der dann um ihn eine Order aufgibt."
+    },
+    {
+      "start": 2474.42,
+      "end": 2476.42,
+      "text": "Alexa, bitte platzier"
+    },
+    {
+      "start": 2476.42,
+      "end": 2478.42,
+      "text": "zero DTE"
+    },
+    {
+      "start": 2478.42,
+      "end": 2480.42,
+      "text": "von Video."
+    },
+    {
+      "start": 2480.42,
+      "end": 2482.42,
+      "text": "Genau."
+    },
+    {
+      "start": 2482.42,
+      "end": 2484.42,
+      "text": "Nee, das ist ja spannend. Ja, cool."
+    },
+    {
+      "start": 2484.42,
+      "end": 2486.42,
+      "text": "Ich meine, das ist ja eh etwas, was wahnsinnig in Bewegung ist."
+    },
+    {
+      "start": 2486.42,
+      "end": 2488.42,
+      "text": "Also ich fand diese ganzen Smart Broker,"
+    },
+    {
+      "start": 2488.42,
+      "end": 2490.42,
+      "text": "auch wenn viele sagen, die Jungen verzocken"
+    },
+    {
+      "start": 2490.42,
+      "end": 2492.42,
+      "text": "irgendwie ihr Geld, ich finde das sehr positiv,"
+    },
+    {
+      "start": 2492.42,
+      "end": 2494.42,
+      "text": "auch das, was ihr macht."
+    },
+    {
+      "start": 2494.42,
+      "end": 2496.42,
+      "text": "Die Tatsache, dass man einfach versucht,"
+    },
+    {
+      "start": 2496.42,
+      "end": 2498.42,
+      "text": "Überbildung und eben auch das Anbieten"
+    },
+    {
+      "start": 2498.42,
+      "end": 2500.42,
+      "text": "von kosteneffektiven Dingen,"
+    },
+    {
+      "start": 2500.42,
+      "end": 2502.42,
+      "text": "die Leute an die Börse zu holen."
+    },
+    {
+      "start": 2502.42,
+      "end": 2504.42,
+      "text": "Weil ich glaube, Leute in meinem Alter,"
+    },
+    {
+      "start": 2504.42,
+      "end": 2506.42,
+      "text": "wissen es eigentlich alle, wenn wir uns nicht"
+    },
+    {
+      "start": 2506.42,
+      "end": 2508.42,
+      "text": "ein bisschen selber um unsere finanzielle"
+    },
+    {
+      "start": 2508.42,
+      "end": 2510.42,
+      "text": "Zukunft kümmern, wird es irgendwann ziemlich schwer."
+    },
+    {
+      "start": 2510.42,
+      "end": 2512.42,
+      "text": "Und deswegen finde ich das sehr,"
+    },
+    {
+      "start": 2512.42,
+      "end": 2514.42,
+      "text": "sehr cool, dass ihr da"
+    },
+    {
+      "start": 2514.42,
+      "end": 2516.42,
+      "text": "auf eure Weise mitwirkt."
+    },
+    {
+      "start": 2516.42,
+      "end": 2518.42,
+      "text": "Also finde ich, finde ich eine super Sache."
+    },
+    {
+      "start": 2518.42,
+      "end": 2520.42,
+      "text": "Weiter, Entschuldigung."
+    },
+    {
+      "start": 2520.42,
+      "end": 2522.42,
+      "text": "Vielleicht noch ganz kurz dazu."
+    },
+    {
+      "start": 2522.42,
+      "end": 2524.42,
+      "text": "Klar, wenn wir jetzt noch ein bisschen jünger,"
+    },
+    {
+      "start": 2524.42,
+      "end": 2526.42,
+      "text": "wir waren mit 20, mit 20,"
+    },
+    {
+      "start": 2526.42,
+      "end": 2528.42,
+      "text": "Mitte 20 bis 3, da haben wir natürlich auch"
+    },
+    {
+      "start": 2528.42,
+      "end": 2530.42,
+      "text": "noch ganz anders gehandelt, habe ich ja gesagt,"
+    },
+    {
+      "start": 2530.42,
+      "end": 2532.42,
+      "text": "da will man ja auch mal..."
+    },
+    {
+      "start": 2532.42,
+      "end": 2534.42,
+      "text": "Es gibt ja nicht umsonst aus dem Spruch,"
+    },
+    {
+      "start": 2534.42,
+      "end": 2536.42,
+      "text": "wenn man kein Geld hat, muss man zocken."
+    },
+    {
+      "start": 2536.42,
+      "end": 2538.42,
+      "text": "Wenn man dann Geld hat, dann dementsprechend"
+    },
+    {
+      "start": 2538.42,
+      "end": 2540.42,
+      "text": "natürlich vielleicht nicht mehr."
+    },
+    {
+      "start": 2540.42,
+      "end": 2542.42,
+      "text": "Aber das ändert sich natürlich auch."
+    },
+    {
+      "start": 2542.42,
+      "end": 2544.42,
+      "text": "Ich meine, natürlich macht das Spaß mal"
+    },
+    {
+      "start": 2544.42,
+      "end": 2546.42,
+      "text": "eine Aktie, von der man vorher noch nie"
+    },
+    {
+      "start": 2546.42,
+      "end": 2548.42,
+      "text": "was gehört hat, dann zu kaufen"
+    },
+    {
+      "start": 2548.42,
+      "end": 2550.42,
+      "text": "und die, weil sie nicht verdoppelt"
+    },
+    {
+      "start": 2550.42,
+      "end": 2552.42,
+      "text": "oder verzehnfacht sich, will natürlich"
+    },
+    {
+      "start": 2552.42,
+      "end": 2554.42,
+      "text": "jeder mal irgendwie sowas haben."
+    },
+    {
+      "start": 2554.42,
+      "end": 2556.42,
+      "text": "Nur man muss halt wissen,"
+    },
+    {
+      "start": 2556.42,
+      "end": 2558.42,
+      "text": "wie viel Geld macht man das?"
+    },
+    {
+      "start": 2558.42,
+      "end": 2560.42,
+      "text": "Oder prozentual? Man kann natürlich"
+    },
+    {
+      "start": 2560.42,
+      "end": 2562.42,
+      "text": "Teilbereich seines Vermögens"
+    },
+    {
+      "start": 2562.42,
+      "end": 2564.42,
+      "text": "dann natürlich, sag ich mal,"
+    },
+    {
+      "start": 2564.42,
+      "end": 2566.42,
+      "text": "ein bisschen etwas spekulativere Strategien"
+    },
+    {
+      "start": 2566.42,
+      "end": 2568.42,
+      "text": "fahren und mit dem anderen"
+    },
+    {
+      "start": 2568.42,
+      "end": 2570.42,
+      "text": "natürlich dann eben nicht. Aber klar."
+    },
+    {
+      "start": 2570.42,
+      "end": 2572.42,
+      "text": "Deswegen"
+    },
+    {
+      "start": 2572.42,
+      "end": 2574.42,
+      "text": "ist ja schon klar, dass das"
+    },
+    {
+      "start": 2574.42,
+      "end": 2576.42,
+      "text": "für die jungen Leute auch alles interessant ist."
+    },
+    {
+      "start": 2576.42,
+      "end": 2578.42,
+      "text": "Wenn dann irgendwo mal wie GameStop"
+    },
+    {
+      "start": 2578.42,
+      "end": 2580.42,
+      "text": "sowas plötzlich auftaucht,"
+    },
+    {
+      "start": 2580.42,
+      "end": 2582.42,
+      "text": "da will man natürlich auch dann dabei sein."
+    },
+    {
+      "start": 2582.42,
+      "end": 2584.42,
+      "text": "Es ist einfach viel auch irgendwie"
+    },
+    {
+      "start": 2584.42,
+      "end": 2586.42,
+      "text": "eine soziale Aktion"
+    },
+    {
+      "start": 2586.42,
+      "end": 2588.42,
+      "text": "zu sagen, wir versuchen jetzt"
+    },
+    {
+      "start": 2588.42,
+      "end": 2590.42,
+      "text": "dieses Ding irgendwie zu buschen."
+    },
+    {
+      "start": 2590.42,
+      "end": 2592.42,
+      "text": "Wir wollen die ganzen Hedgefonds rauskriegen."
+    },
+    {
+      "start": 2592.42,
+      "end": 2594.42,
+      "text": "Ich meine, das ginge noch"
+    },
+    {
+      "start": 2594.42,
+      "end": 2596.42,
+      "text": "ich glaube, am Ende des Tages war es nur"
+    },
+    {
+      "start": 2596.42,
+      "end": 2598.42,
+      "text": "ein gigantischer Rock-Pull, ehrlich gesagt."
+    },
+    {
+      "start": 2598.42,
+      "end": 2600.42,
+      "text": "Aber so in der Phase selbst war das halt"
+    },
+    {
+      "start": 2600.42,
+      "end": 2602.42,
+      "text": "schon irgendwie zu sagen, hey, wir tun"
+    },
+    {
+      "start": 2602.42,
+      "end": 2604.42,
+      "text": "irgendwie was, was sozial verantwortlich"
+    },
+    {
+      "start": 2604.42,
+      "end": 2606.42,
+      "text": "ist, auch wenn das vielleicht ein"
+    },
+    {
+      "start": 2606.42,
+      "end": 2608.42,
+      "text": "vorgeschoben ist. Ja, das war ja"
+    },
+    {
+      "start": 2608.42,
+      "end": 2610.42,
+      "text": "lange Zeit nicht. Also es gab ja auch mal"
+    },
+    {
+      "start": 2610.42,
+      "end": 2612.42,
+      "text": "10, weiß ich nicht, 10, 15"
+    },
+    {
+      "start": 2612.42,
+      "end": 2614.42,
+      "text": "Jahre, da hat sich ja keiner in dem Alter"
+    },
+    {
+      "start": 2614.42,
+      "end": 2616.42,
+      "text": "irgendwie über Börse unterhalten."
+    },
+    {
+      "start": 2616.42,
+      "end": 2618.42,
+      "text": "Und ich sage mal, nach dem neuen Markt"
+    },
+    {
+      "start": 2618.42,
+      "end": 2620.42,
+      "text": "haben viele sich die Finger verbrannt"
+    },
+    {
+      "start": 2620.42,
+      "end": 2622.42,
+      "text": "und haben nie mehr eine Aktie angefasst."
+    },
+    {
+      "start": 2622.42,
+      "end": 2624.42,
+      "text": "Vielleicht haben sie Immobilien gekauft,"
+    },
+    {
+      "start": 2624.42,
+      "end": 2626.42,
+      "text": "da haben sie auch alles richtig gemacht"
+    },
+    {
+      "start": 2626.42,
+      "end": 2628.42,
+      "text": "oder wie auch immer. Aber deswegen,"
+    },
+    {
+      "start": 2628.42,
+      "end": 2630.42,
+      "text": "also diese Aktienkultur, das"
+    },
+    {
+      "start": 2630.42,
+      "end": 2632.42,
+      "text": "macht schon Spaß, dass das jetzt"
+    },
+    {
+      "start": 2632.42,
+      "end": 2634.42,
+      "text": "wieder so gekommen ist und auch"
+    },
+    {
+      "start": 2634.42,
+      "end": 2636.42,
+      "text": "in meiner Meinung auch ein bisschen länger"
+    },
+    {
+      "start": 2636.42,
+      "end": 2638.42,
+      "text": "anhält, weil ich sage mal, nach der"
+    },
+    {
+      "start": 2638.42,
+      "end": 2640.42,
+      "text": "dort kommen Blase waren dann die meisten"
+    },
+    {
+      "start": 2640.42,
+      "end": 2642.42,
+      "text": "wirklich weg von der Börse."
+    },
+    {
+      "start": 2642.42,
+      "end": 2644.42,
+      "text": "Ja, das stimmt, da haben wir auch einigen"
+    },
+    {
+      "start": 2644.42,
+      "end": 2646.42,
+      "text": "Leute, das sind eher die Ausnahme,"
+    },
+    {
+      "start": 2646.42,
+      "end": 2648.42,
+      "text": "wir sind schon eher, ich würde sagen,"
+    },
+    {
+      "start": 2648.42,
+      "end": 2650.42,
+      "text": "steht irgendwas zwischen, keine Ahnung,"
+    },
+    {
+      "start": 2650.42,
+      "end": 2652.42,
+      "text": "20 und 35, das ist so das alters"
+    },
+    {
+      "start": 2652.42,
+      "end": 2654.42,
+      "text": "Spektrum, wo sich die meisten"
+    },
+    {
+      "start": 2654.42,
+      "end": 2656.42,
+      "text": "aufhalten, aber natürlich gibt es auch welche,"
+    },
+    {
+      "start": 2656.42,
+      "end": 2658.42,
+      "text": "die haben dort kommen Blase miterlebt"
+    },
+    {
+      "start": 2658.42,
+      "end": 2660.42,
+      "text": "und dann wieder die Mut in Mut zu haben,"
+    },
+    {
+      "start": 2660.42,
+      "end": 2662.42,
+      "text": "nachdem man sich gerade die Finger verbrannt hat,"
+    },
+    {
+      "start": 2662.42,
+      "end": 2664.42,
+      "text": "wieder in die Börse zu kommen, das muss man"
+    },
+    {
+      "start": 2664.42,
+      "end": 2666.42,
+      "text": "auch erst mal machen, also von daher"
+    },
+    {
+      "start": 2666.42,
+      "end": 2668.42,
+      "text": "Resilienz und Time in the Market"
+    },
+    {
+      "start": 2668.42,
+      "end": 2670.42,
+      "text": "Beats Timing oder zumindest"
+    },
+    {
+      "start": 2670.42,
+      "end": 2672.42,
+      "text": "sagen, dass die Experten."
+    },
+    {
+      "start": 2672.42,
+      "end": 2674.42,
+      "text": "Wir machen in der Community Frage, ich habe"
+    },
+    {
+      "start": 2674.42,
+      "end": 2676.42,
+      "text": "sie etwas umformuliert, weil der Rot-Text"
+    },
+    {
+      "start": 2676.42,
+      "end": 2678.42,
+      "text": "von dem Kollegen von Sir Karl Heinz sehr"
+    },
+    {
+      "start": 2678.42,
+      "end": 2680.42,
+      "text": "krude war, und zwar"
+    },
+    {
+      "start": 2680.42,
+      "end": 2682.42,
+      "text": "Optionen, was tut"
+    },
+    {
+      "start": 2682.42,
+      "end": 2684.42,
+      "text": "mehr wie die Emittenten oder die Griechen?"
+    },
+    {
+      "start": 2684.42,
+      "end": 2686.42,
+      "text": "Wisst ihr, wenn ich von dir"
+    },
+    {
+      "start": 2686.42,
+      "end": 2688.42,
+      "text": "das habe ich gelesen, also den"
+    },
+    {
+      "start": 2688.42,
+      "end": 2690.42,
+      "text": "Urton, wenn er mit Griechen,"
+    },
+    {
+      "start": 2690.42,
+      "end": 2692.42,
+      "text": "wenn er die Wohler meint,"
+    },
+    {
+      "start": 2692.42,
+      "end": 2694.42,
+      "text": "dann bin ich bei den Griechen."
+    },
+    {
+      "start": 2694.42,
+      "end": 2696.42,
+      "text": "Und die Täter?"
+    },
+    {
+      "start": 2696.42,
+      "end": 2698.42,
+      "text": "Wie heißen sie denn alle? Täter,"
+    },
+    {
+      "start": 2698.42,
+      "end": 2700.42,
+      "text": "Wohler, ist das nicht die Täter?"
+    },
+    {
+      "start": 2700.42,
+      "end": 2702.42,
+      "text": "Gamma, Weger und so weiter,"
+    },
+    {
+      "start": 2702.42,
+      "end": 2704.42,
+      "text": "muss man natürlich alles kennen."
+    },
+    {
+      "start": 2704.42,
+      "end": 2706.42,
+      "text": "Delta? Ja, aber"
+    },
+    {
+      "start": 2706.42,
+      "end": 2708.42,
+      "text": "wenn es"
+    },
+    {
+      "start": 2708.42,
+      "end": 2710.42,
+      "text": "wirklich mal, also ich sage mal,"
+    },
+    {
+      "start": 2710.42,
+      "end": 2712.42,
+      "text": "es reicht schon"
+    },
+    {
+      "start": 2712.42,
+      "end": 2714.42,
+      "text": "ein hoher Wohler-Spike,"
+    },
+    {
+      "start": 2714.42,
+      "end": 2716.42,
+      "text": "gerade bei Optionen, ist das natürlich"
+    },
+    {
+      "start": 2716.42,
+      "end": 2718.42,
+      "text": "dann auch gefährlich, wenn ich auf der"
+    },
+    {
+      "start": 2718.42,
+      "end": 2720.42,
+      "text": "falschen Seite bin. Und dann"
+    },
+    {
+      "start": 2720.42,
+      "end": 2722.42,
+      "text": "kann die Wohler schon sehr viel anrichten."
+    },
+    {
+      "start": 2722.42,
+      "end": 2724.42,
+      "text": "Da reicht"
+    },
+    {
+      "start": 2724.42,
+      "end": 2726.42,
+      "text": "ein Tag schon aus, da bringt"
+    },
+    {
+      "start": 2726.42,
+      "end": 2728.42,
+      "text": "mir das auch nichts, wenn das am nächsten Tag wieder alles vorbei ist, wenn meine"
+    },
+    {
+      "start": 2728.42,
+      "end": 2730.42,
+      "text": "Positionen dann alle geschlossen sind."
+    },
+    {
+      "start": 2730.42,
+      "end": 2732.42,
+      "text": "Deswegen, also"
+    },
+    {
+      "start": 2732.42,
+      "end": 2734.42,
+      "text": "bei den Griechen, also hauptspeziell"
+    },
+    {
+      "start": 2734.42,
+      "end": 2736.42,
+      "text": "jetzt Wohler, ist schon mit"
+    },
+    {
+      "start": 2736.42,
+      "end": 2738.42,
+      "text": "ein sehr großer Faktor, den man im Auge haben muss."
+    },
+    {
+      "start": 2738.42,
+      "end": 2740.42,
+      "text": "Alles klar, also die"
+    },
+    {
+      "start": 2740.42,
+      "end": 2742.42,
+      "text": "Griechen ist die Antwort, das hatte ich mir"
+    },
+    {
+      "start": 2742.42,
+      "end": 2744.42,
+      "text": "von schon fast gedacht, das ist bei uns"
+    },
+    {
+      "start": 2744.42,
+      "end": 2746.42,
+      "text": "auch meistens dann so eine Frage,"
+    },
+    {
+      "start": 2746.42,
+      "end": 2748.42,
+      "text": "die jetzt auf das Foto anspielt, was"
+    },
+    {
+      "start": 2748.42,
+      "end": 2750.42,
+      "text": "ich im Untergepostet habe, um die"
+    },
+    {
+      "start": 2750.42,
+      "end": 2752.42,
+      "text": "König die Fragen einzusammeln."
+    },
+    {
+      "start": 2752.42,
+      "end": 2754.42,
+      "text": "Warum habt ihr zu zweit nur ein Handy?"
+    },
+    {
+      "start": 2754.42,
+      "end": 2756.42,
+      "text": "Ja, das ist"
+    },
+    {
+      "start": 2756.42,
+      "end": 2758.42,
+      "text": "auf das Foto, was du gepostet hast, wahrscheinlich bezogen."
+    },
+    {
+      "start": 2758.42,
+      "end": 2760.42,
+      "text": "Genau, richtig."
+    },
+    {
+      "start": 2760.42,
+      "end": 2762.42,
+      "text": "Die trainen immer gleichzeitig"
+    },
+    {
+      "start": 2762.42,
+      "end": 2764.42,
+      "text": "mit einem Handy."
+    },
+    {
+      "start": 2764.42,
+      "end": 2766.42,
+      "text": "Sehr gut, dann ist die nächste"
+    },
+    {
+      "start": 2766.42,
+      "end": 2768.42,
+      "text": "Frage auch, Apple, wahrscheinlich"
+    },
+    {
+      "start": 2768.42,
+      "end": 2770.42,
+      "text": "dann, also vielleicht, dass das ein ganz guter Hinweis ist,"
+    },
+    {
+      "start": 2770.42,
+      "end": 2772.42,
+      "text": "dass man Apple Aktien gerade kaufen muss,"
+    },
+    {
+      "start": 2772.42,
+      "end": 2774.42,
+      "text": "macht ihr Sport oder flext ihr mit der Apple Watch Ultra"
+    },
+    {
+      "start": 2774.42,
+      "end": 2776.42,
+      "text": "nur?"
+    },
+    {
+      "start": 2776.42,
+      "end": 2778.42,
+      "text": "Erstmal muss man das korrigieren, weil"
+    },
+    {
+      "start": 2778.42,
+      "end": 2780.42,
+      "text": "es gar nicht die Ultra ist, sondern"
+    },
+    {
+      "start": 2780.42,
+      "end": 2782.42,
+      "text": "eine ganz normale."
+    },
+    {
+      "start": 2782.42,
+      "end": 2784.42,
+      "text": "Ja, natürlich"
+    },
+    {
+      "start": 2784.42,
+      "end": 2786.42,
+      "text": "ist das interessant, wenn man Sport treibt,"
+    },
+    {
+      "start": 2786.42,
+      "end": 2788.42,
+      "text": "machen wir ja auch,"
+    },
+    {
+      "start": 2788.42,
+      "end": 2790.42,
+      "text": "Christian hat ja auch gesagt, dass wir früher"
+    },
+    {
+      "start": 2790.42,
+      "end": 2792.42,
+      "text": "auch ewig Handball gespielt haben,"
+    },
+    {
+      "start": 2792.42,
+      "end": 2794.42,
+      "text": "ist so eine Uhr natürlich ganz spannend."
+    },
+    {
+      "start": 2794.42,
+      "end": 2796.42,
+      "text": "Nein, aber"
+    },
+    {
+      "start": 2796.42,
+      "end": 2798.42,
+      "text": "wo du beim Thema Apple jetzt bist"
+    },
+    {
+      "start": 2798.42,
+      "end": 2800.42,
+      "text": "oder das angesprochen hast,"
+    },
+    {
+      "start": 2800.42,
+      "end": 2802.42,
+      "text": "ich finde zum Beispiel, wenn man Apple"
+    },
+    {
+      "start": 2802.42,
+      "end": 2804.42,
+      "text": "Produkte mag"
+    },
+    {
+      "start": 2804.42,
+      "end": 2806.42,
+      "text": "oder dieselbe auch besitzt,"
+    },
+    {
+      "start": 2806.42,
+      "end": 2808.42,
+      "text": "dann sollte man auch Apple Aktien im"
+    },
+    {
+      "start": 2808.42,
+      "end": 2810.42,
+      "text": "Depot haben."
+    },
+    {
+      "start": 2810.42,
+      "end": 2812.42,
+      "text": "Und das sage ich auch immer vielen,"
+    },
+    {
+      "start": 2812.42,
+      "end": 2814.42,
+      "text": "wenn man sich gar nicht trauen, Aktien zu kaufen,"
+    },
+    {
+      "start": 2814.42,
+      "end": 2816.42,
+      "text": "sage ich einfach ja, guck mal,"
+    },
+    {
+      "start": 2816.42,
+      "end": 2818.42,
+      "text": "was sind die Gegenstände, die so"
+    },
+    {
+      "start": 2818.42,
+      "end": 2820.42,
+      "text": "im Alltag benutzt?"
+    },
+    {
+      "start": 2820.42,
+      "end": 2822.42,
+      "text": "Oder was sind die Firmen,"
+    },
+    {
+      "start": 2822.42,
+      "end": 2824.42,
+      "text": "wo jeder von spricht,"
+    },
+    {
+      "start": 2824.42,
+      "end": 2826.42,
+      "text": "die einfach die größten Firmen der Welt sind,"
+    },
+    {
+      "start": 2826.42,
+      "end": 2828.42,
+      "text": "sei es jetzt eine Apple,"
+    },
+    {
+      "start": 2828.42,
+      "end": 2830.42,
+      "text": "Microsoft, Amazon und so weiter,"
+    },
+    {
+      "start": 2830.42,
+      "end": 2832.42,
+      "text": "da sollte man schon"
+    },
+    {
+      "start": 2832.42,
+      "end": 2834.42,
+      "text": "ein paar Aktien von dem Depot haben."
+    },
+    {
+      "start": 2834.42,
+      "end": 2836.42,
+      "text": "Und so mache ich das genauso."
+    },
+    {
+      "start": 2836.42,
+      "end": 2838.42,
+      "text": "Ich bin auch Apple-Fan"
+    },
+    {
+      "start": 2838.42,
+      "end": 2840.42,
+      "text": "und deswegen habe ich auch schon seit"
+    },
+    {
+      "start": 2840.42,
+      "end": 2842.42,
+      "text": "Ewigkeiten Apple-Aktien."
+    },
+    {
+      "start": 2842.42,
+      "end": 2844.42,
+      "text": "Ja, also jetzt Dividendenaristokrat,"
+    },
+    {
+      "start": 2844.42,
+      "end": 2846.42,
+      "text": "obwohl so viele Dividenden zahlen die gar nicht."
+    },
+    {
+      "start": 2846.42,
+      "end": 2848.42,
+      "text": "Nein, aber"
+    },
+    {
+      "start": 2848.42,
+      "end": 2850.42,
+      "text": "finde ich, ist ein sehr, sehr gutes"
+    },
+    {
+      "start": 2850.42,
+      "end": 2852.42,
+      "text": "Thema, weil tatsächlich ist es ja"
+    },
+    {
+      "start": 2852.42,
+      "end": 2854.42,
+      "text": "häufig so, dass ganz viele Leute"
+    },
+    {
+      "start": 2854.42,
+      "end": 2856.42,
+      "text": "jeden Tag ihr Geld für Starbucks"
+    },
+    {
+      "start": 2856.42,
+      "end": 2858.42,
+      "text": "Kaffee ausgeben, aber eigentlich"
+    },
+    {
+      "start": 2858.42,
+      "end": 2860.42,
+      "text": "vielleicht mal ein Euro in Starbucks-Aktien investieren können"
+    },
+    {
+      "start": 2860.42,
+      "end": 2862.42,
+      "text": "stattdessen, oder zumindest das K-Spec"
+    },
+    {
+      "start": 2862.42,
+      "end": 2864.42,
+      "text": "davon. Ich persönlich auch"
+    },
+    {
+      "start": 2864.42,
+      "end": 2866.42,
+      "text": "Apple-Nutzer-Apple-Aktien habe ich"
+    },
+    {
+      "start": 2866.42,
+      "end": 2868.42,
+      "text": "tatsächlich keine mehr,"
+    },
+    {
+      "start": 2868.42,
+      "end": 2870.42,
+      "text": "weil die mir aktuell etwas zu heiß geworden sind."
+    },
+    {
+      "start": 2870.42,
+      "end": 2872.42,
+      "text": "Das ist so meine eigene Einschätzung dazu."
+    },
+    {
+      "start": 2872.42,
+      "end": 2874.42,
+      "text": "Aber ich kann die Analyse gut nachvollziehen."
+    },
+    {
+      "start": 2874.42,
+      "end": 2876.42,
+      "text": "Also das finde ich ein sehr, sehr gutes"
+    },
+    {
+      "start": 2876.42,
+      "end": 2878.42,
+      "text": "Learning für die Kollegen."
+    },
+    {
+      "start": 2878.42,
+      "end": 2880.42,
+      "text": "Was haben wir denn noch?"
+    },
+    {
+      "start": 2886.42,
+      "end": 2888.42,
+      "text": "Das ist eine spannende Frage."
+    },
+    {
+      "start": 2888.42,
+      "end": 2890.42,
+      "text": "Wie viel Prozent von eurem Kunden verdienen netto Geld"
+    },
+    {
+      "start": 2890.42,
+      "end": 2892.42,
+      "text": "mittelfristig?"
+    },
+    {
+      "start": 2892.42,
+      "end": 2894.42,
+      "text": "Und wie viele verlieren eher Geld?"
+    },
+    {
+      "start": 2894.42,
+      "end": 2896.42,
+      "text": "Ja, da weiß ich jetzt auch leider"
+    },
+    {
+      "start": 2896.42,
+      "end": 2898.42,
+      "text": "keine genaue Zahl, aber ich weiß es."
+    },
+    {
+      "start": 2898.42,
+      "end": 2900.42,
+      "text": "Ich kann auf jeden Fall mit großer Sicherheit sagen,"
+    },
+    {
+      "start": 2900.42,
+      "end": 2902.42,
+      "text": "dass ein Großteil unserer Kunden"
+    },
+    {
+      "start": 2902.42,
+      "end": 2904.42,
+      "text": "wirklich erfolgreich sind, weil"
+    },
+    {
+      "start": 2906.42,
+      "end": 2908.42,
+      "text": "natürlich auch viele Kunden"
+    },
+    {
+      "start": 2908.42,
+      "end": 2910.42,
+      "text": "von uns auch konservativ handeln."
+    },
+    {
+      "start": 2910.42,
+      "end": 2912.42,
+      "text": "Also wir haben ja nicht nur"
+    },
+    {
+      "start": 2912.42,
+      "end": 2914.42,
+      "text": "Date-Trader oder nicht nur irgendwelche Zocker,"
+    },
+    {
+      "start": 2914.42,
+      "end": 2916.42,
+      "text": "wie es vielleicht bei irgendwelchen CFD-Broken"
+    },
+    {
+      "start": 2916.42,
+      "end": 2918.42,
+      "text": "der Fall ist. Da gibt es ja nicht umsonst"
+    },
+    {
+      "start": 2918.42,
+      "end": 2920.42,
+      "text": "die ganzen Statistiken, wo die zu verpflichtet sind,"
+    },
+    {
+      "start": 2920.42,
+      "end": 2922.42,
+      "text": "das auszuweisen, so ungefähr 80 Prozent"
+    },
+    {
+      "start": 2922.42,
+      "end": 2924.42,
+      "text": "aller unserer Kunden verlieren Geld"
+    },
+    {
+      "start": 2924.42,
+      "end": 2926.42,
+      "text": "mittelfristig."
+    },
+    {
+      "start": 2926.42,
+      "end": 2928.42,
+      "text": "Das müssen die veröffentlichen"
+    },
+    {
+      "start": 2928.42,
+      "end": 2930.42,
+      "text": "und die Zahlen stimmen dann auch."
+    },
+    {
+      "start": 2930.42,
+      "end": 2932.42,
+      "text": "Da sieht man halt auch, wie schwer es ist,"
+    },
+    {
+      "start": 2932.42,
+      "end": 2934.42,
+      "text": "wirklich da mit Zocken"
+    },
+    {
+      "start": 2934.42,
+      "end": 2936.42,
+      "text": "Geld zu verdienen."
+    },
+    {
+      "start": 2936.42,
+      "end": 2938.42,
+      "text": "Bei uns gibt es natürlich Kunden,"
+    },
+    {
+      "start": 2938.42,
+      "end": 2940.42,
+      "text": "die haben ja einen Dividendepot."
+    },
+    {
+      "start": 2940.42,
+      "end": 2942.42,
+      "text": "Die haben die Aktien liegen"
+    },
+    {
+      "start": 2942.42,
+      "end": 2944.42,
+      "text": "und handeln gar nicht."
+    },
+    {
+      "start": 2944.42,
+      "end": 2946.42,
+      "text": "Und ja, guckt man sich mal die letzten 15"
+    },
+    {
+      "start": 2946.42,
+      "end": 2948.42,
+      "text": "Jahre an, was mit den Börsen passiert ist,"
+    },
+    {
+      "start": 2948.42,
+      "end": 2950.42,
+      "text": "da ist es ja nur nach oben gegangen."
+    },
+    {
+      "start": 2950.42,
+      "end": 2952.42,
+      "text": "Also das Jahr"
+    },
+    {
+      "start": 2952.42,
+      "end": 2954.42,
+      "text": "2022 war mein schlechteres Jahr,"
+    },
+    {
+      "start": 2954.42,
+      "end": 2956.42,
+      "text": "wo der S&P"
+    },
+    {
+      "start": 2956.42,
+      "end": 2958.42,
+      "text": "25 Prozent verloren hat."
+    },
+    {
+      "start": 2958.42,
+      "end": 2960.42,
+      "text": "Aber wenn man das jetzt mal ausblendet,"
+    },
+    {
+      "start": 2960.42,
+      "end": 2962.42,
+      "text": "dann gibt es glaube ich sehr viele"
+    },
+    {
+      "start": 2962.42,
+      "end": 2964.42,
+      "text": "auch jüngere Leute,"
+    },
+    {
+      "start": 2964.42,
+      "end": 2966.42,
+      "text": "die kennen nur steigende Kurse."
+    },
+    {
+      "start": 2966.42,
+      "end": 2968.42,
+      "text": "Daher"
+    },
+    {
+      "start": 2968.42,
+      "end": 2970.42,
+      "text": "sind auch sehr viele Kunden"
+    },
+    {
+      "start": 2970.42,
+      "end": 2972.42,
+      "text": "oder ein Großteil unserer Kunden erfolgreich."
+    },
+    {
+      "start": 2972.42,
+      "end": 2974.42,
+      "text": "Okay."
+    },
+    {
+      "start": 2974.42,
+      "end": 2976.42,
+      "text": "Das ist ja schon schwierig."
+    },
+    {
+      "start": 2976.42,
+      "end": 2978.42,
+      "text": "Wenn ich jetzt ein reines Aktien-Depot hab,"
+    },
+    {
+      "start": 2978.42,
+      "end": 2980.42,
+      "text": "damit Geld zu verlieren,"
+    },
+    {
+      "start": 2980.42,
+      "end": 2982.42,
+      "text": "wenn die ganzen letzten Jahre"
+    },
+    {
+      "start": 2982.42,
+      "end": 2984.42,
+      "text": "die Börse nur gestiegen ist."
+    },
+    {
+      "start": 2984.42,
+      "end": 2986.42,
+      "text": "Wenn ich jetzt rein nur Optionen"
+    },
+    {
+      "start": 2986.42,
+      "end": 2988.42,
+      "text": "oder Optionenscheine oder sowas handle,"
+    },
+    {
+      "start": 2988.42,
+      "end": 2990.42,
+      "text": "sonst keine Aktien-Depot,"
+    },
+    {
+      "start": 2990.42,
+      "end": 2992.42,
+      "text": "dann sieht das natürlich anders aus."
+    },
+    {
+      "start": 2992.42,
+      "end": 2994.42,
+      "text": "Aber über großen"
+    },
+    {
+      "start": 2994.42,
+      "end": 2996.42,
+      "text": "wenn wir alle Kunden nehmen,"
+    },
+    {
+      "start": 2996.42,
+      "end": 2998.42,
+      "text": "haben halt wirklich die meisten"
+    },
+    {
+      "start": 2998.42,
+      "end": 3000.42,
+      "text": "sind Aktienhändler"
+    },
+    {
+      "start": 3000.42,
+      "end": 3002.42,
+      "text": "oder auch Optionshändler,"
+    },
+    {
+      "start": 3002.42,
+      "end": 3004.42,
+      "text": "und davon handeln viele auch stillhalter Geschäfte."
+    },
+    {
+      "start": 3004.42,
+      "end": 3006.42,
+      "text": "Das macht da natürlich Sinn."
+    },
+    {
+      "start": 3006.42,
+      "end": 3008.42,
+      "text": "Es gibt ja natürlich ein paar Beispiele."
+    },
+    {
+      "start": 3008.42,
+      "end": 3010.42,
+      "text": "Also ich meine, wir haben ja bei uns"
+    },
+    {
+      "start": 3010.42,
+      "end": 3012.42,
+      "text": "unter so ein paar Themen,"
+    },
+    {
+      "start": 3012.42,
+      "end": 3014.42,
+      "text": "unsere Stahlbande zum Beispiel,"
+    },
+    {
+      "start": 3014.42,
+      "end": 3016.42,
+      "text": "die hatten ja nicht viel Geld verdient,"
+    },
+    {
+      "start": 3016.42,
+      "end": 3018.42,
+      "text": "außer die, die vielleicht auch ein bisschen"
+    },
+    {
+      "start": 3018.42,
+      "end": 3020.42,
+      "text": "in Defense investiert waren,"
+    },
+    {
+      "start": 3020.42,
+      "end": 3022.42,
+      "text": "der Warterkwetsch."
+    },
+    {
+      "start": 3022.42,
+      "end": 3024.42,
+      "text": "Da warten einige immer noch drauf."
+    },
+    {
+      "start": 3024.42,
+      "end": 3026.42,
+      "text": "Ich wäre zweistellig."
+    },
+    {
+      "start": 3026.42,
+      "end": 3028.42,
+      "text": "Das sind so die Themen."
+    },
+    {
+      "start": 3028.42,
+      "end": 3030.42,
+      "text": "Aber im Großen und Ganzen, klar,"
+    },
+    {
+      "start": 3030.42,
+      "end": 3032.42,
+      "text": "der die letzten paar Jahre seit Covid"
+    },
+    {
+      "start": 3032.42,
+      "end": 3034.42,
+      "text": "oder auch davor, Long of Tech"
+    },
+    {
+      "start": 3034.42,
+      "end": 3036.42,
+      "text": "ist gerne auch zweifach oder dreifach gehebelt."
+    },
+    {
+      "start": 3036.42,
+      "end": 3038.42,
+      "text": "Und auch Barfuß oder Lachschuhe,"
+    },
+    {
+      "start": 3038.42,
+      "end": 3040.42,
+      "text": "aber im Moment sieht es eher nach Lachschuhen aus."
+    },
+    {
+      "start": 3040.42,
+      "end": 3042.42,
+      "text": "Genau, das hat schon Spaß gemacht"
+    },
+    {
+      "start": 3042.42,
+      "end": 3044.42,
+      "text": "und macht ja immer noch Spaß."
+    },
+    {
+      "start": 3044.42,
+      "end": 3046.42,
+      "text": "Also wenn man jetzt denkt in diesem Jahr,"
+    },
+    {
+      "start": 3046.42,
+      "end": 3048.42,
+      "text": "da gab es ja auch quasi ein bisschen"
+    },
+    {
+      "start": 3048.42,
+      "end": 3050.42,
+      "text": "holprig die ersten Tage oder so,"
+    },
+    {
+      "start": 3050.42,
+      "end": 3052.42,
+      "text": "aber jetzt ging ja auch wieder der Turbo hoch,"
+    },
+    {
+      "start": 3052.42,
+      "end": 3054.42,
+      "text": "jetzt passend zur heutigen Amtseinführung von Trump."
+    },
+    {
+      "start": 3054.42,
+      "end": 3056.42,
+      "text": "Aber das wird sich jetzt zum Beispiel"
+    },
+    {
+      "start": 3056.42,
+      "end": 3058.42,
+      "text": "natürlich auch in den nächsten Tagen entscheiden."
+    },
+    {
+      "start": 3058.42,
+      "end": 3060.42,
+      "text": "Welche Gesetze werden von ihm unterschrieben"
+    },
+    {
+      "start": 3060.42,
+      "end": 3062.42,
+      "text": "oder welche Decrete unterzeichnet."
+    },
+    {
+      "start": 3062.42,
+      "end": 3064.42,
+      "text": "Wie geht das mit den Importzöllen"
+    },
+    {
+      "start": 3064.42,
+      "end": 3066.42,
+      "text": "weiter?"
+    },
+    {
+      "start": 3066.42,
+      "end": 3068.42,
+      "text": "Belastet das die EU oder nicht?"
+    },
+    {
+      "start": 3068.42,
+      "end": 3070.42,
+      "text": "Darauf muss man natürlich auch schauen"
+    },
+    {
+      "start": 3070.42,
+      "end": 3072.42,
+      "text": "und dann gegebenenfalls vielleicht mal"
+    },
+    {
+      "start": 3072.42,
+      "end": 3074.42,
+      "text": "eine Geprohung wie Umschichten."
+    },
+    {
+      "start": 3074.42,
+      "end": 3076.42,
+      "text": "Ja, ich glaube auch, das wird spannend."
+    },
+    {
+      "start": 3076.42,
+      "end": 3078.42,
+      "text": "Heute ist Stichtag,"
+    },
+    {
+      "start": 3078.42,
+      "end": 3080.42,
+      "text": "vielleicht heute Morgen,"
+    },
+    {
+      "start": 3080.42,
+      "end": 3082.42,
+      "text": "das werden jetzt die nächsten Wochen sehr spannend."
+    },
+    {
+      "start": 3082.42,
+      "end": 3084.42,
+      "text": "Womit ich auch zur letzten Frage komme,"
+    },
+    {
+      "start": 3084.42,
+      "end": 3086.42,
+      "text": "die wir jetzt aktuell in unseren Gästen stellen,"
+    },
+    {
+      "start": 3086.42,
+      "end": 3088.42,
+      "text": "weil einfach weil es Jahresanfang ist."
+    },
+    {
+      "start": 3088.42,
+      "end": 3090.42,
+      "text": "Was sind denn eure beiden Tipps?"
+    },
+    {
+      "start": 3090.42,
+      "end": 3092.42,
+      "text": "Wo seht ihr die Hauptindizies"
+    },
+    {
+      "start": 3092.42,
+      "end": 3094.42,
+      "text": "seit ihr Eheberisch, seit ihr Bullisch?"
+    },
+    {
+      "start": 3094.42,
+      "end": 3096.42,
+      "text": "Wie schließt das Jahr 2025?"
+    },
+    {
+      "start": 3096.42,
+      "end": 3100.5,
+      "text": "Da habe ich mich noch nie zugeäußert,"
+    },
+    {
+      "start": 3100.5,
+      "end": 3102.5,
+      "text": "weil auch 90 Prozent aller"
+    },
+    {
+      "start": 3102.5,
+      "end": 3104.5,
+      "text": "Analysten und so weiter"
+    },
+    {
+      "start": 3104.5,
+      "end": 3106.5,
+      "text": "so immer falsch liegen."
+    },
+    {
+      "start": 3106.5,
+      "end": 3108.5,
+      "text": "Das kann man auch gar nicht beantworten,"
+    },
+    {
+      "start": 3108.5,
+      "end": 3110.5,
+      "text": "meiner Meinung nach,"
+    },
+    {
+      "start": 3110.5,
+      "end": 3112.5,
+      "text": "weil es kommt immer irgendein Ereignis,"
+    },
+    {
+      "start": 3112.5,
+      "end": 3114.5,
+      "text": "die dann irgendwo"
+    },
+    {
+      "start": 3114.5,
+      "end": 3116.5,
+      "text": "die Märkte beeinflussen."
+    },
+    {
+      "start": 3116.5,
+      "end": 3118.5,
+      "text": "Ich meine,"
+    },
+    {
+      "start": 3118.5,
+      "end": 3120.5,
+      "text": "es haben ja auch seit 20 Jahren,"
+    },
+    {
+      "start": 3120.5,
+      "end": 3122.5,
+      "text": "schreiben ja gewisse Leute immer,"
+    },
+    {
+      "start": 3122.5,
+      "end": 3124.5,
+      "text": "dass der Crash kommt, der Crash kommt,"
+    },
+    {
+      "start": 3124.5,
+      "end": 3126.5,
+      "text": "und dann kam irgendwie Corona,"
+    },
+    {
+      "start": 3126.5,
+      "end": 3128.5,
+      "text": "und dann haben sie gesagt, ja, habe ich doch gesagt,"
+    },
+    {
+      "start": 3128.5,
+      "end": 3130.5,
+      "text": "wobei das ganze andere"
+    },
+    {
+      "start": 3130.5,
+      "end": 3132.5,
+      "text": "Auswirkungen hatte,"
+    },
+    {
+      "start": 3132.5,
+      "end": 3134.5,
+      "text": "die vorher sagen, ganz anders waren."
+    },
+    {
+      "start": 3134.5,
+      "end": 3136.5,
+      "text": "Deswegen, ob der jetzt höher steht"
+    },
+    {
+      "start": 3136.5,
+      "end": 3138.5,
+      "text": "oder niedriger,"
+    },
+    {
+      "start": 3138.5,
+      "end": 3140.5,
+      "text": "endefekt,"
+    },
+    {
+      "start": 3140.5,
+      "end": 3142.5,
+      "text": "will ich mich nicht festlegen,"
+    },
+    {
+      "start": 3142.5,
+      "end": 3144.5,
+      "text": "werde ich auch nicht,"
+    },
+    {
+      "start": 3144.5,
+      "end": 3146.5,
+      "text": "und kann man, glaube ich, auch gar nicht."
+    },
+    {
+      "start": 3146.5,
+      "end": 3148.5,
+      "text": "Also keine Jahresendprognose?"
+    },
+    {
+      "start": 3148.5,
+      "end": 3150.5,
+      "text": "Ja, ist bei mir genauso eigentlich,"
+    },
+    {
+      "start": 3150.5,
+      "end": 3152.5,
+      "text": "auch keine Prognose abgeben,"
+    },
+    {
+      "start": 3152.5,
+      "end": 3154.5,
+      "text": "weil da kann man nur falsch liegen,"
+    },
+    {
+      "start": 3154.5,
+      "end": 3156.5,
+      "text": "und das macht auch gar keinen Sinn."
+    },
+    {
+      "start": 3156.5,
+      "end": 3158.5,
+      "text": "Also es ist eigentlich auch nicht seriös,"
+    },
+    {
+      "start": 3158.5,
+      "end": 3160.5,
+      "text": "weil natürlich kann man anhand von"
+    },
+    {
+      "start": 3160.5,
+      "end": 3162.5,
+      "text": "Chartechnik sagen, ja, so lange der Dach"
+    },
+    {
+      "start": 3162.5,
+      "end": 3164.5,
+      "text": "jetzt hier, keine Ahnung, oberhalb der"
+    },
+    {
+      "start": 3164.5,
+      "end": 3166.5,
+      "text": "zweiter Tage Linie ist"
+    },
+    {
+      "start": 3166.5,
+      "end": 3168.5,
+      "text": "und nicht unter, keine Ahnung,"
+    },
+    {
+      "start": 3168.5,
+      "end": 3170.5,
+      "text": "19.000 Feld"
+    },
+    {
+      "start": 3170.5,
+      "end": 3172.5,
+      "text": "wird auch um die 20.000"
+    },
+    {
+      "start": 3172.5,
+      "end": 3174.5,
+      "text": "wieder schließen,"
+    },
+    {
+      "start": 3174.5,
+      "end": 3176.5,
+      "text": "aber bei 21.000 sind wir jetzt schon fast."
+    },
+    {
+      "start": 3176.5,
+      "end": 3178.5,
+      "text": "Aber das ist immer,"
+    },
+    {
+      "start": 3178.5,
+      "end": 3180.5,
+      "text": "also wirklich, da kann"
+    },
+    {
+      "start": 3180.5,
+      "end": 3182.5,
+      "text": "morgen, kann der Trump irgendwas machen"
+    },
+    {
+      "start": 3182.5,
+      "end": 3184.5,
+      "text": "oder der Putin, oder wer auch immer."
+    },
+    {
+      "start": 3184.5,
+      "end": 3186.5,
+      "text": "Virus oder sonstwas, und dann geht es."
+    },
+    {
+      "start": 3186.5,
+      "end": 3188.5,
+      "text": "Ja, genau, da nutzen die Prognose nichts."
+    },
+    {
+      "start": 3188.5,
+      "end": 3190.5,
+      "text": "Das ist also eigentlich Quatsch."
+    },
+    {
+      "start": 3190.5,
+      "end": 3192.5,
+      "text": "Sowohl davon ausgeht es,"
+    },
+    {
+      "start": 3192.5,
+      "end": 3194.5,
+      "text": "dass jetzt die ganze, ich sag mal,"
+    },
+    {
+      "start": 3194.5,
+      "end": 3196.5,
+      "text": "Tech-Aktien, deswegen bin ich"
+    },
+    {
+      "start": 3196.5,
+      "end": 3198.5,
+      "text": "auch so Nestec-Fan eigentlich,"
+    },
+    {
+      "start": 3198.5,
+      "end": 3200.5,
+      "text": "dass diese Entwicklung ja weitergehen wird."
+    },
+    {
+      "start": 3200.5,
+      "end": 3202.5,
+      "text": "Das wird jetzt nicht morgen zu Ende sein."
+    },
+    {
+      "start": 3202.5,
+      "end": 3204.5,
+      "text": "Also ich sag mal die ganzen KI-Systeme,"
+    },
+    {
+      "start": 3204.5,
+      "end": 3206.5,
+      "text": "die Quantencomputer, ja und so weiter."
+    },
+    {
+      "start": 3206.5,
+      "end": 3208.5,
+      "text": "Das wird ja weitergehen."
+    },
+    {
+      "start": 3208.5,
+      "end": 3210.5,
+      "text": "Das wird nicht morgen irgendjemand sagen,"
+    },
+    {
+      "start": 3210.5,
+      "end": 3212.5,
+      "text": "wir machen jetzt Feierabend"
+    },
+    {
+      "start": 3212.5,
+      "end": 3214.5,
+      "text": "und da geht nicht mehr weiter."
+    },
+    {
+      "start": 3214.5,
+      "end": 3216.5,
+      "text": "Ob bis die Börse das jetzt noch die nächsten"
+    },
+    {
+      "start": 3216.5,
+      "end": 3218.5,
+      "text": "fünf bis zehn Jahre genauso mitspielt,"
+    },
+    {
+      "start": 3218.5,
+      "end": 3220.5,
+      "text": "das weiß ich nicht."
+    },
+    {
+      "start": 3220.5,
+      "end": 3222.5,
+      "text": "Aber man muss halt am Ball bleiben, beobachten,"
+    },
+    {
+      "start": 3222.5,
+      "end": 3224.5,
+      "text": "was passiert."
+    },
+    {
+      "start": 3224.5,
+      "end": 3226.5,
+      "text": "Und das finde ich ja das Spannende"
+    },
+    {
+      "start": 3226.5,
+      "end": 3228.5,
+      "text": "an der Börse, dass man halt"
+    },
+    {
+      "start": 3228.5,
+      "end": 3230.5,
+      "text": "egal, was in der Wirtschaft oder generell"
+    },
+    {
+      "start": 3230.5,
+      "end": 3232.5,
+      "text": "überall irgendwo, kann was passieren"
+    },
+    {
+      "start": 3232.5,
+      "end": 3234.5,
+      "text": "und ich kann sofort reagieren."
+    },
+    {
+      "start": 3234.5,
+      "end": 3236.5,
+      "text": "Ja, das ist halt"
+    },
+    {
+      "start": 3236.5,
+      "end": 3238.5,
+      "text": "wirklich spannend."
+    },
+    {
+      "start": 3238.5,
+      "end": 3240.5,
+      "text": "Wichtig ist, dass jeder so seine eigene Strategie hat"
+    },
+    {
+      "start": 3240.5,
+      "end": 3242.5,
+      "text": "und dann weiß, was zu tun ist,"
+    },
+    {
+      "start": 3242.5,
+      "end": 3244.5,
+      "text": "wenn irgendetwas unvorhergesehenes"
+    },
+    {
+      "start": 3244.5,
+      "end": 3246.5,
+      "text": "passiert."
+    },
+    {
+      "start": 3246.5,
+      "end": 3248.5,
+      "text": "Das ist ja immer das A und O."
+    },
+    {
+      "start": 3248.5,
+      "end": 3250.5,
+      "text": "Also ich sage auch mal, wenn ich eine Aktie kaufe,"
+    },
+    {
+      "start": 3250.5,
+      "end": 3252.5,
+      "text": "dann weiß ich auch immer, wann ich die verkaufe."
+    },
+    {
+      "start": 3252.5,
+      "end": 3254.5,
+      "text": "Ich weiß, welchen Verlust ich mit der Aktie"
+    },
+    {
+      "start": 3254.5,
+      "end": 3256.5,
+      "text": "machen möchte und wenn der Verlust erreicht ist,"
+    },
+    {
+      "start": 3256.5,
+      "end": 3258.5,
+      "text": "dann fliegt die aus meinem Depot raus."
+    },
+    {
+      "start": 3258.5,
+      "end": 3260.5,
+      "text": "Und wenn man halt"
+    },
+    {
+      "start": 3260.5,
+      "end": 3262.5,
+      "text": "diesen Plan nicht hat oder diese Strategie"
+    },
+    {
+      "start": 3262.5,
+      "end": 3264.5,
+      "text": "nicht hat oder sich nicht an die Strategie"
+    },
+    {
+      "start": 3264.5,
+      "end": 3266.5,
+      "text": "hält, ist auch mal so,"
+    },
+    {
+      "start": 3266.5,
+      "end": 3268.5,
+      "text": "dann wird es natürlich schwierig."
+    },
+    {
+      "start": 3268.5,
+      "end": 3270.5,
+      "text": "Also du sagst mir gerade,"
+    },
+    {
+      "start": 3270.5,
+      "end": 3272.5,
+      "text": "dass bei Optionen,"
+    },
+    {
+      "start": 3272.5,
+      "end": 3274.5,
+      "text": "dass Stop-Loss nicht der Knockout ist, also nicht der"
+    },
+    {
+      "start": 3274.5,
+      "end": 3276.5,
+      "text": "Klopfer aus, man kann auch vorher schon"
+    },
+    {
+      "start": 3276.5,
+      "end": 3278.5,
+      "text": "aussteigen? Ja, ja, genau."
+    },
+    {
+      "start": 3278.5,
+      "end": 3280.5,
+      "text": "Also war gut, dass ich heute mit du bei euch den"
+    },
+    {
+      "start": 3280.5,
+      "end": 3282.5,
+      "text": "Podcast aufgenommen habe, das wäre nämlich"
+    },
+    {
+      "start": 3282.5,
+      "end": 3284.5,
+      "text": "so, dass ich vielleicht kann ich jetzt ein bisschen"
+    },
+    {
+      "start": 3284.5,
+      "end": 3286.5,
+      "text": "erfolgreich ertragen."
+    },
+    {
+      "start": 3286.5,
+      "end": 3288.5,
+      "text": "Ja, ein kurzes Beispiel,"
+    },
+    {
+      "start": 3288.5,
+      "end": 3290.5,
+      "text": "wenn du jetzt die Option verkaust und"
+    },
+    {
+      "start": 3290.5,
+      "end": 3292.5,
+      "text": "die Prämie vereinnahmen und die steht jetzt"
+    },
+    {
+      "start": 3292.5,
+      "end": 3294.5,
+      "text": "bei zwei Dollar."
+    },
+    {
+      "start": 3294.5,
+      "end": 3296.5,
+      "text": "Dann verkaufst du die für zwei Dollar,"
+    },
+    {
+      "start": 3296.5,
+      "end": 3298.5,
+      "text": "der Multiplikator ist dabei,"
+    },
+    {
+      "start": 3298.5,
+      "end": 3300.5,
+      "text": "Aktienoptionen in der Regel 100."
+    },
+    {
+      "start": 3300.5,
+      "end": 3302.5,
+      "text": "Das heißt, du vereinnahmst eine Prämie"
+    },
+    {
+      "start": 3302.5,
+      "end": 3304.5,
+      "text": "von 200 Dollar."
+    },
+    {
+      "start": 3304.5,
+      "end": 3306.5,
+      "text": "Jetzt kann"
+    },
+    {
+      "start": 3306.5,
+      "end": 3308.5,
+      "text": "angenommen, so hast du jetzt ein Put"
+    },
+    {
+      "start": 3308.5,
+      "end": 3310.5,
+      "text": "verkauft."
+    },
+    {
+      "start": 3310.5,
+      "end": 3312.5,
+      "text": "Jetzt kann der Kurs des Underlings,"
+    },
+    {
+      "start": 3312.5,
+      "end": 3314.5,
+      "text": "also der Aktie leicht steigen,"
+    },
+    {
+      "start": 3314.5,
+      "end": 3316.5,
+      "text": "von mir hast du auch stark steigen."
+    },
+    {
+      "start": 3316.5,
+      "end": 3318.5,
+      "text": "Dann kann sein, dass der Preis"
+    },
+    {
+      "start": 3318.5,
+      "end": 3320.5,
+      "text": "dieser Option von zwei Dollar relativ schnell"
+    },
+    {
+      "start": 3320.5,
+      "end": 3322.5,
+      "text": "auf einen Dollar oder auf 50 Cent"
+    },
+    {
+      "start": 3322.5,
+      "end": 3324.5,
+      "text": "fällt."
+    },
+    {
+      "start": 3324.5,
+      "end": 3326.5,
+      "text": "Dann habe ich schon einen Dollar 50,"
+    },
+    {
+      "start": 3326.5,
+      "end": 3328.5,
+      "text": "also 150,"
+    },
+    {
+      "start": 3328.5,
+      "end": 3330.5,
+      "text": "praktisch von der Prämie vereinnahmt."
+    },
+    {
+      "start": 3330.5,
+      "end": 3332.5,
+      "text": "Und dann kann ich natürlich"
+    },
+    {
+      "start": 3332.5,
+      "end": 3334.5,
+      "text": "schon nach drei Tagen die Position schließen."
+    },
+    {
+      "start": 3334.5,
+      "end": 3336.5,
+      "text": "Warum soll ich dann"
+    },
+    {
+      "start": 3336.5,
+      "end": 3338.5,
+      "text": "auf den Verfall warten, der vielleicht"
+    },
+    {
+      "start": 3338.5,
+      "end": 3340.5,
+      "text": "keine Ahnung, drei Monate ist,"
+    },
+    {
+      "start": 3340.5,
+      "end": 3342.5,
+      "text": "um noch die restlichen 50 Cent"
+    },
+    {
+      "start": 3342.5,
+      "end": 3344.5,
+      "text": "noch rauszukitzeln, wenn ich schon"
+    },
+    {
+      "start": 3344.5,
+      "end": 3346.5,
+      "text": "150 von den zwei Dollar schon vereinnahmt"
+    },
+    {
+      "start": 3346.5,
+      "end": 3348.5,
+      "text": "habe nach ein paar Tagen."
+    },
+    {
+      "start": 3348.5,
+      "end": 3350.5,
+      "text": "Die Möglichkeit besteht genauso umgekehrt,"
+    },
+    {
+      "start": 3350.5,
+      "end": 3352.5,
+      "text": "wenn ich die Verluste begrenzen möchte,"
+    },
+    {
+      "start": 3352.5,
+      "end": 3354.5,
+      "text": "wenn der Kurs in die andere Richtung geht"
+    },
+    {
+      "start": 3354.5,
+      "end": 3356.5,
+      "text": "und der Preis sich verteuert"
+    },
+    {
+      "start": 3356.5,
+      "end": 3358.5,
+      "text": "von zwei in Richtung drei,"
+    },
+    {
+      "start": 3358.5,
+      "end": 3360.5,
+      "text": "kann ich natürlich auch sagen, jetzt steige ich aus."
+    },
+    {
+      "start": 3360.5,
+      "end": 3362.5,
+      "text": "Da ist mein Verlust, die 100 Dollar"
+    },
+    {
+      "start": 3364.5,
+      "end": 3366.5,
+      "text": "bevor der Verlust"
+    },
+    {
+      "start": 3366.5,
+      "end": 3368.5,
+      "text": "ein dreifaches, vierfaches oder fünffaches wird."
+    },
+    {
+      "start": 3370.5,
+      "end": 3372.5,
+      "text": "Das ist ein ganz gutes Beispiel."
+    },
+    {
+      "start": 3372.5,
+      "end": 3374.5,
+      "text": "Das ist Thema zu den Prognosen,"
+    },
+    {
+      "start": 3374.5,
+      "end": 3376.5,
+      "text": "aber deswegen, weil wir haben es"
+    },
+    {
+      "start": 3376.5,
+      "end": 3378.5,
+      "text": "für letztes, also von ein paar Folgen"
+    },
+    {
+      "start": 3378.5,
+      "end": 3380.5,
+      "text": "draufgekommen, das haben wir,"
+    },
+    {
+      "start": 3380.5,
+      "end": 3382.5,
+      "text": "machen jedes Jahr so ein Jahresend Feed"
+    },
+    {
+      "start": 3382.5,
+      "end": 3384.5,
+      "text": "und schreiben alle, schreiben ihre Prognosen rein."
+    },
+    {
+      "start": 3384.5,
+      "end": 3386.5,
+      "text": "Und wie ihr gesagt habt, also von,"
+    },
+    {
+      "start": 3386.5,
+      "end": 3388.5,
+      "text": "ich glaube, ich weiß nicht, von fast 200"
+    },
+    {
+      "start": 3388.5,
+      "end": 3390.5,
+      "text": "Kommentare waren, ich glaube, 160 falsch."
+    },
+    {
+      "start": 3390.5,
+      "end": 3392.5,
+      "text": "Das sind die, wenn wir durchschnittlich"
+    },
+    {
+      "start": 3392.5,
+      "end": 3394.5,
+      "text": "erbärisch zu sagen, okay, kriselt"
+    },
+    {
+      "start": 3394.5,
+      "end": 3396.5,
+      "text": "für 2024 ist nicht passiert."
+    },
+    {
+      "start": 3396.5,
+      "end": 3398.5,
+      "text": "Wir stehen im absoluten Bullenmarkt,"
+    },
+    {
+      "start": 3398.5,
+      "end": 3400.5,
+      "text": "die Kurse waren noch nie so hoch."
+    },
+    {
+      "start": 3400.5,
+      "end": 3402.5,
+      "text": "Also von daher ist das schon,"
+    },
+    {
+      "start": 3402.5,
+      "end": 3404.5,
+      "text": "um das zu geben, das kann ich gut verstehen."
+    },
+    {
+      "start": 3404.5,
+      "end": 3406.5,
+      "text": "Womit wir langsam uns"
+    },
+    {
+      "start": 3406.5,
+      "end": 3408.5,
+      "text": "dem Ende der Folge nahen,"
+    },
+    {
+      "start": 3408.5,
+      "end": 3410.5,
+      "text": "erst mal von meiner Seite und von Seiten der Community"
+    },
+    {
+      "start": 3410.5,
+      "end": 3412.5,
+      "text": "vielen, vielen Dank an euch, dass ihr euch heute die Zeit genommen habt."
+    },
+    {
+      "start": 3412.5,
+      "end": 3414.5,
+      "text": "Gibt es noch letzte Worte"
+    },
+    {
+      "start": 3414.5,
+      "end": 3416.5,
+      "text": "oder letzte Themen, die ihr gerne"
+    },
+    {
+      "start": 3416.5,
+      "end": 3420.39,
+      "text": "ansprechen möchten möchtet?"
+    },
+    {
+      "start": 3420.39,
+      "end": 3422.39,
+      "text": "Eigentlich habe ich kein Thema mehr."
+    },
+    {
+      "start": 3422.39,
+      "end": 3424.39,
+      "text": "Also wie gesagt, das hat mir sehr viel Spaß gemacht, das Interview."
+    },
+    {
+      "start": 3424.39,
+      "end": 3426.39,
+      "text": "Ich kann nur jeden auch fordern,"
+    },
+    {
+      "start": 3426.39,
+      "end": 3428.39,
+      "text": "nehmt"
+    },
+    {
+      "start": 3428.39,
+      "end": 3430.39,
+      "text": "deine Finanzen selber in die Hand, kümmer"
+    },
+    {
+      "start": 3430.39,
+      "end": 3432.39,
+      "text": "dich um dein Geld"
+    },
+    {
+      "start": 3432.39,
+      "end": 3434.39,
+      "text": "und informiere dich."
+    },
+    {
+      "start": 3434.39,
+      "end": 3436.39,
+      "text": "Es gibt sich Möglichkeiten,"
+    },
+    {
+      "start": 3436.39,
+      "end": 3438.39,
+      "text": "sich weiterzubilden"
+    },
+    {
+      "start": 3438.39,
+      "end": 3440.39,
+      "text": "oder auch Informationen aufzusaugen."
+    },
+    {
+      "start": 3440.39,
+      "end": 3442.39,
+      "text": "Das sollte man halt nutzen."
+    },
+    {
+      "start": 3442.39,
+      "end": 3444.39,
+      "text": "Wir haben ja nicht umsonst, wir haben ja diesen Spruch"
+    },
+    {
+      "start": 3444.39,
+      "end": 3446.39,
+      "text": "Trade your future now."
+    },
+    {
+      "start": 3446.39,
+      "end": 3448.39,
+      "text": "Das heißt,"
+    },
+    {
+      "start": 3448.39,
+      "end": 3450.39,
+      "text": "pack jetzt deine"
+    },
+    {
+      "start": 3450.39,
+      "end": 3452.39,
+      "text": "Trades an und tu jetzt was für deine"
+    },
+    {
+      "start": 3452.39,
+      "end": 3454.39,
+      "text": "Zukunft."
+    },
+    {
+      "start": 3454.39,
+      "end": 3456.39,
+      "text": "Ob das jetzt mit Future ist"
+    },
+    {
+      "start": 3456.39,
+      "end": 3458.39,
+      "text": "oder mit Optionen oder mit etwas anderem, mit Aktien"
+    },
+    {
+      "start": 3458.39,
+      "end": 3460.39,
+      "text": "kann jeder selber entscheiden, aber"
+    },
+    {
+      "start": 3460.39,
+      "end": 3462.39,
+      "text": "es ist halt wichtig"
+    },
+    {
+      "start": 3462.39,
+      "end": 3464.39,
+      "text": "für sich selbst, was zu tun."
+    },
+    {
+      "start": 3464.39,
+      "end": 3466.39,
+      "text": "Das sind sehr schöne, abschließende Worte."
+    },
+    {
+      "start": 3466.39,
+      "end": 3468.39,
+      "text": "An der Stelle noch mal vielen Dank an euch,"
+    },
+    {
+      "start": 3468.39,
+      "end": 3470.39,
+      "text": "an die Community"
+    },
+    {
+      "start": 3470.39,
+      "end": 3472.39,
+      "text": "und alle, die zuhören. Danke, dass ihr bis hier hinzugehört habt."
+    },
+    {
+      "start": 3472.39,
+      "end": 3474.39,
+      "text": "Jeden Donnerstag"
+    },
+    {
+      "start": 3474.39,
+      "end": 3476.39,
+      "text": "kommt eine neue Folge vom Maurer Straßenwetten Podcast."
+    },
+    {
+      "start": 3476.39,
+      "end": 3478.39,
+      "text": "Ich wünsche euch alles Gute bei dem, was ihr gerade tut."
+    },
+    {
+      "start": 3478.39,
+      "end": 3480.39,
+      "text": "Und bis"
+    },
+    {
+      "start": 3480.39,
+      "end": 3482.39,
+      "text": "zum nächsten Mal. Tschüss."
+    },
+    {
+      "start": 3482.39,
+      "end": 3484.39,
+      "text": "Vielen Dank auch. Danke. Tschüss."
+    },
+    {
+      "start": 3484.39,
+      "end": 3486.39,
+      "text": "Tschüss."
+    },
+    {
+      "start": 3490.39,
+      "end": 3495.88,
+      "text": "Lise, Schnick, Schnack, alles egal."
+    },
+    {
+      "start": 3495.88,
+      "end": 3497.88,
+      "text": "Nur lang auf Deck."
+    },
+    {
+      "start": 3497.88,
+      "end": 3499.88,
+      "text": "24, 7, 3, vom A65"
+    },
+    {
+      "start": 3499.88,
+      "end": 3501.88,
+      "text": "Tage Gewinn."
+    },
+    {
+      "start": 3501.88,
+      "end": 3503.88,
+      "text": "Nachts, Tags, immer Lang, Freitag, immer Grün."
+    },
+    {
+      "start": 3503.88,
+      "end": 3505.88,
+      "text": "So ist es bekannt."
+    },
+    {
+      "start": 3505.88,
+      "end": 3507.88,
+      "text": "Grün bei Schließung, mein Markenzeichen"
+    },
+    {
+      "start": 3507.88,
+      "end": 3509.88,
+      "text": "Diamanten in der Hand."
+    },
+    {
+      "start": 3509.88,
+      "end": 3511.88,
+      "text": "Börse, Susanne, Tomatenzeichen,"
+    },
+    {
+      "start": 3511.88,
+      "end": 3513.88,
+      "text": "Diamanten in der Hand."
+    },
+    {
+      "start": 3513.88,
+      "end": 3515.88,
+      "text": "Börse, so simpel, long auf Deck,"
+    },
+    {
+      "start": 3515.88,
+      "end": 3517.88,
+      "text": "die Form ist still."
+    },
+    {
+      "start": 3517.88,
+      "end": 3519.88,
+      "text": "Grün bei Schließung, mein Credo"
+    },
+    {
+      "start": 3519.88,
+      "end": 3521.88,
+      "text": "Angst und Zweifel verwebt."
+    },
+    {
+      "start": 3521.88,
+      "end": 3523.88,
+      "text": "Schatz, tanzen, Takt."
+    },
+    {
+      "start": 3523.88,
+      "end": 3525.88,
+      "text": "Kurse Fingerwinne immens."
+    },
+    {
+      "start": 3525.88,
+      "end": 3527.88,
+      "text": "Vergiss die Bedenken,"
+    },
+    {
+      "start": 3527.88,
+      "end": 3529.88,
+      "text": "vertraue den Trend."
+    },
+    {
+      "start": 3529.88,
+      "end": 3534.7,
+      "text": "Analyse, Schnick, Schnack, alles egal."
+    },
+    {
+      "start": 3534.7,
+      "end": 3536.7,
+      "text": "Nur lang auf Deck."
+    },
+    {
+      "start": 3536.7,
+      "end": 3538.7,
+      "text": "24, 7, 3,"
+    },
+    {
+      "start": 3538.7,
+      "end": 3540.7,
+      "text": "vor dem Trend."
+    }
+  ]
+}
