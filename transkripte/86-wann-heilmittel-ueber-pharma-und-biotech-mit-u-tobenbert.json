@@ -1,0 +1,5667 @@
+{
+  "slug": "86-wann-heilmittel-ueber-pharma-und-biotech-mit-u-tobenbert",
+  "title": "#86 WANN HEILMITTEL? ÜBER PHARMA UND BIOTECH MIT U/TOBENBERT",
+  "language": "de",
+  "model": "small",
+  "compute_type": "int8",
+  "vad": true,
+  "audio_seconds": 4185.5,
+  "transcribe_seconds": 1013.6,
+  "segments": [
+    {
+      "start": 0.21,
+      "end": 26.45,
+      "text": "Hallo zusammen! Ich begrüße euch zu einer neuen Folge des MSW Podcast. Heute habe ich"
+    },
+    {
+      "start": 26.45,
+      "end": 32.45,
+      "text": "Tobin Bert zu Gast. Er ist ein aktiver User auf MSW, der viel Shit postet, sich aber"
+    },
+    {
+      "start": 32.45,
+      "end": 37.17,
+      "text": "auch für Themen aus der Biotechnologie und dem Pharma-Bereich interessiert. Hallo Tobin"
+    },
+    {
+      "start": 37.17,
+      "end": 41.8,
+      "text": "Bert. Wie geht es dir? Schön vorgelesen."
+    },
+    {
+      "start": 41.8,
+      "end": 50.8,
+      "text": "Oh Mann, du Arsch! Das ist das Einzige, was ich notiert hab, ja?"
+    },
+    {
+      "start": 50.8,
+      "end": 56.8,
+      "text": "Ja, ich eh, du hast es eins zu eins gleich formuliert, wie bei der Fehlaufnahme gerade."
+    },
+    {
+      "start": 56.8,
+      "end": 68.78,
+      "text": "Sehr gut. Aber vielleicht sag ja trotzdem, wie es dir geht, weil die Fehlaufnahme ist ja jetzt weg"
+    },
+    {
+      "start": 68.78,
+      "end": 77.38,
+      "text": "und die Zuhörder möchten es ja bestimmt wissen jetzt. Mir geht es super, Sonntagabend, ruhiges Wochenende"
+    },
+    {
+      "start": 77.38,
+      "end": 86.38,
+      "text": "gehabt, mittlerweile wieder in Österreich, war jetzt dreieinhalb Wochen in Asien im Urlaub in"
+    },
+    {
+      "start": 86.38,
+      "end": 94.42,
+      "text": "Malaysia und Kambodscha, haben uns irgendwie, haben wir uns irgendwie so im Winter angeeignet irgendwie"
+    },
+    {
+      "start": 94.42,
+      "end": 101.02,
+      "text": "in Fernreisen zu machen, wo es schön warm ist, also kann ich sehr empfehlen."
+    },
+    {
+      "start": 101.02,
+      "end": 109.34,
+      "text": "Und ja, sonst, du, vielleicht ist es ja mal für die Zuhörder interessant, dich auch ein bisschen näher"
+    },
+    {
+      "start": 109.34,
+      "end": 113.74,
+      "text": "kennenzulernen. Du machst ja auch, ich habe ja gesagt, du interessierst dich sehr für die"
+    },
+    {
+      "start": 113.74,
+      "end": 127.74,
+      "text": "Pharma-Branche, noch für Bio-Technologie. Woher kommt das Interesse? Ja, ich habe grundsätzlich"
+    },
+    {
+      "start": 127.74,
+      "end": 136.1,
+      "text": "selber Chemie studiert, anschließend promoviert und arbeite selber auch quasi in der Pharma-Branche"
+    },
+    {
+      "start": 136.1,
+      "end": 148.34,
+      "text": "in der CDMO-Sparte von einer großen Bio-Pharma-Firma. Wir sind quasi Auftragshersteller von Wirkstoffen"
+    },
+    {
+      "start": 148.34,
+      "end": 157.82,
+      "text": "für Kunden, die sich in der Regel so in der klinischen Phase II und III befinden, betreuen die dann"
+    },
+    {
+      "start": 157.82,
+      "end": 165.18,
+      "text": "aber auch, wenn es in Richtung kommerzielle Produktion geht. Und dadurch bin ich natürlich"
+    },
+    {
+      "start": 165.18,
+      "end": 173.58,
+      "text": "eigentlich hautnah dran, was die ganzen klinischen Phasen angeht und höre von den Kunden. Ich bin"
+    },
+    {
+      "start": 173.58,
+      "end": 178.58,
+      "text": "selber Projektleiter, kann man vielleicht noch sagen, und bekomme da einfach aus erster Hand viel"
+    },
+    {
+      "start": 178.58,
+      "end": 184.62,
+      "text": "mit und finde das auch alles ziemlich, ziemlich spannend, wenn es dann von einer in die andere"
+    },
+    {
+      "start": 184.66,
+      "end": 192.54,
+      "text": "Phase geht. Und man nie so richtig weiß, genehmigen das die Behörden, genehmigen sie es nicht,"
+    },
+    {
+      "start": 192.54,
+      "end": 199.34,
+      "text": "weil gerade bei kleinen Firmen, die häufig ja auch nur eine Handvoll Mitarbeiter haben,"
+    },
+    {
+      "start": 199.34,
+      "end": 204.5,
+      "text": "hängt an den Ergebnissen der klinischen Phase schon wahnsinnig viel, das häufig"
+    },
+    {
+      "start": 204.5,
+      "end": 213.98,
+      "text": "top oder top und das kann auch häufig halt das aus für eine Firma bedeuten. Ja, ich bin ja"
+    },
+    {
+      "start": 214.02,
+      "end": 221.5,
+      "text": "selbst Leier auch in dem Bereich und wahrscheinlich viele von unseren Zuhörern auch. Gleich klären"
+    },
+    {
+      "start": 221.5,
+      "end": 225.58,
+      "text": "wir auch so ein bisschen kurz auf, was denn in den einzelnen Phasen passiert oder kannst du uns"
+    },
+    {
+      "start": 225.58,
+      "end": 232.62,
+      "text": "so ein bisschen aufklären, soweit ich das weiß als Amateur jetzt. Erstmal hat man Tierversuche,"
+    },
+    {
+      "start": 232.62,
+      "end": 238.22,
+      "text": "das wird ja noch nicht als klinische Phase gezählt, danach beginnt quasi die Phase I"
+    },
+    {
+      "start": 238.22,
+      "end": 245.9,
+      "text": "mit einigen ausgewählten Leuten, also mit Vereinzelten und dann Phase II ist schon mit so einer"
+    },
+    {
+      "start": 245.9,
+      "end": 251.9,
+      "text": "größeren Gruppe und erst dann kommt ihr quasi ins Spiel, weil ihr das auch so ein bisschen mehr"
+    },
+    {
+      "start": 251.9,
+      "end": 259.54,
+      "text": "leisten könnt. Hab ich das richtig verstanden? Ja, im Großen und Ganzen schon ganz gut"
+    },
+    {
+      "start": 259.54,
+      "end": 264.26,
+      "text": "zusammengefasst. Also ich bin selber kein Experte, was klinische Phasen angeht,"
+    },
+    {
+      "start": 265.22,
+      "end": 271.18,
+      "text": "sondern die Beschäftigung uns halt wirklich nur mit der Wirkstoffherstellung, die klinischen Phasen"
+    },
+    {
+      "start": 271.18,
+      "end": 280.02,
+      "text": "betreuen, machen dann andere Spaten. Damit die Phasen vielleicht kurz durchgehen,"
+    },
+    {
+      "start": 280.02,
+      "end": 286.82,
+      "text": "genau du hast es eh ganz gut zusammengefasst in der Präklinik. Gibt es die klassischen"
+    },
+    {
+      "start": 286.82,
+      "end": 292.66,
+      "text": "Tierversuche, da wird halt erst mal geschaut, ist der Wirkstoff, den man sich anschauen möchte,"
+    },
+    {
+      "start": 292.66,
+      "end": 302.26,
+      "text": "irgendwie akut, toxisch bei Wiederholtergabe oder sogar Mutter gehen, also unter Umständen"
+    },
+    {
+      "start": 302.26,
+      "end": 310.78,
+      "text": "krebserzeugend, gibt ja Tierversuche, vielleicht ganz interessant, zwei Säugetierarten sind"
+    },
+    {
+      "start": 310.78,
+      "end": 319.5,
+      "text": "vorgeschrieben und eins davon nicht Nagetier, das dauert dann halt wenige Wochen bis so ein halbes"
+    },
+    {
+      "start": 319.5,
+      "end": 326.58,
+      "text": "Jahr. Also Mäuse und Affen zum Beispiel? Sorry, wollte ich nicht unterwischen eigentlich, aber Affen"
+    },
+    {
+      "start": 326.58,
+      "end": 333.94,
+      "text": "ist mittlerweile aus ethischen Gründen soweit, ich weiß nur noch sehr selten, ich glaube,"
+    },
+    {
+      "start": 333.94,
+      "end": 340.78,
+      "text": "da verwendet man häufiger jetzt mittlerweile Schweine oder Runde. Ach so, okay. Ich habe"
+    },
+    {
+      "start": 340.78,
+      "end": 346.9,
+      "text": "auch irgendwie eine Änderung. Ein Nagetier. Ja, ich glaube die Bilder hat jeder schon"
+    },
+    {
+      "start": 346.9,
+      "end": 351.46,
+      "text": "mal im Fernsehen gesehen oder so ein Affen, so ein Käfig der da irgendwie durchtritt beginnt"
+    },
+    {
+      "start": 351.46,
+      "end": 355.58,
+      "text": "die ganzen Zombiefilme, nicht auch mit einem Affen im Käfig, wo irgendein Experiment schief"
+    },
+    {
+      "start": 355.58,
+      "end": 364.22,
+      "text": "geht. Ja, Planet Affen beginnt so, oder als diese Späten-Teile, ich glaube die beginnt"
+    },
+    {
+      "start": 364.22,
+      "end": 367.94,
+      "text": "so, dass da irgendein so ein Experiment, genau, und dann werden die so ein bisschen"
+    },
+    {
+      "start": 367.94,
+      "end": 373.7,
+      "text": "schlauer und dann erobern sie quasi die Welt, ja, weil sie halt stärker als die Menschen"
+    },
+    {
+      "start": 373.7,
+      "end": 382.86,
+      "text": "sind, aber gleich schlau so. Ja, genau. Machen wir einfach weiter mit der klinischen"
+    },
+    {
+      "start": 382.86,
+      "end": 388.62,
+      "text": "Phase, genau. Also das ist alles nur die Präklinik, da schaut man sich ganz salopp gesagt an,"
+    },
+    {
+      "start": 388.62,
+      "end": 396.86,
+      "text": "ob das zeugtig umbringt oder nicht. Oder umbringt kann. Ja genau, also man schaut halt,"
+    },
+    {
+      "start": 397.86,
+      "end": 404.74,
+      "text": "genau, ob da beim menschlichen Probanden Gefahr besteht. Genau, in der klinischen Phase 1"
+    },
+    {
+      "start": 404.74,
+      "end": 412.3,
+      "text": "ist vielleicht ganz, ganz spannend, da benutzt, benutzt, sag ich schon, da kommen keine"
+    },
+    {
+      "start": 412.3,
+      "end": 422.54,
+      "text": "Patienten drin vor. Das ist die einzige Phase, wo freiwillige Probanden sich melden können,"
+    },
+    {
+      "start": 422.54,
+      "end": 426.62,
+      "text": "die da in der Regel natürlich für entschädigt werden, dass sie bei dieser klinischen Phase"
+    },
+    {
+      "start": 426.62,
+      "end": 431.62,
+      "text": "mitnehmen, geht mehrere Monate, da schaut man sich halt die Verträglichkeit an, so was wie"
+    },
+    {
+      "start": 431.62,
+      "end": 441.26,
+      "text": "Nebenwirkungen. Wenn jetzt jedem zweiten übel wird oder Kopfschmerzen, starke Kopfschmerzen bekommt,"
+    },
+    {
+      "start": 441.26,
+      "end": 447.26,
+      "text": "scheiden solche Medikamente wahrscheinlich dann schon, schon auch häufig aus. Und ich glaube so"
+    },
+    {
+      "start": 447.26,
+      "end": 452.54,
+      "text": "ein bisschen schaut man sich da auch schon die Pharmaco-Kinetik und Dynamik an, also wie sich"
+    },
+    {
+      "start": 452.54,
+      "end": 457.5,
+      "text": "die Stoffe im Körper verhalten, wie die sich abbauen, ob die dann, weiß ich nicht, sich in"
+    },
+    {
+      "start": 457.5,
+      "end": 462.06,
+      "text": "der niere Leber, whatever, irgendwie anreichern können, was man natürlich auch nicht möchte."
+    },
+    {
+      "start": 462.06,
+      "end": 468.3,
+      "text": "Also so mit solchen Spielereien fängt man auch schon an. Und vielleicht noch ein Einkommentar."
+    },
+    {
+      "start": 468.3,
+      "end": 477.5,
+      "text": "Ich habe gesagt, es gibt freiwillige Probanden, es gibt eine Medikamentenklasse, wo es keine"
+    },
+    {
+      "start": 477.62,
+      "end": 484.98,
+      "text": "freiwilligen Probanden gibt und das sind logischerweise Krebsmedikamente, weil dessen in der Regel"
+    },
+    {
+      "start": 484.98,
+      "end": 491.06,
+      "text": "cytotoxische Pharma-Werkstoffe, die halt schon heftige Auswirkungen auf den Körper haben"
+    },
+    {
+      "start": 491.06,
+      "end": 496.34,
+      "text": "und das geht natürlich nicht mit freiwilligen Probanden, da nimmt man dann auch Patienten"
+    },
+    {
+      "start": 496.34,
+      "end": 497.34,
+      "text": "schon in der CT1."
+    },
+    {
+      "start": 497.34,
+      "end": 502.98,
+      "text": "Wie, die das nicht wollen oder wie? Also wenn man jetzt Krebspatient ist und dann"
+    },
+    {
+      "start": 503.02,
+      "end": 507.62,
+      "text": "sagt, okay, ich will das nicht ausprobieren und dann, also dann."
+    },
+    {
+      "start": 507.62,
+      "end": 517.46,
+      "text": "Doch, doch, also in der CT1, das ist die einzigen Medikamente, wo aktiv Patienten getestet werden,"
+    },
+    {
+      "start": 517.46,
+      "end": 519.46,
+      "text": "sind Krebsmedikamente."
+    },
+    {
+      "start": 519.46,
+      "end": 521.46,
+      "text": "Ach so."
+    },
+    {
+      "start": 521.46,
+      "end": 529.46,
+      "text": "Bei der Regel allen anderen Medikamenten werden freiwillige Probanden genommen für die Tests."
+    },
+    {
+      "start": 529.46,
+      "end": 531.46,
+      "text": "Ja, okay, jetzt verstehe ich es."
+    },
+    {
+      "start": 532.46,
+      "end": 534.46,
+      "text": "Ja, wer macht das aber freiwillig?"
+    },
+    {
+      "start": 534.46,
+      "end": 535.46,
+      "text": "Wahrscheinlich."
+    },
+    {
+      "start": 535.46,
+      "end": 539.46,
+      "text": "Das frage ich mich gerade, also wenn die in der Phase 1, dann ist das ja schon ziemlich gewagt,"
+    },
+    {
+      "start": 539.46,
+      "end": 541.46,
+      "text": "sowas ausprobieren, oder?"
+    },
+    {
+      "start": 541.46,
+      "end": 543.46,
+      "text": "Ja, schon, ja, Geld."
+    },
+    {
+      "start": 543.46,
+      "end": 548.46,
+      "text": "Also, okay, du bist da, glaube ich, schon für entschädigt."
+    },
+    {
+      "start": 551.46,
+      "end": 556.46,
+      "text": "Und von dem, was ich gehört habe, ja."
+    },
+    {
+      "start": 557.46,
+      "end": 559.46,
+      "text": "Und nicht wahrscheinlich, ne?"
+    },
+    {
+      "start": 559.46,
+      "end": 562.46,
+      "text": "Also wenn man wirklich schon so krasse Nebenwirkungen gibt, ja."
+    },
+    {
+      "start": 562.46,
+      "end": 567.46,
+      "text": "Es muss sich lohnen, also ich kann keine Zahlen nennen, weil ich es wirklich auch nicht weiß,"
+    },
+    {
+      "start": 567.46,
+      "end": 576.46,
+      "text": "aber es muss sich schon lohnen für die Tage, wo du da dann beschäftigt bist."
+    },
+    {
+      "start": 576.46,
+      "end": 581.46,
+      "text": "Ja, also falls es an der Nase mal nicht läuft, Leute, dann Phase 1, Studien."
+    },
+    {
+      "start": 581.46,
+      "end": 583.46,
+      "text": "Macht da mit."
+    },
+    {
+      "start": 583.46,
+      "end": 587.46,
+      "text": "Ja, das war ja Geldfehler."
+    },
+    {
+      "start": 591.46,
+      "end": 593.46,
+      "text": "Je nachdem."
+    },
+    {
+      "start": 593.46,
+      "end": 595.46,
+      "text": "Ja?"
+    },
+    {
+      "start": 595.46,
+      "end": 602.46,
+      "text": "Ja, die Wahrscheinlichkeit, dass ein Medikament durch die CT1 kommt, liegt so bei 60, 70 Prozent."
+    },
+    {
+      "start": 602.46,
+      "end": 604.46,
+      "text": "Ach, krass, okay."
+    },
+    {
+      "start": 604.46,
+      "end": 607.46,
+      "text": "Dann geht es in die CT2."
+    },
+    {
+      "start": 607.46,
+      "end": 612.46,
+      "text": "Da wird so eine vorläufige Wirksamkeit getestet."
+    },
+    {
+      "start": 612.46,
+      "end": 620.46,
+      "text": "Man schaut sich schon mal an, ob das Medikament irgendwie überhaupt gegen die Krankheit hilft."
+    },
+    {
+      "start": 620.46,
+      "end": 628.46,
+      "text": "Und es werden sich so Dosierranges angeschaut und ja, die Wirksamkeit dieser Dosierranges."
+    },
+    {
+      "start": 628.46,
+      "end": 634.46,
+      "text": "Also jeder, der jetzt irgendwie mal Kopfschmerzen gehabt hat, hat sich ja schon mal ein Aspirin genommen."
+    },
+    {
+      "start": 634.46,
+      "end": 639.46,
+      "text": "Und da steckt natürlich nur eine gewisse Menge am Wirkstoff drin."
+    },
+    {
+      "start": 639.46,
+      "end": 641.46,
+      "text": "Und das hinterfragt keiner."
+    },
+    {
+      "start": 641.46,
+      "end": 645.46,
+      "text": "Aber bevor so ein Medikament auf den Markt kommt, schaut man sich natürlich schon an,"
+    },
+    {
+      "start": 645.46,
+      "end": 653.46,
+      "text": "müsste ich da nicht die 20-fache Menge reinhauen oder geht vielleicht auch deutlich weniger, damit es wirkt."
+    },
+    {
+      "start": 653.46,
+      "end": 656.46,
+      "text": "Genau, und das wird sich halt in der Phase angeschaut."
+    },
+    {
+      "start": 656.46,
+      "end": 660.46,
+      "text": "Da gibt es so 50 bis 200 Patienten."
+    },
+    {
+      "start": 660.46,
+      "end": 667.46,
+      "text": "Die Phase dauert dann halt logischerweise auch ein bisschen länger, so mehrere Monate bis zu zwei Jahren."
+    },
+    {
+      "start": 667.46,
+      "end": 670.46,
+      "text": "Und hier sterben relativ viele Medikamente."
+    },
+    {
+      "start": 670.46,
+      "end": 675.46,
+      "text": "Also da kommt nur ein Drittel der Medikamente durch, durch die CT2."
+    },
+    {
+      "start": 675.46,
+      "end": 684.46,
+      "text": "Und in der CT3 hast du dann eigentlich das erste Mal, und deswegen ist die CT3 eigentlich so spannend,"
+    },
+    {
+      "start": 684.46,
+      "end": 695.46,
+      "text": "weil da wird eigentlich schon relativ spät getestet, ob das Medikament wirklich wirksam ist."
+    },
+    {
+      "start": 696.46,
+      "end": 700.46,
+      "text": "Und da hast du dann in der Regel eine Kontrollgruppe, also kann ein Placebo sein"
+    },
+    {
+      "start": 700.46,
+      "end": 706.46,
+      "text": "oder dass du es gegen ein schon zugelassenes Medikament von der Wirksamkeit vergleichst."
+    },
+    {
+      "start": 706.46,
+      "end": 711.46,
+      "text": "Und ja, das dauert in der Regel mehrere Jahre."
+    },
+    {
+      "start": 711.46,
+      "end": 719.46,
+      "text": "Da ist dann 200 bis mehrere Tausend Patienten, je nachdem, wie viel du für die Studie begeistern kannst"
+    },
+    {
+      "start": 719.46,
+      "end": 723.46,
+      "text": "oder wie viel Erkrankte es überhaupt gibt, gibt natürlich auch viele Firmen,"
+    },
+    {
+      "start": 723.46,
+      "end": 730.46,
+      "text": "die gegen Nischenkrankheiten forschen, wo man auch einfach nicht so viele Leute"
+    },
+    {
+      "start": 730.46,
+      "end": 733.46,
+      "text": "für eine klinische Studie rekrutieren kann."
+    },
+    {
+      "start": 733.46,
+      "end": 742.46,
+      "text": "Und ja, CT3 hat glaube ich so um die 60% Wahrscheinlichkeit, dass man da noch durchkommt."
+    },
+    {
+      "start": 742.46,
+      "end": 746.46,
+      "text": "Und dann kommt dieses ganze Zulassungsverfahren,"
+    },
+    {
+      "start": 746.46,
+      "end": 751.46,
+      "text": "dann die finale Check von der Behörde."
+    },
+    {
+      "start": 751.46,
+      "end": 755.46,
+      "text": "Jede Behörde ist da auch noch ein bisschen unterschiedlicher."
+    },
+    {
+      "start": 755.46,
+      "end": 761.46,
+      "text": "Ich habe von dem, was ich weiß, sollen die japanische Gesundheitsbehörde relativ krass sein."
+    },
+    {
+      "start": 761.46,
+      "end": 769.46,
+      "text": "Gut, FDA in den USA kennt man, also da wird der gesamte Datensatz nochmal gecheckt."
+    },
+    {
+      "start": 769.46,
+      "end": 773.46,
+      "text": "Und da hast du dann auch nochmal so 90% Wahrscheinlichkeit,"
+    },
+    {
+      "start": 773.46,
+      "end": 777.46,
+      "text": "dass du dann durchkommst, wenn die CT3 schon gut aussieht, dass du auch auf den Markt kommst."
+    },
+    {
+      "start": 777.46,
+      "end": 782.46,
+      "text": "Aber das macht dann insgesamt über alle klinischen Phasen so eine Wahrscheinlichkeit"
+    },
+    {
+      "start": 782.46,
+      "end": 787.46,
+      "text": "von 10% maximal, dass ein Medikament auf den Markt kommt und das ist nicht ganz so viel."
+    },
+    {
+      "start": 787.46,
+      "end": 794.46,
+      "text": "Also, gehen wir davon aus, ich würde jetzt in eine Farmerbude,"
+    },
+    {
+      "start": 794.46,
+      "end": 798.46,
+      "text": "vielleicht so ein Startup oder so, auch investieren."
+    },
+    {
+      "start": 798.46,
+      "end": 806.46,
+      "text": "Und die hätten etwas und eigentlich wäre das quasi erst in der dritten Phase so richtig interessant,"
+    },
+    {
+      "start": 806.46,
+      "end": 811.46,
+      "text": "weil in der zweiten Phase kann es noch sein, dass der mit hoher Wahrscheinlichkeit rausfliegt, oder wie?"
+    },
+    {
+      "start": 811.46,
+      "end": 819.53,
+      "text": "Oder nicht mit hoher Wahrscheinlichkeit, aber da ist das Risiko noch hoch."
+    },
+    {
+      "start": 819.53,
+      "end": 827.53,
+      "text": "Ja, gut. Es hängt doch davon ab, wie lange du warten möchtest."
+    },
+    {
+      "start": 828.53,
+      "end": 833.53,
+      "text": "Die Chance, die du natürlich hast, wenn du ganz früh einsteigst"
+    },
+    {
+      "start": 833.53,
+      "end": 836.53,
+      "text": "und das Medikament dann später auf den Markt kommt und so ein Dauerbrenner wird,"
+    },
+    {
+      "start": 836.53,
+      "end": 839.53,
+      "text": "da kannst du wahrscheinlich noch super günstig einkaufen."
+    },
+    {
+      "start": 839.53,
+      "end": 846.53,
+      "text": "Aber dadurch, dass die ganzen Phasen auch relativ lange jeweils dauern,"
+    },
+    {
+      "start": 846.53,
+      "end": 853.53,
+      "text": "ja gut, musst du halt auch mal davon ausgehen, dass du 8 oder 10 Jahre dann wartest, bis es abgeht."
+    },
+    {
+      "start": 854.53,
+      "end": 862.53,
+      "text": "Also ich persönlich würde zustimmen und ich selber, wenn ich investiere,"
+    },
+    {
+      "start": 862.53,
+      "end": 871.53,
+      "text": "dann gehe ich meistens auch in kleinere Firmen, die gerade einen interessanten Kandidaten in der Pipeline haben,"
+    },
+    {
+      "start": 871.53,
+      "end": 874.53,
+      "text": "der sich in der CT3 befindet."
+    },
+    {
+      "start": 874.53,
+      "end": 882.53,
+      "text": "Weil ich auch finde, man hat schon ein bisschen Daten, die man sich anschauen kann, wie es so gelaufen ist."
+    },
+    {
+      "start": 882.53,
+      "end": 885.53,
+      "text": "Ja, finde ich persönlich am interessantesten."
+    },
+    {
+      "start": 885.53,
+      "end": 888.53,
+      "text": "Ja, und 8 bis 10 Jahre ist ja auch wirklich eine gewaltige Zeit."
+    },
+    {
+      "start": 888.53,
+      "end": 894.53,
+      "text": "Außer du hast halt, ich glaube, bei Corona, daher kennen wir auch diese klinischen Phasen."
+    },
+    {
+      "start": 894.53,
+      "end": 897.53,
+      "text": "Also das hat man ja auch als Laie mitbekommen, dass es diese Phasen gibt."
+    },
+    {
+      "start": 897.53,
+      "end": 902.53,
+      "text": "Und bei dem Corona-Impfstoff von BioNTech hat das ja keine 8 bis 10 Jahre,"
+    },
+    {
+      "start": 902.53,
+      "end": 904.53,
+      "text": "sondern ging es ja im Schnelldurchlauf."
+    },
+    {
+      "start": 904.53,
+      "end": 906.53,
+      "text": "Wie kam das in zustande?"
+    },
+    {
+      "start": 906.53,
+      "end": 913.53,
+      "text": "Heißt das auch, dass Impfstoff dann eigentlich so ein bisschen unzuverlässiger ist?"
+    },
+    {
+      "start": 913.53,
+      "end": 919.53,
+      "text": "Will ich jetzt nicht behaupten, aber wie kommt das denn?"
+    },
+    {
+      "start": 919.53,
+      "end": 926.53,
+      "text": "Also 8 bis 10 Jahre dauert das ja normalerweise und dass das dort nicht so, also viel schneller ging."
+    },
+    {
+      "start": 926.53,
+      "end": 931.13,
+      "text": "Okay, das sind zwei Unterschiedepunkte."
+    },
+    {
+      "start": 931.13,
+      "end": 939.13,
+      "text": "Einmal ist der Impfstoff sicherer oder unsicherer als standardmäßig zugelassene Medikamente?"
+    },
+    {
+      "start": 939.13,
+      "end": 947.13,
+      "text": "Würde ich definitiv sagen nein, ganz einfach aus dem Hintergrund."
+    },
+    {
+      "start": 947.13,
+      "end": 956.13,
+      "text": "Und das waren ja auch die Schwurbler und Idioten, die dann da zum Teil demonstriert haben"
+    },
+    {
+      "start": 956.13,
+      "end": 958.13,
+      "text": "und aufgeschrien haben."
+    },
+    {
+      "start": 958.13,
+      "end": 964.13,
+      "text": "Hey, das geht jetzt aber so schnell, das wird gar nicht gescheit getestet."
+    },
+    {
+      "start": 964.13,
+      "end": 972.13,
+      "text": "Also wenn ein Medikament auf den Markt kommt, diese Aussage, es gibt keine Langzeitstudien."
+    },
+    {
+      "start": 972.13,
+      "end": 974.13,
+      "text": "Die gibt es nie."
+    },
+    {
+      "start": 974.13,
+      "end": 980.13,
+      "text": "Also von mir aus, bis ein Medikament auf den Markt kommt, wie gesagt, dauert vielleicht 8 oder 10 Jahre."
+    },
+    {
+      "start": 980.13,
+      "end": 986.13,
+      "text": "Allerdings, wir haben auch gerade über die Anzahl der Patienten und Probanden gesprochen,"
+    },
+    {
+      "start": 986.13,
+      "end": 989.13,
+      "text": "die in diesen Studien involviert waren."
+    },
+    {
+      "start": 989.13,
+      "end": 994.13,
+      "text": "Und das sind in der CT1 20 bis 80 freiwillige Probanden."
+    },
+    {
+      "start": 994.13,
+      "end": 1001.13,
+      "text": "Also ich glaube, der autonomal Mensch denkt, wenn ein Medikament auf den Markt kommt,"
+    },
+    {
+      "start": 1001.13,
+      "end": 1006.13,
+      "text": "dann wird das schon an 50.000 Menschen getestet, über 10 Jahre."
+    },
+    {
+      "start": 1006.13,
+      "end": 1008.13,
+      "text": "Und das ist bis auf Herz und Nieren geprüft."
+    },
+    {
+      "start": 1008.13,
+      "end": 1012.13,
+      "text": "Die Wahrheit ist, es ist bis auf Herz und Nieren geprüft."
+    },
+    {
+      "start": 1012.13,
+      "end": 1017.13,
+      "text": "Aber so weit wie es halt geht, ein Restrisiko besteht immer, wenn ein Medikament auf den Markt kommt."
+    },
+    {
+      "start": 1017.13,
+      "end": 1025.13,
+      "text": "Und das ist auch absurd zu denken, dass dann nicht noch irgendwie mal eine Nebenwirkung auftreten kann,"
+    },
+    {
+      "start": 1025.13,
+      "end": 1029.13,
+      "text": "die in diesen Studien nicht entdeckt wurde."
+    },
+    {
+      "start": 1029.13,
+      "end": 1035.13,
+      "text": "Warum das jetzt bei dem Impfstoff so schnell ging, das war der zweite Frage."
+    },
+    {
+      "start": 1035.13,
+      "end": 1039.13,
+      "text": "Und also generell bei Impfstoffen bin ich gar keine Experte."
+    },
+    {
+      "start": 1039.13,
+      "end": 1044.13,
+      "text": "Das ist jetzt so ein bisschen, da kann ich auch nicht mehr so viel zu sagen."
+    },
+    {
+      "start": 1044.13,
+      "end": 1053.13,
+      "text": "Das einzige, was ich gelesen habe, ist, dass dieser ganze behördliche Zulassungsteil sehr iterativ vonstatten ging."
+    },
+    {
+      "start": 1053.13,
+      "end": 1059.13,
+      "text": "Also sobald ein kleiner Teil fertig war, wurden die Daten an die Behörde übermittelt."
+    },
+    {
+      "start": 1059.13,
+      "end": 1062.13,
+      "text": "Die Behörde hat sich es angeschaut, direkt wieder zurückgeschickt hin und her."
+    },
+    {
+      "start": 1062.13,
+      "end": 1065.13,
+      "text": "Das wird sehr, sehr schnell zusammengearbeitet."
+    },
+    {
+      "start": 1065.13,
+      "end": 1069.13,
+      "text": "Bei der klassischen, beim klassischen Zulassungsverfahren ist es schon so,"
+    },
+    {
+      "start": 1069.13,
+      "end": 1076.13,
+      "text": "dass man immer mal so ein paar Eckpunkte hat, an dem die Firmen sich mit der Behörde zusammensetzen"
+    },
+    {
+      "start": 1076.13,
+      "end": 1080.13,
+      "text": "und so ein bisschen sagen, hey, so sieht es aus, können wir weitermachen."
+    },
+    {
+      "start": 1080.13,
+      "end": 1082.13,
+      "text": "Ja, passt."
+    },
+    {
+      "start": 1082.13,
+      "end": 1087.13,
+      "text": "Aber ganz am Ende wird schon ein riesen Datensatz irgendwie nochmal über den Zaun geworfen"
+    },
+    {
+      "start": 1087.13,
+      "end": 1094.13,
+      "text": "und dann hat die Behörde sechs Monate, manchmal länger Zeit, darüber zu entscheiden."
+    },
+    {
+      "start": 1094.13,
+      "end": 1097.13,
+      "text": "Bei den Impfstoffen war es natürlich eine Ausnahme,"
+    },
+    {
+      "start": 1097.13,
+      "end": 1100.13,
+      "text": "wann haben wir schon mal so eine Pandemie erlebt."
+    },
+    {
+      "start": 1100.13,
+      "end": 1105.13,
+      "text": "Da wurde halt dieses ganze Datenaustausch ziemlich beschleunigt"
+    },
+    {
+      "start": 1105.13,
+      "end": 1109.13,
+      "text": "und sehr iterativ gehandhabt, damit das so schnell gehen kann."
+    },
+    {
+      "start": 1109.13,
+      "end": 1116.13,
+      "text": "Und es wurden natürlich auch diverse Ausnahmeentscheidungen und Regelungen getroffen."
+    },
+    {
+      "start": 1116.13,
+      "end": 1118.13,
+      "text": "Ja."
+    },
+    {
+      "start": 1118.13,
+      "end": 1122.13,
+      "text": "Aber unsicher würde ich behaupten, ist der Impfstoff deswegen nicht."
+    },
+    {
+      "start": 1122.13,
+      "end": 1126.13,
+      "text": "Ich habe extra naiv gefahren, also ich wollte jetzt keine Schwurblatissie aufstellen,"
+    },
+    {
+      "start": 1126.13,
+      "end": 1134.13,
+      "text": "sondern, ja, weil, ich meine, man investiert ja auch so ein bisschen,"
+    },
+    {
+      "start": 1134.13,
+      "end": 1136.13,
+      "text": "wenn man in die Buhnen investiert und da gibt es halt verschiedene Phasen"
+    },
+    {
+      "start": 1136.13,
+      "end": 1138.13,
+      "text": "und da fragt man sich auch, wie lange dauert das"
+    },
+    {
+      "start": 1138.13,
+      "end": 1141.13,
+      "text": "und warum dauert das bei einigen Produkten halt nicht so lange."
+    },
+    {
+      "start": 1141.13,
+      "end": 1144.13,
+      "text": "Weil ich kann mir auch denken, dass nicht nur jetzt bei so einem Corona-Impfstoff,"
+    },
+    {
+      "start": 1144.13,
+      "end": 1148.13,
+      "text": "sondern wenn jetzt, das ist ja auch das Vorhahn dieser mRNA-Technologie,"
+    },
+    {
+      "start": 1148.13,
+      "end": 1152.13,
+      "text": "wenn es jetzt zum Beispiel gegen HIV geht, wenn es gegen andere Sachen geht,"
+    },
+    {
+      "start": 1152.13,
+      "end": 1156.13,
+      "text": "Krebsmedikamente oder Impfstoffe, die da viel versprechen sind,"
+    },
+    {
+      "start": 1156.13,
+      "end": 1158.13,
+      "text": "kann man ja auch diesen Prozess beschleunigen."
+    },
+    {
+      "start": 1158.13,
+      "end": 1162.13,
+      "text": "Deswegen frage ich auch nach, also es ist vielleicht…"
+    },
+    {
+      "start": 1162.13,
+      "end": 1167.13,
+      "text": "Und anscheinend geht das halt, dass man die Behörden halt so ein bisschen bewegen kann,"
+    },
+    {
+      "start": 1167.13,
+      "end": 1170.13,
+      "text": "dass die schneller arbeiten dann bei bestimmten Sachen."
+    },
+    {
+      "start": 1170.13,
+      "end": 1172.13,
+      "text": "Ich glaube, die USA hat ja auch extra so ein Zulassungsverfahren,"
+    },
+    {
+      "start": 1172.13,
+      "end": 1177.13,
+      "text": "was die anschalten, wenn es wirklich wichtig ist, oder?"
+    },
+    {
+      "start": 1177.13,
+      "end": 1182.13,
+      "text": "Ja, genau, also bei Corona war das sicherlich der Fall."
+    },
+    {
+      "start": 1182.13,
+      "end": 1189.13,
+      "text": "Es gibt auch Medikamente, die bekommen dann so ein Offen-Disease-Status,"
+    },
+    {
+      "start": 1189.13,
+      "end": 1194.13,
+      "text": "wenn du quasi das erste Mal gegen irgendeine Krankheit ein Medikament entwickelt"
+    },
+    {
+      "start": 1194.13,
+      "end": 1201.13,
+      "text": "und es gibt halt durchaus noch so Krankheiten, wo es in den USA nur 20.000 Patienten gibt."
+    },
+    {
+      "start": 1201.13,
+      "end": 1207.13,
+      "text": "Das hat einfach den Hintergrund auch, dass man Firmen ermutigen möchte,"
+    },
+    {
+      "start": 1207.13,
+      "end": 1212.13,
+      "text": "da etwas zu entwickeln und das Ganze dann halt auch behördlich unterstützt,"
+    },
+    {
+      "start": 1212.13,
+      "end": 1216.13,
+      "text": "weil man kann sich vorstellen, wir haben gerade über die kindischen Phasen gesprochen,"
+    },
+    {
+      "start": 1216.13,
+      "end": 1221.13,
+      "text": "wie viel Geld und Zeit da drin steckt und unter Umständen war alles für die Katz,"
+    },
+    {
+      "start": 1221.13,
+      "end": 1223.13,
+      "text": "wenn dann die Daten kacke aussehen."
+    },
+    {
+      "start": 1223.13,
+      "end": 1229.13,
+      "text": "Und indem man das halt unterstützt, möchte man natürlich auch das Risiko"
+    },
+    {
+      "start": 1229.13,
+      "end": 1234.13,
+      "text": "so ein bisschen von den Firmen minimieren, die extra Zeit und Geld reinstecken,"
+    },
+    {
+      "start": 1234.13,
+      "end": 1240.13,
+      "text": "um ja für Nischenkrankheiten ein Medikament zu entwickeln,"
+    },
+    {
+      "start": 1240.13,
+      "end": 1243.13,
+      "text": "wo es halt unter Umständen auch nicht jetzt diesen riesen Markt gibt,"
+    },
+    {
+      "start": 1243.13,
+      "end": 1248.13,
+      "text": "weil ganz egal, wo man beginnt und wo man endet,"
+    },
+    {
+      "start": 1248.13,
+      "end": 1253.13,
+      "text": "am Ende möchte man natürlich auch Geld verdienen."
+    },
+    {
+      "start": 1253.13,
+      "end": 1259.13,
+      "text": "Und wenn es nur 20.000 Menschen in den USA jetzt um bei der Zeit zu bleiben gibt,"
+    },
+    {
+      "start": 1259.13,
+      "end": 1263.13,
+      "text": "kann man sich schon überlegen, das wird nicht der riesen Markt sein."
+    },
+    {
+      "start": 1263.13,
+      "end": 1266.13,
+      "text": "Verstehe, ja, das war sicher auch so ein Punkt."
+    },
+    {
+      "start": 1267.13,
+      "end": 1271.13,
+      "text": "Es gibt ja auch derzeit so ein bisschen einen kleinen Hype,"
+    },
+    {
+      "start": 1271.13,
+      "end": 1275.13,
+      "text": "oder nicht einen kleinen Hype, schon größeren Hype, um Abnehmenmittel."
+    },
+    {
+      "start": 1275.13,
+      "end": 1279.13,
+      "text": "Was hältst du eigentlich so von Hypt-Themen in dieser Branche?"
+    },
+    {
+      "start": 1279.13,
+      "end": 1285.82,
+      "text": "Ja, Hypt-Themen, ja, es in meinen..."
+    },
+    {
+      "start": 1285.82,
+      "end": 1287.82,
+      "text": "Findest du, dass FIFA..."
+    },
+    {
+      "start": 1287.82,
+      "end": 1293.82,
+      "text": "Meine Meinung ist, Hypt-Themen bei Bio, oder Biotech, Biopharma"
+    },
+    {
+      "start": 1293.82,
+      "end": 1297.82,
+      "text": "kann man eigentlich ganz gut vergleichen mit Hypt-Themen in anderen Sektoren."
+    },
+    {
+      "start": 1297.82,
+      "end": 1302.82,
+      "text": "Also kurzfristig ist das immer wahnsinnig interessant."
+    },
+    {
+      "start": 1302.82,
+      "end": 1308.82,
+      "text": "Und da kann man sich ja auch in wenigen Wochen wahnsinnig Rendite mitmachen."
+    },
+    {
+      "start": 1308.82,
+      "end": 1314.82,
+      "text": "Die Frage ist halt immer, wie lange der Hype anhält"
+    },
+    {
+      "start": 1314.82,
+      "end": 1317.82,
+      "text": "und ob das Ganze dann danachhältig ist."
+    },
+    {
+      "start": 1317.82,
+      "end": 1319.82,
+      "text": "Bei Novo Nordes zum Beispiel,"
+    },
+    {
+      "start": 1319.82,
+      "end": 1322.82,
+      "text": "wenn wir mit Norden auf die Abnehmenspritzen zu sprechen kommen"
+    },
+    {
+      "start": 1322.82,
+      "end": 1329.82,
+      "text": "und hier, wie heißen Sie, Ida Lilie, da dachte auch am Anfang jeder,"
+    },
+    {
+      "start": 1329.82,
+      "end": 1335.82,
+      "text": "oder du doch selber, seit wie vielen Wochen schreiben wir, ja, überbewertet,"
+    },
+    {
+      "start": 1335.82,
+      "end": 1337.82,
+      "text": "viel zu teuer, viel zu teuer."
+    },
+    {
+      "start": 1337.82,
+      "end": 1340.82,
+      "text": "Aber steigt weiter, steigt weiter, steigt weiter."
+    },
+    {
+      "start": 1340.82,
+      "end": 1345.82,
+      "text": "Also ist der Hype da jetzt nicht irgendwo eingepreist?"
+    },
+    {
+      "start": 1345.82,
+      "end": 1349.82,
+      "text": "Ich habe damals Novo Nordes gekauft, weil ich dachte,"
+    },
+    {
+      "start": 1349.82,
+      "end": 1355.82,
+      "text": "ja, Diabetes gibt genugtige Menschen, wird schon so bleiben."
+    },
+    {
+      "start": 1355.82,
+      "end": 1358.82,
+      "text": "Die Aktie steigt, steigt, steigt, steigt seitdem."
+    },
+    {
+      "start": 1358.82,
+      "end": 1362.82,
+      "text": "Ich hatte gar nicht diese Investment-These,"
+    },
+    {
+      "start": 1362.82,
+      "end": 1365.82,
+      "text": "dass wir irgendwie eine Abnehmenspritze auf den Markt bringen."
+    },
+    {
+      "start": 1365.82,
+      "end": 1368.82,
+      "text": "Ich dachte halt einfach, ja, Diabetes, das ist ein,"
+    },
+    {
+      "start": 1368.82,
+      "end": 1372.82,
+      "text": "kann man mal ein bisschen solide Geld anlegen, wird schon passen."
+    },
+    {
+      "start": 1372.82,
+      "end": 1376.82,
+      "text": "Ja, und jetzt steigt es immer weiter."
+    },
+    {
+      "start": 1376.82,
+      "end": 1381.82,
+      "text": "Bisher haben die Aktien jetzt auch nicht arg korrigiert."
+    },
+    {
+      "start": 1381.82,
+      "end": 1383.82,
+      "text": "Ich glaube, es ist halt auch wirklich,"
+    },
+    {
+      "start": 1383.82,
+      "end": 1387.82,
+      "text": "wirklich bei den Themen schwer, das Ganze zu bewerten."
+    },
+    {
+      "start": 1387.82,
+      "end": 1391.82,
+      "text": "Das ist jetzt schon irgendwie ein exponentielles Wachstum"
+    },
+    {
+      "start": 1391.82,
+      "end": 1395.82,
+      "text": "und es fällt, also mir persönlich, ich kann das gar nicht einschätzen."
+    },
+    {
+      "start": 1395.82,
+      "end": 1399.82,
+      "text": "Also Novo Nordes war auch vor zwei Jahren noch nicht wahnsinnig günstig,"
+    },
+    {
+      "start": 1399.82,
+      "end": 1402.82,
+      "text": "jetzt natürlich auch nicht."
+    },
+    {
+      "start": 1403.82,
+      "end": 1408.82,
+      "text": "Ich glaube, bis dann mal irgendwann die Prognosen nicht erfüllt werden"
+    },
+    {
+      "start": 1408.82,
+      "end": 1411.82,
+      "text": "und es zum Argenrücksetzer kommt, weiß ich nicht."
+    },
+    {
+      "start": 1411.82,
+      "end": 1414.82,
+      "text": "Ich kann das nicht abschätzen, wirklich nicht."
+    },
+    {
+      "start": 1414.82,
+      "end": 1418.82,
+      "text": "Man kann ja auch in diese hohe Bewertung reinwachsen."
+    },
+    {
+      "start": 1418.82,
+      "end": 1422.82,
+      "text": "Also wenn die abnehmen mittel, ich glaube, die sind sehr gefragt gerade."
+    },
+    {
+      "start": 1422.82,
+      "end": 1425.82,
+      "text": "Also die Nachfrage ist enorm."
+    },
+    {
+      "start": 1425.82,
+      "end": 1428.82,
+      "text": "Und letztendlich, also wenn du das ganze Zeit bedienen kannst,"
+    },
+    {
+      "start": 1428.82,
+      "end": 1431.82,
+      "text": "wächst du ja auch so ein bisschen rein in diesen ganzen Hype."
+    },
+    {
+      "start": 1431.82,
+      "end": 1436.82,
+      "text": "Wobei es die Kritik gibt und das ist irgendwie auch viel,"
+    },
+    {
+      "start": 1436.82,
+      "end": 1441.82,
+      "text": "dass diese Farmerbohnen normalerweise nicht so hoch bewertet,"
+    },
+    {
+      "start": 1441.82,
+      "end": 1444.82,
+      "text": "aber bei denen beiden halt eben nicht der Fall so."
+    },
+    {
+      "start": 1444.82,
+      "end": 1447.82,
+      "text": "Die sind ja schon höher bewertet für so große Farmerbohnen."
+    },
+    {
+      "start": 1447.82,
+      "end": 1449.82,
+      "text": "Das finde ich halt irgendwie auch interessant."
+    },
+    {
+      "start": 1449.82,
+      "end": 1451.82,
+      "text": "Und du wolltest noch einen Punkt sagen?"
+    },
+    {
+      "start": 1451.82,
+      "end": 1458.82,
+      "text": "Ja, und das Gleiche betrifft ja eigentlich den anderen Punkt,"
+    },
+    {
+      "start": 1458.82,
+      "end": 1463.82,
+      "text": "den du gemeint hast, mit der ganzen mRNA-Technologie Richtung Biontech,"
+    },
+    {
+      "start": 1463.82,
+      "end": 1467.82,
+      "text": "die CRISPR-Technologie."
+    },
+    {
+      "start": 1467.82,
+      "end": 1470.82,
+      "text": "Ja, wo geht es hin?"
+    },
+    {
+      "start": 1470.82,
+      "end": 1475.82,
+      "text": "Wenn man sich diese ganze Gen-Gen-Scheren-Thematik anschaut,"
+    },
+    {
+      "start": 1475.82,
+      "end": 1478.82,
+      "text": "ist die erste Hypewelle, glaube ich, schon mal gewesen."
+    },
+    {
+      "start": 1478.82,
+      "end": 1482.82,
+      "text": "Oder das ist auch zu Post-Covid-Zeiten,"
+    },
+    {
+      "start": 1482.82,
+      "end": 1484.82,
+      "text": "standen die auch schon mal ganz woanders,"
+    },
+    {
+      "start": 1484.82,
+      "end": 1486.82,
+      "text": "dann sind sie extrem korrigiert."
+    },
+    {
+      "start": 1486.82,
+      "end": 1488.82,
+      "text": "Wie eigentlich, ich weiß nicht,"
+    },
+    {
+      "start": 1488.82,
+      "end": 1492.82,
+      "text": "so ein asiatischer Online-Ländler."
+    },
+    {
+      "start": 1492.82,
+      "end": 1495.82,
+      "text": "Und jetzt steigen sie wieder, nachdem sie gegen die,"
+    },
+    {
+      "start": 1495.82,
+      "end": 1501.82,
+      "text": "ich glaube, sichel-Zellen-Krankheit, die Zulassung bekommen haben,"
+    },
+    {
+      "start": 1501.82,
+      "end": 1506.82,
+      "text": "ist natürlich auch eine Krankheit mit relativ wenig Patienten,"
+    },
+    {
+      "start": 1506.82,
+      "end": 1509.82,
+      "text": "glaube ich, jetzt alles nur halbwissen."
+    },
+    {
+      "start": 1509.82,
+      "end": 1513.82,
+      "text": "Sobald du hast Krebs angesprochen,"
+    },
+    {
+      "start": 1513.82,
+      "end": 1517.82,
+      "text": "sobald da natürlich mal der Durchbruch passiert,"
+    },
+    {
+      "start": 1517.82,
+      "end": 1520.82,
+      "text": "dann weiß ich nicht, dann ist das kein Verzehnfacher mehr."
+    },
+    {
+      "start": 1520.82,
+      "end": 1524.82,
+      "text": "Das geht brutal durch die Decke."
+    },
+    {
+      "start": 1524.82,
+      "end": 1529.82,
+      "text": "Die Frage ist halt immer, wann setzt sich da mal eine Fuß in die Tür?"
+    },
+    {
+      "start": 1529.82,
+      "end": 1531.82,
+      "text": "Wer kann das abschätzen?"
+    },
+    {
+      "start": 1531.82,
+      "end": 1533.82,
+      "text": "Wahrscheinlich haben sich zu Covid-Zeiten auch Leute gedacht,"
+    },
+    {
+      "start": 1533.82,
+      "end": 1538.82,
+      "text": "bei, ich weiß nicht, wo die Aktie stand, 150, 170 Dollar."
+    },
+    {
+      "start": 1538.82,
+      "end": 1540.82,
+      "text": "Ja, jetzt gehe ich auch mal rein."
+    },
+    {
+      "start": 1540.82,
+      "end": 1543.82,
+      "text": "Dann ist das halt korrigiert um, weiß ich nicht, 100 Dollar."
+    },
+    {
+      "start": 1543.82,
+      "end": 1546.82,
+      "text": "Man kann das nicht so richtig einschätzen."
+    },
+    {
+      "start": 1546.82,
+      "end": 1548.82,
+      "text": "Das hat so viel Potenzial."
+    },
+    {
+      "start": 1548.82,
+      "end": 1553.82,
+      "text": "Aber die Frage ist halt auch, wann ist es soweit?"
+    },
+    {
+      "start": 1553.82,
+      "end": 1556.82,
+      "text": "Ich glaube schon, dass da irgendwann ein Medikament auf den Markt kommt."
+    },
+    {
+      "start": 1556.82,
+      "end": 1559.82,
+      "text": "Aber die Frage ist, wer schmeißt es auf den Markt"
+    },
+    {
+      "start": 1559.82,
+      "end": 1561.82,
+      "text": "und wann ist es soweit?"
+    },
+    {
+      "start": 1561.82,
+      "end": 1566.82,
+      "text": "Und bei welchem Kurs ist das alles aktuell fair bewertet?"
+    },
+    {
+      "start": 1566.82,
+      "end": 1569.82,
+      "text": "Find ich schwer, finde ich wirklich schwer, das zu beurteilen."
+    },
+    {
+      "start": 1569.82,
+      "end": 1572.82,
+      "text": "Ja, weil solche Gedanken hat man dann auch oft."
+    },
+    {
+      "start": 1572.82,
+      "end": 1575.82,
+      "text": "Also auch bei dieser M&A-Technologie."
+    },
+    {
+      "start": 1575.82,
+      "end": 1579.82,
+      "text": "Ich habe halt ein bisschen mehr dazu gelesen, wie das funktioniert."
+    },
+    {
+      "start": 1579.82,
+      "end": 1582.82,
+      "text": "Verstehe es natürlich nicht ganz, nur so als Laie."
+    },
+    {
+      "start": 1582.82,
+      "end": 1586.82,
+      "text": "Aber es gibt halt viele Bereiche, wo man das einsetzen kann."
+    },
+    {
+      "start": 1586.82,
+      "end": 1588.82,
+      "text": "Jetzt nicht nur gegen Corona."
+    },
+    {
+      "start": 1588.82,
+      "end": 1590.82,
+      "text": "Corona war ja quasi das erste Sache,"
+    },
+    {
+      "start": 1590.82,
+      "end": 1592.82,
+      "text": "wo man sich so ein bisschen bewiesen hat."
+    },
+    {
+      "start": 1592.82,
+      "end": 1596.82,
+      "text": "Aber auch gegen Gürtelrose soll, sogar gegen Demenz."
+    },
+    {
+      "start": 1597.82,
+      "end": 1600.82,
+      "text": "Gab es da wohl Testversuche an Tieren,"
+    },
+    {
+      "start": 1600.82,
+      "end": 1603.82,
+      "text": "auch wo man positive Ergebnisse hatte."
+    },
+    {
+      "start": 1603.82,
+      "end": 1605.82,
+      "text": "Und das finde ich deswegen auch sehr interessant."
+    },
+    {
+      "start": 1605.82,
+      "end": 1608.82,
+      "text": "Und dann stellt sich die Frage ja, es gibt so viel M&A-Boden."
+    },
+    {
+      "start": 1608.82,
+      "end": 1609.82,
+      "text": "Welche soll es denn sein?"
+    },
+    {
+      "start": 1609.82,
+      "end": 1613.82,
+      "text": "Oder halt auch mehrere kleine mit einer Pipeline"
+    },
+    {
+      "start": 1613.82,
+      "end": 1615.82,
+      "text": "oder mit verschiedenen Produkten."
+    },
+    {
+      "start": 1615.82,
+      "end": 1617.82,
+      "text": "Und das finde ich auch immer so schwierig zu bewerten."
+    },
+    {
+      "start": 1617.82,
+      "end": 1620.82,
+      "text": "Und dann dir richtig mitzutreffen und dann genau im Hype zu sein."
+    },
+    {
+      "start": 1620.82,
+      "end": 1622.82,
+      "text": "Das ist halt wirklich schwierig."
+    },
+    {
+      "start": 1626.34,
+      "end": 1630.34,
+      "text": "Gibt es ein Hype-Thema, das du besonders interessant findest?"
+    },
+    {
+      "start": 1630.34,
+      "end": 1634.34,
+      "text": "Oder so eine Sache, wo du sagst, okay, das könnte in Zukunft"
+    },
+    {
+      "start": 1634.34,
+      "end": 1639.87,
+      "text": "schon noch mal interessant werden?"
+    },
+    {
+      "start": 1639.87,
+      "end": 1641.87,
+      "text": "Ja, es ist schwer."
+    },
+    {
+      "start": 1641.87,
+      "end": 1644.87,
+      "text": "Wir haben eben gerade darüber gesprochen."
+    },
+    {
+      "start": 1644.87,
+      "end": 1647.87,
+      "text": "M&A ist sicher ein Thema."
+    },
+    {
+      "start": 1647.87,
+      "end": 1651.87,
+      "text": "Diese ganze CRISPR, ich spreche es überhaupt richtig aus."
+    },
+    {
+      "start": 1651.87,
+      "end": 1652.87,
+      "text": "Egal."
+    },
+    {
+      "start": 1652.87,
+      "end": 1655.87,
+      "text": "Technologie, wahnsinnig spannend."
+    },
+    {
+      "start": 1655.87,
+      "end": 1658.87,
+      "text": "Es passiert sicher noch etwas."
+    },
+    {
+      "start": 1658.87,
+      "end": 1663.87,
+      "text": "Die Frage ist halt auch, was mit AI,"
+    },
+    {
+      "start": 1663.87,
+      "end": 1666.87,
+      "text": "ein anderes Hype-Thema gerade,"
+    },
+    {
+      "start": 1666.87,
+      "end": 1671.87,
+      "text": "was ja auch mehr und mehr in einer Pharmaforschung verwendet wird."
+    },
+    {
+      "start": 1671.87,
+      "end": 1674.87,
+      "text": "Halt auch schon relativ früh, soweit ich weiß,"
+    },
+    {
+      "start": 1674.87,
+      "end": 1678.87,
+      "text": "dass man sich, und da habe ich eigentlich noch studiert,"
+    },
+    {
+      "start": 1678.87,
+      "end": 1682.87,
+      "text": "da habe ich schon Vorträge auf Konferenzen gesehen"
+    },
+    {
+      "start": 1682.87,
+      "end": 1686.87,
+      "text": "von Leuten von Bayer, die da schon irgendwelche Modelle vorgestellt haben."
+    },
+    {
+      "start": 1686.87,
+      "end": 1688.87,
+      "text": "Echt?"
+    },
+    {
+      "start": 1688.87,
+      "end": 1692.87,
+      "text": "Einfach auch um zu modellieren,"
+    },
+    {
+      "start": 1692.87,
+      "end": 1695.87,
+      "text": "wenn ich einen Wirkstoff habe, der ganz nett ist."
+    },
+    {
+      "start": 1695.87,
+      "end": 1700.87,
+      "text": "Was passiert, wenn ich bestimmte Gruppen bei dem Wirkstoff austausche?"
+    },
+    {
+      "start": 1700.87,
+      "end": 1707.87,
+      "text": "Wie wird dann die Interaktion mit dem Enzymen,"
+    },
+    {
+      "start": 1707.87,
+      "end": 1711.87,
+      "text": "wo ich andocken möchte, wie verändert sich das?"
+    },
+    {
+      "start": 1711.87,
+      "end": 1714.87,
+      "text": "Und das kann man Computer gestützt,"
+    },
+    {
+      "start": 1714.87,
+      "end": 1718.87,
+      "text": "schon, das konnte man schon vor Jahren modellieren."
+    },
+    {
+      "start": 1718.87,
+      "end": 1720.87,
+      "text": "Und das ist jetzt nur ein Beispiel,"
+    },
+    {
+      "start": 1720.87,
+      "end": 1723.87,
+      "text": "das ich dir aus erster Hand sagen kann."
+    },
+    {
+      "start": 1723.87,
+      "end": 1726.87,
+      "text": "Das wird durch AI sicher noch besser laufen."
+    },
+    {
+      "start": 1726.87,
+      "end": 1730.87,
+      "text": "Etwas, was auch irgendwann ein Hype-Thema war,"
+    },
+    {
+      "start": 1730.87,
+      "end": 1735.87,
+      "text": "in einer Chemiebranche war so High-High-Through-Put-Screening,"
+    },
+    {
+      "start": 1735.87,
+      "end": 1740.87,
+      "text": "das automatisiert ganz viele Reaktionen quasi nebenbei gelaufen sind."
+    },
+    {
+      "start": 1740.87,
+      "end": 1745.87,
+      "text": "Da wird AI auch etwas machen."
+    },
+    {
+      "start": 1745.87,
+      "end": 1748.87,
+      "text": "Kannst du jetzt beim Acke-Egg und Einfluss haben?"
+    },
+    {
+      "start": 1748.87,
+      "end": 1750.87,
+      "text": "Beim Acke kennen bestimmte Krankheiten jetzt?"
+    },
+    {
+      "start": 1750.87,
+      "end": 1755.72,
+      "text": "Nein, nein, nein, nein."
+    },
+    {
+      "start": 1755.72,
+      "end": 1761.77,
+      "text": "Bei, ich glaube, mein Gefühl wäre,"
+    },
+    {
+      "start": 1761.77,
+      "end": 1764.77,
+      "text": "wenn du bereits identifiziert hast,"
+    },
+    {
+      "start": 1764.77,
+      "end": 1767.77,
+      "text": "hey, ich möchte die Krankheit behandeln."
+    },
+    {
+      "start": 1767.77,
+      "end": 1771.77,
+      "text": "Und es gibt ja verschiedene Strategien,"
+    },
+    {
+      "start": 1771.77,
+      "end": 1776.77,
+      "text": "da irgendwie eine Krankheit zu behandeln."
+    },
+    {
+      "start": 1776.77,
+      "end": 1779.77,
+      "text": "Schlüsselentzüme beispielsweise."
+    },
+    {
+      "start": 1779.77,
+      "end": 1782.77,
+      "text": "Und dann habe ich Schlüsselentzüme identifiziert,"
+    },
+    {
+      "start": 1782.77,
+      "end": 1790.77,
+      "text": "wo mein Medikament andocken soll und mit interagieren soll"
+    },
+    {
+      "start": 1790.77,
+      "end": 1794.77,
+      "text": "und dass das Computer gestützt,"
+    },
+    {
+      "start": 1794.77,
+      "end": 1797.77,
+      "text": "der Wirkstoff sozusagen, der Wirkstoffkandidat,"
+    },
+    {
+      "start": 1797.77,
+      "end": 1799.77,
+      "text": "optimiert wird."
+    },
+    {
+      "start": 1799.77,
+      "end": 1803.77,
+      "text": "Weil häufig hast du ja dann, du startest mit irgendetwas,"
+    },
+    {
+      "start": 1803.77,
+      "end": 1807.77,
+      "text": "mit irgendeinem Molekül und es funktioniert ganz gut."
+    },
+    {
+      "start": 1807.77,
+      "end": 1812.77,
+      "text": "Aber, weiß ich nicht, tauscht dann irgendeine Gruppe aus,"
+    },
+    {
+      "start": 1812.77,
+      "end": 1815.77,
+      "text": "Chlor gegen Flur, keine Ahnung, Flur war damals"
+    },
+    {
+      "start": 1815.77,
+      "end": 1820.77,
+      "text": "ein Riesen-Hype-Thema in einer Branche."
+    },
+    {
+      "start": 1820.77,
+      "end": 1823.77,
+      "text": "Wie interagiert das dann mit dem Enzymen?"
+    },
+    {
+      "start": 1823.77,
+      "end": 1825.77,
+      "text": "Ist die Wechselwirkung besser?"
+    },
+    {
+      "start": 1825.77,
+      "end": 1827.77,
+      "text": "Wird es besser aufgenommen?"
+    },
+    {
+      "start": 1827.77,
+      "end": 1830.77,
+      "text": "Brauche ich vielleicht weniger davon?"
+    },
+    {
+      "start": 1830.77,
+      "end": 1835.77,
+      "text": "Ich glaube, sowas wird man computergestützt schon machen können."
+    },
+    {
+      "start": 1835.77,
+      "end": 1839.77,
+      "text": "Und alles andere stecke ich wirklich deutlich zu wenig drin,"
+    },
+    {
+      "start": 1839.77,
+      "end": 1845.77,
+      "text": "als dass ich noch mehr zu AI sagen könnte."
+    },
+    {
+      "start": 1845.77,
+      "end": 1849.77,
+      "text": "Überall, wo große Datenmengen drin sind,"
+    },
+    {
+      "start": 1849.77,
+      "end": 1854.77,
+      "text": "und das ist bei klinischen Studien der Fall,"
+    },
+    {
+      "start": 1854.77,
+      "end": 1857.77,
+      "text": "wie hast du wahrscheinlich irgendwann an AI nicht mehr vorbeikommen?"
+    },
+    {
+      "start": 1857.77,
+      "end": 1859.77,
+      "text": "Ja, das kann ich mir vorstellen."
+    },
+    {
+      "start": 1859.77,
+      "end": 1861.77,
+      "text": "Ich hatte jetzt gerade eine andere Vorstellung."
+    },
+    {
+      "start": 1861.77,
+      "end": 1864.77,
+      "text": "Ich dachte so, vielleicht, dass man ein Computer gestützt,"
+    },
+    {
+      "start": 1864.77,
+      "end": 1866.77,
+      "text": "besser Krankheiten identifizieren kann."
+    },
+    {
+      "start": 1866.77,
+      "end": 1869.77,
+      "text": "Zum Beispiel bei Krebs, wenn da Mutation stattfindet."
+    },
+    {
+      "start": 1869.77,
+      "end": 1872.77,
+      "text": "Es ist ja glaube ich auch so ein bisschen schwierig zu schauen,"
+    },
+    {
+      "start": 1872.77,
+      "end": 1874.77,
+      "text": "wo das genau ist."
+    },
+    {
+      "start": 1874.77,
+      "end": 1877.77,
+      "text": "Und ich dachte vielleicht, dass man mit KI da irgendwie"
+    },
+    {
+      "start": 1877.77,
+      "end": 1880.77,
+      "text": "so ein bisschen besser an das Problem kommt."
+    },
+    {
+      "start": 1880.77,
+      "end": 1883.77,
+      "text": "Und dann dementsprechend zum Beispiel auch"
+    },
+    {
+      "start": 1883.77,
+      "end": 1886.77,
+      "text": "kann auch sein, dass ich jetzt völlig scheiße lauere,"
+    },
+    {
+      "start": 1886.77,
+      "end": 1889.77,
+      "text": "aber so stehe ich mir das vor."
+    },
+    {
+      "start": 1889.77,
+      "end": 1891.77,
+      "text": "Bitte?"
+    },
+    {
+      "start": 1891.77,
+      "end": 1896.77,
+      "text": "Wir befinden uns ja gerade in einem recht spekulativen Bereich."
+    },
+    {
+      "start": 1896.77,
+      "end": 1901.77,
+      "text": "Wo du es gerade angesprochen hast, was ich mir vorstellen könnte"
+    },
+    {
+      "start": 1901.77,
+      "end": 1903.77,
+      "text": "und wirklich, das ist jetzt meine Vorstellung,"
+    },
+    {
+      "start": 1903.77,
+      "end": 1907.77,
+      "text": "dass es nicht wissenschaftlich bewiesen oder sonst was."
+    },
+    {
+      "start": 1907.77,
+      "end": 1911.77,
+      "text": "Es gibt verschiedene Krebstüben, ganz klar."
+    },
+    {
+      "start": 1911.77,
+      "end": 1916.77,
+      "text": "Und ich könnte mir sogar vorstellen, dass es irgendwann eine AI gibt,"
+    },
+    {
+      "start": 1916.77,
+      "end": 1921.77,
+      "text": "die irgendwie dir berechnen kann, wie ein bestimmter Krebs"
+    },
+    {
+      "start": 1921.77,
+      "end": 1925.77,
+      "text": "in einem bestimmten Organ wächst und sich verhalten wird."
+    },
+    {
+      "start": 1925.77,
+      "end": 1927.77,
+      "text": "Dass das Ganze irgendwie simuliert wird."
+    },
+    {
+      "start": 1927.77,
+      "end": 1933.77,
+      "text": "Dass du dann siehst, hey, es ist ein Scheißthema,"
+    },
+    {
+      "start": 1933.77,
+      "end": 1939.77,
+      "text": "aber in sechs Monaten bildet das Teil Metastasen"
+    },
+    {
+      "start": 1939.77,
+      "end": 1942.77,
+      "text": "und es werden andere Organe befallen."
+    },
+    {
+      "start": 1942.77,
+      "end": 1945.77,
+      "text": "Im Endeffekt, wenn man über solche Modelle nachdenkt,"
+    },
+    {
+      "start": 1945.77,
+      "end": 1950.77,
+      "text": "glaube ich schon, dass das AI da wahnsinnig viel,"
+    },
+    {
+      "start": 1950.77,
+      "end": 1953.77,
+      "text": "dass mit AI wahnsinnig viel möglich sein wird,"
+    },
+    {
+      "start": 1953.77,
+      "end": 1957.77,
+      "text": "medizinisch Patienten zu helfen."
+    },
+    {
+      "start": 1957.77,
+      "end": 1960.77,
+      "text": "Aber es steckt noch so in den Kinderschuhen."
+    },
+    {
+      "start": 1960.77,
+      "end": 1966.77,
+      "text": "Ich glaube, dass das Problem bei solchen Themen"
+    },
+    {
+      "start": 1966.77,
+      "end": 1968.77,
+      "text": "ist halt auch immer, dass du irgendwann,"
+    },
+    {
+      "start": 1968.77,
+      "end": 1971.77,
+      "text": "wir befinden uns im exponentiellen Wachstum"
+    },
+    {
+      "start": 1971.77,
+      "end": 1974.77,
+      "text": "und es lässt sich super schwer vorstellen,"
+    },
+    {
+      "start": 1974.77,
+      "end": 1977.77,
+      "text": "wie schnell und wohin die Reise dann geht."
+    },
+    {
+      "start": 1977.77,
+      "end": 1983.77,
+      "text": "Stimmt, ja, es könnte sich interessant entwickeln."
+    },
+    {
+      "start": 1983.77,
+      "end": 1987.77,
+      "text": "Aber spekulativ, wie du schon meintest,"
+    },
+    {
+      "start": 1987.77,
+      "end": 1991.77,
+      "text": "ich stecke mir tatsächlich noch in den Kinderschuhen."
+    },
+    {
+      "start": 1991.77,
+      "end": 1993.77,
+      "text": "Das hast du wahrscheinlich recht."
+    },
+    {
+      "start": 1993.77,
+      "end": 1999.77,
+      "text": "Wie bist du eigentlich an die Börse gekommen?"
+    },
+    {
+      "start": 1999.77,
+      "end": 2003.3,
+      "text": "Und warum auch?"
+    },
+    {
+      "start": 2003.3,
+      "end": 2007.3,
+      "text": "Ganz klassisch."
+    },
+    {
+      "start": 2007.3,
+      "end": 2012.3,
+      "text": "Hat mich nie darum gekümmert um meine Finanzen."
+    },
+    {
+      "start": 2012.3,
+      "end": 2017.3,
+      "text": "Dann durch die Corona-Pandemie eigentlich mal Zeit."
+    },
+    {
+      "start": 2017.3,
+      "end": 2021.3,
+      "text": "Und hab mich dann mit dem Thema so ein bisschen beschäftigt."
+    },
+    {
+      "start": 2021.3,
+      "end": 2027.3,
+      "text": "Ich habe auch ganz langweilig mit ETF angefangen."
+    },
+    {
+      "start": 2027.3,
+      "end": 2031.3,
+      "text": "Emerging Markets und WeltETF bespare ich auch immer noch."
+    },
+    {
+      "start": 2031.3,
+      "end": 2036.3,
+      "text": "Aber das war mir relativ schnell zu langweilig."
+    },
+    {
+      "start": 2036.3,
+      "end": 2039.3,
+      "text": "Und dann mittlerweile, ich glaube nicht,"
+    },
+    {
+      "start": 2039.3,
+      "end": 2042.3,
+      "text": "10% ETF-Anteil im Portfolio"
+    },
+    {
+      "start": 2042.3,
+      "end": 2045.3,
+      "text": "und eigentlich dann nur noch einzelne Aktien."
+    },
+    {
+      "start": 2045.3,
+      "end": 2048.3,
+      "text": "Da hast du MSW gefunden."
+    },
+    {
+      "start": 2048.3,
+      "end": 2053.3,
+      "text": "Da hast du angefangen, Lang und Schwarz, chinesische Aktien."
+    },
+    {
+      "start": 2053.3,
+      "end": 2058.3,
+      "text": "Liebt das so ab?"
+    },
+    {
+      "start": 2058.3,
+      "end": 2061.3,
+      "text": "Ja, eigentlich schon so ein bisschen."
+    },
+    {
+      "start": 2061.3,
+      "end": 2066.3,
+      "text": "China habe ich richtig in die Scheiße gegriffen."
+    },
+    {
+      "start": 2066.3,
+      "end": 2072.3,
+      "text": "Lang und Schwarz war ich auch ganz ein bisschen investiert."
+    },
+    {
+      "start": 2073.3,
+      "end": 2080.3,
+      "text": "Da habe ich, glaube ich, nur 10% Verlust gemacht."
+    },
+    {
+      "start": 2080.3,
+      "end": 2083.3,
+      "text": "Das ging alles."
+    },
+    {
+      "start": 2083.3,
+      "end": 2090.3,
+      "text": "Aber China ist übel gelaufen bei mir."
+    },
+    {
+      "start": 2090.3,
+      "end": 2095.3,
+      "text": "Als der Alibaba-Chef da vor kurz verschwunden ist"
+    },
+    {
+      "start": 2095.3,
+      "end": 2097.3,
+      "text": "und der Kurs so korrigiert hat,"
+    },
+    {
+      "start": 2097.3,
+      "end": 2100.3,
+      "text": "dachte ich halt, der taucht schon wieder auf"
+    },
+    {
+      "start": 2100.3,
+      "end": 2103.3,
+      "text": "und da zum ersten Mal gekauft."
+    },
+    {
+      "start": 2103.3,
+      "end": 2107.3,
+      "text": "Das ging noch weiter bergab."
+    },
+    {
+      "start": 2107.3,
+      "end": 2112.3,
+      "text": "Ich halte alles an China-Taschen, was man kennt."
+    },
+    {
+      "start": 2112.3,
+      "end": 2116.3,
+      "text": "Ach so, du hast die Aktien noch, die chinesischen Aktien?"
+    },
+    {
+      "start": 2116.3,
+      "end": 2118.3,
+      "text": "Natürlich."
+    },
+    {
+      "start": 2118.3,
+      "end": 2121.3,
+      "text": "Dann bin ich jetzt verkauft und da auch nix."
+    },
+    {
+      "start": 2121.3,
+      "end": 2124.3,
+      "text": "Ja, ich habe auch eine China-Aktie."
+    },
+    {
+      "start": 2124.3,
+      "end": 2127.3,
+      "text": "Ich denke mir auch, wenn ich es jetzt sehr koffe,"
+    },
+    {
+      "start": 2127.3,
+      "end": 2129.3,
+      "text": "macht es sie jetzt auch keine."
+    },
+    {
+      "start": 2129.3,
+      "end": 2131.3,
+      "text": "Das ist so scheiße geworden."
+    },
+    {
+      "start": 2131.3,
+      "end": 2133.3,
+      "text": "Es wird einfach nicht besser."
+    },
+    {
+      "start": 2133.3,
+      "end": 2135.3,
+      "text": "Alibaba wird geil."
+    },
+    {
+      "start": 2135.3,
+      "end": 2140.3,
+      "text": "Ja, es wird ja zumindest gerade auch nicht schlechter."
+    },
+    {
+      "start": 2140.3,
+      "end": 2142.3,
+      "text": "Was soll passieren?"
+    },
+    {
+      "start": 2142.3,
+      "end": 2144.3,
+      "text": "Krieg in Taiwan vielleicht."
+    },
+    {
+      "start": 2144.3,
+      "end": 2146.3,
+      "text": "Das könnte ich mir noch vorstellen,"
+    },
+    {
+      "start": 2146.3,
+      "end": 2148.3,
+      "text": "dass das die Aktien rutscht."
+    },
+    {
+      "start": 2148.3,
+      "end": 2150.3,
+      "text": "Das war ganz schlimm,"
+    },
+    {
+      "start": 2150.3,
+      "end": 2155.3,
+      "text": "weil meine TSMC-Stöcke haben sich gerade erst wieder erholt."
+    },
+    {
+      "start": 2155.3,
+      "end": 2157.3,
+      "text": "Ich bin zum ersten Mal im Plus."
+    },
+    {
+      "start": 2157.3,
+      "end": 2160.3,
+      "text": "Wenn China jetzt noch Taiwan angreift,"
+    },
+    {
+      "start": 2160.3,
+      "end": 2164.3,
+      "text": "dann lösche ich mein Account"
+    },
+    {
+      "start": 2164.3,
+      "end": 2168.3,
+      "text": "und mache nur noch MSCI World."
+    },
+    {
+      "start": 2168.3,
+      "end": 2171.3,
+      "text": "Ja, witzig."
+    },
+    {
+      "start": 2171.3,
+      "end": 2175.3,
+      "text": "Sollten wir alle dann machen?"
+    },
+    {
+      "start": 2175.3,
+      "end": 2178.3,
+      "text": "Nein, nicht in der Accountlösche,"
+    },
+    {
+      "start": 2178.3,
+      "end": 2180.3,
+      "text": "du musst dein Boker löschen,"
+    },
+    {
+      "start": 2180.3,
+      "end": 2182.3,
+      "text": "dann sind die Verluste ja weg."
+    },
+    {
+      "start": 2182.3,
+      "end": 2184.3,
+      "text": "Dann siehst du die ja nicht."
+    },
+    {
+      "start": 2184.3,
+      "end": 2186.3,
+      "text": "Stimmt, das ist ein guter Tipp."
+    },
+    {
+      "start": 2186.3,
+      "end": 2188.3,
+      "text": "Einfach nicht, alles löschen,"
+    },
+    {
+      "start": 2188.3,
+      "end": 2191.3,
+      "text": "dann ist nichts passiert."
+    },
+    {
+      "start": 2191.3,
+      "end": 2195.3,
+      "text": "Was für Farme?"
+    },
+    {
+      "start": 2195.3,
+      "end": 2197.3,
+      "text": "Jetzt haben wir gehört,"
+    },
+    {
+      "start": 2197.3,
+      "end": 2199.3,
+      "text": "ein paar chinesische Bullen,"
+    },
+    {
+      "start": 2199.3,
+      "end": 2201.3,
+      "text": "die du jetzt als Tasche hältst."
+    },
+    {
+      "start": 2201.3,
+      "end": 2203.3,
+      "text": "Was hast du für Farme"
+    },
+    {
+      "start": 2203.3,
+      "end": 2207.3,
+      "text": "und Jutech-Unternehmen im Portfolio?"
+    },
+    {
+      "start": 2208.3,
+      "end": 2210.3,
+      "text": "Gibst du da was?"
+    },
+    {
+      "start": 2210.3,
+      "end": 2213.3,
+      "text": "Ich habe es ja vorhin schon gesagt."
+    },
+    {
+      "start": 2213.3,
+      "end": 2216.3,
+      "text": "Eine meiner ersten Aktien war auch Nova Nordisk."
+    },
+    {
+      "start": 2216.3,
+      "end": 2223.3,
+      "text": "Die gleicht die China-Verluste aus."
+    },
+    {
+      "start": 2223.3,
+      "end": 2226.3,
+      "text": "Die ist halt ganz gut gelaufen."
+    },
+    {
+      "start": 2226.3,
+      "end": 2232.3,
+      "text": "Zwischenzeitlich hatte ich mal Pfizer,"
+    },
+    {
+      "start": 2232.3,
+      "end": 2234.3,
+      "text": "aber habe ich dann wieder verkauft."
+    },
+    {
+      "start": 2234.3,
+      "end": 2237.3,
+      "text": "Sind sie auch ziemlich abgeschmiert danach?"
+    },
+    {
+      "start": 2237.3,
+      "end": 2240.3,
+      "text": "Big Pharma?"
+    },
+    {
+      "start": 2240.3,
+      "end": 2244.3,
+      "text": "Nein, da kann ich mich nicht beschweren."
+    },
+    {
+      "start": 2244.3,
+      "end": 2247.3,
+      "text": "Ansonsten halt, wie gesagt,"
+    },
+    {
+      "start": 2247.3,
+      "end": 2250.3,
+      "text": "ein paar kleinere Buden,"
+    },
+    {
+      "start": 2250.3,
+      "end": 2253.3,
+      "text": "die sich in der CT3 befinden."
+    },
+    {
+      "start": 2253.3,
+      "end": 2258.3,
+      "text": "Das sind dann eher die Pharma-Buden,"
+    },
+    {
+      "start": 2258.3,
+      "end": 2261.3,
+      "text": "wo ich ein bisschen Geld reinhau."
+    },
+    {
+      "start": 2261.3,
+      "end": 2264.3,
+      "text": "Dann bist du denn so kleinere?"
+    },
+    {
+      "start": 2264.3,
+      "end": 2273.3,
+      "text": "Eigentlich war es in dem Beitrag zum DD Januar."
+    },
+    {
+      "start": 2273.3,
+      "end": 2279.3,
+      "text": "Die habe ich auch selbst alle gekauft."
+    },
+    {
+      "start": 2279.3,
+      "end": 2282.3,
+      "text": "Ich habe noch eine andere Bude gekauft,"
+    },
+    {
+      "start": 2282.3,
+      "end": 2285.3,
+      "text": "die ich nicht in den Beitrag reingeschrieben habe,"
+    },
+    {
+      "start": 2285.3,
+      "end": 2289.3,
+      "text": "aber die hat nach Kauf zwei Tage später"
+    },
+    {
+      "start": 2289.3,
+      "end": 2292.3,
+      "text": "noch ein paar Aktien ausgeschüttet."
+    },
+    {
+      "start": 2292.3,
+      "end": 2295.3,
+      "text": "Zumindest angekündigt,"
+    },
+    {
+      "start": 2295.3,
+      "end": 2298.3,
+      "text": "dass ich noch ein paar Aktien auf den Markt werfe."
+    },
+    {
+      "start": 2298.3,
+      "end": 2301.3,
+      "text": "Da war ich dann direkt 50% im Minus."
+    },
+    {
+      "start": 2301.3,
+      "end": 2307.3,
+      "text": "Du brauchst eigentlich bei so kleinen Biopharma-Boden."
+    },
+    {
+      "start": 2307.3,
+      "end": 2310.3,
+      "text": "Man muss gar nichts mehr hebeln."
+    },
+    {
+      "start": 2310.3,
+      "end": 2313.3,
+      "text": "Es geht so schnell."
+    },
+    {
+      "start": 2313.3,
+      "end": 2317.3,
+      "text": "Also wirklich täglich plus-minus 10% sind halt Standard."
+    },
+    {
+      "start": 2317.3,
+      "end": 2320.3,
+      "text": "Es ist ja fast wie Crypto."
+    },
+    {
+      "start": 2320.3,
+      "end": 2323.3,
+      "text": "Das habe ich auch gemerkt."
+    },
+    {
+      "start": 2323.3,
+      "end": 2326.3,
+      "text": "Wenn man in die kleinere rein geht,"
+    },
+    {
+      "start": 2326.3,
+      "end": 2329.3,
+      "text": "dann ist das ziemlich volatil."
+    },
+    {
+      "start": 2329.3,
+      "end": 2333.78,
+      "text": "Da muss man schon ein bisschen aushalten."
+    },
+    {
+      "start": 2333.78,
+      "end": 2336.78,
+      "text": "Jetzt sind nur Zahlen, Rot oder Grüne."
+    },
+    {
+      "start": 2336.78,
+      "end": 2339.78,
+      "text": "Auf die von Tese kommt es ja."
+    },
+    {
+      "start": 2339.78,
+      "end": 2342.78,
+      "text": "Dass das am Ende klappt."
+    },
+    {
+      "start": 2342.78,
+      "end": 2345.78,
+      "text": "Wenn die so Kapitale Behöhung etc. machen,"
+    },
+    {
+      "start": 2345.78,
+      "end": 2348.78,
+      "text": "dann ist das nicht so gut."
+    },
+    {
+      "start": 2348.78,
+      "end": 2351.78,
+      "text": "Was ist dir persönlich lieber?"
+    },
+    {
+      "start": 2351.78,
+      "end": 2354.78,
+      "text": "Sind das eher große Pharma-Boden oder die kleinen?"
+    },
+    {
+      "start": 2354.78,
+      "end": 2360.15,
+      "text": "Die großen Pharma-Boden finde ich im Moment relativ uninteressant."
+    },
+    {
+      "start": 2360.15,
+      "end": 2363.15,
+      "text": "Auch wenn man sich mal die Kurse anschaut"
+    },
+    {
+      "start": 2363.15,
+      "end": 2366.15,
+      "text": "und es kann jeder machen, wie er will,"
+    },
+    {
+      "start": 2366.15,
+      "end": 2369.15,
+      "text": "aber wenn man sich Bustelmaier anschaut"
+    },
+    {
+      "start": 2369.15,
+      "end": 2372.15,
+      "text": "oder Pfizer,"
+    },
+    {
+      "start": 2372.15,
+      "end": 2375.15,
+      "text": "ich habe den Eindruck,"
+    },
+    {
+      "start": 2375.15,
+      "end": 2378.15,
+      "text": "die haben ihre Pipeline"
+    },
+    {
+      "start": 2378.15,
+      "end": 2381.15,
+      "text": "schon etwas vernachlässigt"
+    },
+    {
+      "start": 2381.15,
+      "end": 2384.15,
+      "text": "die letzten Jahre."
+    },
+    {
+      "start": 2384.15,
+      "end": 2387.15,
+      "text": "Sie zahlen Dividende, aber wegen Dividende"
+    },
+    {
+      "start": 2387.15,
+      "end": 2390.15,
+      "text": "investieren wir hier ja nicht."
+    },
+    {
+      "start": 2390.15,
+      "end": 2393.15,
+      "text": "Wenn man sich den Kurs anschaut,"
+    },
+    {
+      "start": 2393.15,
+      "end": 2396.15,
+      "text": "es ging immer mal hoch."
+    },
+    {
+      "start": 2396.15,
+      "end": 2399.15,
+      "text": "Aber die letzten 10, 20 Jahre ist da nicht so viel passiert."
+    },
+    {
+      "start": 2399.15,
+      "end": 2402.15,
+      "text": "Es halte ich deswegen auch nicht für so interessant."
+    },
+    {
+      "start": 2402.15,
+      "end": 2405.15,
+      "text": "Über Weihnachten zum Beispiel,"
+    },
+    {
+      "start": 2405.15,
+      "end": 2408.15,
+      "text": "habe ich mir Zeit genommen,"
+    },
+    {
+      "start": 2408.15,
+      "end": 2411.15,
+      "text": "mit kleinere Pharma-Boden anzuschauen,"
+    },
+    {
+      "start": 2411.15,
+      "end": 2414.15,
+      "text": "je nach CT3 ein ganz spannendes Medikament haben."
+    },
+    {
+      "start": 2414.15,
+      "end": 2417.15,
+      "text": "Es dauert dann"
+    },
+    {
+      "start": 2417.15,
+      "end": 2420.15,
+      "text": "wirklich ein bisschen,"
+    },
+    {
+      "start": 2420.15,
+      "end": 2423.15,
+      "text": "sich damit zu beschäftigen."
+    },
+    {
+      "start": 2423.15,
+      "end": 2426.15,
+      "text": "Da kann man nicht einfach die nächste Bude kaufen,"
+    },
+    {
+      "start": 2426.15,
+      "end": 2429.15,
+      "text": "weil sonst hast du morgen minus 30% direkt."
+    },
+    {
+      "start": 2429.15,
+      "end": 2432.15,
+      "text": "Wie du gesagt hast,"
+    },
+    {
+      "start": 2432.15,
+      "end": 2435.15,
+      "text": "die Teile schwanken wahnsinnig."
+    },
+    {
+      "start": 2435.15,
+      "end": 2438.15,
+      "text": "Ich finde die kleineren Firmen"
+    },
+    {
+      "start": 2438.15,
+      "end": 2441.15,
+      "text": "interessanter als die großen Pharma-Boden."
+    },
+    {
+      "start": 2441.15,
+      "end": 2444.15,
+      "text": "Weil sich das langsam entwickelt,"
+    },
+    {
+      "start": 2444.15,
+      "end": 2447.15,
+      "text": "aber muss ja auch nicht letztendlich sein."
+    },
+    {
+      "start": 2447.15,
+      "end": 2450.15,
+      "text": "Du hast mich auf einen wichtigen Punkt angesprochen,"
+    },
+    {
+      "start": 2450.15,
+      "end": 2453.15,
+      "text": "deswegen wurde ich auch mal angemacht,"
+    },
+    {
+      "start": 2453.15,
+      "end": 2456.15,
+      "text": "sowohl im Podcast als auch bei der Diskussion"
+    },
+    {
+      "start": 2456.15,
+      "end": 2459.15,
+      "text": "auf MSW, dass ich immer sage,"
+    },
+    {
+      "start": 2459.15,
+      "end": 2462.15,
+      "text": "auf die Pipeline kommt es letztendlich an,"
+    },
+    {
+      "start": 2462.15,
+      "end": 2465.15,
+      "text": "weil ich meine, Bayer und Pfizer sind zum Beispiel"
+    },
+    {
+      "start": 2465.15,
+      "end": 2468.15,
+      "text": "zwei sehr bekannte Pharma-Boden,"
+    },
+    {
+      "start": 2468.15,
+      "end": 2471.15,
+      "text": "die beide auch im Kurs abgekackt sind,"
+    },
+    {
+      "start": 2471.15,
+      "end": 2474.15,
+      "text": "weil die auch keine gute Pipeline haben aktuell."
+    },
+    {
+      "start": 2474.15,
+      "end": 2477.15,
+      "text": "Bei Bayer ist noch mal ein potenzieller Blockbuster ausgefallen,"
+    },
+    {
+      "start": 2477.15,
+      "end": 2480.15,
+      "text": "in so einer bestimmten Studie."
+    },
+    {
+      "start": 2480.15,
+      "end": 2483.15,
+      "text": "Die Pipeline wurde nicht gut gehalten."
+    },
+    {
+      "start": 2483.15,
+      "end": 2486.15,
+      "text": "Jetzt hat man zum Beispiel diese Pharma-Boden"
+    },
+    {
+      "start": 2486.15,
+      "end": 2489.15,
+      "text": "mit den Abnehmmitteln."
+    },
+    {
+      "start": 2489.15,
+      "end": 2492.15,
+      "text": "Und die sind ja auch sehr hoch bewährt"
+    },
+    {
+      "start": 2492.15,
+      "end": 2494.15,
+      "text": "und sind ja abgegangen."
+    },
+    {
+      "start": 2494.15,
+      "end": 2497.15,
+      "text": "Du hast ja selber ordentliche Detail gemacht."
+    },
+    {
+      "start": 2497.15,
+      "end": 2499.15,
+      "text": "Zeigt das nicht auch,"
+    },
+    {
+      "start": 2499.15,
+      "end": 2502.15,
+      "text": "dass auch große Buden so interessant sein können?"
+    },
+    {
+      "start": 2502.15,
+      "end": 2505.15,
+      "text": "Als Gegenargument jetzt?"
+    },
+    {
+      "start": 2505.15,
+      "end": 2507.15,
+      "text": "Und auch sicherer dann letztendlich?"
+    },
+    {
+      "start": 2507.15,
+      "end": 2509.15,
+      "text": "Weil du kriegst dann trotzdem Dividende,"
+    },
+    {
+      "start": 2509.15,
+      "end": 2511.15,
+      "text": "wenn mal eine Sache nicht klappt?"
+    },
+    {
+      "start": 2511.15,
+      "end": 2513.15,
+      "text": "Bayer bist du halt nicht sicher?"
+    },
+    {
+      "start": 2513.15,
+      "end": 2515.15,
+      "text": "Ach, für ever,"
+    },
+    {
+      "start": 2515.15,
+      "end": 2519.15,
+      "text": "ich bin selber Bayer-aktionär, muss ich sagen."
+    },
+    {
+      "start": 2519.15,
+      "end": 2521.15,
+      "text": "Wirklich?"
+    },
+    {
+      "start": 2521.15,
+      "end": 2524.15,
+      "text": "Jetzt hast du dich geoutet."
+    },
+    {
+      "start": 2524.15,
+      "end": 2527.15,
+      "text": "Das musst du irgendwann raus, ja."
+    },
+    {
+      "start": 2527.15,
+      "end": 2530.15,
+      "text": "Ich schäme mich auch dafür."
+    },
+    {
+      "start": 2530.15,
+      "end": 2533.15,
+      "text": "Ich habe sogar nachgekauft."
+    },
+    {
+      "start": 2533.15,
+      "end": 2536.15,
+      "text": "Hätte ich das gewusst, hätte ich das nie gesagt."
+    },
+    {
+      "start": 2536.15,
+      "end": 2538.15,
+      "text": "Ist dir zu unsurribelst,"
+    },
+    {
+      "start": 2538.15,
+      "end": 2540.15,
+      "text": "wie du das jetzt hast gespricht?"
+    },
+    {
+      "start": 2540.15,
+      "end": 2544.15,
+      "text": "Ja, es wird mir langsam ein bisschen unangenehm."
+    },
+    {
+      "start": 2544.15,
+      "end": 2548.15,
+      "text": "Also Bayer,"
+    },
+    {
+      "start": 2548.15,
+      "end": 2551.15,
+      "text": "es ist ja irgendwie spannend und schade"
+    },
+    {
+      "start": 2551.15,
+      "end": 2553.15,
+      "text": "und ein Trauerspiel."
+    },
+    {
+      "start": 2553.15,
+      "end": 2556.15,
+      "text": "Es ist ja wirklich eine spannende, spannendes Unternehmen,"
+    },
+    {
+      "start": 2556.15,
+      "end": 2559.15,
+      "text": "weil an sich schon viel,"
+    },
+    {
+      "start": 2559.15,
+      "end": 2562.15,
+      "text": "eigentlich viel Qualität, glaube ich, drin."
+    },
+    {
+      "start": 2562.15,
+      "end": 2564.15,
+      "text": "Und ich kenne auch,"
+    },
+    {
+      "start": 2564.15,
+      "end": 2566.15,
+      "text": "habe viele ehemalige Kommilitonen"
+    },
+    {
+      "start": 2566.15,
+      "end": 2568.15,
+      "text": "und andere Leute aus den Arbeitskreisen,"
+    },
+    {
+      "start": 2568.15,
+      "end": 2570.15,
+      "text": "wo ich geforscht habe,"
+    },
+    {
+      "start": 2570.15,
+      "end": 2572.15,
+      "text": "die halt zu Bayer gegangen sind."
+    },
+    {
+      "start": 2572.15,
+      "end": 2575.15,
+      "text": "Und das sind alles wirklich top, top Leute gewesen."
+    },
+    {
+      "start": 2575.15,
+      "end": 2578.15,
+      "text": "Also die stellen schon richtig gute Leute ein"
+    },
+    {
+      "start": 2578.15,
+      "end": 2581.15,
+      "text": "in einer Forschung."
+    },
+    {
+      "start": 2581.15,
+      "end": 2584.15,
+      "text": "Ja, ich glaube,"
+    },
+    {
+      "start": 2584.15,
+      "end": 2586.15,
+      "text": "ich glaube, wie heißt das Teil?"
+    },
+    {
+      "start": 2586.15,
+      "end": 2588.15,
+      "text": "Ah, so ein Dexian, glaube ich,"
+    },
+    {
+      "start": 2588.15,
+      "end": 2591.15,
+      "text": "das in der CT3 nicht so toll aussah."
+    },
+    {
+      "start": 2591.15,
+      "end": 2594.15,
+      "text": "Wo der Kurs nochmal richtig eingebrochen ist."
+    },
+    {
+      "start": 2594.15,
+      "end": 2597.15,
+      "text": "Das war eigentlich auch nur der Tropfen auf den heißen Stein."
+    },
+    {
+      "start": 2597.15,
+      "end": 2600.15,
+      "text": "Monsanto war,"
+    },
+    {
+      "start": 2600.15,
+      "end": 2603.15,
+      "text": "ja,"
+    },
+    {
+      "start": 2603.15,
+      "end": 2606.15,
+      "text": "selbstmord eigentlich."
+    },
+    {
+      "start": 2606.15,
+      "end": 2609.15,
+      "text": "Ich fand die Idee geil."
+    },
+    {
+      "start": 2609.15,
+      "end": 2612.15,
+      "text": "Ich sag das auch immer,"
+    },
+    {
+      "start": 2612.15,
+      "end": 2614.15,
+      "text": "das will nie jemand hören."
+    },
+    {
+      "start": 2614.15,
+      "end": 2617.15,
+      "text": "Rein aus Portfoliosicht wäre"
+    },
+    {
+      "start": 2617.15,
+      "end": 2620.15,
+      "text": "der Kauf strategisch schlau gewesen,"
+    },
+    {
+      "start": 2620.15,
+      "end": 2623.15,
+      "text": "weil die hätten sich dadurch,"
+    },
+    {
+      "start": 2623.15,
+      "end": 2626.15,
+      "text": "diese Agrochemical-Sparte an Pflanzenschutzmitteln,"
+    },
+    {
+      "start": 2626.15,
+      "end": 2629.15,
+      "text": "das war schon strategisch"
+    },
+    {
+      "start": 2629.15,
+      "end": 2632.15,
+      "text": "ein richtig guter Kauf."
+    },
+    {
+      "start": 2632.15,
+      "end": 2635.15,
+      "text": "Leider haben sie"
+    },
+    {
+      "start": 2635.15,
+      "end": 2638.15,
+      "text": "diese Klagewelle vielleicht ein bisschen unterschätzt."
+    },
+    {
+      "start": 2638.15,
+      "end": 2641.15,
+      "text": "Aber genau das ist es."
+    },
+    {
+      "start": 2641.15,
+      "end": 2644.15,
+      "text": "Da ist die Katastrophe gewesen."
+    },
+    {
+      "start": 2644.15,
+      "end": 2647.15,
+      "text": "Und es ist ja auch ein Fass ohne Boden."
+    },
+    {
+      "start": 2647.15,
+      "end": 2650.15,
+      "text": "Eigentlich ist es ja irgendwo schon eingepreist."
+    },
+    {
+      "start": 2650.15,
+      "end": 2653.15,
+      "text": "Ich habe super viel Geld abgeschrieben"
+    },
+    {
+      "start": 2653.15,
+      "end": 2656.15,
+      "text": "und in den Bilanzen dafür vorgesehen."
+    },
+    {
+      "start": 2656.15,
+      "end": 2659.15,
+      "text": "Aber es geht immer weiter."
+    },
+    {
+      "start": 2659.15,
+      "end": 2662.15,
+      "text": "Ich weiß nicht, gibt es da irgendwo eine Übersicht,"
+    },
+    {
+      "start": 2662.15,
+      "end": 2665.15,
+      "text": "wie viele Klagen noch offen sind?"
+    },
+    {
+      "start": 2665.15,
+      "end": 2668.15,
+      "text": "Werden da laufend noch neue eingereicht?"
+    },
+    {
+      "start": 2668.15,
+      "end": 2671.15,
+      "text": "Ich habe keine Ahnung."
+    },
+    {
+      "start": 2671.15,
+      "end": 2674.15,
+      "text": "Aber das wird mich aktuell schon extrem abhalten,"
+    },
+    {
+      "start": 2674.15,
+      "end": 2677.15,
+      "text": "davon überhaupt mich mal mit Bayer zu beschäftigen."
+    },
+    {
+      "start": 2677.15,
+      "end": 2680.15,
+      "text": "Das war der höchste Beitrag bis dahin."
+    },
+    {
+      "start": 2680.15,
+      "end": 2683.15,
+      "text": "Man weiß gar nicht, wie viel da noch mal kommen kann."
+    },
+    {
+      "start": 2683.15,
+      "end": 2686.15,
+      "text": "Aber das sind halt dieses komische Justizsystem."
+    },
+    {
+      "start": 2686.15,
+      "end": 2689.15,
+      "text": "Ich kenne mich auch zu wenig aus,"
+    },
+    {
+      "start": 2689.15,
+      "end": 2692.15,
+      "text": "aber es ist ja auch nicht bewiesen, was da komplett..."
+    },
+    {
+      "start": 2692.15,
+      "end": 2695.15,
+      "text": "Die Ankläger bekommen recht,"
+    },
+    {
+      "start": 2695.15,
+      "end": 2698.15,
+      "text": "weil sie meinen, ihr Krebs sei,"
+    },
+    {
+      "start": 2698.15,
+      "end": 2701.15,
+      "text": "auf das Mitte von Bayern zurückzufinden."
+    },
+    {
+      "start": 2701.15,
+      "end": 2704.15,
+      "text": "Aber ich glaube, das ist ja ganz schwer so etwas nachzuweisen."
+    },
+    {
+      "start": 2704.15,
+      "end": 2707.15,
+      "text": "Das ist halt etwas, was mich stört."
+    },
+    {
+      "start": 2707.15,
+      "end": 2710.15,
+      "text": "Die Richter geben den recht ganze Zeit,"
+    },
+    {
+      "start": 2710.15,
+      "end": 2713.15,
+      "text": "weil die Julie dafür ist."
+    },
+    {
+      "start": 2713.15,
+      "end": 2716.15,
+      "text": "Das finde ich total merkwürdig und total scheiße."
+    },
+    {
+      "start": 2716.15,
+      "end": 2719.15,
+      "text": "Was du auch gerade gesagt hast,"
+    },
+    {
+      "start": 2719.15,
+      "end": 2722.15,
+      "text": "dieses diversifizierte Geschäftsmodell gefiel mir,"
+    },
+    {
+      "start": 2722.15,
+      "end": 2725.15,
+      "text": "einerseits ist man Farmerunternehmen,"
+    },
+    {
+      "start": 2725.15,
+      "end": 2727.15,
+      "text": "andererseits in dieser Lebensmittellin"
+    },
+    {
+      "start": 2727.15,
+      "end": 2730.15,
+      "text": "hast du dann auch ein Standbein."
+    },
+    {
+      "start": 2730.15,
+      "end": 2733.15,
+      "text": "Das ist das Krasse gewesen, fand ich."
+    },
+    {
+      "start": 2734.15,
+      "end": 2738.15,
+      "text": "Na gut, das amerikanische Rechtssystem"
+    },
+    {
+      "start": 2738.15,
+      "end": 2741.15,
+      "text": "ist, glaube ich, eine Welt für sich."
+    },
+    {
+      "start": 2741.15,
+      "end": 2744.15,
+      "text": "Mal schauen, wie es weitergeht."
+    },
+    {
+      "start": 2744.15,
+      "end": 2747.15,
+      "text": "Ich glaube auch tatsächlich, dass man das nicht abschätzen kann,"
+    },
+    {
+      "start": 2747.15,
+      "end": 2750.15,
+      "text": "so leicht, was da noch kommt."
+    },
+    {
+      "start": 2750.15,
+      "end": 2753.15,
+      "text": "Ja, aber an sich ist es ja immer noch"
+    },
+    {
+      "start": 2753.15,
+      "end": 2756.15,
+      "text": "vielleicht auch irgendwo ein Interessantes Unternehmen."
+    },
+    {
+      "start": 2756.15,
+      "end": 2759.15,
+      "text": "Ich meine, läuft halt aktuell nicht so gut."
+    },
+    {
+      "start": 2759.15,
+      "end": 2762.15,
+      "text": "Mal gucken, was da noch passieren kann."
+    },
+    {
+      "start": 2762.15,
+      "end": 2765.15,
+      "text": "Aber ich persönlich schreibe das halt nicht ab."
+    },
+    {
+      "start": 2765.15,
+      "end": 2768.15,
+      "text": "Deswegen halte ich es ja auch als Tasche immer noch."
+    },
+    {
+      "start": 2768.15,
+      "end": 2771.15,
+      "text": "Ich habe mich eigentlich schon günstig eingekauft."
+    },
+    {
+      "start": 2771.15,
+      "end": 2774.15,
+      "text": "So eine schwere Tasche ist das jetzt auch nicht für mich."
+    },
+    {
+      "start": 2774.15,
+      "end": 2777.15,
+      "text": "Aber schon eine Schmerzhafte und das ist halt so ein bisschen das Ding."
+    },
+    {
+      "start": 2777.15,
+      "end": 2783.0,
+      "text": "Ja, mal schauen."
+    },
+    {
+      "start": 2783.0,
+      "end": 2786.0,
+      "text": "Wie gesagt, kann alles passieren."
+    },
+    {
+      "start": 2786.0,
+      "end": 2789.0,
+      "text": "Ich weiß aber auch nicht, wie die Pipeline aussieht."
+    },
+    {
+      "start": 2789.0,
+      "end": 2792.0,
+      "text": "Ich glaube, ich habe letztens irgendwann mal reingeschaut."
+    },
+    {
+      "start": 2792.0,
+      "end": 2795.0,
+      "text": "Ich habe noch die Frühphasen noch am Laufen"
+    },
+    {
+      "start": 2795.0,
+      "end": 2798.0,
+      "text": "und halt als Big Pharma-Konzern."
+    },
+    {
+      "start": 2798.0,
+      "end": 2801.0,
+      "text": "Ich glaube, Sie haben auch relativ viele Kooperationen"
+    },
+    {
+      "start": 2801.0,
+      "end": 2804.0,
+      "text": "mit kleineren Firmen."
+    },
+    {
+      "start": 2804.0,
+      "end": 2808.0,
+      "text": "Wenn ich mal die paar Start-ups gesqueen habe,"
+    },
+    {
+      "start": 2808.0,
+      "end": 2811.0,
+      "text": "steht hin und wieder schon mal irgendwie Kooperationen"
+    },
+    {
+      "start": 2811.0,
+      "end": 2813.0,
+      "text": "und Bayer drauf."
+    },
+    {
+      "start": 2813.0,
+      "end": 2816.0,
+      "text": "Mit der einen Firma, der oder Daré,"
+    },
+    {
+      "start": 2816.0,
+      "end": 2819.0,
+      "text": "die ich halt auch in meinen Beitrag da geschrieben hatte,"
+    },
+    {
+      "start": 2819.0,
+      "end": 2823.0,
+      "text": "haben Sie einen Vorvertrag für dieses erste,"
+    },
+    {
+      "start": 2823.0,
+      "end": 2827.0,
+      "text": "das wäre das erste nicht-hormonelle Verhütungsmittel,"
+    },
+    {
+      "start": 2827.0,
+      "end": 2830.0,
+      "text": "das in den USA zugelassen werden könnte."
+    },
+    {
+      "start": 2830.0,
+      "end": 2836.0,
+      "text": "Und ja, da weiß ich nicht,"
+    },
+    {
+      "start": 2836.0,
+      "end": 2839.0,
+      "text": "ist glaube ich nicht so blöd,"
+    },
+    {
+      "start": 2839.0,
+      "end": 2842.0,
+      "text": "dass Sie sich das schon vertraglich in Anführungszeichen"
+    },
+    {
+      "start": 2842.0,
+      "end": 2845.0,
+      "text": "gesichert haben, weil, ja, haben jetzt ein paar Euro"
+    },
+    {
+      "start": 2845.0,
+      "end": 2849.0,
+      "text": "der Pharma-Bude gezahlt dafür,"
+    },
+    {
+      "start": 2849.0,
+      "end": 2852.0,
+      "text": "dass Sie eigentlich einen Vorkaufsrecht haben,"
+    },
+    {
+      "start": 2852.0,
+      "end": 2855.0,
+      "text": "wo das Risiko, glaube ich, auch überschaubar ist."
+    },
+    {
+      "start": 2855.0,
+      "end": 2858.0,
+      "text": "Also, das war jetzt zum Beispiel keine blöde Entscheidung."
+    },
+    {
+      "start": 2858.0,
+      "end": 2861.0,
+      "text": "Das Risiko ist da schon überschaubar."
+    },
+    {
+      "start": 2861.0,
+      "end": 2864.0,
+      "text": "Aber mit Monsanto, ich weiß nicht, da bin ich,"
+    },
+    {
+      "start": 2864.0,
+      "end": 2867.0,
+      "text": "ich glaube, da brauchst du dich gar nicht so richtig"
+    },
+    {
+      "start": 2867.0,
+      "end": 2871.0,
+      "text": "mit Bio-Pharma auskennen oder da musst du mehr Jurist sein"
+    },
+    {
+      "start": 2871.0,
+      "end": 2874.0,
+      "text": "um zu überschauen, was da passiert"
+    },
+    {
+      "start": 2874.0,
+      "end": 2877.0,
+      "text": "und in den USA, wie du schon sagst,"
+    },
+    {
+      "start": 2877.0,
+      "end": 2880.0,
+      "text": "mit der Jury und dem ganzen Kram,"
+    },
+    {
+      "start": 2880.0,
+      "end": 2883.0,
+      "text": "ich glaube, es ist doch immer noch sehr emotional"
+    },
+    {
+      "start": 2883.0,
+      "end": 2886.0,
+      "text": "und nicht immer Fakten basiert, was da passiert."
+    },
+    {
+      "start": 2886.0,
+      "end": 2888.0,
+      "text": "Weißt du eigentlich, was Bayern"
+    },
+    {
+      "start": 2888.0,
+      "end": 2892.38,
+      "text": "während der Corona-Pandemie gemacht hat?"
+    },
+    {
+      "start": 2892.38,
+      "end": 2895.38,
+      "text": "Ich meine, dass die auch einen Kandidaten hatten,"
+    },
+    {
+      "start": 2895.38,
+      "end": 2897.38,
+      "text": "aber der ist auch eingegangen, oder?"
+    },
+    {
+      "start": 2897.38,
+      "end": 2899.38,
+      "text": "Der in Kooperation mit wem, nämlich,"
+    },
+    {
+      "start": 2899.38,
+      "end": 2902.38,
+      "text": "das war nämlich deren Impfstoff mit Cure weg."
+    },
+    {
+      "start": 2902.38,
+      "end": 2906.38,
+      "text": "Das ist das Witzige, also man setzt auch genau auf das falsche."
+    },
+    {
+      "start": 2906.38,
+      "end": 2909.38,
+      "text": "Das ist ja das Witzige gewesen, ja."
+    },
+    {
+      "start": 2909.38,
+      "end": 2911.38,
+      "text": "Das war auch eine Kooperation mit Cure weg."
+    },
+    {
+      "start": 2911.38,
+      "end": 2913.38,
+      "text": "Ich dachte, wie kann man so krass da nie..."
+    },
+    {
+      "start": 2913.38,
+      "end": 2916.38,
+      "text": "Also, ja, okay, es ist halt auch ein bisschen riskant alles"
+    },
+    {
+      "start": 2916.38,
+      "end": 2919.38,
+      "text": "dort in dem Bereich, aber das war nicht halt auch witzig"
+    },
+    {
+      "start": 2919.38,
+      "end": 2921.38,
+      "text": "und die hatten schon irgendwie so eine Produktionsanlage,"
+    },
+    {
+      "start": 2921.38,
+      "end": 2923.38,
+      "text": "um Cure weg Impfstoffe zu produzieren"
+    },
+    {
+      "start": 2923.38,
+      "end": 2925.38,
+      "text": "und dann ist der Impfstoff irgendwie scheiße gewesen"
+    },
+    {
+      "start": 2925.38,
+      "end": 2928.38,
+      "text": "und dann war alles immer einmal so, ja."
+    },
+    {
+      "start": 2928.38,
+      "end": 2931.38,
+      "text": "Das kam auch noch dazu, ja."
+    },
+    {
+      "start": 2931.38,
+      "end": 2934.38,
+      "text": "Das habe ich schon gar nicht mehr auf dem Schirm stimmt."
+    },
+    {
+      "start": 2934.38,
+      "end": 2936.38,
+      "text": "Ja, ja."
+    },
+    {
+      "start": 2936.38,
+      "end": 2940.38,
+      "text": "Das hätte eigentlich die Rettungsaktion sein können,"
+    },
+    {
+      "start": 2940.38,
+      "end": 2943.38,
+      "text": "wenn die als erstes ein Impfstoff auf dem Markt geknallt hätten."
+    },
+    {
+      "start": 2943.38,
+      "end": 2946.38,
+      "text": "Ja, nee, kam halt nicht als erstes, da war es schon klar"
+    },
+    {
+      "start": 2946.38,
+      "end": 2949.38,
+      "text": "und Bayern hat trotzdem da weitergesetzt drauf."
+    },
+    {
+      "start": 2949.38,
+      "end": 2952.38,
+      "text": "Tatsächlich habe ich genau zu dem Zeitpunkt"
+    },
+    {
+      "start": 2952.38,
+      "end": 2955.38,
+      "text": "dann auch angefangen, Cure weg,"
+    },
+    {
+      "start": 2955.38,
+      "end": 2957.38,
+      "text": "Aktien zu kaufen und dann kam der Impfstoff"
+    },
+    {
+      "start": 2957.38,
+      "end": 2960.38,
+      "text": "und der war irgendwie scheiße, also irgendwas war da."
+    },
+    {
+      "start": 2960.38,
+      "end": 2962.38,
+      "text": "Und dann ist die Aktie gefallen"
+    },
+    {
+      "start": 2962.38,
+      "end": 2965.38,
+      "text": "und Bayern halt auch die Bezeiligung, ich war da doppelt gefickt."
+    },
+    {
+      "start": 2965.38,
+      "end": 2969.38,
+      "text": "Das weiß ich nicht mehr, das ist auch so scheiße."
+    },
+    {
+      "start": 2969.38,
+      "end": 2972.38,
+      "text": "Und danach habe ich angefangen, Cure wegzuschorten"
+    },
+    {
+      "start": 2972.38,
+      "end": 2974.38,
+      "text": "und..."
+    },
+    {
+      "start": 2977.38,
+      "end": 2979.38,
+      "text": "Also das lief auch sehr gut."
+    },
+    {
+      "start": 2979.38,
+      "end": 2982.38,
+      "text": "Also ich habe tatsächlich 2 DDs auch auf der Mauerstraße"
+    },
+    {
+      "start": 2982.38,
+      "end": 2985.38,
+      "text": "verfasst in der Zeit, das waren so meine ersten DDs auf dem MSW"
+    },
+    {
+      "start": 2985.38,
+      "end": 2988.38,
+      "text": "und ich hatte recht, also zweimal konnte man ordentlich Plus machen damit"
+    },
+    {
+      "start": 2988.38,
+      "end": 2991.38,
+      "text": "und das wird so, ich habe selber auch sehr viel Plus gemacht."
+    },
+    {
+      "start": 2991.38,
+      "end": 2994.38,
+      "text": "Ich habe die ganzen Verluste von Cure weg wieder rausgeholt"
+    },
+    {
+      "start": 2994.38,
+      "end": 2996.38,
+      "text": "durch die Shorts."
+    },
+    {
+      "start": 2996.38,
+      "end": 2999.38,
+      "text": "Weil das Managementwahl hat auch irgendwie komisch."
+    },
+    {
+      "start": 2999.38,
+      "end": 3002.38,
+      "text": "Weil die haben dann im Fernsehen, hat man gefragt,"
+    },
+    {
+      "start": 3002.38,
+      "end": 3004.38,
+      "text": "ja, wo dann lag das denn jetzt etc."
+    },
+    {
+      "start": 3004.38,
+      "end": 3006.38,
+      "text": "Und dann haben die gesagt, ja, Biontech hat irgendwie"
+    },
+    {
+      "start": 3006.38,
+      "end": 3009.38,
+      "text": "bei den Studien halt so ein bisschen getrickst so."
+    },
+    {
+      "start": 3009.38,
+      "end": 3011.38,
+      "text": "Und wo ich mir gedacht, hey, komm Alter,"
+    },
+    {
+      "start": 3011.38,
+      "end": 3013.38,
+      "text": "wenn du als Manager sowas raushauen musst,"
+    },
+    {
+      "start": 3013.38,
+      "end": 3016.38,
+      "text": "dann kann es ja bei dir im Unternehmen nicht gut laufen."
+    },
+    {
+      "start": 3016.38,
+      "end": 3019.38,
+      "text": "Da habe ich angefangen, diese Brutzschuhe."
+    },
+    {
+      "start": 3019.38,
+      "end": 3022.38,
+      "text": "Das ist so die Trampstrategie."
+    },
+    {
+      "start": 3022.38,
+      "end": 3024.38,
+      "text": "Also es war wirklich..."
+    },
+    {
+      "start": 3024.38,
+      "end": 3026.38,
+      "text": "Schau, ich habe kein Programm, aber da sind Mexikaner,"
+    },
+    {
+      "start": 3026.38,
+      "end": 3028.38,
+      "text": "die kommen über die Grenze."
+    },
+    {
+      "start": 3028.38,
+      "end": 3030.38,
+      "text": "Die Demokraten machen nichts dagegen."
+    },
+    {
+      "start": 3030.38,
+      "end": 3032.38,
+      "text": "Also das war jetzt nicht unbedingt der Grund,"
+    },
+    {
+      "start": 3032.38,
+      "end": 3034.38,
+      "text": "warum ich dich geschotzt habe."
+    },
+    {
+      "start": 3034.38,
+      "end": 3036.38,
+      "text": "Da habe ich mir Paar Zahlen und so angeguckt"
+    },
+    {
+      "start": 3036.38,
+      "end": 3038.38,
+      "text": "und die Bude lief halt auch nicht so gut."
+    },
+    {
+      "start": 3038.38,
+      "end": 3040.38,
+      "text": "Die hatten halt nichts in der Pipeline so"
+    },
+    {
+      "start": 3040.38,
+      "end": 3042.38,
+      "text": "und waren halt krass bewertet"
+    },
+    {
+      "start": 3042.38,
+      "end": 3044.38,
+      "text": "und dann habe ich halt angefangen zu schorten."
+    },
+    {
+      "start": 3044.38,
+      "end": 3046.38,
+      "text": "Das lief tatsächlich gut."
+    },
+    {
+      "start": 3046.38,
+      "end": 3049.38,
+      "text": "Aber das war jetzt nur so ein Punkt,"
+    },
+    {
+      "start": 3049.38,
+      "end": 3051.38,
+      "text": "wo ich nachgedacht habe, okay, irgendwas stimmt"
+    },
+    {
+      "start": 3051.38,
+      "end": 3053.38,
+      "text": "bei diesem Unternehmen halt irgendwie nicht."
+    },
+    {
+      "start": 3053.38,
+      "end": 3055.38,
+      "text": "Na ja, aber die gibt es halt immer noch,"
+    },
+    {
+      "start": 3055.38,
+      "end": 3057.38,
+      "text": "muss man sagen."
+    },
+    {
+      "start": 3057.38,
+      "end": 3060.38,
+      "text": "Und immer wenn zum Beispiel der Kurs von Biontech"
+    },
+    {
+      "start": 3060.38,
+      "end": 3063.38,
+      "text": "hoch ging oder der von Moderna,"
+    },
+    {
+      "start": 3063.38,
+      "end": 3066.38,
+      "text": "das finde ich auch geil oder interessant,"
+    },
+    {
+      "start": 3066.38,
+      "end": 3068.38,
+      "text": "dann gehen alle drei hoch."
+    },
+    {
+      "start": 3068.38,
+      "end": 3069.38,
+      "text": "Weil dann denkt man so,"
+    },
+    {
+      "start": 3069.38,
+      "end": 3072.38,
+      "text": "die mRNA Therapie an sich funktioniert."
+    },
+    {
+      "start": 3073.38,
+      "end": 3075.38,
+      "text": "Ja, egal gegen was."
+    },
+    {
+      "start": 3075.38,
+      "end": 3078.38,
+      "text": "Und dann kommt ein anderen User auf MSW,"
+    },
+    {
+      "start": 3078.38,
+      "end": 3080.38,
+      "text": "der fische Gebrei."
+    },
+    {
+      "start": 3080.38,
+      "end": 3082.38,
+      "text": "Ich glaube, der hat dann auch angefangen,"
+    },
+    {
+      "start": 3082.38,
+      "end": 3084.38,
+      "text": "so Köhe weg zwischendurch zu schorten,"
+    },
+    {
+      "start": 3084.38,
+      "end": 3086.38,
+      "text": "weil er meinte, es ist jetzt nur"
+    },
+    {
+      "start": 3086.38,
+      "end": 3088.38,
+      "text": "wie in Biontech hochgegangen so ein bisschen"
+    },
+    {
+      "start": 3088.38,
+      "end": 3090.38,
+      "text": "und könnte wieder runtergehen."
+    },
+    {
+      "start": 3090.38,
+      "end": 3092.38,
+      "text": "Vielleicht war das so eine andere These."
+    },
+    {
+      "start": 3092.38,
+      "end": 3094.38,
+      "text": "Aber ich meine so habe ich das in der Naherung."
+    },
+    {
+      "start": 3094.38,
+      "end": 3096.38,
+      "text": "Aber das fand ich sehr spannend."
+    },
+    {
+      "start": 3098.38,
+      "end": 3100.38,
+      "text": "Deswegen würde ich auch bei diesem Thema"
+    },
+    {
+      "start": 3100.38,
+      "end": 3103.38,
+      "text": "im RNA auch nicht mal so ein Themenetf oder so,"
+    },
+    {
+      "start": 3103.38,
+      "end": 3105.38,
+      "text": "weil das Ding ist, wenn einer selbst,"
+    },
+    {
+      "start": 3105.38,
+      "end": 3108.38,
+      "text": "wenn einer von den Buden, Moderna etc.,"
+    },
+    {
+      "start": 3108.38,
+      "end": 3111.38,
+      "text": "den Impfstoff rausbringt gegen irgendwas,"
+    },
+    {
+      "start": 3111.38,
+      "end": 3113.38,
+      "text": "gehen die anderen auch hoch,"
+    },
+    {
+      "start": 3113.38,
+      "end": 3115.38,
+      "text": "weil die Therapie an sich anscheinend wirkt."
+    },
+    {
+      "start": 3115.38,
+      "end": 3117.38,
+      "text": "Und der mag das irgendwie versucht einzupreisen."
+    },
+    {
+      "start": 3117.38,
+      "end": 3119.38,
+      "text": "Und das finde ich halt cool irgendwie auch in den Bereich."
+    },
+    {
+      "start": 3119.38,
+      "end": 3121.38,
+      "text": "Also, was für mich ein Grund ist,"
+    },
+    {
+      "start": 3121.38,
+      "end": 3123.38,
+      "text": "weswegen ich sage, okay,"
+    },
+    {
+      "start": 3123.38,
+      "end": 3125.38,
+      "text": "ein Unternehmen reicht mir da eigentlich."
+    },
+    {
+      "start": 3125.38,
+      "end": 3128.38,
+      "text": "Aber vielleicht liege ich auch falsch."
+    },
+    {
+      "start": 3128.38,
+      "end": 3133.38,
+      "text": "Ja, Themenetf halte ich nicht so."
+    },
+    {
+      "start": 3133.38,
+      "end": 3138.38,
+      "text": "Okay, so, ja, dann,"
+    },
+    {
+      "start": 3138.38,
+      "end": 3142.38,
+      "text": "würde ich mal vielleicht so ein bisschen fragen,"
+    },
+    {
+      "start": 3142.38,
+      "end": 3144.38,
+      "text": "einen Zukunftsausblick,"
+    },
+    {
+      "start": 3144.38,
+      "end": 3147.38,
+      "text": "vielleicht, was erwartest du für die Zukunft eigentlich"
+    },
+    {
+      "start": 3147.38,
+      "end": 3150.38,
+      "text": "jetzt in diesem Farmer- und Biontech-Bereich?"
+    },
+    {
+      "start": 3150.38,
+      "end": 3153.38,
+      "text": "Ist es für das Jahr 2024 interessant,"
+    },
+    {
+      "start": 3153.38,
+      "end": 3156.38,
+      "text": "weil du hast ja auch eine DD dazu jetzt im Januar verfasst."
+    },
+    {
+      "start": 3156.38,
+      "end": 3159.38,
+      "text": "Meinst du, es ist im Jahr 2024 interessant"
+    },
+    {
+      "start": 3159.38,
+      "end": 3162.38,
+      "text": "oder vielleicht auch in den Jahren danach,"
+    },
+    {
+      "start": 3162.38,
+      "end": 3164.38,
+      "text": "was denkst du so darüber?"
+    },
+    {
+      "start": 3164.38,
+      "end": 3167.38,
+      "text": "Ja, ich glaube schon,"
+    },
+    {
+      "start": 3167.38,
+      "end": 3171.38,
+      "text": "dass jetzt in 2024, 2025"
+    },
+    {
+      "start": 3171.38,
+      "end": 3176.38,
+      "text": "ein paar spannende Studien fertig werden"
+    },
+    {
+      "start": 3176.38,
+      "end": 3179.38,
+      "text": "und dann hopp oder top."
+    },
+    {
+      "start": 3179.38,
+      "end": 3182.38,
+      "text": "Ich glaube, gerade durch Corona"
+    },
+    {
+      "start": 3182.38,
+      "end": 3185.38,
+      "text": "wurden viele klinische Phasen"
+    },
+    {
+      "start": 3185.38,
+      "end": 3188.38,
+      "text": "so ein bisschen verlangsam, logischerweise."
+    },
+    {
+      "start": 3188.38,
+      "end": 3192.38,
+      "text": "Das hat natürlich schon was bewirkt."
+    },
+    {
+      "start": 3192.38,
+      "end": 3197.38,
+      "text": "Aber ja, 24, ich habe bei ehemals ein paar Firmen genannt,"
+    },
+    {
+      "start": 3197.38,
+      "end": 3199.38,
+      "text": "die da auch Ried-outs haben."
+    },
+    {
+      "start": 3199.38,
+      "end": 3205.38,
+      "text": "Und ich bin immer noch sehr, sehr gespannt auf,"
+    },
+    {
+      "start": 3205.38,
+      "end": 3207.38,
+      "text": "wie heißt die Bude?"
+    },
+    {
+      "start": 3207.38,
+      "end": 3209.38,
+      "text": "RenovoRX,"
+    },
+    {
+      "start": 3209.38,
+      "end": 3214.38,
+      "text": "mit ihrer Behandlungsform von Pankreas Krebs,"
+    },
+    {
+      "start": 3215.38,
+      "end": 3219.38,
+      "text": "Dari, oder der, keine Ahnung,"
+    },
+    {
+      "start": 3219.38,
+      "end": 3222.38,
+      "text": "die Bude, wo Bayer halt auch mit am Board ist,"
+    },
+    {
+      "start": 3222.38,
+      "end": 3224.38,
+      "text": "finde ich wahnsinnig spannend."
+    },
+    {
+      "start": 3224.38,
+      "end": 3227.38,
+      "text": "Ich glaube, die haben Studienende,"
+    },
+    {
+      "start": 3227.38,
+      "end": 3231.38,
+      "text": "auch Ende 2024, irgendwie 14 Menstruations,"
+    },
+    {
+      "start": 3231.38,
+      "end": 3234.38,
+      "text": "nee, 13 Menstruationszyklen."
+    },
+    {
+      "start": 3234.38,
+      "end": 3238.38,
+      "text": "Und ganz ehrlich, da auch,"
+    },
+    {
+      "start": 3238.38,
+      "end": 3241.38,
+      "text": "war halt auch meine Theorie dahinter,"
+    },
+    {
+      "start": 3241.38,
+      "end": 3244.38,
+      "text": "es gibt schon eine CT1, es gibt schon eine CT2."
+    },
+    {
+      "start": 3244.38,
+      "end": 3249.38,
+      "text": "Auf was schaust du bei einem Verhütungsmittel?"
+    },
+    {
+      "start": 3249.38,
+      "end": 3251.38,
+      "text": "Schwanger und nicht schwanger,"
+    },
+    {
+      "start": 3251.38,
+      "end": 3254.38,
+      "text": "und natürlich Verträglichkeit nebenbei."
+    },
+    {
+      "start": 3254.38,
+      "end": 3260.38,
+      "text": "Aber wenn in der CT1 und CT2 das hervorragend ausgesehen hat,"
+    },
+    {
+      "start": 3260.38,
+      "end": 3262.38,
+      "text": "würde ich jetzt nicht vermuten,"
+    },
+    {
+      "start": 3262.38,
+      "end": 3264.38,
+      "text": "dass in der CT3 50% der Studienteilnehmer"
+    },
+    {
+      "start": 3264.38,
+      "end": 3266.38,
+      "text": "auf einmal schwanger wird."
+    },
+    {
+      "start": 3266.38,
+      "end": 3270.38,
+      "text": "Deswegen, da muss ich sagen,"
+    },
+    {
+      "start": 3270.38,
+      "end": 3272.38,
+      "text": "sehe ich, sehe ich Potenzial,"
+    },
+    {
+      "start": 3272.38,
+      "end": 3275.38,
+      "text": "das ist halt eine super kleine Bude auch."
+    },
+    {
+      "start": 3275.38,
+      "end": 3279.38,
+      "text": "Ja, kann alles schiefgehen,"
+    },
+    {
+      "start": 3279.38,
+      "end": 3282.38,
+      "text": "vielleicht, weiß ich nicht,"
+    },
+    {
+      "start": 3282.38,
+      "end": 3284.38,
+      "text": "wenn auf einmal doch alle schwanger,"
+    },
+    {
+      "start": 3284.38,
+      "end": 3288.38,
+      "text": "aber eigentlich finde ich die interessant."
+    },
+    {
+      "start": 3288.38,
+      "end": 3292.38,
+      "text": "Ich habe noch so ein, zwei andere mir mal rausgesucht,"
+    },
+    {
+      "start": 3292.38,
+      "end": 3295.38,
+      "text": "aber ich glaube, das ist wirklich dann"
+    },
+    {
+      "start": 3295.38,
+      "end": 3297.38,
+      "text": "ein brutaler Zock,"
+    },
+    {
+      "start": 3297.38,
+      "end": 3300.38,
+      "text": "weil zum einen halt mega Penny Stocks"
+    },
+    {
+      "start": 3300.38,
+      "end": 3304.38,
+      "text": "und halt auch in der CT3 ein Medikament"
+    },
+    {
+      "start": 3304.38,
+      "end": 3307.38,
+      "text": "gegen so eine Nischenkrankheit,"
+    },
+    {
+      "start": 3307.38,
+      "end": 3309.38,
+      "text": "wo es eigentlich jetzt auch nicht"
+    },
+    {
+      "start": 3309.38,
+      "end": 3313.38,
+      "text": "einen Markt für gibt."
+    },
+    {
+      "start": 3313.38,
+      "end": 3316.38,
+      "text": "Da würde ich einfach annehmen,"
+    },
+    {
+      "start": 3316.38,
+      "end": 3322.38,
+      "text": "zwischen CT3 und Zulassungsantrag"
+    },
+    {
+      "start": 3323.38,
+      "end": 3326.38,
+      "text": "steigt der Kurs in der Regel schon ein bisschen,"
+    },
+    {
+      "start": 3326.38,
+      "end": 3330.38,
+      "text": "da würde ich vor der Entscheidung einfach rausgehen."
+    },
+    {
+      "start": 3330.38,
+      "end": 3335.38,
+      "text": "Aber die Bude mag ich nicht mal Leuten vorschlagen."
+    },
+    {
+      "start": 3335.38,
+      "end": 3337.38,
+      "text": "Was hatte ich noch genannt?"
+    },
+    {
+      "start": 3337.38,
+      "end": 3340.38,
+      "text": "Achieve, Achieve Life Science,"
+    },
+    {
+      "start": 3340.38,
+      "end": 3344.38,
+      "text": "dieses Anti-Raucher-Teil,"
+    },
+    {
+      "start": 3344.38,
+      "end": 3347.38,
+      "text": "finde ich auch ganz spannend."
+    },
+    {
+      "start": 3347.38,
+      "end": 3351.38,
+      "text": "Also du findest, die Bodenfalle empfehlen,"
+    },
+    {
+      "start": 3351.38,
+      "end": 3353.38,
+      "text": "die sind Produkten spannend,"
+    },
+    {
+      "start": 3353.38,
+      "end": 3357.38,
+      "text": "die da so ein Potenzial durchkommen können?"
+    },
+    {
+      "start": 3357.38,
+      "end": 3361.38,
+      "text": "Grundsätzlich, die ich mir ausgesucht hatte,"
+    },
+    {
+      "start": 3361.38,
+      "end": 3366.38,
+      "text": "weil sie halt einen sehr spannenden Wirkstoffkandidaten"
+    },
+    {
+      "start": 3366.38,
+      "end": 3369.38,
+      "text": "in der CT3 haben."
+    },
+    {
+      "start": 3369.38,
+      "end": 3376.38,
+      "text": "Das ist meine eigene Invest-Theorie dahinter."
+    },
+    {
+      "start": 3377.38,
+      "end": 3380.38,
+      "text": "Es gibt tausend spannende Firmen,"
+    },
+    {
+      "start": 3380.38,
+      "end": 3383.38,
+      "text": "die auch in der Frühphase irgendwie was haben."
+    },
+    {
+      "start": 3383.38,
+      "end": 3385.38,
+      "text": "Aber wir haben ganz am Anfang drüber gesprochen."
+    },
+    {
+      "start": 3385.38,
+      "end": 3388.38,
+      "text": "In der Frühphase kann doch so viel schiefgehen."
+    },
+    {
+      "start": 3388.38,
+      "end": 3394.38,
+      "text": "CT3 ist es schon ein überschaubares Risiko,"
+    },
+    {
+      "start": 3394.38,
+      "end": 3395.38,
+      "text": "würde ich sagen,"
+    },
+    {
+      "start": 3395.38,
+      "end": 3398.38,
+      "text": "dass da was funktioniert oder nicht funktioniert."
+    },
+    {
+      "start": 3398.38,
+      "end": 3401.38,
+      "text": "Und gerade bei den Firmen"
+    },
+    {
+      "start": 3401.38,
+      "end": 3407.38,
+      "text": "gibt es halt auch keine richtig effizienten Behandlungsformen."
+    },
+    {
+      "start": 3407.38,
+      "end": 3411.38,
+      "text": "Klar, es gibt andere Verhütungsmittel,"
+    },
+    {
+      "start": 3411.38,
+      "end": 3414.38,
+      "text": "um wieder auf dieses Daree oder der zu sprechen zu kommen."
+    },
+    {
+      "start": 3414.38,
+      "end": 3418.38,
+      "text": "Klar, es gibt verschiedene Verhütungsmittel,"
+    },
+    {
+      "start": 3418.38,
+      "end": 3423.38,
+      "text": "aber die erste Kapselpille, die du irgendwie nimmst"
+    },
+    {
+      "start": 3423.38,
+      "end": 3427.38,
+      "text": "und die anti-hormonell funktioniert,"
+    },
+    {
+      "start": 3427.38,
+      "end": 3430.38,
+      "text": "finde ich schon sehr interessant."
+    },
+    {
+      "start": 3430.38,
+      "end": 3432.38,
+      "text": "Ein effizientes Medikament,"
+    },
+    {
+      "start": 3432.38,
+      "end": 3436.38,
+      "text": "um mit Rauch, die dabei helfen soll, Rauchen aufzuhören,"
+    },
+    {
+      "start": 3436.38,
+      "end": 3439.38,
+      "text": "gibt es glaube ich auch nicht so wahnsinnig viel."
+    },
+    {
+      "start": 3439.38,
+      "end": 3445.38,
+      "text": "Die vergleichen sich, glaube ich, auch mit diesen Anti-Rauch-Kaugumis."
+    },
+    {
+      "start": 3445.38,
+      "end": 3447.38,
+      "text": "Was auch ganz spannend ist,"
+    },
+    {
+      "start": 3447.38,
+      "end": 3451.38,
+      "text": "es wird auch der Kohlenstoffmonoxid-Gehalt im Blut gemessen."
+    },
+    {
+      "start": 3451.38,
+      "end": 3455.38,
+      "text": "Es wird wirklich geschaut, ob die Leute noch rauchen"
+    },
+    {
+      "start": 3455.38,
+      "end": 3457.38,
+      "text": "und es wird nicht vertraut,"
+    },
+    {
+      "start": 3457.38,
+      "end": 3459.38,
+      "text": "ob wenn sie sagen, ja, ja, ja, ich habe aufgehört."
+    },
+    {
+      "start": 3459.38,
+      "end": 3461.38,
+      "text": "Es wird schon eine Blutprobe genommen,"
+    },
+    {
+      "start": 3461.38,
+      "end": 3462.38,
+      "text": "was ich ganz geil finde."
+    },
+    {
+      "start": 3462.38,
+      "end": 3464.38,
+      "text": "Und wie bliebsam ist das tatsächlich?"
+    },
+    {
+      "start": 3464.38,
+      "end": 3468.33,
+      "text": "Bisher sah es ganz gut aus,"
+    },
+    {
+      "start": 3468.33,
+      "end": 3470.33,
+      "text": "was ich an den Daten mir angeschaut habe."
+    },
+    {
+      "start": 3470.33,
+      "end": 3473.33,
+      "text": "Ich habe mir auch die klinischen Phasen mal angeschaut."
+    },
+    {
+      "start": 3473.33,
+      "end": 3477.33,
+      "text": "An sich ist das ja alles zugänglich,"
+    },
+    {
+      "start": 3477.33,
+      "end": 3482.33,
+      "text": "im Internet, sah ganz solide aus."
+    },
+    {
+      "start": 3482.33,
+      "end": 3486.33,
+      "text": "Ich glaube, das einzige Interessante sind die Nebenwirkungen"
+    },
+    {
+      "start": 3486.33,
+      "end": 3489.33,
+      "text": "und die waren jetzt zumindest nicht schlechter"
+    },
+    {
+      "start": 3489.33,
+      "end": 3492.33,
+      "text": "als bei einem alternativen Medikament."
+    },
+    {
+      "start": 3492.33,
+      "end": 3495.33,
+      "text": "Übelkeit oder so, Kopfschmerzen,"
+    },
+    {
+      "start": 3495.33,
+      "end": 3498.33,
+      "text": "ich glaube, irgendwie so etwas kam das schon mal vor,"
+    },
+    {
+      "start": 3498.33,
+      "end": 3504.33,
+      "text": "aber die statistische Signifikanz wird, glaube ich, schon gezeigt."
+    },
+    {
+      "start": 3504.33,
+      "end": 3507.33,
+      "text": "Das klingt aber auch krass."
+    },
+    {
+      "start": 3507.33,
+      "end": 3512.33,
+      "text": "Ja, und das andere ist halt diese Beantragung"
+    },
+    {
+      "start": 3512.33,
+      "end": 3515.33,
+      "text": "von Phancreas Krebs, die kombinieren, glaube ich,"
+    },
+    {
+      "start": 3515.33,
+      "end": 3520.33,
+      "text": "ihr Präparat mit einem bereits zugelassenen Medikament"
+    },
+    {
+      "start": 3520.33,
+      "end": 3523.33,
+      "text": "um das Ganze wirksamer zu machen."
+    },
+    {
+      "start": 3523.33,
+      "end": 3527.33,
+      "text": "Nur da gibt es halt auch kein Readout-Datum,"
+    },
+    {
+      "start": 3527.33,
+      "end": 3532.33,
+      "text": "weil mein Krebs ist kacke, soll es nicht irgendwie blöd klingen,"
+    },
+    {
+      "start": 3532.33,
+      "end": 3534.33,
+      "text": "wenn ich das sage."
+    },
+    {
+      "start": 3534.33,
+      "end": 3538.33,
+      "text": "Aber ich glaube, einer der primären Endpunkte ist,"
+    },
+    {
+      "start": 3539.33,
+      "end": 3545.33,
+      "text": "die Lebenszeit der Patienten zu verlängern"
+    },
+    {
+      "start": 3545.33,
+      "end": 3551.33,
+      "text": "und da kannst du kein Datum festlegen."
+    },
+    {
+      "start": 3551.33,
+      "end": 3555.61,
+      "text": "Und Phancreas Krebs ist, glaube ich,"
+    },
+    {
+      "start": 3555.61,
+      "end": 3558.61,
+      "text": "schon einer der aggressivsten Krebsformen."
+    },
+    {
+      "start": 3558.61,
+      "end": 3563.61,
+      "text": "Und die Daten sahen super aus."
+    },
+    {
+      "start": 3563.61,
+      "end": 3566.61,
+      "text": "Ich glaube, die haben den Patienten schon wahnsinnig geholfen"
+    },
+    {
+      "start": 3566.61,
+      "end": 3568.61,
+      "text": "mit dem Medikament."
+    },
+    {
+      "start": 3568.61,
+      "end": 3572.89,
+      "text": "Auf der anderen Seite, ganz nüchtern betrachtet,"
+    },
+    {
+      "start": 3572.89,
+      "end": 3576.89,
+      "text": "werden, glaube ich, haben Krebsmedikamente"
+    },
+    {
+      "start": 3576.89,
+      "end": 3580.89,
+      "text": "eine höhere Wahrscheinlichkeit durch die klinischen Phasen zu gehen."
+    },
+    {
+      "start": 3580.89,
+      "end": 3582.89,
+      "text": "Ich glaube, am Anfang haben wir gesagt,"
+    },
+    {
+      "start": 3582.89,
+      "end": 3586.89,
+      "text": "maximal 10% Wahrscheinlichkeit durch alle klinischen Phasen zu gehen."
+    },
+    {
+      "start": 3586.89,
+      "end": 3588.89,
+      "text": "Ich glaube, im Schnitt haben Krebsmedikamente"
+    },
+    {
+      "start": 3588.89,
+      "end": 3594.89,
+      "text": "nur ungefähr 5% Erfolgswahrscheinlichkeit."
+    },
+    {
+      "start": 3594.89,
+      "end": 3596.89,
+      "text": "Krass."
+    },
+    {
+      "start": 3596.89,
+      "end": 3601.78,
+      "text": "Und dann schon in der späten Phase zu sein."
+    },
+    {
+      "start": 3601.78,
+      "end": 3604.78,
+      "text": "Ja, spannend."
+    },
+    {
+      "start": 3604.78,
+      "end": 3606.78,
+      "text": "Ich habe mir auch vorgenommen,"
+    },
+    {
+      "start": 3606.78,
+      "end": 3608.78,
+      "text": "mich noch mal mit BioNTech auseinanderzusetzen."
+    },
+    {
+      "start": 3608.78,
+      "end": 3610.78,
+      "text": "Gab da ja auch ein paar Beiträge,"
+    },
+    {
+      "start": 3610.78,
+      "end": 3614.78,
+      "text": "dass die gerade irgendwie wieder Geldwert bewertet sind."
+    },
+    {
+      "start": 3614.78,
+      "end": 3616.78,
+      "text": "Und BioNTech ist, glaube ich,"
+    },
+    {
+      "start": 3616.78,
+      "end": 3619.78,
+      "text": "schon einer der größeren Player im Bereich mRNA."
+    },
+    {
+      "start": 3619.78,
+      "end": 3622.78,
+      "text": "Das könnte, glaube ich, noch interessant sein,"
+    },
+    {
+      "start": 3622.78,
+      "end": 3625.78,
+      "text": "wenn man da mal Fuß in die Tür setzen möchte"
+    },
+    {
+      "start": 3625.78,
+      "end": 3630.78,
+      "text": "und an sich dabei ist ich mir heute noch irgendwie auf die Zunge."
+    },
+    {
+      "start": 3630.78,
+      "end": 3633.78,
+      "text": "Eigentlich wollte ich CRISPR kaufen,"
+    },
+    {
+      "start": 3633.78,
+      "end": 3636.78,
+      "text": "bevor sie readout hatten bei den CT3-Daten,"
+    },
+    {
+      "start": 3636.78,
+      "end": 3641.78,
+      "text": "aber irgendwie habe ich, hat meine Kauforder,"
+    },
+    {
+      "start": 3641.78,
+      "end": 3643.78,
+      "text": "hatte ich das Limit zu tief gesetzt"
+    },
+    {
+      "start": 3643.78,
+      "end": 3646.78,
+      "text": "und ja, ich glaube, seitdem sind sie auch wieder ein bisschen gestiegen."
+    },
+    {
+      "start": 3646.78,
+      "end": 3648.78,
+      "text": "Aber finde ich auch sehr interessant."
+    },
+    {
+      "start": 3648.78,
+      "end": 3650.78,
+      "text": "Und ich glaube,"
+    },
+    {
+      "start": 3650.78,
+      "end": 3652.78,
+      "text": "und in dem Bereich kenne ich mich wirklich nicht aus,"
+    },
+    {
+      "start": 3653.78,
+      "end": 3657.78,
+      "text": "sie sind da schon halbwegs führend, was das Ganze angeht."
+    },
+    {
+      "start": 3657.78,
+      "end": 3660.78,
+      "text": "Das ist doch die Nobelpreis-Tägerin auch im Unternehmen, oder?"
+    },
+    {
+      "start": 3660.78,
+      "end": 3661.78,
+      "text": "Du meinst doch dieses?"
+    },
+    {
+      "start": 3661.78,
+      "end": 3663.78,
+      "text": "Ja, ich mein schon, genau."
+    },
+    {
+      "start": 3663.78,
+      "end": 3668.78,
+      "text": "Das ist auch eine Firma, die ich sehr interessant finde."
+    },
+    {
+      "start": 3668.78,
+      "end": 3671.78,
+      "text": "Und da ist nicht Big Pharma,"
+    },
+    {
+      "start": 3671.78,
+      "end": 3673.78,
+      "text": "aber ich glaube,"
+    },
+    {
+      "start": 3673.78,
+      "end": 3677.78,
+      "text": "mehr als das klassische Start-up-Firma,"
+    },
+    {
+      "start": 3677.78,
+      "end": 3680.78,
+      "text": "mehr als die klassische Start-up-Firma,"
+    },
+    {
+      "start": 3680.78,
+      "end": 3681.78,
+      "text": "die ich gerade genannt habe,"
+    },
+    {
+      "start": 3681.78,
+      "end": 3684.78,
+      "text": "und das Gleiche gilt ja eigentlich dann auch für BioNTech."
+    },
+    {
+      "start": 3684.78,
+      "end": 3689.78,
+      "text": "Also ich glaube, die haben schon eine recht große Pipeline"
+    },
+    {
+      "start": 3689.78,
+      "end": 3692.78,
+      "text": "und schon spannend."
+    },
+    {
+      "start": 3692.78,
+      "end": 3694.78,
+      "text": "Ja, bei BioNTech..."
+    },
+    {
+      "start": 3694.78,
+      "end": 3697.78,
+      "text": "Super schwer absehbar, was passiert?"
+    },
+    {
+      "start": 3697.78,
+      "end": 3700.78,
+      "text": "Ja, weißt du, ich bin absoluter BioNTech-Kurler,"
+    },
+    {
+      "start": 3700.78,
+      "end": 3703.78,
+      "text": "weil auch das Geld, das die mit Corona bekommen haben"
+    },
+    {
+      "start": 3703.78,
+      "end": 3705.78,
+      "text": "und dann auch nochmal wieder investiert haben."
+    },
+    {
+      "start": 3705.78,
+      "end": 3707.78,
+      "text": "Und das ist ja schon so ein bisschen anders als ein Start-up"
+    },
+    {
+      "start": 3707.78,
+      "end": 3709.78,
+      "text": "und das ist halt eine neue Technologie"
+    },
+    {
+      "start": 3709.78,
+      "end": 3711.78,
+      "text": "und deswegen nicht..."
+    },
+    {
+      "start": 3711.78,
+      "end": 3713.78,
+      "text": "Aber ja, gut,"
+    },
+    {
+      "start": 3713.78,
+      "end": 3717.78,
+      "text": "muss man selber schauen und selber auch entscheiden."
+    },
+    {
+      "start": 3717.78,
+      "end": 3720.78,
+      "text": "Aber gibt sicherlich viele, viele interessante Unternehmen"
+    },
+    {
+      "start": 3720.78,
+      "end": 3723.78,
+      "text": "auch in dem Bereich, deswegen finde ich das so spannend."
+    },
+    {
+      "start": 3723.78,
+      "end": 3725.78,
+      "text": "Stimmt es, also das hast du nämlich auch gerade gesagt"
+    },
+    {
+      "start": 3725.78,
+      "end": 3727.78,
+      "text": "und das wollte ich nämlich ganze Zeit schon fragen,"
+    },
+    {
+      "start": 3727.78,
+      "end": 3729.78,
+      "text": "stimmt es denn tatsächlich,"
+    },
+    {
+      "start": 3729.78,
+      "end": 3734.78,
+      "text": "dass es wegen Corona so viele Kandidaten gibt,"
+    },
+    {
+      "start": 3734.78,
+      "end": 3737.78,
+      "text": "die sich quasi nicht komplett ausgetestet wurden"
+    },
+    {
+      "start": 3737.78,
+      "end": 3740.78,
+      "text": "und jetzt in den Jahren, dass das jetzt gemacht wird?"
+    },
+    {
+      "start": 3740.78,
+      "end": 3742.78,
+      "text": "Also ist das wirklich so?"
+    },
+    {
+      "start": 3742.78,
+      "end": 3744.78,
+      "text": "Also ich habe das auch mal, glaube ich, irgendwo gelesen"
+    },
+    {
+      "start": 3744.78,
+      "end": 3751.02,
+      "text": "und du hast ja vielleicht auch so einen besseren Einblick da?"
+    },
+    {
+      "start": 3751.02,
+      "end": 3754.02,
+      "text": "Ja, das ist schon mein Wissensstand."
+    },
+    {
+      "start": 3754.02,
+      "end": 3758.02,
+      "text": "Ich habe jetzt keine Fakten und Zahlen, die ich nennen kann,"
+    },
+    {
+      "start": 3758.02,
+      "end": 3760.02,
+      "text": "aber es ist ja auch ganz logisch so."
+    },
+    {
+      "start": 3760.02,
+      "end": 3763.02,
+      "text": "Die ganze Infrastruktur hat sich verlangsamt,"
+    },
+    {
+      "start": 3763.02,
+      "end": 3769.02,
+      "text": "da werden sich auch die klinischen Studien verlangsamt haben."
+    },
+    {
+      "start": 3769.02,
+      "end": 3774.02,
+      "text": "Und das ist etwas anderes, was ich gehört habe."
+    },
+    {
+      "start": 3774.02,
+      "end": 3781.02,
+      "text": "Es sollen wohl auch relativ viele Probanden aus der Ukraine"
+    },
+    {
+      "start": 3781.02,
+      "end": 3784.02,
+      "text": "an so CT1 Studien teilgenommen haben."
+    },
+    {
+      "start": 3784.02,
+      "end": 3791.02,
+      "text": "Und gut, durch den Ukraine-Krieg durch Russland"
+    },
+    {
+      "start": 3791.02,
+      "end": 3793.02,
+      "text": "soll das auch so ein bisschen,"
+    },
+    {
+      "start": 3793.02,
+      "end": 3796.02,
+      "text": "dass das Ganze noch zum Teil verlangsamt haben."
+    },
+    {
+      "start": 3796.02,
+      "end": 3802.02,
+      "text": "Das ist aber nur hören sagen, was ich am Mittagstisch gehört habe."
+    },
+    {
+      "start": 3802.02,
+      "end": 3804.02,
+      "text": "Das ist nicht mein eigenes Wissen."
+    },
+    {
+      "start": 3804.02,
+      "end": 3805.02,
+      "text": "Ja."
+    },
+    {
+      "start": 3805.02,
+      "end": 3807.02,
+      "text": "Aber mit Frisch genießen."
+    },
+    {
+      "start": 3807.02,
+      "end": 3810.02,
+      "text": "Wahrscheinlich auch nicht jede Bude davon betroffen kann"
+    },
+    {
+      "start": 3810.02,
+      "end": 3812.02,
+      "text": "schon sein, dass ein, zwei Produkte..."
+    },
+    {
+      "start": 3812.02,
+      "end": 3814.02,
+      "text": "Ne, sowieso nicht, sowieso nicht."
+    },
+    {
+      "start": 3814.02,
+      "end": 3817.02,
+      "text": "Aber das klingt auch ganz interessant eigentlich."
+    },
+    {
+      "start": 3817.02,
+      "end": 3819.02,
+      "text": "Ja, aber wobei, man muss ja auch sagen,"
+    },
+    {
+      "start": 3819.02,
+      "end": 3822.02,
+      "text": "letztes Jahr lief es ja auch für diese Branche gar nicht so gut."
+    },
+    {
+      "start": 3822.02,
+      "end": 3826.02,
+      "text": "Ich glaube, es war, also Pharma ist ja im Vergleich zu den anderen"
+    },
+    {
+      "start": 3826.02,
+      "end": 3829.02,
+      "text": "Aktien gar nicht so krass gestiegen."
+    },
+    {
+      "start": 3829.02,
+      "end": 3831.02,
+      "text": "Und dann hat man so diesen Pharma-Boden,"
+    },
+    {
+      "start": 3831.02,
+      "end": 3833.02,
+      "text": "die sogar sehr gefallen sind,"
+    },
+    {
+      "start": 3833.02,
+      "end": 3835.02,
+      "text": "weil halt Corona so ein bisschen ausgepreist wurde."
+    },
+    {
+      "start": 3835.02,
+      "end": 3837.02,
+      "text": "Und das fand ich dann auch mega spannend."
+    },
+    {
+      "start": 3837.02,
+      "end": 3839.02,
+      "text": "Deswegen habe ich auch angefangen,"
+    },
+    {
+      "start": 3839.02,
+      "end": 3841.02,
+      "text": "mit der Thematik so ein bisschen zu befassen,"
+    },
+    {
+      "start": 3841.02,
+      "end": 3843.02,
+      "text": "weil ich finde auch Gesundheit ist auch so ein Zukunftsthema,"
+    },
+    {
+      "start": 3843.02,
+      "end": 3845.02,
+      "text": "genauso wie Technologie."
+    },
+    {
+      "start": 3845.02,
+      "end": 3847.02,
+      "text": "Ja, klar, wir brauchen der Zukunftstechnologie,"
+    },
+    {
+      "start": 3847.02,
+      "end": 3848.02,
+      "text": "aber was brauchen wir auch?"
+    },
+    {
+      "start": 3848.02,
+      "end": 3850.02,
+      "text": "Wir brauchen diese ganzen Medikamente,"
+    },
+    {
+      "start": 3850.02,
+      "end": 3852.02,
+      "text": "weil wir halt auch älter werden"
+    },
+    {
+      "start": 3852.02,
+      "end": 3854.02,
+      "text": "und unsere Ansprüche auch immer höher werden."
+    },
+    {
+      "start": 3854.02,
+      "end": 3859.02,
+      "text": "Und ja, deswegen finde ich das Place auch sehr interessant."
+    },
+    {
+      "start": 3859.02,
+      "end": 3862.02,
+      "text": "Aber man muss da auch einen langen Atem halten."
+    },
+    {
+      "start": 3862.02,
+      "end": 3866.02,
+      "text": "Also wenn du sagst, so eine Phase dauert halt acht bis zehn Jahre"
+    },
+    {
+      "start": 3866.02,
+      "end": 3871.02,
+      "text": "und also so eine Testphase,"
+    },
+    {
+      "start": 3871.02,
+      "end": 3873.02,
+      "text": "mit den ganzen klinischen Phasen,"
+    },
+    {
+      "start": 3873.02,
+      "end": 3875.02,
+      "text": "dann muss man halt einen langen Atem haben."
+    },
+    {
+      "start": 3875.02,
+      "end": 3877.02,
+      "text": "Und das kann halt auch sehr volatil sein."
+    },
+    {
+      "start": 3877.02,
+      "end": 3881.02,
+      "text": "Ja, und was nichts zu unterschätzen ist,"
+    },
+    {
+      "start": 3881.02,
+      "end": 3885.02,
+      "text": "du hast halt auch immer Konkurrenz."
+    },
+    {
+      "start": 3885.02,
+      "end": 3887.02,
+      "text": "Und es ist nicht so,"
+    },
+    {
+      "start": 3887.02,
+      "end": 3890.02,
+      "text": "wie Mercedes braucht jetzt vielleicht ein paar Jährchen,"
+    },
+    {
+      "start": 3890.02,
+      "end": 3893.02,
+      "text": "um schönes neues Auto auf dem Markt zu bringen."
+    },
+    {
+      "start": 3893.02,
+      "end": 3897.02,
+      "text": "Und in der Zwischenzeit baut VW auch ein Auto,"
+    },
+    {
+      "start": 3897.02,
+      "end": 3899.02,
+      "text": "das schön aussieht."
+    },
+    {
+      "start": 3899.02,
+      "end": 3901.02,
+      "text": "Bei solchen Medikamenten ist es ja schon so,"
+    },
+    {
+      "start": 3901.02,
+      "end": 3904.02,
+      "text": "wenn du der Erste bist, super."
+    },
+    {
+      "start": 3904.02,
+      "end": 3906.02,
+      "text": "Und es ist schon ein Zulassungskriterium,"
+    },
+    {
+      "start": 3906.02,
+      "end": 3908.02,
+      "text": "dass wenn du danach ein Medikament"
+    },
+    {
+      "start": 3908.02,
+      "end": 3911.02,
+      "text": "gegen die gleiche Krankheit auf dem Markt bringen möchtest,"
+    },
+    {
+      "start": 3911.02,
+      "end": 3914.02,
+      "text": "dann musst du schon zeigen, dass dein Medikament besser ist."
+    },
+    {
+      "start": 3914.02,
+      "end": 3916.02,
+      "text": "Also du kannst nicht ein Medikament,"
+    },
+    {
+      "start": 3916.02,
+      "end": 3918.02,
+      "text": "das eine schlechtere Wirksamkeit hat,"
+    },
+    {
+      "start": 3918.02,
+      "end": 3920.02,
+      "text": "als ein bereits zugelassenes auch auf den Markt bringen."
+    },
+    {
+      "start": 3920.02,
+      "end": 3922.02,
+      "text": "Krass, echt?"
+    },
+    {
+      "start": 3922.02,
+      "end": 3923.02,
+      "text": "Es gibt schon."
+    },
+    {
+      "start": 3923.02,
+      "end": 3928.02,
+      "text": "Ja, also deswegen, das ist halt schon noch ein Risiko."
+    },
+    {
+      "start": 3928.02,
+      "end": 3933.02,
+      "text": "Aber war das bei Corona dann eine Ausnahme?"
+    },
+    {
+      "start": 3933.02,
+      "end": 3935.02,
+      "text": "Ja, weil man hat sie ja den Biotech-Impfstoff,"
+    },
+    {
+      "start": 3935.02,
+      "end": 3937.02,
+      "text": "der war ja schon krass, wirksam."
+    },
+    {
+      "start": 3937.02,
+      "end": 3941.02,
+      "text": "Und dann kam halt diese anderen Impfstoffe von Johnson & Johnson,"
+    },
+    {
+      "start": 3941.02,
+      "end": 3946.06,
+      "text": "zum Beispiel, die, glaube ich, nicht so wirksam waren."
+    },
+    {
+      "start": 3946.06,
+      "end": 3948.06,
+      "text": "Hatte Johnson & Johnson nicht auch,"
+    },
+    {
+      "start": 3948.06,
+      "end": 3950.06,
+      "text": "aber einen anderen Wirkmechanismus?"
+    },
+    {
+      "start": 3950.06,
+      "end": 3951.06,
+      "text": "Ja, hat nicht."
+    },
+    {
+      "start": 3951.06,
+      "end": 3954.06,
+      "text": "Ich glaube, das war kein MR-Nachdenkstoff."
+    },
+    {
+      "start": 3954.06,
+      "end": 3955.06,
+      "text": "Genau, war das nicht."
+    },
+    {
+      "start": 3955.06,
+      "end": 3957.06,
+      "text": "War diese traditionelle,"
+    },
+    {
+      "start": 3957.06,
+      "end": 3959.06,
+      "text": "d.h. war die Ante, glaube ich."
+    },
+    {
+      "start": 3959.06,
+      "end": 3961.06,
+      "text": "Also da ist das halt dann auch möglich."
+    },
+    {
+      "start": 3961.06,
+      "end": 3963.06,
+      "text": "Ja, vielleicht war das das."
+    },
+    {
+      "start": 3963.06,
+      "end": 3965.06,
+      "text": "Das sieht mich zu wenig aus."
+    },
+    {
+      "start": 3965.06,
+      "end": 3967.06,
+      "text": "Das ist schon wieder zu vielstandig."
+    },
+    {
+      "start": 3967.06,
+      "end": 3969.06,
+      "text": "Aber ich würde vermuten,"
+    },
+    {
+      "start": 3969.06,
+      "end": 3972.06,
+      "text": "dass dann einfach noch mal eine Alternative angeboten werden sollte."
+    },
+    {
+      "start": 3972.06,
+      "end": 3978.06,
+      "text": "War das nicht, hat Novavax nicht auch was auf den Markt gebracht?"
+    },
+    {
+      "start": 3978.06,
+      "end": 3980.06,
+      "text": "Oder haben sie es nicht mehr auf den Markt gebracht?"
+    },
+    {
+      "start": 3980.06,
+      "end": 3984.06,
+      "text": "War Novavax nicht der erste klassische Impfstoff dann?"
+    },
+    {
+      "start": 3984.06,
+      "end": 3988.06,
+      "text": "Nicht MRNA basiert, sondern von Todimpfstoff?"
+    },
+    {
+      "start": 3988.06,
+      "end": 3990.06,
+      "text": "Ja, das kann sein."
+    },
+    {
+      "start": 3990.06,
+      "end": 3994.06,
+      "text": "Ich glaube, der wurde dann auch noch deutlich später zugelassen."
+    },
+    {
+      "start": 3994.06,
+      "end": 3996.06,
+      "text": "Ja, irgendwie so."
+    },
+    {
+      "start": 3996.06,
+      "end": 3999.06,
+      "text": "Aber wie das in der Regel sonst ist,"
+    },
+    {
+      "start": 3999.06,
+      "end": 4001.06,
+      "text": "das kann ich wirklich nicht sagen."
+    },
+    {
+      "start": 4001.06,
+      "end": 4003.06,
+      "text": "Ja, aber trotzdem interessant zu wissen."
+    },
+    {
+      "start": 4003.06,
+      "end": 4005.06,
+      "text": "Also eigentlich sagen die Behörden manchmal halt,"
+    },
+    {
+      "start": 4005.06,
+      "end": 4009.06,
+      "text": "nee, also wenn schon so ein Produkt zu der Sache,"
+    },
+    {
+      "start": 4009.06,
+      "end": 4012.06,
+      "text": "wenn es schon so ein Produkt gibt."
+    },
+    {
+      "start": 4012.06,
+      "end": 4015.06,
+      "text": "Ja, ich glaube schon,"
+    },
+    {
+      "start": 4015.06,
+      "end": 4017.06,
+      "text": "dass neu zugelassene Medikamente"
+    },
+    {
+      "start": 4017.06,
+      "end": 4019.06,
+      "text": "dann schon irgendwie ein Vorteil haben müssen."
+    },
+    {
+      "start": 4019.06,
+      "end": 4021.06,
+      "text": "Aber ein Vorteil kann auch sein,"
+    },
+    {
+      "start": 4021.06,
+      "end": 4027.06,
+      "text": "bisher musst du den Impfstoff irgendwie im Krankenhaus"
+    },
+    {
+      "start": 4027.06,
+      "end": 4032.06,
+      "text": "per Tropf irgendwie bekommen."
+    },
+    {
+      "start": 4032.06,
+      "end": 4035.06,
+      "text": "Der Vorteil vom neuen Medikament ist,"
+    },
+    {
+      "start": 4035.06,
+      "end": 4038.06,
+      "text": "dann kannst du einmal am Tag eine Kapsel schlucken."
+    },
+    {
+      "start": 4038.06,
+      "end": 4040.06,
+      "text": "Ist auch ein Vorteil für den Patienten."
+    },
+    {
+      "start": 4040.06,
+      "end": 4043.06,
+      "text": "Macht das Leben für Patienten natürlich angenehmer."
+    },
+    {
+      "start": 4043.06,
+      "end": 4045.06,
+      "text": "Also so etwas geht auch."
+    },
+    {
+      "start": 4045.06,
+      "end": 4048.06,
+      "text": "Du musst nicht zeigen,"
+    },
+    {
+      "start": 4048.06,
+      "end": 4053.06,
+      "text": "dass, weiß ich nicht, der Stoff 500-mal wirksam ist."
+    },
+    {
+      "start": 4053.06,
+      "end": 4055.06,
+      "text": "Ach so, verstehe, also du kannst..."
+    },
+    {
+      "start": 4055.06,
+      "end": 4057.06,
+      "text": "Du kannst um öopathische Dosen nehmen kannst."
+    },
+    {
+      "start": 4057.06,
+      "end": 4060.06,
+      "text": "Aber du musst schon irgendwie ein Vorteil zeigen."
+    },
+    {
+      "start": 4060.06,
+      "end": 4065.06,
+      "text": "Aber ansonsten, da kenne ich mich dann auch im Detail zu wenig aus."
+    },
+    {
+      "start": 4065.06,
+      "end": 4069.06,
+      "text": "Das ist jetzt so ein bisschen höherein zu sagen."
+    },
+    {
+      "start": 4069.06,
+      "end": 4071.06,
+      "text": "Aus der Szene."
+    },
+    {
+      "start": 4071.06,
+      "end": 4075.06,
+      "text": "Ja, klar, man kann es dann natürlich anders berühmten"
+    },
+    {
+      "start": 4075.06,
+      "end": 4079.06,
+      "text": "oder halt den Vorteil woanders zeigen gegenüber den anderen Mitteln."
+    },
+    {
+      "start": 4079.06,
+      "end": 4081.06,
+      "text": "Weil ab dem Mittel, da gibt es ja auch ein Wert."
+    },
+    {
+      "start": 4081.06,
+      "end": 4084.06,
+      "text": "Also ist mir jetzt auch noch mal spontan eingefallen."
+    },
+    {
+      "start": 4084.06,
+      "end": 4086.06,
+      "text": "Ja, voll."
+    },
+    {
+      "start": 4086.06,
+      "end": 4088.06,
+      "text": "Okay, cool."
+    },
+    {
+      "start": 4088.06,
+      "end": 4091.06,
+      "text": "Danke auf jeden Fall für den interessanten Einblick"
+    },
+    {
+      "start": 4091.06,
+      "end": 4094.06,
+      "text": "in diesen ganzen Bereich."
+    },
+    {
+      "start": 4094.06,
+      "end": 4098.06,
+      "text": "Und ja, möchtest du noch ein paar Worte sagen?"
+    },
+    {
+      "start": 4098.06,
+      "end": 4102.98,
+      "text": "Jetzt zum Abschluss."
+    },
+    {
+      "start": 4103.98,
+      "end": 4109.98,
+      "text": "Ja, ich hoffe, dass meine Chinataschen steigen"
+    },
+    {
+      "start": 4109.98,
+      "end": 4112.98,
+      "text": "im 2024."
+    },
+    {
+      "start": 4112.98,
+      "end": 4114.98,
+      "text": "Wir können uns allen beistigen."
+    },
+    {
+      "start": 4114.98,
+      "end": 4117.98,
+      "text": "Grüße an die chinesischen Politiker."
+    },
+    {
+      "start": 4117.98,
+      "end": 4122.98,
+      "text": "Bitte nicht in Taiwan einmaschieren, bitte nicht."
+    },
+    {
+      "start": 4122.98,
+      "end": 4124.98,
+      "text": "Ja, auch vor mir, bitte nicht in Taiwan einmaschieren,"
+    },
+    {
+      "start": 4124.98,
+      "end": 4127.98,
+      "text": "aber das ist auch wichtig."
+    },
+    {
+      "start": 4127.98,
+      "end": 4130.98,
+      "text": "Winipu, weil du voll zu uns hörst."
+    },
+    {
+      "start": 4130.98,
+      "end": 4134.98,
+      "text": "Nein, lass Alibaba-Tänze in den Ruhe."
+    },
+    {
+      "start": 4134.98,
+      "end": 4138.98,
+      "text": "Sehr gut, genau."
+    },
+    {
+      "start": 4138.98,
+      "end": 4141.98,
+      "text": "Okay, ja, gut."
+    },
+    {
+      "start": 4141.98,
+      "end": 4147.98,
+      "text": "Ja, möchtest du noch ein Grüße senden an die jüngte Mann?"
+    },
+    {
+      "start": 4147.98,
+      "end": 4150.98,
+      "text": "Musst du auch nicht?"
+    },
+    {
+      "start": 4150.98,
+      "end": 4152.98,
+      "text": "Kannst du auch Leute sagen?"
+    },
+    {
+      "start": 4152.98,
+      "end": 4155.98,
+      "text": "Grüße, Grüße an die Tastatur."
+    },
+    {
+      "start": 4155.98,
+      "end": 4158.98,
+      "text": "Grüße auch von mir."
+    },
+    {
+      "start": 4159.98,
+      "end": 4163.98,
+      "text": "Ich sende auch Grüße an alle natürlich außer Ruden."
+    },
+    {
+      "start": 4163.98,
+      "end": 4168.98,
+      "text": "Und diesmal gehen auch Grüße an die..."
+    },
+    {
+      "start": 4168.98,
+      "end": 4174.98,
+      "text": "Ja, es muss sein, der darf sich nicht geerd fühlen."
+    },
+    {
+      "start": 4174.98,
+      "end": 4178.98,
+      "text": "Und auch Grüße an Mitarbeiter der Deutschen Bank,"
+    },
+    {
+      "start": 4178.98,
+      "end": 4180.98,
+      "text": "die uns zuhören."
+    },
+    {
+      "start": 4180.98,
+      "end": 4182.98,
+      "text": "Wir lieben euch."
+    },
+    {
+      "start": 4182.98,
+      "end": 4185.98,
+      "text": "Ciao, ciao."
+    }
+  ]
+}
