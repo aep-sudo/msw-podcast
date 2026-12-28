@@ -1,0 +1,5472 @@
+{
+  "slug": "100-spielsucht-und-suchthilfe-mit-digital-street-worker-nando",
+  "title": "#100 SPIELSUCHT UND SUCHTHILFE MIT DIGITAL STREET WORKER NANDO ❤️",
+  "language": "de",
+  "model": "small",
+  "compute_type": "int8",
+  "vad": true,
+  "audio_seconds": 2478.4,
+  "transcribe_seconds": 650.9,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.2,
+      "text": "Ja, liebe Freunde, 100. Folge Mauerstraßen-Wetten-Podcast."
+    },
+    {
+      "start": 6.2,
+      "end": 12.0,
+      "text": "Wir reden eigentlich nie über Zahlen in diesem Format, aber lasst uns heute vielleicht mal eine Ausnahme machen."
+    },
+    {
+      "start": 12.0,
+      "end": 17.8,
+      "text": "Wir haben es geschafft, in die Top 35 der deutschen Podcasts Chars zu kommen."
+    },
+    {
+      "start": 17.8,
+      "end": 22.8,
+      "text": "Wir waren wahrscheinlich auch paar Mal besser, aber man sieht das leider nicht in der App von Spotify,"
+    },
+    {
+      "start": 22.8,
+      "end": 25.2,
+      "text": "sondern immer nur, wenn man sich am Desktop anmeldet."
+    },
+    {
+      "start": 25.2,
+      "end": 27.8,
+      "text": "Das heißt, ich gucke da vielleicht einmal die Woche rein."
+    },
+    {
+      "start": 27.8,
+      "end": 36.4,
+      "text": "Aber ja, richtig krass, richtig gut. Allein im letzten Monat hatten wir über 300.000 Spotify-Impressionen."
+    },
+    {
+      "start": 36.4,
+      "end": 41.2,
+      "text": "Das ist stark, das ist richtig gut. Wir waren, glaube ich, nie so gut wie in den letzten ein, zwei Monaten."
+    },
+    {
+      "start": 41.2,
+      "end": 44.4,
+      "text": "Das sieht man auch irgendwie an einen allgemeinen Klickzahlen."
+    },
+    {
+      "start": 44.4,
+      "end": 48.6,
+      "text": "Nichtsdestotrotz wird es in diesem Format niemals Werbung geben."
+    },
+    {
+      "start": 48.6,
+      "end": 51.8,
+      "text": "Es wird niemals etwas verkauft werden in diesem Format."
+    },
+    {
+      "start": 51.8,
+      "end": 55.6,
+      "text": "Wir machen das alle nur als Hobby, Amdo und ich, Battleham, wie sie alle heißen."
+    },
+    {
+      "start": 55.6,
+      "end": 57.4,
+      "text": "Und das wird auch immer so bleiben."
+    },
+    {
+      "start": 57.4,
+      "end": 60.6,
+      "text": "Wir haben kein Plan und wir werden hier nie Geld machen."
+    },
+    {
+      "start": 60.6,
+      "end": 68.0,
+      "text": "Wir haben tatsächlich in den letzten Monaten teilweise wirklich bessere Aufrufe als sehr, sehr viele,"
+    },
+    {
+      "start": 68.0,
+      "end": 69.8,
+      "text": "die das Ganze hauptberuflich machen."
+    },
+    {
+      "start": 69.8,
+      "end": 72.0,
+      "text": "Ich nenne jetzt keinen Namen, sowas ist immer blöd, ja."
+    },
+    {
+      "start": 72.0,
+      "end": 78.0,
+      "text": "Mich persönlich macht das ehrlicherweise ein bisschen traurig, um ehrlich zu sein."
+    },
+    {
+      "start": 78.0,
+      "end": 82.6,
+      "text": "Aber ja, das sagt vielleicht mehr über andere Formate aus als irgendwie über unser Format."
+    },
+    {
+      "start": 82.6,
+      "end": 85.0,
+      "text": "Egal, auf jeden Fall, ich will nicht mehr darüber reden."
+    },
+    {
+      "start": 85.0,
+      "end": 89.2,
+      "text": "Wir hatten echt, echt sehr, sehr viele Ideen für diese hundertste Folge."
+    },
+    {
+      "start": 89.2,
+      "end": 90.2,
+      "text": "Ja, das ist ein Jubiläum."
+    },
+    {
+      "start": 90.2,
+      "end": 92.8,
+      "text": "Es ist richtig krass, wie der Podcast gewachsen ist."
+    },
+    {
+      "start": 92.8,
+      "end": 96.0,
+      "text": "Die cool wir, ihr den findet, wie das Feedback ist."
+    },
+    {
+      "start": 96.0,
+      "end": 97.6,
+      "text": "Wir haben mit Markus Koch gesprochen."
+    },
+    {
+      "start": 97.6,
+      "end": 99.2,
+      "text": "Wir haben mit Dirk Müller gesprochen."
+    },
+    {
+      "start": 99.2,
+      "end": 101.0,
+      "text": "Wir haben mit Florian Hohm gesprochen."
+    },
+    {
+      "start": 101.0,
+      "end": 105.0,
+      "text": "Kleiner Spoiler, einer von diesen drei wäre natürlich sofort gekommen."
+    },
+    {
+      "start": 105.0,
+      "end": 106.4,
+      "text": "Wir holen das später nach."
+    },
+    {
+      "start": 106.4,
+      "end": 111.2,
+      "text": "Ein anderer von diesen drei, den haben wir dann abgesagt, weil wir uns einfach gedacht haben,"
+    },
+    {
+      "start": 111.2,
+      "end": 114.4,
+      "text": "hey, seine Inhalte wollen wir einfach nicht weiter verbreiten."
+    },
+    {
+      "start": 114.4,
+      "end": 118.0,
+      "text": "Und dritte von diesen drei ist noch in Klärung."
+    },
+    {
+      "start": 118.0,
+      "end": 121.0,
+      "text": "Er ist interessiert und wir gucken mal, ob wir da was machen können."
+    },
+    {
+      "start": 121.0,
+      "end": 125.6,
+      "text": "Ich sag nicht, wer wer ist, lasst die Gerüchteküche gerne brodeln."
+    },
+    {
+      "start": 125.6,
+      "end": 127.0,
+      "text": "Die meisten werden es aber wahrscheinlich."
+    },
+    {
+      "start": 127.0,
+      "end": 127.8,
+      "text": "Sich denken können."
+    },
+    {
+      "start": 127.8,
+      "end": 132.0,
+      "text": "Nichtsdestotrotz, liebe Freunde, ich versuche mich echt kurz zu halten."
+    },
+    {
+      "start": 132.0,
+      "end": 134.2,
+      "text": "Diese Folge ist was komplett anderes."
+    },
+    {
+      "start": 134.2,
+      "end": 135.8,
+      "text": "Es geht nicht um Kapitalmarkt."
+    },
+    {
+      "start": 135.8,
+      "end": 142.0,
+      "text": "Es geht um etwas, was eigentlich nur eigentlich, sondern es geht um etwas, was wichtiger ist als Geld."
+    },
+    {
+      "start": 142.0,
+      "end": 144.2,
+      "text": "Jeder kennt jemanden, der mit Sucht zu kämpfen hat."
+    },
+    {
+      "start": 144.2,
+      "end": 147.8,
+      "text": "Wenn er oder sie nicht sogar selber damit zu kämpfen hat im Leben."
+    },
+    {
+      "start": 147.8,
+      "end": 150.6,
+      "text": "Das Thema sollte kein Tabu sein, ist es aber leider."
+    },
+    {
+      "start": 150.6,
+      "end": 152.6,
+      "text": "Wir haben hier natürlich keinen Auftrag, ja?"
+    },
+    {
+      "start": 152.6,
+      "end": 156.6,
+      "text": "Wir sind ein Kapitalmarkt Podcast, der in erster Linie eher Unterhaltung bietet."
+    },
+    {
+      "start": 156.6,
+      "end": 161.4,
+      "text": "Aber mir persönlich ist das Thema ehrlicherweise sehr, sehr wichtig."
+    },
+    {
+      "start": 161.4,
+      "end": 163.0,
+      "text": "Ich will jetzt nicht zu privat werden."
+    },
+    {
+      "start": 163.0,
+      "end": 165.6,
+      "text": "Es gibt keine Details, es wird keine Details geben."
+    },
+    {
+      "start": 165.6,
+      "end": 168.2,
+      "text": "Ich selber hatte mit dem Thema tatsächlich zu kämpfen."
+    },
+    {
+      "start": 168.2,
+      "end": 170.6,
+      "text": "Wenn ich ehrlich bin, habe ich noch immer mit dem Thema zu kämpfen."
+    },
+    {
+      "start": 170.6,
+      "end": 172.0,
+      "text": "Es ist ein anhaltender Kampf."
+    },
+    {
+      "start": 172.0,
+      "end": 174.6,
+      "text": "Weiß, was wahrscheinlich jeder, der diesen Kampf führt."
+    },
+    {
+      "start": 174.6,
+      "end": 176.6,
+      "text": "Es ist aber vor allem ein Scheißkampf, ja?"
+    },
+    {
+      "start": 176.6,
+      "end": 182.6,
+      "text": "Deswegen meine Bitte an euch, nehmt jede Hilfe an, die ihr könnt und passt bitte auf euch auf."
+    },
+    {
+      "start": 182.6,
+      "end": 184.6,
+      "text": "In ewiger Liebe, euer Manchella."
+    },
+    {
+      "start": 184.6,
+      "end": 187.2,
+      "text": "Ja, hallo, kranke Amdorn hier."
+    },
+    {
+      "start": 187.2,
+      "end": 190.4,
+      "text": "Auch von mir ein Dankeschön für all das ganze Feedback zu den Podcasts."
+    },
+    {
+      "start": 190.4,
+      "end": 192.6,
+      "text": "Es freut mich sehr, dass alles so gut ankommt."
+    },
+    {
+      "start": 192.6,
+      "end": 194.8,
+      "text": "Mein Wang geht auch raus an den Rest des Teams."
+    },
+    {
+      "start": 194.8,
+      "end": 198.6,
+      "text": "Ohne euch wäre das alles nicht machbar, ebenso wie ihr als Zuhörer."
+    },
+    {
+      "start": 198.8,
+      "end": 203.2,
+      "text": "Kurz vorab, die Qualität dieses Podcasts hat sehr unter Aufnahme mit technischen Bedingungen gelitten."
+    },
+    {
+      "start": 203.2,
+      "end": 205.8,
+      "text": "Seht es mir bitte nach, dass ich da nicht wirklich viel ändern konnte."
+    },
+    {
+      "start": 205.8,
+      "end": 208.8,
+      "text": "Auch ich möchte jede Mut zu sprechen, der mit dem Thema Sucht zu kämpfen hat,"
+    },
+    {
+      "start": 208.8,
+      "end": 212.8,
+      "text": "sich Hilfe zu suchen, sei es in der Community, unter Freunden oder professionell."
+    },
+    {
+      "start": 212.8,
+      "end": 214.8,
+      "text": "Danke und bis bald, euer Amdorn."
+    },
+    {
+      "start": 214.8,
+      "end": 219.2,
+      "text": "Ja, herzlich willkommen zum Mauerstraßenwetten Podcast."
+    },
+    {
+      "start": 219.2,
+      "end": 222.2,
+      "text": "Heute haben wir einen sehr, sehr interessanten externen Gast,"
+    },
+    {
+      "start": 222.2,
+      "end": 224.8,
+      "text": "weil so etwas hatten wir hier auch noch nie."
+    },
+    {
+      "start": 224.8,
+      "end": 227.6,
+      "text": "Wir haben Nando da von Digital Street Work."
+    },
+    {
+      "start": 227.6,
+      "end": 229.6,
+      "text": "Nando, wie geht es dir?"
+    },
+    {
+      "start": 229.6,
+      "end": 232.6,
+      "text": "Hi, grüß euch. Danke, sehr gut."
+    },
+    {
+      "start": 232.6,
+      "end": 234.6,
+      "text": "Sehr cool."
+    },
+    {
+      "start": 234.6,
+      "end": 238.6,
+      "text": "Was der gute Nando so macht und was Digital Street Work eigentlich ist,"
+    },
+    {
+      "start": 238.6,
+      "end": 241.6,
+      "text": "falls ihr das noch nicht kennt, dann lernt ihr es jetzt kennen."
+    },
+    {
+      "start": 241.6,
+      "end": 246.6,
+      "text": "Und falls ihr es schon kennt, ich glaube, es wird trotzdem sehr, sehr spannend heute im Podcast."
+    },
+    {
+      "start": 246.6,
+      "end": 248.6,
+      "text": "Nando, hast du Bock? Bist du bereit?"
+    },
+    {
+      "start": 248.6,
+      "end": 250.6,
+      "text": "Ich habe voll Bock."
+    },
+    {
+      "start": 250.6,
+      "end": 252.6,
+      "text": "Sehr gut, sehr gut. Sehr, sehr cool."
+    },
+    {
+      "start": 252.6,
+      "end": 254.6,
+      "text": "Dann legen wir auch direkt los."
+    },
+    {
+      "start": 254.6,
+      "end": 256.6,
+      "text": "Wir gehen ins Eingemachte, wie gesagt noch mal."
+    },
+    {
+      "start": 256.6,
+      "end": 258.6,
+      "text": "Bei externen Gästen machen wir das immer so."
+    },
+    {
+      "start": 258.6,
+      "end": 262.6,
+      "text": "Wir haben Fragen aus der Community, die wir den Gästen stellen."
+    },
+    {
+      "start": 262.6,
+      "end": 264.6,
+      "text": "Da haben wir jetzt die besten zehn genommen."
+    },
+    {
+      "start": 264.6,
+      "end": 266.6,
+      "text": "Mal gucken, wie weit wir kommen."
+    },
+    {
+      "start": 266.6,
+      "end": 270.6,
+      "text": "So eine Stunde ist angedacht und ja, für den ein oder anderen,"
+    },
+    {
+      "start": 270.6,
+      "end": 273.6,
+      "text": "hier wird es wahrscheinlich jetzt nicht viel um Kapitalmarkt gehen,"
+    },
+    {
+      "start": 273.6,
+      "end": 275.6,
+      "text": "aber das ist auch okay."
+    },
+    {
+      "start": 275.6,
+      "end": 277.6,
+      "text": "Vielleicht ja auch doch, wir wissen es nicht."
+    },
+    {
+      "start": 277.6,
+      "end": 279.6,
+      "text": "Lass uns einfach mal reingehen."
+    },
+    {
+      "start": 279.6,
+      "end": 282.6,
+      "text": "Ich fange direkt mit der ersten Frage an, Nando."
+    },
+    {
+      "start": 282.6,
+      "end": 284.6,
+      "text": "Ich will auch nicht gespoilert werden, deswegen."
+    },
+    {
+      "start": 284.6,
+      "end": 288.6,
+      "text": "Erst mal Danke, dass du da bist für eure Arbeit, was ihr macht."
+    },
+    {
+      "start": 288.6,
+      "end": 290.6,
+      "text": "Ihr macht echt eine coole Sache."
+    },
+    {
+      "start": 290.6,
+      "end": 295.6,
+      "text": "Und ich glaube, das will ich einfach mal am Anfang rausgehauen haben,"
+    },
+    {
+      "start": 295.6,
+      "end": 297.6,
+      "text": "dass ihr da einfach bescheid wisst."
+    },
+    {
+      "start": 297.6,
+      "end": 300.6,
+      "text": "Jemand wollte jedoch wissen, und das ist auch eine berechtigte Frage."
+    },
+    {
+      "start": 300.6,
+      "end": 304.6,
+      "text": "Wir sind ein Kapitalmarkt Forum, wir sind ein Kapitalmarkt Podcast."
+    },
+    {
+      "start": 304.6,
+      "end": 307.6,
+      "text": "Hast du denn irgendein Bezug zur Börse?"
+    },
+    {
+      "start": 308.6,
+      "end": 315.6,
+      "text": "Ich hatte während meiner Ausbildung ganz wenig Bezug zu Finanzprodukten,"
+    },
+    {
+      "start": 315.6,
+      "end": 318.6,
+      "text": "also eher auch zu Forst."
+    },
+    {
+      "start": 318.6,
+      "end": 323.6,
+      "text": "Aber selber privat jetzt noch nie wirklich aktiv an der Börse."
+    },
+    {
+      "start": 323.6,
+      "end": 325.6,
+      "text": "Okay, okay."
+    },
+    {
+      "start": 325.6,
+      "end": 327.6,
+      "text": "Das heißt aber im Rahmen der Ausbildung,"
+    },
+    {
+      "start": 327.6,
+      "end": 330.6,
+      "text": "das eine oder andere Finanzprodukt ist ja schon mal über den Weg gelaufen?"
+    },
+    {
+      "start": 330.6,
+      "end": 331.6,
+      "text": "Genau, ja."
+    },
+    {
+      "start": 331.6,
+      "end": 333.6,
+      "text": "Okay, okay."
+    },
+    {
+      "start": 333.6,
+      "end": 334.6,
+      "text": "Sehr gut."
+    },
+    {
+      "start": 334.6,
+      "end": 338.6,
+      "text": "Übrigte ich natürlich die Frage, ob du selber da irgendwie mit Derivaten zockst oder so weiter,"
+    },
+    {
+      "start": 338.6,
+      "end": 340.6,
+      "text": "hätte er sich dann wahrscheinlich erübrigt."
+    },
+    {
+      "start": 340.6,
+      "end": 343.6,
+      "text": "Genau, momentan noch nicht, vielleicht kommt es ja noch."
+    },
+    {
+      "start": 343.6,
+      "end": 346.6,
+      "text": "Das ist doch der gute Herangehensweise an die Thematik."
+    },
+    {
+      "start": 346.6,
+      "end": 349.6,
+      "text": "Gefällt mir, sehr, sehr gut."
+    },
+    {
+      "start": 349.6,
+      "end": 354.6,
+      "text": "Dann Nando, was bringt euch dich dazu jetzt hier in unseren Podcast zu kommen?"
+    },
+    {
+      "start": 354.6,
+      "end": 357.6,
+      "text": "Was habt ihr euch dabei gedacht?"
+    },
+    {
+      "start": 357.6,
+      "end": 361.6,
+      "text": "Also zum einen sind wir auch sehr dankbar und finde es cool,"
+    },
+    {
+      "start": 361.6,
+      "end": 364.6,
+      "text": "dass wir angefragt wurden, mal bei dir oder bei euch zu sein."
+    },
+    {
+      "start": 364.6,
+      "end": 368.6,
+      "text": "Und das andere ist, dass man ja bestimmt auch ein, zwei,"
+    },
+    {
+      "start": 368.6,
+      "end": 372.6,
+      "text": "vielleicht Schnittmengen hat mit dem Thema Glücksspiel"
+    },
+    {
+      "start": 372.6,
+      "end": 376.6,
+      "text": "oder man hat vielleicht Bildungspunkte zu, ich bin spielsüchtig oder ähnliches"
+    },
+    {
+      "start": 376.6,
+      "end": 379.6,
+      "text": "und das glaube ich ist auch so einer der Punkte gewesen,"
+    },
+    {
+      "start": 379.6,
+      "end": 383.6,
+      "text": "die ich so gerne mal mit dir oder mit euch zu besprechen möchten auch."
+    },
+    {
+      "start": 385.6,
+      "end": 387.6,
+      "text": "Genau, da können wir vielleicht direkt mal anschließen,"
+    },
+    {
+      "start": 387.6,
+      "end": 390.6,
+      "text": "was ihr eigentlich genau macht, was du genau macht."
+    },
+    {
+      "start": 390.6,
+      "end": 393.6,
+      "text": "Bei DigitalStreetWork, so wie ich das verstanden habe,"
+    },
+    {
+      "start": 393.6,
+      "end": 396.6,
+      "text": "jetzt berichtige mich da auch gerne."
+    },
+    {
+      "start": 396.6,
+      "end": 399.6,
+      "text": "Ja, seit professioneller Sozialarbeiter, also ich gebe jetzt mal meinen Take,"
+    },
+    {
+      "start": 399.6,
+      "end": 403.6,
+      "text": "ihr seid professioneller Sozialarbeiter, aber ihr macht das Ganze online."
+    },
+    {
+      "start": 403.6,
+      "end": 406.6,
+      "text": "Das heißt, ihr seid auf Off-Reddit, auf Discord unterwegs"
+    },
+    {
+      "start": 406.6,
+      "end": 408.6,
+      "text": "und macht da soziale Arbeit."
+    },
+    {
+      "start": 408.6,
+      "end": 411.6,
+      "text": "Ja, so gut, kurz und knapp zusammengefasst,"
+    },
+    {
+      "start": 411.6,
+      "end": 415.6,
+      "text": "vielleicht, dass man es nochmal etwas spezifizieren kann."
+    },
+    {
+      "start": 415.6,
+      "end": 419.6,
+      "text": "Ja, also professionelle Sozialarbeiter und Sozialarbeiter-Sinnen,"
+    },
+    {
+      "start": 419.6,
+      "end": 424.6,
+      "text": "die auf ganz vielen verschiedenen Sociales-Plattformen unterwegs sind."
+    },
+    {
+      "start": 424.6,
+      "end": 428.6,
+      "text": "Wir haben verschiedene Schwerpunkts-Plattformen,"
+    },
+    {
+      "start": 428.6,
+      "end": 430.6,
+      "text": "mein Kollege und ich sind ganz viel auf Reddit,"
+    },
+    {
+      "start": 430.6,
+      "end": 433.6,
+      "text": "weil wir uns da privat auch gut auskennen"
+    },
+    {
+      "start": 433.6,
+      "end": 437.6,
+      "text": "und natürlich dann beruflich das sehr gut umsetzen können."
+    },
+    {
+      "start": 437.6,
+      "end": 442.6,
+      "text": "Und es ist ein Angebot für junge Erwachsene und Jugendliche"
+    },
+    {
+      "start": 442.6,
+      "end": 446.6,
+      "text": "von 14 bis 27, das ist so der Kern,"
+    },
+    {
+      "start": 446.6,
+      "end": 450.6,
+      "text": "da weiß ich das auch nach dem Jugendhilferecht einfach so ergibt."
+    },
+    {
+      "start": 450.6,
+      "end": 452.6,
+      "text": "Es gibt gewisse, sag mal, Limitierungen,"
+    },
+    {
+      "start": 452.6,
+      "end": 456.6,
+      "text": "weil für andere Altersgruppe und andere Personen gibt es zum Glück auch andere Hilfe,"
+    },
+    {
+      "start": 456.6,
+      "end": 461.6,
+      "text": "aber so unsere Hauptziegruppe ist 14 bis 27-jährige Personen."
+    },
+    {
+      "start": 461.6,
+      "end": 464.6,
+      "text": "Ah, okay, interessant. Die Altersbeschränkung wusste ich gar nicht."
+    },
+    {
+      "start": 464.6,
+      "end": 468.6,
+      "text": "Das heißt quasi, ich falle jetzt bei euch aus, ich bin 33, ich bin weg."
+    },
+    {
+      "start": 468.6,
+      "end": 473.6,
+      "text": "Ja, du würdest, ich sage jetzt mal hartgesagte, wegfalls ausfallen."
+    },
+    {
+      "start": 473.6,
+      "end": 477.6,
+      "text": "Wir haben natürlich schon den Anspruch, wenn jetzt jemand ganz jetzt alter passt,"
+    },
+    {
+      "start": 477.6,
+      "end": 481.6,
+      "text": "aber trotzdem Hilfe braucht, die haben uns wendet oder uns was auffällt,"
+    },
+    {
+      "start": 481.6,
+      "end": 485.6,
+      "text": "dann wollen wir schon, dass die Person ja einfach auch Hilfe bekommt"
+    },
+    {
+      "start": 485.6,
+      "end": 488.6,
+      "text": "oder kann natürlich sein, dass das, dass unser Auftrag,"
+    },
+    {
+      "start": 488.6,
+      "end": 491.6,
+      "text": "dass wir vielleicht nicht so tief gehen in eine Beratung"
+    },
+    {
+      "start": 491.6,
+      "end": 494.6,
+      "text": "oder ähnliches, weil eben die Altersgrenze reicht ist,"
+    },
+    {
+      "start": 494.6,
+      "end": 496.6,
+      "text": "aber dass die Person trotzdem Anlaufstellen bekommt."
+    },
+    {
+      "start": 496.6,
+      "end": 499.6,
+      "text": "Okay, das heißt das, natürlich ihr macht das dann nicht so,"
+    },
+    {
+      "start": 499.6,
+      "end": 502.6,
+      "text": "hey, da kommt eine Anfrage rein, mir geht es jetzt irgendwie nicht gut"
+    },
+    {
+      "start": 502.6,
+      "end": 505.6,
+      "text": "und so, aber ich bin jetzt 28, dann sagst du nicht hier Block,"
+    },
+    {
+      "start": 505.6,
+      "end": 510.6,
+      "text": "ja, sondern dann sagst du, hey, guckt da vielleicht"
+    },
+    {
+      "start": 510.6,
+      "end": 514.6,
+      "text": "und da gibt es dann eher ein Service für dich, der dir helfen könnte."
+    },
+    {
+      "start": 514.6,
+      "end": 517.6,
+      "text": "Genau, also das hat bei uns einfach auch damit zu tun,"
+    },
+    {
+      "start": 517.6,
+      "end": 522.6,
+      "text": "wir sind ein momentan noch recht kleines Team, 14 Personen"
+    },
+    {
+      "start": 522.6,
+      "end": 527.6,
+      "text": "und in den verschiedenen Bayerischen Bezirken und deswegen,"
+    },
+    {
+      "start": 527.6,
+      "end": 530.6,
+      "text": "wir müssen natürlich schon schauen, wie viel Kapazität haben wir für die Fälle"
+    },
+    {
+      "start": 530.6,
+      "end": 534.6,
+      "text": "und Hauptsache suchende Arbeit, also gehen auf die Leute zu,"
+    },
+    {
+      "start": 534.6,
+      "end": 537.6,
+      "text": "bieten Hilfe an und beraten dann, wenn halt jemand kommt,"
+    },
+    {
+      "start": 537.6,
+      "end": 539.6,
+      "text": "der eben deutlich jünger der älte ist,"
+    },
+    {
+      "start": 539.6,
+      "end": 542.6,
+      "text": "können wir einfach dann dieses Angebot nicht machen,"
+    },
+    {
+      "start": 542.6,
+      "end": 545.6,
+      "text": "aber wie gesagt immerhin irgendwie eine erste Hilfe zu geben,"
+    },
+    {
+      "start": 545.6,
+      "end": 547.6,
+      "text": "ist uns schon immer wichtig."
+    },
+    {
+      "start": 547.6,
+      "end": 548.6,
+      "text": "Okay, super."
+    },
+    {
+      "start": 548.6,
+      "end": 551.6,
+      "text": "Und das Angebot ist auch, also man muss auch nicht aus Bayern kommen,"
+    },
+    {
+      "start": 551.6,
+      "end": 552.6,
+      "text": "um das anzunehmen, oder?"
+    },
+    {
+      "start": 552.6,
+      "end": 556.6,
+      "text": "Genau, also muss man eigentlich nicht,"
+    },
+    {
+      "start": 556.6,
+      "end": 561.6,
+      "text": "wir haben ja auch, das Internet ist ja weitaus größer als nur Bayern,"
+    },
+    {
+      "start": 561.6,
+      "end": 564.6,
+      "text": "es hat auch was mit der Niedrigschwelligkeit zu tun,"
+    },
+    {
+      "start": 564.6,
+      "end": 566.6,
+      "text": "also man muss sich eigentlich auch gar nicht,"
+    },
+    {
+      "start": 566.6,
+      "end": 569.6,
+      "text": "ich sage jetzt mal Outen, wo man herkommt und wie einfach es ist,"
+    },
+    {
+      "start": 569.6,
+      "end": 571.6,
+      "text": "es ist ein anonymes Angebot"
+    },
+    {
+      "start": 571.6,
+      "end": 575.6,
+      "text": "und teilweise wissen wir auch nicht, ob die Person herkommt oder so,"
+    },
+    {
+      "start": 575.6,
+      "end": 578.6,
+      "text": "also ich stelle ihn genommen eigentlich aus Bayern,"
+    },
+    {
+      "start": 578.6,
+      "end": 580.6,
+      "text": "aber wie gesagt, das Internet ist weit."
+    },
+    {
+      "start": 580.6,
+      "end": 583.6,
+      "text": "Okay, interessant, wow, cool."
+    },
+    {
+      "start": 583.6,
+      "end": 585.6,
+      "text": "Du merkst schon, in welche Richtung du podcast gehst,"
+    },
+    {
+      "start": 585.6,
+      "end": 588.6,
+      "text": "wir sind komplett abgedriftet."
+    },
+    {
+      "start": 588.6,
+      "end": 590.6,
+      "text": "Ich fand das jetzt einfach spannend"
+    },
+    {
+      "start": 590.6,
+      "end": 593.6,
+      "text": "und wollte das mal geklärt haben."
+    },
+    {
+      "start": 593.6,
+      "end": 596.6,
+      "text": "Sorry, sorry."
+    },
+    {
+      "start": 596.6,
+      "end": 601.6,
+      "text": "Ein anderer User, eine Userin wollte wissen,"
+    },
+    {
+      "start": 601.6,
+      "end": 603.6,
+      "text": "was sind Anzeichen dafür,"
+    },
+    {
+      "start": 603.6,
+      "end": 605.6,
+      "text": "dass man möglicherweise spielsüchtig ist."
+    },
+    {
+      "start": 605.6,
+      "end": 607.6,
+      "text": "Du weißt, wir sind ja auf Mauerstraßenmetten,"
+    },
+    {
+      "start": 607.6,
+      "end": 611.6,
+      "text": "wir handeln mit hoch spekulativen Derivateprodukten"
+    },
+    {
+      "start": 611.6,
+      "end": 613.6,
+      "text": "und so weiter."
+    },
+    {
+      "start": 613.6,
+      "end": 616.6,
+      "text": "Was sind da irgendwie so erste Anzeichen, die man merken könnte,"
+    },
+    {
+      "start": 616.6,
+      "end": 619.6,
+      "text": "wo man denkt, okay, das Ganze ist jetzt irgendwie,"
+    },
+    {
+      "start": 619.6,
+      "end": 622.6,
+      "text": "entwickelt sich irgendwie langsam in eine falsche Richtung?"
+    },
+    {
+      "start": 622.6,
+      "end": 627.6,
+      "text": "Ja, da kann man natürlich freien, nach der Diagnose gehen"
+    },
+    {
+      "start": 627.6,
+      "end": 630.6,
+      "text": "von Suchtbezüge, Abhängigkeitserkrankungen."
+    },
+    {
+      "start": 630.6,
+      "end": 633.6,
+      "text": "Aber ich glaube, das Wichtigste, wie du auch gesagt hast,"
+    },
+    {
+      "start": 633.6,
+      "end": 636.6,
+      "text": "ist, wenn man vielleicht schon an sich selber merkt,"
+    },
+    {
+      "start": 636.6,
+      "end": 637.6,
+      "text": "irgendwie, irgendwas passt nicht"
+    },
+    {
+      "start": 637.6,
+      "end": 640.6,
+      "text": "oder irgendwie verlier ich vielleicht da ein bisschen die Kontrolle"
+    },
+    {
+      "start": 640.6,
+      "end": 643.6,
+      "text": "und man muss noch nicht unbedingt spielsüchtig sein,"
+    },
+    {
+      "start": 643.6,
+      "end": 646.6,
+      "text": "aber eben schon, sag ich mal, ein problematischer Konsum"
+    },
+    {
+      "start": 646.6,
+      "end": 649.6,
+      "text": "oder ein problematischer Verhaltensweise,"
+    },
+    {
+      "start": 649.6,
+      "end": 652.6,
+      "text": "dann könnte man schon dem ein bisschen nachgeben"
+    },
+    {
+      "start": 652.6,
+      "end": 655.6,
+      "text": "und sich selber deflektionell die Gäste damit um."
+    },
+    {
+      "start": 655.6,
+      "end": 660.6,
+      "text": "Oder wenn man einfach auch zu sehr jetzt in Bezug auf"
+    },
+    {
+      "start": 660.6,
+      "end": 663.6,
+      "text": "Aktienspekulierer, eben auf die Finanzen,"
+    },
+    {
+      "start": 663.6,
+      "end": 665.6,
+      "text": "wenn man halt weit über seine Möglichkeiten geht,"
+    },
+    {
+      "start": 665.6,
+      "end": 667.6,
+      "text": "zum Beispiel jeden Monat,"
+    },
+    {
+      "start": 667.6,
+      "end": 670.6,
+      "text": "ich habe eigentlich 200 Euro für solche Spekulationen"
+    },
+    {
+      "start": 670.6,
+      "end": 673.6,
+      "text": "und ich zahle, mache halt Handel mit deutlich mehr,"
+    },
+    {
+      "start": 673.6,
+      "end": 676.6,
+      "text": "dann 400, 600, also das wäre schon mal so was,"
+    },
+    {
+      "start": 676.6,
+      "end": 678.6,
+      "text": "dass man einfach immer mehr investiert,"
+    },
+    {
+      "start": 678.6,
+      "end": 681.6,
+      "text": "obwohl man auch weiß, man hat mehr oder weniger schädliche Folgen."
+    },
+    {
+      "start": 681.6,
+      "end": 684.6,
+      "text": "Das könnte schon mal so ein erster Ansatzpunkt zu sagen,"
+    },
+    {
+      "start": 684.6,
+      "end": 686.6,
+      "text": "okay, ich muss vielleicht mein Verhalt mal reflektieren"
+    },
+    {
+      "start": 686.6,
+      "end": 688.6,
+      "text": "und ob das wirklich so passt."
+    },
+    {
+      "start": 688.6,
+      "end": 692.6,
+      "text": "Du hast ja nämlich grad schon einen sehr, sehr guten Punkt eingebracht"
+    },
+    {
+      "start": 692.6,
+      "end": 694.6,
+      "text": "und so habe ich das tatsächlich auch gesehen."
+    },
+    {
+      "start": 694.6,
+      "end": 696.6,
+      "text": "Also für alle, die sich gefragt haben,"
+    },
+    {
+      "start": 696.6,
+      "end": 698.6,
+      "text": "warum der liebe Enando heute hier ist,"
+    },
+    {
+      "start": 698.6,
+      "end": 700.6,
+      "text": "er hat es euch gerade genau erklärt."
+    },
+    {
+      "start": 700.6,
+      "end": 704.6,
+      "text": "Nein, mein Demitzhaus, ich glaube,"
+    },
+    {
+      "start": 704.6,
+      "end": 706.6,
+      "text": "du hast das sehr gut beschrieben."
+    },
+    {
+      "start": 706.6,
+      "end": 709.6,
+      "text": "Was werden denn dann Anlaufstellen, die es geben können?"
+    },
+    {
+      "start": 709.6,
+      "end": 712.6,
+      "text": "Also sagen wir mal, ich, jemand findet heraus, hey okay,"
+    },
+    {
+      "start": 712.6,
+      "end": 714.6,
+      "text": "wir bleiben jetzt mal beim Kapitalmarkt,"
+    },
+    {
+      "start": 714.6,
+      "end": 716.6,
+      "text": "also wir sind ja ein Kapitalmarktforum,"
+    },
+    {
+      "start": 716.6,
+      "end": 718.6,
+      "text": "wir sind ein Kapitalmarkt Podcast,"
+    },
+    {
+      "start": 718.6,
+      "end": 720.6,
+      "text": "jemand merkt irgendwie,"
+    },
+    {
+      "start": 720.6,
+      "end": 722.6,
+      "text": "wir machen das echt viel Spaß,"
+    },
+    {
+      "start": 722.6,
+      "end": 724.6,
+      "text": "das mit den Derivaten zu spielen,"
+    },
+    {
+      "start": 724.6,
+      "end": 726.6,
+      "text": "mit den und den Finanzprodukten."
+    },
+    {
+      "start": 726.6,
+      "end": 730.6,
+      "text": "Und ich merke, ich bin eigentlich viel zu sehr investiert,"
+    },
+    {
+      "start": 730.6,
+      "end": 732.6,
+      "text": "als ich es mir eigentlich erlauben könnte."
+    },
+    {
+      "start": 732.6,
+      "end": 735.6,
+      "text": "Also das Ganze ist weg von einem Spiegelgeld,"
+    },
+    {
+      "start": 735.6,
+      "end": 737.6,
+      "text": "das ich habe, mit dem ich halt ein bisschen zock,"
+    },
+    {
+      "start": 737.6,
+      "end": 741.6,
+      "text": "hinzu, okay, wir sprechen ja von ein paar Monatsmieten."
+    },
+    {
+      "start": 741.6,
+      "end": 743.6,
+      "text": "An wen kann man sich da wenden bei euch?"
+    },
+    {
+      "start": 743.6,
+      "end": 744.6,
+      "text": "Wie kann man sich da wenden?"
+    },
+    {
+      "start": 744.6,
+      "end": 746.6,
+      "text": "Wie funktioniert das?"
+    },
+    {
+      "start": 746.6,
+      "end": 749.6,
+      "text": "Genau, also bei uns kann man sich,"
+    },
+    {
+      "start": 749.6,
+      "end": 751.6,
+      "text": "jetzt speziell beim Team,"
+    },
+    {
+      "start": 751.6,
+      "end": 753.6,
+      "text": "einfach über irgendeine Plattform melden."
+    },
+    {
+      "start": 753.6,
+      "end": 756.6,
+      "text": "Also jetzt bleiben wir mal bei Reddit,"
+    },
+    {
+      "start": 756.6,
+      "end": 759.6,
+      "text": "kann man uns einfach anschreiben,"
+    },
+    {
+      "start": 759.6,
+      "end": 761.6,
+      "text": "auch über uns ein Subreddit,"
+    },
+    {
+      "start": 761.6,
+      "end": 764.6,
+      "text": "kann man auch verschreiben, genau."
+    },
+    {
+      "start": 764.6,
+      "end": 766.6,
+      "text": "Und das wäre so die erste Möglichkeit,"
+    },
+    {
+      "start": 766.6,
+      "end": 769.6,
+      "text": "ganz niedigschwellig, erstmal auf Reddit."
+    },
+    {
+      "start": 769.6,
+      "end": 771.6,
+      "text": "Dann kann man natürlich auf Discord schreiben"
+    },
+    {
+      "start": 771.6,
+      "end": 773.6,
+      "text": "oder eigentlich auf allen Plattformen,"
+    },
+    {
+      "start": 773.6,
+      "end": 775.6,
+      "text": "die wir bedienen, das ist dann auch,"
+    },
+    {
+      "start": 775.6,
+      "end": 777.6,
+      "text": "genau Discord, dann haben wir noch"
+    },
+    {
+      "start": 777.6,
+      "end": 779.6,
+      "text": "die verschiedene Messenger mit Signal,"
+    },
+    {
+      "start": 779.6,
+      "end": 782.6,
+      "text": "WhatsApp, Telegram, so, die Person kann sich das eigentlich"
+    },
+    {
+      "start": 782.6,
+      "end": 784.6,
+      "text": "auf eine Plattform, auf welche Plattform"
+    },
+    {
+      "start": 784.6,
+      "end": 786.6,
+      "text": "und wie sie sich mit uns austauschen möchte."
+    },
+    {
+      "start": 786.6,
+      "end": 788.6,
+      "text": "Das heißt ein Videocall,"
+    },
+    {
+      "start": 788.6,
+      "end": 790.6,
+      "text": "ein ganz normaler Call oder nur schreiben,"
+    },
+    {
+      "start": 790.6,
+      "end": 792.6,
+      "text": "komplett frei."
+    },
+    {
+      "start": 792.6,
+      "end": 794.6,
+      "text": "Ah, okay, also auch so chat-only-mäßig,"
+    },
+    {
+      "start": 794.6,
+      "end": 796.6,
+      "text": "ich will nicht sprechen,"
+    },
+    {
+      "start": 796.6,
+      "end": 798.6,
+      "text": "ich will nicht, dass ihr mich seht,"
+    },
+    {
+      "start": 798.6,
+      "end": 800.6,
+      "text": "ich will einfach noch mit jemandem schreiben darüber."
+    },
+    {
+      "start": 800.6,
+      "end": 803.6,
+      "text": "Genau, das ist auch so der Ansatz des Angebots,"
+    },
+    {
+      "start": 803.6,
+      "end": 805.6,
+      "text": "so wie sich die Person einfach wirklich wohlfühlt"
+    },
+    {
+      "start": 805.6,
+      "end": 807.6,
+      "text": "mit ihrem Anliegen."
+    },
+    {
+      "start": 807.6,
+      "end": 810.6,
+      "text": "Ich weiß, dass auch das Thema so ein bisschen sucht"
+    },
+    {
+      "start": 810.6,
+      "end": 812.6,
+      "text": "oder Abhängigkeit auch noch mal etwas."
+    },
+    {
+      "start": 812.6,
+      "end": 815.6,
+      "text": "Ja, behaftet da ist, dass die Leute da auch noch mal etwas"
+    },
+    {
+      "start": 815.6,
+      "end": 817.6,
+      "text": "mehr Schwierigkeiten haben,"
+    },
+    {
+      "start": 817.6,
+      "end": 819.6,
+      "text": "deswegen ist es auch ganz gut,"
+    },
+    {
+      "start": 819.6,
+      "end": 821.6,
+      "text": "dass sie sich anonym an uns wenden können,"
+    },
+    {
+      "start": 821.6,
+      "end": 823.6,
+      "text": "weil dann scheint es sich dann einfach leichter."
+    },
+    {
+      "start": 823.6,
+      "end": 826.6,
+      "text": "Das ist so jetzt digital, was wir bieten können."
+    },
+    {
+      "start": 826.6,
+      "end": 828.6,
+      "text": "Wenn man natürlich bei uns jetzt so in der Region wohnt,"
+    },
+    {
+      "start": 828.6,
+      "end": 830.6,
+      "text": "kann man auch zu uns ins Büro kommen."
+    },
+    {
+      "start": 830.6,
+      "end": 832.6,
+      "text": "Wenn man das möchte,"
+    },
+    {
+      "start": 832.6,
+      "end": 835.6,
+      "text": "ansonsten gibt es je nach Region,"
+    },
+    {
+      "start": 835.6,
+      "end": 837.6,
+      "text": "also nach Bundesland auch Anlaufstellen"
+    },
+    {
+      "start": 837.6,
+      "end": 839.6,
+      "text": "zu dem Thema sucht,"
+    },
+    {
+      "start": 839.6,
+      "end": 841.6,
+      "text": "dann gibt es auch gewisse,"
+    },
+    {
+      "start": 841.6,
+      "end": 843.6,
+      "text": "wenn man sagt, man will sich erstmal drüber austauschen,"
+    },
+    {
+      "start": 843.6,
+      "end": 845.6,
+      "text": "also gibt es gleichgesinnte,"
+    },
+    {
+      "start": 845.6,
+      "end": 847.6,
+      "text": "gibt es auch je nachdem, in welcher Stadt man ist,"
+    },
+    {
+      "start": 847.6,
+      "end": 849.6,
+      "text": "auch gewisse Selbsthilfegruppen,"
+    },
+    {
+      "start": 849.6,
+      "end": 851.6,
+      "text": "also man hat verschiedene Möglichkeiten."
+    },
+    {
+      "start": 851.6,
+      "end": 853.6,
+      "text": "Das ist also digital, also auch analog,"
+    },
+    {
+      "start": 853.6,
+      "end": 855.6,
+      "text": "sage ich immer dann irgendwie live."
+    },
+    {
+      "start": 855.6,
+      "end": 857.6,
+      "text": "Super, cool."
+    },
+    {
+      "start": 857.6,
+      "end": 860.6,
+      "text": "Okay, das heißt,"
+    },
+    {
+      "start": 860.6,
+      "end": 862.6,
+      "text": "ich merke da irgendwie, okay,"
+    },
+    {
+      "start": 862.6,
+      "end": 865.6,
+      "text": "ich bin einfach ein bisschen überhebelt gerade aktuell,"
+    },
+    {
+      "start": 865.6,
+      "end": 868.6,
+      "text": "ich habe zu viele von meinem Geld"
+    },
+    {
+      "start": 868.6,
+      "end": 870.6,
+      "text": "in meinen Investments,"
+    },
+    {
+      "start": 870.6,
+      "end": 872.6,
+      "text": "das ist vielleicht ein Problem,"
+    },
+    {
+      "start": 872.6,
+      "end": 874.6,
+      "text": "dann schreibe ich dich einfach auf Reddit an,"
+    },
+    {
+      "start": 874.6,
+      "end": 876.6,
+      "text": "zum Beispiel wenn du sagst,"
+    },
+    {
+      "start": 876.6,
+      "end": 878.6,
+      "text": "ich auch die Kontaktdaten dann mal runter unter dem Post,"
+    },
+    {
+      "start": 878.6,
+      "end": 880.6,
+      "text": "schreibe man dich einfach ein,"
+    },
+    {
+      "start": 880.6,
+      "end": 882.6,
+      "text": "ganz unverbindlich, ganz kostenlos"
+    },
+    {
+      "start": 882.6,
+      "end": 884.6,
+      "text": "und ja, du guckst dann einfach mal,"
+    },
+    {
+      "start": 884.6,
+      "end": 886.6,
+      "text": "wie du helfen kannst."
+    },
+    {
+      "start": 886.6,
+      "end": 888.6,
+      "text": "Genau, du hast es gut gesagt,"
+    },
+    {
+      "start": 888.6,
+      "end": 890.6,
+      "text": "also der erste Schritt ist immer so,"
+    },
+    {
+      "start": 890.6,
+      "end": 892.6,
+      "text": "zumindest in den Bereichen,"
+    },
+    {
+      "start": 892.6,
+      "end": 894.6,
+      "text": "wenn es sagt Abhechigkeit, Zuchtilfe,"
+    },
+    {
+      "start": 894.6,
+      "end": 896.6,
+      "text": "ist mal eigentlich zu erkennen"
+    },
+    {
+      "start": 896.6,
+      "end": 898.6,
+      "text": "und eben zu sagen, hey,"
+    },
+    {
+      "start": 898.6,
+      "end": 900.6,
+      "text": "ich kann es vielleicht nicht allein"
+    },
+    {
+      "start": 900.6,
+      "end": 902.6,
+      "text": "oder ich brauche da ein bisschen Hilfe,"
+    },
+    {
+      "start": 902.6,
+      "end": 904.6,
+      "text": "die Hilfe dann halt durchzusuchen"
+    },
+    {
+      "start": 904.6,
+      "end": 906.6,
+      "text": "oder eben zu sagen, hey,"
+    },
+    {
+      "start": 906.6,
+      "end": 908.6,
+      "text": "da gibt es jemanden, der sich auskommt"
+    },
+    {
+      "start": 908.6,
+      "end": 910.6,
+      "text": "und mir dann helfen kann,"
+    },
+    {
+      "start": 910.6,
+      "end": 912.6,
+      "text": "das wäre so ein Schritt"
+    },
+    {
+      "start": 912.6,
+      "end": 914.6,
+      "text": "und dann kann man sich das eben,"
+    },
+    {
+      "start": 914.6,
+      "end": 916.6,
+      "text": "wenn man so ansteibt, auch ein bisschen genauer,"
+    },
+    {
+      "start": 916.6,
+      "end": 918.6,
+      "text": "man kann sich gerne erklären,"
+    },
+    {
+      "start": 918.6,
+      "end": 920.6,
+      "text": "kann viel schreiben, man kann wenig schreiben,"
+    },
+    {
+      "start": 920.6,
+      "end": 922.6,
+      "text": "was einfach relevant ist"
+    },
+    {
+      "start": 922.6,
+      "end": 924.6,
+      "text": "für die Unterstützung"
+    },
+    {
+      "start": 924.6,
+      "end": 926.6,
+      "text": "oder so."
+    },
+    {
+      "start": 926.6,
+      "end": 928.6,
+      "text": "Interessant, interessant."
+    },
+    {
+      "start": 928.6,
+      "end": 930.6,
+      "text": "Was mich jetzt interessieren würde irgendwie,"
+    },
+    {
+      "start": 930.6,
+      "end": 932.6,
+      "text": "siehst du da, ich meine, du hast da"
+    },
+    {
+      "start": 932.6,
+      "end": 934.6,
+      "text": "mit vielen Fällen jeden Tag zu tun,"
+    },
+    {
+      "start": 934.6,
+      "end": 936.6,
+      "text": "auch über Jahre hinweg schon,"
+    },
+    {
+      "start": 936.6,
+      "end": 938.6,
+      "text": "ist das irgendwie,"
+    },
+    {
+      "start": 938.6,
+      "end": 940.6,
+      "text": "ist Sucht immer gleich, also keine Ahnung,"
+    },
+    {
+      "start": 940.6,
+      "end": 942.6,
+      "text": "ist jetzt jemand, der, sagt man,"
+    },
+    {
+      "start": 942.6,
+      "end": 944.6,
+      "text": "alkoholsüchtig ist,"
+    },
+    {
+      "start": 944.6,
+      "end": 946.6,
+      "text": "ähnlich zu jemandem, der spielsüchtig ist,"
+    },
+    {
+      "start": 946.6,
+      "end": 948.6,
+      "text": "ist das irgendwie so ein Nervenkitzel,"
+    },
+    {
+      "start": 948.6,
+      "end": 950.6,
+      "text": "den man verfolgt oder wie kann man sich das vorstellen,"
+    },
+    {
+      "start": 950.6,
+      "end": 952.6,
+      "text": "weil ich gehe jetzt einfach mal davon aus,"
+    },
+    {
+      "start": 952.6,
+      "end": 954.6,
+      "text": "ja, ich sage jetzt mal,"
+    },
+    {
+      "start": 954.6,
+      "end": 956.6,
+      "text": "Glücksspiel geht, ist das auch so dein Spezialgebiet"
+    },
+    {
+      "start": 956.6,
+      "end": 958.6,
+      "text": "oder wie schlägst du da die Parallelen?"
+    },
+    {
+      "start": 958.6,
+      "end": 960.6,
+      "text": "Verstehst du was ich mein?"
+    },
+    {
+      "start": 962.6,
+      "end": 964.6,
+      "text": "Ich versuche es, also"
+    },
+    {
+      "start": 964.6,
+      "end": 966.6,
+      "text": "deine erste Frage,"
+    },
+    {
+      "start": 966.6,
+      "end": 968.6,
+      "text": "es ist meist,"
+    },
+    {
+      "start": 968.6,
+      "end": 970.6,
+      "text": "entsteht das immer aus verschiedenen Gründen,"
+    },
+    {
+      "start": 970.6,
+      "end": 972.6,
+      "text": "also man kann es nicht so ganz gleichstellen,"
+    },
+    {
+      "start": 972.6,
+      "end": 974.6,
+      "text": "wie du auch gesagt hast so jemand,"
+    },
+    {
+      "start": 974.6,
+      "end": 976.6,
+      "text": "der jetzt alkoholsüchtig oder krank ist"
+    },
+    {
+      "start": 976.6,
+      "end": 978.6,
+      "text": "und jemand, der glücksspielsüchtig ist,"
+    },
+    {
+      "start": 978.6,
+      "end": 980.6,
+      "text": "man würde dich jetzt schon sagen,"
+    },
+    {
+      "start": 980.6,
+      "end": 982.6,
+      "text": "das ist schon auch immer individuell,"
+    },
+    {
+      "start": 982.6,
+      "end": 984.6,
+      "text": "wie das entsteht"
+    },
+    {
+      "start": 984.6,
+      "end": 986.6,
+      "text": "und die Parallele an sich"
+    },
+    {
+      "start": 986.6,
+      "end": 988.6,
+      "text": "ist einfach schon,"
+    },
+    {
+      "start": 988.6,
+      "end": 990.6,
+      "text": "dass man sagt,"
+    },
+    {
+      "start": 990.6,
+      "end": 992.6,
+      "text": "so die Wege, wie es zu einer Abhängigkeit kommt,"
+    },
+    {
+      "start": 992.6,
+      "end": 994.6,
+      "text": "haben das gewisse Verhaltsweisen,"
+    },
+    {
+      "start": 994.6,
+      "end": 996.6,
+      "text": "so Pattern,"
+    },
+    {
+      "start": 996.6,
+      "end": 998.6,
+      "text": "dann schon auftreten, die sich ähneln,"
+    },
+    {
+      "start": 998.6,
+      "end": 1000.6,
+      "text": "also dann wie ich vorhin meinte,"
+    },
+    {
+      "start": 1000.6,
+      "end": 1002.6,
+      "text": "man geht über gewisse Grenzen hinaus"
+    },
+    {
+      "start": 1002.6,
+      "end": 1004.6,
+      "text": "und man sieht es ist eigentlich bewusst,"
+    },
+    {
+      "start": 1004.6,
+      "end": 1006.6,
+      "text": "aber konsumiert weiter"
+    },
+    {
+      "start": 1006.6,
+      "end": 1008.6,
+      "text": "das sind dann schon so Anzeichen,"
+    },
+    {
+      "start": 1008.6,
+      "end": 1010.6,
+      "text": "aber das sind einfach die Kriterien,"
+    },
+    {
+      "start": 1010.6,
+      "end": 1012.6,
+      "text": "die zu einer Sucht oder Abhängigkeit gehören."
+    },
+    {
+      "start": 1012.6,
+      "end": 1014.6,
+      "text": "Da wirklich die Parallele dann sehen."
+    },
+    {
+      "start": 1014.6,
+      "end": 1016.6,
+      "text": "Aber wie es entsteht"
+    },
+    {
+      "start": 1016.6,
+      "end": 1018.6,
+      "text": "und wie sich das gestaltet,"
+    },
+    {
+      "start": 1018.6,
+      "end": 1020.6,
+      "text": "ist echt immer sehr individuell, finde ich."
+    },
+    {
+      "start": 1020.6,
+      "end": 1022.6,
+      "text": "Interessant."
+    },
+    {
+      "start": 1022.6,
+      "end": 1024.6,
+      "text": "Du siehst, ich komme gar nicht aufs Werk,"
+    },
+    {
+      "start": 1024.6,
+      "end": 1026.6,
+      "text": "deswegen, das sind noch alles gar nicht Fragen,"
+    },
+    {
+      "start": 1026.6,
+      "end": 1028.6,
+      "text": "die ich dir traufe, das interessiert mich einfach selber gerade."
+    },
+    {
+      "start": 1028.6,
+      "end": 1030.6,
+      "text": "Sorry."
+    },
+    {
+      "start": 1030.6,
+      "end": 1032.6,
+      "text": "Alles gut?"
+    },
+    {
+      "start": 1032.6,
+      "end": 1034.6,
+      "text": "Wir kommen mal wieder zu den Userfragen"
+    },
+    {
+      "start": 1034.6,
+      "end": 1036.6,
+      "text": "und jemand wollte auch unbedingt wissen,"
+    },
+    {
+      "start": 1036.6,
+      "end": 1038.6,
+      "text": "wie ihr denn mit dem Thema,"
+    },
+    {
+      "start": 1038.6,
+      "end": 1040.6,
+      "text": "du hast ja gesagt,"
+    },
+    {
+      "start": 1040.6,
+      "end": 1042.6,
+      "text": "ihr seid im Internet unterwegs,"
+    },
+    {
+      "start": 1042.6,
+      "end": 1044.6,
+      "text": "wie geht ihr mit dem Thema"
+    },
+    {
+      "start": 1044.6,
+      "end": 1046.6,
+      "text": "Ironie, Memes,"
+    },
+    {
+      "start": 1046.6,
+      "end": 1048.6,
+      "text": "so Kantigkeit ein bisschen,"
+    },
+    {
+      "start": 1048.6,
+      "end": 1050.6,
+      "text": "vor allem bei uns ist das glaube ich ein ganz großes Thema."
+    },
+    {
+      "start": 1050.6,
+      "end": 1052.6,
+      "text": "Wir machen ja häufig auch Witze,"
+    },
+    {
+      "start": 1052.6,
+      "end": 1054.6,
+      "text": "ich bin spielsüchtig oder Willkommen hier spielsüchtig"
+    },
+    {
+      "start": 1054.6,
+      "end": 1056.6,
+      "text": "und so was."
+    },
+    {
+      "start": 1056.6,
+      "end": 1058.6,
+      "text": "Wie geht man damit um als Sozialarbeiter dann?"
+    },
+    {
+      "start": 1058.6,
+      "end": 1060.6,
+      "text": "Ja,"
+    },
+    {
+      "start": 1060.6,
+      "end": 1062.6,
+      "text": "wie persönliche Erfahrung"
+    },
+    {
+      "start": 1062.6,
+      "end": 1064.6,
+      "text": "auch in dem Bereich,"
+    },
+    {
+      "start": 1064.6,
+      "end": 1066.6,
+      "text": "ich glaube, man kann das dann auch gut einschätzen,"
+    },
+    {
+      "start": 1066.6,
+      "end": 1068.6,
+      "text": "aber"
+    },
+    {
+      "start": 1068.6,
+      "end": 1070.6,
+      "text": "ich finde es immer ganz gut,"
+    },
+    {
+      "start": 1070.6,
+      "end": 1072.6,
+      "text": "wir hatten tatsächlich mal ein Beispiel auf den Subreddit,"
+    },
+    {
+      "start": 1072.6,
+      "end": 1074.6,
+      "text": "ich glaube aber eher finanzend war das,"
+    },
+    {
+      "start": 1074.6,
+      "end": 1076.6,
+      "text": "wo auch jemand"
+    },
+    {
+      "start": 1076.6,
+      "end": 1078.6,
+      "text": "so was in die Richtung ähnlich gepostet hat,"
+    },
+    {
+      "start": 1078.6,
+      "end": 1080.6,
+      "text": "natürlich ist das für uns"
+    },
+    {
+      "start": 1080.6,
+      "end": 1082.6,
+      "text": "schon auch eine Sache,"
+    },
+    {
+      "start": 1082.6,
+      "end": 1084.6,
+      "text": "wo wir die Aufmerksamkeit haben"
+    },
+    {
+      "start": 1084.6,
+      "end": 1086.6,
+      "text": "und dann mal darauf ansprechen,"
+    },
+    {
+      "start": 1086.6,
+      "end": 1088.6,
+      "text": "aber es war dann eben auch eigentlich ein Witz."
+    },
+    {
+      "start": 1088.6,
+      "end": 1090.6,
+      "text": "Das macht es natürlich"
+    },
+    {
+      "start": 1090.6,
+      "end": 1092.6,
+      "text": "jetzt nicht unbedingt schwerer,"
+    },
+    {
+      "start": 1092.6,
+      "end": 1094.6,
+      "text": "das nicht,"
+    },
+    {
+      "start": 1094.6,
+      "end": 1096.6,
+      "text": "aber es ist auf jeden Fall ein Thema,"
+    },
+    {
+      "start": 1096.6,
+      "end": 1098.6,
+      "text": "mit dem man umgehen muss"
+    },
+    {
+      "start": 1098.6,
+      "end": 1100.6,
+      "text": "oder wo wir dann auch"
+    },
+    {
+      "start": 1100.6,
+      "end": 1102.6,
+      "text": "einfach"
+    },
+    {
+      "start": 1102.6,
+      "end": 1104.6,
+      "text": "sichtig einschätzen müssen,"
+    },
+    {
+      "start": 1104.6,
+      "end": 1106.6,
+      "text": "wie es es gemeint, jetzt auch die Ironie,"
+    },
+    {
+      "start": 1106.6,
+      "end": 1108.6,
+      "text": "also"
+    },
+    {
+      "start": 1108.6,
+      "end": 1110.6,
+      "text": "wirklich erschweren tut es jetzt nicht,"
+    },
+    {
+      "start": 1110.6,
+      "end": 1112.6,
+      "text": "weil ich glaube, wir haben da auch ein gutes,"
+    },
+    {
+      "start": 1112.6,
+      "end": 1114.6,
+      "text": "wir können die Situation gut einschätzen,"
+    },
+    {
+      "start": 1114.6,
+      "end": 1116.6,
+      "text": "aber"
+    },
+    {
+      "start": 1116.6,
+      "end": 1118.6,
+      "text": "wenn es jetzt häufiger vorkommen würde,"
+    },
+    {
+      "start": 1118.6,
+      "end": 1120.6,
+      "text": "wäre es etwas mehr Arbeitsaufwand,"
+    },
+    {
+      "start": 1120.6,
+      "end": 1122.6,
+      "text": "weil du dem natürlich schon,"
+    },
+    {
+      "start": 1122.6,
+      "end": 1124.6,
+      "text": "du gibst der Aussage schon einfach den Ernst"
+    },
+    {
+      "start": 1124.6,
+      "end": 1126.6,
+      "text": "und wirst die Lage dann"
+    },
+    {
+      "start": 1126.6,
+      "end": 1128.6,
+      "text": "auschecken und der Person natürlich helfen."
+    },
+    {
+      "start": 1128.6,
+      "end": 1130.6,
+      "text": "Genau, aber"
+    },
+    {
+      "start": 1130.6,
+      "end": 1132.6,
+      "text": "bis jetzt noch nicht so oft vorgekommen,"
+    },
+    {
+      "start": 1132.6,
+      "end": 1134.6,
+      "text": "aber dieses Thema so,"
+    },
+    {
+      "start": 1134.6,
+      "end": 1136.6,
+      "text": "wie geht man mit Kantigkeit um?"
+    },
+    {
+      "start": 1136.6,
+      "end": 1138.6,
+      "text": "Reddit finde ich ist immer noch anders als andere Plattformen,"
+    },
+    {
+      "start": 1138.6,
+      "end": 1140.6,
+      "text": "deswegen ist es auch was,"
+    },
+    {
+      "start": 1140.6,
+      "end": 1142.6,
+      "text": "wo wir uns dafür entschieden haben, auf Reddit zu gehen,"
+    },
+    {
+      "start": 1142.6,
+      "end": 1144.6,
+      "text": "weil wir sie eben die Fahrzeuge kennen"
+    },
+    {
+      "start": 1144.6,
+      "end": 1146.6,
+      "text": "und das dann gut einschätzen können,"
+    },
+    {
+      "start": 1146.6,
+      "end": 1148.6,
+      "text": "ist jetzt eher eben ein Troll"
+    },
+    {
+      "start": 1148.6,
+      "end": 1150.6,
+      "text": "und das ist das,"
+    },
+    {
+      "start": 1150.6,
+      "end": 1152.6,
+      "text": "das hat, glaube ich,"
+    },
+    {
+      "start": 1152.6,
+      "end": 1154.6,
+      "text": "die Frage ein bisschen in die Richtung gespielt,"
+    },
+    {
+      "start": 1154.6,
+      "end": 1156.6,
+      "text": "im Endeffekt, seid ihr irgendwelche"
+    },
+    {
+      "start": 1156.6,
+      "end": 1158.6,
+      "text": "60-jährigen Sachbearbeiter, die keine Ahnung haben?"
+    },
+    {
+      "start": 1158.6,
+      "end": 1160.6,
+      "text": "Oder habt ihr schon mal ein Meme gesehen"
+    },
+    {
+      "start": 1160.6,
+      "end": 1162.6,
+      "text": "und checkt, hey, da macht jetzt irgendwie ein Witz"
+    },
+    {
+      "start": 1162.6,
+      "end": 1164.6,
+      "text": "oder der ist in Gefahr?"
+    },
+    {
+      "start": 1164.6,
+      "end": 1166.6,
+      "text": "Ja, genau, deswegen auch,"
+    },
+    {
+      "start": 1166.6,
+      "end": 1168.6,
+      "text": "was ich meinte mit den Punkten,"
+    },
+    {
+      "start": 1168.6,
+      "end": 1170.6,
+      "text": "wir haben uns lange überlegt,"
+    },
+    {
+      "start": 1170.6,
+      "end": 1172.6,
+      "text": "auf welche Plattformen wir gehen,"
+    },
+    {
+      "start": 1172.6,
+      "end": 1174.6,
+      "text": "um authentisch zu sein und auch zu wissen,"
+    },
+    {
+      "start": 1174.6,
+      "end": 1176.6,
+      "text": "wie die Plattformen funktionieren."
+    },
+    {
+      "start": 1176.6,
+      "end": 1178.6,
+      "text": "Wenn du sagst, ja, es ist jetzt ein Meme"
+    },
+    {
+      "start": 1178.6,
+      "end": 1180.6,
+      "text": "und der weiß, was ist ein Meme"
+    },
+    {
+      "start": 1180.6,
+      "end": 1182.6,
+      "text": "oder eben nicht, was macht auf der Plattform,"
+    },
+    {
+      "start": 1182.6,
+      "end": 1184.6,
+      "text": "ist ja wichtig, dass man unter sich auch ist."
+    },
+    {
+      "start": 1184.6,
+      "end": 1186.6,
+      "text": "Ja, ja, genau."
+    },
+    {
+      "start": 1186.6,
+      "end": 1188.6,
+      "text": "Super, du hast schon ein bisschen was..."
+    },
+    {
+      "start": 1188.6,
+      "end": 1190.6,
+      "text": "Also, die nächste Frage haben wir schon"
+    },
+    {
+      "start": 1190.6,
+      "end": 1192.6,
+      "text": "ein bisschen vorweggenommen, Tati,"
+    },
+    {
+      "start": 1192.6,
+      "end": 1194.6,
+      "text": "da ging es darum, man geht jetzt davon ab,"
+    },
+    {
+      "start": 1194.6,
+      "end": 1196.6,
+      "text": "man ist selber süchtig."
+    },
+    {
+      "start": 1196.6,
+      "end": 1198.6,
+      "text": "Was macht man damit?"
+    },
+    {
+      "start": 1198.6,
+      "end": 1200.6,
+      "text": "Du hast gesagt, man kann euch hierzeit kontaktieren,"
+    },
+    {
+      "start": 1200.6,
+      "end": 1202.6,
+      "text": "anonym, kostenlos, man kann nur schreiben,"
+    },
+    {
+      "start": 1202.6,
+      "end": 1204.6,
+      "text": "man kann telefonieren,"
+    },
+    {
+      "start": 1204.6,
+      "end": 1206.6,
+      "text": "man kann nur schreiben dazu."
+    },
+    {
+      "start": 1206.6,
+      "end": 1208.6,
+      "text": "Ich habe das Gefühl,"
+    },
+    {
+      "start": 1208.6,
+      "end": 1210.6,
+      "text": "jemand anderes benötigt Hilfe"
+    },
+    {
+      "start": 1210.6,
+      "end": 1212.6,
+      "text": "und ich glaube, das ist wichtig."
+    },
+    {
+      "start": 1212.6,
+      "end": 1214.6,
+      "text": "Also, sagen wir, mir fällt jetzt ein bisschen,"
+    },
+    {
+      "start": 1214.6,
+      "end": 1216.6,
+      "text": "mir fällt da was auf online,"
+    },
+    {
+      "start": 1216.6,
+      "end": 1218.6,
+      "text": "der user schreibt"
+    },
+    {
+      "start": 1218.6,
+      "end": 1220.6,
+      "text": "komische Sachen"
+    },
+    {
+      "start": 1220.6,
+      "end": 1222.6,
+      "text": "oder irgendwie erkenne ich da was,"
+    },
+    {
+      "start": 1222.6,
+      "end": 1224.6,
+      "text": "kann man da den verpetzen"
+    },
+    {
+      "start": 1224.6,
+      "end": 1226.6,
+      "text": "oder wie läuft das?"
+    },
+    {
+      "start": 1226.6,
+      "end": 1228.6,
+      "text": "Verpetzen?"
+    },
+    {
+      "start": 1228.6,
+      "end": 1230.6,
+      "text": "Das war jetzt ein sehr schlechtes Wort"
+    },
+    {
+      "start": 1230.6,
+      "end": 1232.6,
+      "text": "für mich."
+    },
+    {
+      "start": 1232.6,
+      "end": 1234.6,
+      "text": "Ich glaube, ich weiß, was du meinst,"
+    },
+    {
+      "start": 1234.6,
+      "end": 1236.6,
+      "text": "ich glaube,"
+    },
+    {
+      "start": 1236.6,
+      "end": 1238.6,
+      "text": "also, was ich so jetzt mitbekommen habe"
+    },
+    {
+      "start": 1238.6,
+      "end": 1240.6,
+      "text": "in der Zeit, dass man"
+    },
+    {
+      "start": 1240.6,
+      "end": 1242.6,
+      "text": "natürlich der Person,"
+    },
+    {
+      "start": 1242.6,
+      "end": 1244.6,
+      "text": "ich habe immer so den Standpunkt,"
+    },
+    {
+      "start": 1244.6,
+      "end": 1246.6,
+      "text": "eine Person muss natürlich die Hilfe auch wollen"
+    },
+    {
+      "start": 1246.6,
+      "end": 1248.6,
+      "text": "und sich die Hilfe suchen"
+    },
+    {
+      "start": 1248.6,
+      "end": 1250.6,
+      "text": "beziehungsweise annehmen,"
+    },
+    {
+      "start": 1250.6,
+      "end": 1252.6,
+      "text": "weil wenn man nicht dafür bereit ist,"
+    },
+    {
+      "start": 1252.6,
+      "end": 1254.6,
+      "text": "nicht möchte, dann hat das natürlich auch wenig Sinn,"
+    },
+    {
+      "start": 1254.6,
+      "end": 1256.6,
+      "text": "weil man sich darauf nicht so ganz einlässt."
+    },
+    {
+      "start": 1256.6,
+      "end": 1258.6,
+      "text": "Aber man kann natürlich Personen,"
+    },
+    {
+      "start": 1258.6,
+      "end": 1260.6,
+      "text": "die vielleicht eben auch schon nach Hilfe fragen"
+    },
+    {
+      "start": 1260.6,
+      "end": 1262.6,
+      "text": "oder man das Gefühl hat,"
+    },
+    {
+      "start": 1262.6,
+      "end": 1264.6,
+      "text": "kann man schon"
+    },
+    {
+      "start": 1264.6,
+      "end": 1266.6,
+      "text": "der Person der Option anbieten."
+    },
+    {
+      "start": 1266.6,
+      "end": 1268.6,
+      "text": "Was ich da finde, ist wichtig,"
+    },
+    {
+      "start": 1268.6,
+      "end": 1270.6,
+      "text": "dass die Person das selber eben möchte"
+    },
+    {
+      "start": 1270.6,
+      "end": 1272.6,
+      "text": "und auch freiwillig möchte"
+    },
+    {
+      "start": 1272.6,
+      "end": 1274.6,
+      "text": "und ohne Zwang passiert,"
+    },
+    {
+      "start": 1274.6,
+      "end": 1276.6,
+      "text": "aber man kann natürlich darauf hinweisen,"
+    },
+    {
+      "start": 1276.6,
+      "end": 1278.6,
+      "text": "dass man eben das Gefühl hat,"
+    },
+    {
+      "start": 1278.6,
+      "end": 1280.6,
+      "text": "irgendwie, dass da Hilfe gut wäre"
+    },
+    {
+      "start": 1280.6,
+      "end": 1282.6,
+      "text": "und dann kann man natürlich noch ein,"
+    },
+    {
+      "start": 1282.6,
+      "end": 1284.6,
+      "text": "zwei Sachen stellen, darlassen,"
+    },
+    {
+      "start": 1284.6,
+      "end": 1286.6,
+      "text": "aber Endeffekt der Person erstmal die freie Wahl"
+    },
+    {
+      "start": 1286.6,
+      "end": 1288.6,
+      "text": "zu lassen."
+    },
+    {
+      "start": 1288.6,
+      "end": 1290.6,
+      "text": "Ist selber dann proaktiv,"
+    },
+    {
+      "start": 1290.6,
+      "end": 1292.6,
+      "text": "wenn ihr Beiträge seht,"
+    },
+    {
+      "start": 1292.6,
+      "end": 1294.6,
+      "text": "proaktiv auf diese zu?"
+    },
+    {
+      "start": 1294.6,
+      "end": 1296.6,
+      "text": "Ja, das ist ein großer Teil unserer Arbeit,"
+    },
+    {
+      "start": 1296.6,
+      "end": 1298.6,
+      "text": "unserer täglichen Arbeit."
+    },
+    {
+      "start": 1298.6,
+      "end": 1300.6,
+      "text": "Deswegen sehen wir so viel online"
+    },
+    {
+      "start": 1300.6,
+      "end": 1302.6,
+      "text": "auf den verschiedenen Plattformen."
+    },
+    {
+      "start": 1302.6,
+      "end": 1304.6,
+      "text": "Wir lesen ganz viele Beiträge"
+    },
+    {
+      "start": 1304.6,
+      "end": 1306.6,
+      "text": "und wenn wir halt sehen,"
+    },
+    {
+      "start": 1306.6,
+      "end": 1308.6,
+      "text": "dass irgendwas passend oder jemand"
+    },
+    {
+      "start": 1308.6,
+      "end": 1310.6,
+      "text": "könnte Hilfe oder Unterstützung brauchen,"
+    },
+    {
+      "start": 1310.6,
+      "end": 1312.6,
+      "text": "dann machen wir immer"
+    },
+    {
+      "start": 1312.6,
+      "end": 1314.6,
+      "text": "ein freiwilliges Angebot."
+    },
+    {
+      "start": 1314.6,
+      "end": 1316.6,
+      "text": "Person kann sich dann aussuchen,"
+    },
+    {
+      "start": 1316.6,
+      "end": 1318.6,
+      "text": "und sagen, du musst dich unbedingt"
+    },
+    {
+      "start": 1318.6,
+      "end": 1320.6,
+      "text": "bei uns melden, sondern du kannst."
+    },
+    {
+      "start": 1320.6,
+      "end": 1322.6,
+      "text": "Ah, das ist interessant, okay."
+    },
+    {
+      "start": 1322.6,
+      "end": 1324.6,
+      "text": "Das heißt wirklich, ihr seid dann auch auf"
+    },
+    {
+      "start": 1324.6,
+      "end": 1326.6,
+      "text": "heute unterwegs, guckt doch die Beiträge an."
+    },
+    {
+      "start": 1326.6,
+      "end": 1328.6,
+      "text": "Puh, ich will gar nicht wissen,"
+    },
+    {
+      "start": 1328.6,
+      "end": 1330.6,
+      "text": "wie oft ihr auf Mauerstraßen mitten unterwegs seid."
+    },
+    {
+      "start": 1330.6,
+      "end": 1332.6,
+      "text": "Okay."
+    },
+    {
+      "start": 1332.6,
+      "end": 1334.6,
+      "text": "Das heißt, man kann also,"
+    },
+    {
+      "start": 1334.6,
+      "end": 1336.6,
+      "text": "das finde ich eigentlich richtig cool,"
+    },
+    {
+      "start": 1336.6,
+      "end": 1338.6,
+      "text": "weil das heißt, auch ohne euren Service"
+    },
+    {
+      "start": 1338.6,
+      "end": 1340.6,
+      "text": "vielleicht zu kennen, könnte jemand"
+    },
+    {
+      "start": 1340.6,
+      "end": 1342.6,
+      "text": "von eurer Hilfe dann profitieren."
+    },
+    {
+      "start": 1342.6,
+      "end": 1344.6,
+      "text": "Ja, genau."
+    },
+    {
+      "start": 1344.6,
+      "end": 1346.6,
+      "text": "Das ist eine gute Sache."
+    },
+    {
+      "start": 1346.6,
+      "end": 1348.6,
+      "text": "Genau, das heißt, also ich habe jetzt auch"
+    },
+    {
+      "start": 1348.6,
+      "end": 1350.6,
+      "text": "verstanden, wenn ich jetzt irgendwie"
+    },
+    {
+      "start": 1350.6,
+      "end": 1352.6,
+      "text": "ein User feststelle, ein Freund von mir"
+    },
+    {
+      "start": 1352.6,
+      "end": 1354.6,
+      "text": "feststelle online, der da irgendwie da sagt,"
+    },
+    {
+      "start": 1354.6,
+      "end": 1356.6,
+      "text": "ist es auch vollkommen okay, wenn ich da"
+    },
+    {
+      "start": 1356.6,
+      "end": 1358.6,
+      "text": "euch verlinke oder irgendwie, und dann"
+    },
+    {
+      "start": 1358.6,
+      "end": 1360.6,
+      "text": "das ist dann wahrscheinlich öffentlich,"
+    },
+    {
+      "start": 1360.6,
+      "end": 1362.6,
+      "text": "das ist dann nicht so gut."
+    },
+    {
+      "start": 1362.6,
+      "end": 1364.6,
+      "text": "Vielleicht dann, euch dann einfach sagen,"
+    },
+    {
+      "start": 1364.6,
+      "end": 1366.6,
+      "text": "hey, guckt euch den Post vielleicht mal an."
+    },
+    {
+      "start": 1366.6,
+      "end": 1368.6,
+      "text": "Oder wie würde ich das am klügsten machen?"
+    },
+    {
+      "start": 1368.6,
+      "end": 1370.6,
+      "text": "Versetz ich mal in meine Lage so,"
+    },
+    {
+      "start": 1370.6,
+      "end": 1372.6,
+      "text": "ich bin jetzt irgendwie auf Mauerstraßen"
+    },
+    {
+      "start": 1372.6,
+      "end": 1374.6,
+      "text": "und ich bin ein fauler Moderator"
+    },
+    {
+      "start": 1374.6,
+      "end": 1376.6,
+      "text": "und ich lösche nicht viel, ich sehe dann"
+    },
+    {
+      "start": 1376.6,
+      "end": 1378.6,
+      "text": "Beitrag, der ist, ja, ein bisschen"
+    },
+    {
+      "start": 1378.6,
+      "end": 1380.6,
+      "text": "kritisch irgendwie, da ist jemand hochverschuldet."
+    },
+    {
+      "start": 1380.6,
+      "end": 1382.6,
+      "text": "Wie geht das jetzt am besten an"
+    },
+    {
+      "start": 1382.6,
+      "end": 1384.6,
+      "text": "aus meiner Perspektive? Schreibe ich dich an"
+    },
+    {
+      "start": 1384.6,
+      "end": 1386.6,
+      "text": "und verweise dich auf den Beitrag"
+    },
+    {
+      "start": 1386.6,
+      "end": 1388.6,
+      "text": "oder schreibe ich die Person an und verweise ihn auf dich?"
+    },
+    {
+      "start": 1388.6,
+      "end": 1391.85,
+      "text": "Ich glaube, das kannst du dir aussuchen."
+    },
+    {
+      "start": 1391.85,
+      "end": 1393.85,
+      "text": "Also wir haben, wir arbeiten"
+    },
+    {
+      "start": 1393.85,
+      "end": 1395.85,
+      "text": "auch mit vielen Mods zusammen von Reddit,"
+    },
+    {
+      "start": 1395.85,
+      "end": 1397.85,
+      "text": "die tatsächlich auch einfach beizuge"
+    },
+    {
+      "start": 1397.85,
+      "end": 1399.85,
+      "text": "dann verlinken"
+    },
+    {
+      "start": 1399.85,
+      "end": 1401.85,
+      "text": "und dann, hey, wir haben das so"
+    },
+    {
+      "start": 1401.85,
+      "end": 1403.85,
+      "text": "gelesen, guckt doch mal drauf."
+    },
+    {
+      "start": 1403.85,
+      "end": 1405.85,
+      "text": "Das kannst du machen."
+    },
+    {
+      "start": 1405.85,
+      "end": 1407.85,
+      "text": "Es gibt auch viele"
+    },
+    {
+      "start": 1407.85,
+      "end": 1409.85,
+      "text": "Reddit-User und Userinnen, die teilweise"
+    },
+    {
+      "start": 1409.85,
+      "end": 1411.85,
+      "text": "uns einfach verlinken."
+    },
+    {
+      "start": 1411.85,
+      "end": 1413.85,
+      "text": "Die sagen, hey, guckt doch mal dahin."
+    },
+    {
+      "start": 1413.85,
+      "end": 1415.85,
+      "text": "Das ist dann eben auch öffentlich."
+    },
+    {
+      "start": 1415.85,
+      "end": 1417.85,
+      "text": "Oder es gibt auch Personen,"
+    },
+    {
+      "start": 1417.85,
+      "end": 1419.85,
+      "text": "die uns anscheinend sagen, hey,"
+    },
+    {
+      "start": 1419.85,
+      "end": 1421.85,
+      "text": "ich habe das Profil oder das Profil gesehen,"
+    },
+    {
+      "start": 1421.85,
+      "end": 1423.85,
+      "text": "kannst du, dann könnt ihr euch vielleicht mal melden."
+    },
+    {
+      "start": 1423.85,
+      "end": 1425.85,
+      "text": "Auch wieder, wie gesagt,"
+    },
+    {
+      "start": 1425.85,
+      "end": 1427.85,
+      "text": "im Endeffekt steht es der Person dann"
+    },
+    {
+      "start": 1427.85,
+      "end": 1429.85,
+      "text": "zum Schluss einfach frei, ob sie es annehmen möchte"
+    },
+    {
+      "start": 1429.85,
+      "end": 1431.85,
+      "text": "oder nicht."
+    },
+    {
+      "start": 1431.85,
+      "end": 1433.85,
+      "text": "Mir fällt gerade auf,"
+    },
+    {
+      "start": 1433.85,
+      "end": 1435.85,
+      "text": "ich glaube, ein großer Vorteil"
+    },
+    {
+      "start": 1435.85,
+      "end": 1437.85,
+      "text": "davon, dass ihr das quasi digital macht"
+    },
+    {
+      "start": 1437.85,
+      "end": 1439.85,
+      "text": "ist, dass ihr,"
+    },
+    {
+      "start": 1439.85,
+      "end": 1441.85,
+      "text": "dass dieses Stigma nicht so groß ist,"
+    },
+    {
+      "start": 1441.85,
+      "end": 1443.85,
+      "text": "wie wahrscheinlich analog,"
+    },
+    {
+      "start": 1443.85,
+      "end": 1445.85,
+      "text": "weil ich sage mal so analog, wenn ich jetzt"
+    },
+    {
+      "start": 1445.85,
+      "end": 1447.85,
+      "text": "irgendwie beim Freund ein Problem"
+    },
+    {
+      "start": 1447.85,
+      "end": 1449.85,
+      "text": "verstelle und ich"
+    },
+    {
+      "start": 1449.85,
+      "end": 1451.85,
+      "text": "komme dann mit dem Sozialarbeiter zu ihm,"
+    },
+    {
+      "start": 1451.85,
+      "end": 1453.85,
+      "text": "dann guckt er mich wahrscheinlich erstmal an"
+    },
+    {
+      "start": 1453.85,
+      "end": 1455.85,
+      "text": "und sagt, hey, was ist denn hier los?"
+    },
+    {
+      "start": 1455.85,
+      "end": 1457.85,
+      "text": "Aber wenn ich online einen anonymen User,"
+    },
+    {
+      "start": 1457.85,
+      "end": 1459.85,
+      "text": "wenn ich mal eine Userin irgendwie darauf aufmerksam mache,"
+    },
+    {
+      "start": 1459.85,
+      "end": 1461.85,
+      "text": "ist es ja noch immer anonym irgendwo."
+    },
+    {
+      "start": 1461.85,
+      "end": 1463.85,
+      "text": "Ich glaube, da ist ein bisschen dieses Stigma."
+    },
+    {
+      "start": 1463.85,
+      "end": 1465.85,
+      "text": "Wer kann das sein?"
+    },
+    {
+      "start": 1465.85,
+      "end": 1467.85,
+      "text": "Oder will ich mir das gerade ein?"
+    },
+    {
+      "start": 1467.85,
+      "end": 1469.85,
+      "text": "Nein, ich glaube, du hast es gut erklärt"
+    },
+    {
+      "start": 1469.85,
+      "end": 1471.85,
+      "text": "und das ist auch wieder eben"
+    },
+    {
+      "start": 1471.85,
+      "end": 1473.85,
+      "text": "ein Sinn dieses Angebots,"
+    },
+    {
+      "start": 1473.85,
+      "end": 1475.85,
+      "text": "dass es du eben"
+    },
+    {
+      "start": 1475.85,
+      "end": 1477.85,
+      "text": "anonym wie möglich,"
+    },
+    {
+      "start": 1477.85,
+      "end": 1479.85,
+      "text": "weil man weiß eben auch viele Themen gibt,"
+    },
+    {
+      "start": 1479.85,
+      "end": 1481.85,
+      "text": "die etwas schwerer sind"
+    },
+    {
+      "start": 1481.85,
+      "end": 1483.85,
+      "text": "oder eben muss ich die Personen"
+    },
+    {
+      "start": 1483.85,
+      "end": 1485.85,
+      "text": "schwer tun, sich zu äußern,"
+    },
+    {
+      "start": 1485.85,
+      "end": 1487.85,
+      "text": "okay, der hat jetzt meinen Namen"
+    },
+    {
+      "start": 1487.85,
+      "end": 1489.85,
+      "text": "oder er weiß eben wie ich aussehe,"
+    },
+    {
+      "start": 1489.85,
+      "end": 1491.85,
+      "text": "was auch immer, und da hast du komplett recht,"
+    },
+    {
+      "start": 1491.85,
+      "end": 1493.85,
+      "text": "also ich mache die Erfahrungen"
+    },
+    {
+      "start": 1493.85,
+      "end": 1495.85,
+      "text": "im Vergleich zu, sage mal, analogungshilfe"
+    },
+    {
+      "start": 1495.85,
+      "end": 1497.85,
+      "text": "zu digitalem Angebot,"
+    },
+    {
+      "start": 1497.85,
+      "end": 1499.85,
+      "text": "dass da eben die Hürde deutlich gering ist"
+    },
+    {
+      "start": 1499.85,
+      "end": 1501.85,
+      "text": "und die Leute sich einfach"
+    },
+    {
+      "start": 1501.85,
+      "end": 1503.85,
+      "text": "ein bisschen leichter fällig wissen,"
+    },
+    {
+      "start": 1503.85,
+      "end": 1505.85,
+      "text": "ich bin anonym, aber ich habe trotzdem"
+    },
+    {
+      "start": 1505.85,
+      "end": 1507.85,
+      "text": "hier eine Fachkraft, mit der ich"
+    },
+    {
+      "start": 1507.85,
+      "end": 1509.85,
+      "text": "über meine Sachen sprechen kann."
+    },
+    {
+      "start": 1509.85,
+      "end": 1511.85,
+      "text": "Cool, cool."
+    },
+    {
+      "start": 1511.85,
+      "end": 1513.85,
+      "text": "Sehr interessant, Nando,"
+    },
+    {
+      "start": 1513.85,
+      "end": 1515.85,
+      "text": "sehr, sehr interessant, was du da machst."
+    },
+    {
+      "start": 1515.85,
+      "end": 1517.85,
+      "text": "Cooles Sache, sehr cooles Sache."
+    },
+    {
+      "start": 1517.85,
+      "end": 1519.85,
+      "text": "Ja, so was gab es damals"
+    },
+    {
+      "start": 1519.85,
+      "end": 1521.85,
+      "text": "zu meiner Zeit alles nicht,"
+    },
+    {
+      "start": 1521.85,
+      "end": 1523.85,
+      "text": "was heißt zu meiner Zeit,"
+    },
+    {
+      "start": 1523.85,
+      "end": 1525.85,
+      "text": "das ist kein Altersding,"
+    },
+    {
+      "start": 1525.85,
+      "end": 1527.85,
+      "text": "ist man immer betroffen, aber ja, coole Sache."
+    },
+    {
+      "start": 1527.85,
+      "end": 1529.85,
+      "text": "Ein User,"
+    },
+    {
+      "start": 1529.85,
+      "end": 1531.85,
+      "text": "einer Userin wollte noch wissen,"
+    },
+    {
+      "start": 1531.85,
+      "end": 1533.85,
+      "text": "wie schätzt du"
+    },
+    {
+      "start": 1533.85,
+      "end": 1535.85,
+      "text": "die Suchtproblematik"
+    },
+    {
+      "start": 1535.85,
+      "end": 1537.85,
+      "text": "bei Games,"
+    },
+    {
+      "start": 1537.85,
+      "end": 1539.85,
+      "text": "mit diesen ganzen Lootbox-Mechanismen,"
+    },
+    {
+      "start": 1539.85,
+      "end": 1541.85,
+      "text": "Online-Casinos,"
+    },
+    {
+      "start": 1541.85,
+      "end": 1543.85,
+      "text": "Online-Sportwetten."
+    },
+    {
+      "start": 1543.85,
+      "end": 1545.85,
+      "text": "Würdest du sagen, die heutige Jugend"
+    },
+    {
+      "start": 1545.85,
+      "end": 1547.85,
+      "text": "ist dadurch stärker gefährdet,"
+    },
+    {
+      "start": 1547.85,
+      "end": 1554.36,
+      "text": "als die Generation davor?"
+    },
+    {
+      "start": 1554.36,
+      "end": 1556.36,
+      "text": "Kannst du überlegen."
+    },
+    {
+      "start": 1556.36,
+      "end": 1558.36,
+      "text": "Das ist aber auch eine schwere Frage,"
+    },
+    {
+      "start": 1558.36,
+      "end": 1560.36,
+      "text": "die hier gestellt wird."
+    },
+    {
+      "start": 1560.36,
+      "end": 1562.36,
+      "text": "Es ist eine gute Frage,"
+    },
+    {
+      "start": 1562.36,
+      "end": 1564.36,
+      "text": "ich versuche mich gerade zu ein wenig"
+    },
+    {
+      "start": 1564.36,
+      "end": 1566.36,
+      "text": "zu orientieren zwischen, ja, wie war's zum Beispiel"
+    },
+    {
+      "start": 1566.36,
+      "end": 1568.36,
+      "text": "früher mit Sportwetten,"
+    },
+    {
+      "start": 1568.36,
+      "end": 1570.36,
+      "text": "weil Lootboxen war"
+    },
+    {
+      "start": 1570.36,
+      "end": 1572.36,
+      "text": "vielleicht früher noch nicht ganz so"
+    },
+    {
+      "start": 1572.36,
+      "end": 1574.36,
+      "text": "ein Ding, zumindest in meiner Zeit,"
+    },
+    {
+      "start": 1574.36,
+      "end": 1576.36,
+      "text": "mit denen in diesem Spiel und einem"
+    },
+    {
+      "start": 1576.36,
+      "end": 1578.36,
+      "text": "Casinos, ja,"
+    },
+    {
+      "start": 1578.36,
+      "end": 1580.36,
+      "text": "im Vergleich zu Online-Casinos,"
+    },
+    {
+      "start": 1580.36,
+      "end": 1582.36,
+      "text": "glaube ich, ist mit in den letzten"
+    },
+    {
+      "start": 1582.36,
+      "end": 1584.36,
+      "text": "Jahren deutlich gestiegen, da natürlich"
+    },
+    {
+      "start": 1584.36,
+      "end": 1586.36,
+      "text": "immer mehr Testemaulis und so weiter,"
+    },
+    {
+      "start": 1586.36,
+      "end": 1588.36,
+      "text": "auch auf Twitch und ähnliches dafür"
+    },
+    {
+      "start": 1588.36,
+      "end": 1590.36,
+      "text": "Werbung machen und die Zielgruppe"
+    },
+    {
+      "start": 1590.36,
+      "end": 1592.36,
+      "text": "natürlich sehr jung ist."
+    },
+    {
+      "start": 1592.36,
+      "end": 1594.36,
+      "text": "Und das ähnliche bei Sportwetten"
+    },
+    {
+      "start": 1594.36,
+      "end": 1596.36,
+      "text": "oder Büros gab es ja schon,"
+    },
+    {
+      "start": 1596.36,
+      "end": 1598.36,
+      "text": "gibt es ja schon lange,"
+    },
+    {
+      "start": 1598.36,
+      "end": 1600.36,
+      "text": "aber ich glaube, es hat einfach was damit zu tun,"
+    },
+    {
+      "start": 1600.36,
+      "end": 1602.36,
+      "text": "wie zum Einen"
+    },
+    {
+      "start": 1602.36,
+      "end": 1604.36,
+      "text": "das Konsumverhalten ist, also von Medien,"
+    },
+    {
+      "start": 1604.36,
+      "end": 1606.36,
+      "text": "von Medien und so weiter,"
+    },
+    {
+      "start": 1606.36,
+      "end": 1608.36,
+      "text": "ab wann es anfängt und wie viel es die junge"
+    },
+    {
+      "start": 1608.36,
+      "end": 1610.36,
+      "text": "Menschen machen"
+    },
+    {
+      "start": 1610.36,
+      "end": 1612.36,
+      "text": "und dass ich doch, ja,"
+    },
+    {
+      "start": 1612.36,
+      "end": 1614.36,
+      "text": "wenn man verschiedene Studien oder"
+    },
+    {
+      "start": 1614.36,
+      "end": 1616.36,
+      "text": "Berichte ließ, wie viele Bildschirmzeit"
+    },
+    {
+      "start": 1616.36,
+      "end": 1618.36,
+      "text": "so junge Menschen haben,"
+    },
+    {
+      "start": 1618.36,
+      "end": 1620.36,
+      "text": "das war, glaube ich, vorher nicht ganz so"
+    },
+    {
+      "start": 1620.36,
+      "end": 1622.36,
+      "text": "krass."
+    },
+    {
+      "start": 1622.36,
+      "end": 1624.36,
+      "text": "Auch mit der Werbung, also, wie gesagt,"
+    },
+    {
+      "start": 1624.36,
+      "end": 1626.36,
+      "text": "das einfach"
+    },
+    {
+      "start": 1626.36,
+      "end": 1628.36,
+      "text": "für verschiedene Online-Casinos."
+    },
+    {
+      "start": 1628.36,
+      "end": 1630.36,
+      "text": "Werbung gemacht wird"
+    },
+    {
+      "start": 1630.36,
+      "end": 1632.36,
+      "text": "und das Ziel ja vieles einfach drauf,"
+    },
+    {
+      "start": 1632.36,
+      "end": 1634.36,
+      "text": "außer auf unser Dopamin,"
+    },
+    {
+      "start": 1634.36,
+      "end": 1636.36,
+      "text": "dass wir belohnt werden"
+    },
+    {
+      "start": 1636.36,
+      "end": 1638.36,
+      "text": "und das ist natürlich bei"
+    },
+    {
+      "start": 1638.36,
+      "end": 1640.36,
+      "text": "so was wie Lootbox Mechanik oder so,"
+    },
+    {
+      "start": 1640.36,
+      "end": 1642.36,
+      "text": "ganz, ganz stark eingebaut,"
+    },
+    {
+      "start": 1642.36,
+      "end": 1644.36,
+      "text": "ist natürlich beides verbunden"
+    },
+    {
+      "start": 1644.36,
+      "end": 1646.36,
+      "text": "dann mit Spiel, zum Beispiel,"
+    },
+    {
+      "start": 1646.36,
+      "end": 1648.36,
+      "text": "darf ich das hier sagen, mit FIFA"
+    },
+    {
+      "start": 1648.36,
+      "end": 1650.36,
+      "text": "oder ist das Werbung? Ja, ja, natürlich, du,"
+    },
+    {
+      "start": 1650.36,
+      "end": 1652.36,
+      "text": "gar keine Strecke, gar keine Strecke,"
+    },
+    {
+      "start": 1652.36,
+      "end": 1654.36,
+      "text": "wir haben gute Anwälte."
+    },
+    {
+      "start": 1654.36,
+      "end": 1656.36,
+      "text": "Ja, aber ich glaube,"
+    },
+    {
+      "start": 1656.36,
+      "end": 1658.36,
+      "text": "das haben wir alles ein bisschen mitbekommen"
+    },
+    {
+      "start": 1658.36,
+      "end": 1660.36,
+      "text": "in den Games, sei es wie dort"
+    },
+    {
+      "start": 1660.36,
+      "end": 1662.36,
+      "text": "Fortnite oder ähnliches, das, glaube ich,"
+    },
+    {
+      "start": 1662.36,
+      "end": 1664.36,
+      "text": "war früher, zumindest meine Auffassung"
+    },
+    {
+      "start": 1664.36,
+      "end": 1666.36,
+      "text": "nach, was ich so kenne, nicht so krass"
+    },
+    {
+      "start": 1666.36,
+      "end": 1668.36,
+      "text": "und ja, da werden"
+    },
+    {
+      "start": 1668.36,
+      "end": 1670.36,
+      "text": "die jungen Menschen und auch die Kids"
+    },
+    {
+      "start": 1670.36,
+      "end": 1672.36,
+      "text": "immer früher damit abgeholt und konfrontiert"
+    },
+    {
+      "start": 1672.36,
+      "end": 1674.36,
+      "text": "und ja, sehe ich schon dann auch eine"
+    },
+    {
+      "start": 1674.36,
+      "end": 1676.36,
+      "text": "stärkere Gefährdung, weil sie natürlich"
+    },
+    {
+      "start": 1676.36,
+      "end": 1678.36,
+      "text": "merken, hey, jetzt habe ich"
+    },
+    {
+      "start": 1678.36,
+      "end": 1680.36,
+      "text": "wieder diesen Skin und ja, wie gesagt,"
+    },
+    {
+      "start": 1680.36,
+      "end": 1682.36,
+      "text": "einfach Kinder, die wollen spielen"
+    },
+    {
+      "start": 1682.36,
+      "end": 1684.36,
+      "text": "und ja, sehe ich schon, ja."
+    },
+    {
+      "start": 1684.36,
+      "end": 1686.36,
+      "text": "Ich glaube auch,"
+    },
+    {
+      "start": 1686.36,
+      "end": 1688.36,
+      "text": "also irgendwie, ich habe auch so das Gefühl,"
+    },
+    {
+      "start": 1688.36,
+      "end": 1690.36,
+      "text": "dieser ganze Umgang mit Sucht"
+    },
+    {
+      "start": 1690.36,
+      "end": 1692.36,
+      "text": "ist halt irgendwie so ein ganz, ganz anderer"
+    },
+    {
+      "start": 1692.36,
+      "end": 1694.36,
+      "text": "heutzutage, weil man auch schon von klein"
+    },
+    {
+      "start": 1694.36,
+      "end": 1696.36,
+      "text": "auf, man hat, man spielt dann irgendwie ein"
+    },
+    {
+      "start": 1696.36,
+      "end": 1698.36,
+      "text": "Spiel und früher hast du halt,"
+    },
+    {
+      "start": 1698.36,
+      "end": 1700.36,
+      "text": "du hast halt ein Spiel gekauft,"
+    },
+    {
+      "start": 1700.36,
+      "end": 1702.36,
+      "text": "das hat halt mal Geld gekostet, dann"
+    },
+    {
+      "start": 1702.36,
+      "end": 1704.36,
+      "text": "hattest du aber das Spiel auch und muss"
+    },
+    {
+      "start": 1704.36,
+      "end": 1706.36,
+      "text": "jetzt nichts mehr zahlen. Mittlerweile"
+    },
+    {
+      "start": 1706.36,
+      "end": 1708.36,
+      "text": "ist es ja auch viele so kostenlose"
+    },
+    {
+      "start": 1708.36,
+      "end": 1710.36,
+      "text": "Spiele, da fängt man halt irgendwie an"
+    },
+    {
+      "start": 1710.36,
+      "end": 1712.36,
+      "text": "und dann so, wenn man dann einen kleinen"
+    },
+    {
+      "start": 1712.36,
+      "end": 1714.36,
+      "text": "Beitrag zahlt, dann steigt man"
+    },
+    {
+      "start": 1714.36,
+      "end": 1716.36,
+      "text": "und so fängt es glaube ich schon so"
+    },
+    {
+      "start": 1716.36,
+      "end": 1718.36,
+      "text": "ein bisschen an. Ja ja,"
+    },
+    {
+      "start": 1718.36,
+      "end": 1720.36,
+      "text": "Zeit verkürzen und das hast du"
+    },
+    {
+      "start": 1720.36,
+      "end": 1722.36,
+      "text": "schnell gebaut und ja, genau."
+    },
+    {
+      "start": 1722.36,
+      "end": 1724.36,
+      "text": "Ja, ja, genau."
+    },
+    {
+      "start": 1724.36,
+      "end": 1726.36,
+      "text": "Du hast jetzt keine Zeit"
+    },
+    {
+      "start": 1726.36,
+      "end": 1728.36,
+      "text": "zu spielen, okay, dann zeig doch"
+    },
+    {
+      "start": 1728.36,
+      "end": 1730.36,
+      "text": "einfach 10 Euro, dann ja,"
+    },
+    {
+      "start": 1730.36,
+      "end": 1732.36,
+      "text": "dann weiß ich nicht, kannst du weniger"
+    },
+    {
+      "start": 1732.36,
+      "end": 1734.36,
+      "text": "spielen und bist schneller da und"
+    },
+    {
+      "start": 1734.36,
+      "end": 1736.36,
+      "text": "früher gab es ja auch noch,"
+    },
+    {
+      "start": 1736.36,
+      "end": 1738.36,
+      "text": "als ich aufgewachsen bin, wir sind damals"
+    },
+    {
+      "start": 1738.36,
+      "end": 1740.36,
+      "text": "als Kids immer ins Lotto-Anahmestelle"
+    },
+    {
+      "start": 1740.36,
+      "end": 1742.36,
+      "text": "gegangen und haben da unseren"
+    },
+    {
+      "start": 1742.36,
+      "end": 1744.36,
+      "text": "Ozzett-Schein"
+    },
+    {
+      "start": 1744.36,
+      "end": 1746.36,
+      "text": "für irgendwelche Sportbetten ausgefüllt."
+    },
+    {
+      "start": 1746.36,
+      "end": 1748.36,
+      "text": "Das war halt noch ein großer manueller"
+    },
+    {
+      "start": 1748.36,
+      "end": 1750.36,
+      "text": "Aufwand, weil also einmal die"
+    },
+    {
+      "start": 1750.36,
+      "end": 1752.36,
+      "text": "Lotto-Mitarbeiter, die kannte natürlich"
+    },
+    {
+      "start": 1752.36,
+      "end": 1754.36,
+      "text": "dich, die kannte wahrscheinlich auch deine Eltern"
+    },
+    {
+      "start": 1754.36,
+      "end": 1756.36,
+      "text": "und wahrscheinlich hätte sie halt irgendeine"
+    },
+    {
+      "start": 1756.36,
+      "end": 1758.36,
+      "text": "Eltern etwas gesagt, wenn du da jeden Tag"
+    },
+    {
+      "start": 1758.36,
+      "end": 1760.36,
+      "text": "aufkreuzt, ja. Und jetzt machst du"
+    },
+    {
+      "start": 1760.36,
+      "end": 1762.36,
+      "text": "das halt alles irgendwie online oder"
+    },
+    {
+      "start": 1762.36,
+      "end": 1764.36,
+      "text": "kannst du das irgendwie online machen."
+    },
+    {
+      "start": 1764.36,
+      "end": 1766.36,
+      "text": "Ich hoffe, ich habe aber nichts illegales erzählt,"
+    },
+    {
+      "start": 1766.36,
+      "end": 1768.36,
+      "text": "weil ich weiß nicht, ob mein Glücksspiel erlaubt ist in Bayern"
+    },
+    {
+      "start": 1768.36,
+      "end": 1770.36,
+      "text": "und ich habe mich jetzt gerade hier, aber"
+    },
+    {
+      "start": 1770.36,
+      "end": 1772.36,
+      "text": "so weit ich weiß, das Glücksspiel ab 18."
+    },
+    {
+      "start": 1772.36,
+      "end": 1774.36,
+      "text": "Auf, auf, auf."
+    },
+    {
+      "start": 1774.36,
+      "end": 1776.36,
+      "text": "Dann habe ich hier nichts, ich habe hier"
+    },
+    {
+      "start": 1776.36,
+      "end": 1778.36,
+      "text": "nichts erzählt, ich habe die Geschichte"
+    },
+    {
+      "start": 1778.36,
+      "end": 1780.36,
+      "text": "von einem Freund gehört."
+    },
+    {
+      "start": 1780.36,
+      "end": 1782.36,
+      "text": "Wow, interessant."
+    },
+    {
+      "start": 1782.36,
+      "end": 1784.36,
+      "text": "Aber okay, okay, das ging damals anscheinend"
+    },
+    {
+      "start": 1784.36,
+      "end": 1786.36,
+      "text": "durch bei uns."
+    },
+    {
+      "start": 1786.36,
+      "end": 1788.36,
+      "text": "Nein, ich mach mal weiter,"
+    },
+    {
+      "start": 1788.36,
+      "end": 1790.36,
+      "text": "wir bekommen tatsächlich zu einem"
+    },
+    {
+      "start": 1790.36,
+      "end": 1792.36,
+      "text": "ernsteren Thema gerade, also"
+    },
+    {
+      "start": 1792.36,
+      "end": 1794.36,
+      "text": "ich habe echt nichts zensiert."
+    },
+    {
+      "start": 1794.36,
+      "end": 1796.36,
+      "text": "Die Frage war, du bist"
+    },
+    {
+      "start": 1796.36,
+      "end": 1798.36,
+      "text": "im Bereich Suchthilfe tätig"
+    },
+    {
+      "start": 1798.36,
+      "end": 1800.36,
+      "text": "in dem Kontext mit einigen persönlichen"
+    },
+    {
+      "start": 1800.36,
+      "end": 1802.36,
+      "text": "Tragödien zu tun."
+    },
+    {
+      "start": 1802.36,
+      "end": 1804.36,
+      "text": "Kannst du die Schicksale einfach von dir"
+    },
+    {
+      "start": 1804.36,
+      "end": 1806.36,
+      "text": "jetzt in Anführungszeichen abhören lassen"
+    },
+    {
+      "start": 1806.36,
+      "end": 1808.36,
+      "text": "oder belastet dich die Schicksale"
+    },
+    {
+      "start": 1808.36,
+      "end": 1810.36,
+      "text": "auch im Nachhinein?"
+    },
+    {
+      "start": 1810.36,
+      "end": 1812.36,
+      "text": "Ich glaube, das ist so ein bisschen die Frage"
+    },
+    {
+      "start": 1812.36,
+      "end": 1814.36,
+      "text": "irgendwie, hast du irgendwann"
+    },
+    {
+      "start": 1814.36,
+      "end": 1816.36,
+      "text": "ein Feierabend?"
+    },
+    {
+      "start": 1816.36,
+      "end": 1818.36,
+      "text": "Ja, es ist"
+    },
+    {
+      "start": 1818.36,
+      "end": 1820.36,
+      "text": "eine schöne Frage,"
+    },
+    {
+      "start": 1820.36,
+      "end": 1822.36,
+      "text": "die tatsächlich oft kommt"
+    },
+    {
+      "start": 1822.36,
+      "end": 1824.36,
+      "text": "und ich kann es auch total nachvollziehen"
+    },
+    {
+      "start": 1824.36,
+      "end": 1826.36,
+      "text": "wenn man sagt, man ist"
+    },
+    {
+      "start": 1826.36,
+      "end": 1828.36,
+      "text": "viel online"
+    },
+    {
+      "start": 1828.36,
+      "end": 1830.36,
+      "text": "und hat viele verschiedene Themen"
+    },
+    {
+      "start": 1830.36,
+      "end": 1832.36,
+      "text": "und Fälle auch."
+    },
+    {
+      "start": 1832.36,
+      "end": 1834.36,
+      "text": "Als ich noch in der, ich sage mal,"
+    },
+    {
+      "start": 1834.36,
+      "end": 1836.36,
+      "text": "immer analogen Arbeit war, analoge"
+    },
+    {
+      "start": 1836.36,
+      "end": 1838.36,
+      "text": "Suchthilfe oder auch andere"
+    },
+    {
+      "start": 1838.36,
+      "end": 1841.64,
+      "text": "Arbeitsbereiche, da hat man"
+    },
+    {
+      "start": 1841.64,
+      "end": 1843.64,
+      "text": "einen ganz anderen Bezug dazu."
+    },
+    {
+      "start": 1843.64,
+      "end": 1845.64,
+      "text": "Natürlich hast du"
+    },
+    {
+      "start": 1845.64,
+      "end": 1847.64,
+      "text": "im analogen Bereich"
+    },
+    {
+      "start": 1847.64,
+      "end": 1849.64,
+      "text": "dann direkt eine Menschen vor dir"
+    },
+    {
+      "start": 1849.64,
+      "end": 1851.64,
+      "text": "am Mut auch, die die Person"
+    },
+    {
+      "start": 1851.64,
+      "end": 1853.64,
+      "text": "verhält und alles"
+    },
+    {
+      "start": 1853.64,
+      "end": 1855.64,
+      "text": "mögliche, so"
+    },
+    {
+      "start": 1855.64,
+      "end": 1857.64,
+      "text": "vielleicht noch mal etwas näher dran."
+    },
+    {
+      "start": 1857.64,
+      "end": 1859.64,
+      "text": "Aber"
+    },
+    {
+      "start": 1859.64,
+      "end": 1861.64,
+      "text": "hier so im Digitalen"
+    },
+    {
+      "start": 1861.64,
+      "end": 1863.64,
+      "text": "ist es, ich will das jetzt nicht zu Haar"
+    },
+    {
+      "start": 1863.64,
+      "end": 1865.64,
+      "text": "sagen, aber es ist relativ"
+    },
+    {
+      "start": 1865.64,
+      "end": 1867.64,
+      "text": "einfach, wenn ich sage"
+    },
+    {
+      "start": 1867.64,
+      "end": 1869.64,
+      "text": "ich habe jetzt alles Wichtige"
+    },
+    {
+      "start": 1869.64,
+      "end": 1871.64,
+      "text": "oder meine Arbeit voll erfüllt"
+    },
+    {
+      "start": 1871.64,
+      "end": 1873.64,
+      "text": "und es gibt jetzt nichts Wichtiges"
+    },
+    {
+      "start": 1873.64,
+      "end": 1875.64,
+      "text": "oder keine Krise, dann kann ich einfach"
+    },
+    {
+      "start": 1875.64,
+      "end": 1877.64,
+      "text": "mein Diensthändchen, mein Dienst PC"
+    },
+    {
+      "start": 1877.64,
+      "end": 1879.64,
+      "text": "oder Laptop ausmachen, dann ist"
+    },
+    {
+      "start": 1879.64,
+      "end": 1881.64,
+      "text": "für mich erstmal Schluss"
+    },
+    {
+      "start": 1881.64,
+      "end": 1883.64,
+      "text": "und"
+    },
+    {
+      "start": 1883.64,
+      "end": 1885.64,
+      "text": "natürlich gibt es"
+    },
+    {
+      "start": 1885.64,
+      "end": 1887.64,
+      "text": "genau, aber so für dich psychisch meint ich"
+    },
+    {
+      "start": 1887.64,
+      "end": 1889.64,
+      "text": "ich glaube das war mehr so, da gehst du"
+    },
+    {
+      "start": 1889.64,
+      "end": 1891.64,
+      "text": "gerade auf, sorry sorry."
+    },
+    {
+      "start": 1891.64,
+      "end": 1893.64,
+      "text": "Lieber mehr fragen"
+    },
+    {
+      "start": 1893.64,
+      "end": 1895.64,
+      "text": "ist zu wem."
+    },
+    {
+      "start": 1895.64,
+      "end": 1897.64,
+      "text": "Es gibt natürlich Fälle,"
+    },
+    {
+      "start": 1897.64,
+      "end": 1899.64,
+      "text": "die auch schon vorgekommen sind,"
+    },
+    {
+      "start": 1899.64,
+      "end": 1901.64,
+      "text": "die deutlich schwerwiegend"
+    },
+    {
+      "start": 1901.64,
+      "end": 1903.64,
+      "text": "sind,"
+    },
+    {
+      "start": 1903.64,
+      "end": 1905.64,
+      "text": "kann man natürlich auch die Themen sagen"
+    },
+    {
+      "start": 1905.64,
+      "end": 1907.64,
+      "text": "wie du auch gesagt hast, vieles ist psychische"
+    },
+    {
+      "start": 1907.64,
+      "end": 1909.64,
+      "text": "Gesundheit oder Mental Health"
+    },
+    {
+      "start": 1909.64,
+      "end": 1911.64,
+      "text": "und da gibt es natürlich auch in dem Bereich"
+    },
+    {
+      "start": 1911.64,
+      "end": 1913.64,
+      "text": "Selbstverletzen, Verhalten"
+    },
+    {
+      "start": 1913.64,
+      "end": 1915.64,
+      "text": "Thema oder auch Tee, das ist"
+    },
+    {
+      "start": 1915.64,
+      "end": 1917.64,
+      "text": "natürlich ein Thema, Deposition"
+    },
+    {
+      "start": 1917.64,
+      "end": 1919.64,
+      "text": "sind alles sehr schwere Themen"
+    },
+    {
+      "start": 1919.64,
+      "end": 1921.64,
+      "text": "und"
+    },
+    {
+      "start": 1921.64,
+      "end": 1923.64,
+      "text": "ich glaube jeder Mensch, den geht das"
+    },
+    {
+      "start": 1923.64,
+      "end": 1925.64,
+      "text": "irgendwie in eine gewisse Art und Weise nahe,"
+    },
+    {
+      "start": 1925.64,
+      "end": 1927.64,
+      "text": "auch wenn die andere Person vielleicht nicht privat oder ähnliches kennt"
+    },
+    {
+      "start": 1927.64,
+      "end": 1929.64,
+      "text": "aber nicht so, dass wir trotzdem schon"
+    },
+    {
+      "start": 1929.64,
+      "end": 1931.64,
+      "text": "ja, vielleicht auch ein junger Mensch"
+    },
+    {
+      "start": 1931.64,
+      "end": 1933.64,
+      "text": "der ja schon solche Schicksale hat"
+    },
+    {
+      "start": 1933.64,
+      "end": 1935.64,
+      "text": "genau, also das"
+    },
+    {
+      "start": 1935.64,
+      "end": 1937.64,
+      "text": "so denke ich schon, aber"
+    },
+    {
+      "start": 1937.64,
+      "end": 1939.64,
+      "text": "ich habe da einfach ein sehr gutes"
+    },
+    {
+      "start": 1939.64,
+      "end": 1941.64,
+      "text": "Management für mich selber, eben auch"
+    },
+    {
+      "start": 1941.64,
+      "end": 1943.64,
+      "text": "wie du sagst, psychische Hygiene ist ganz wichtig"
+    },
+    {
+      "start": 1943.64,
+      "end": 1945.64,
+      "text": "wenn man so viel solche Themen hat"
+    },
+    {
+      "start": 1945.64,
+      "end": 1947.64,
+      "text": "dass ich einfach auch Sachen mache, dann danach"
+    },
+    {
+      "start": 1947.64,
+      "end": 1949.64,
+      "text": "was mir eben hilft"
+    },
+    {
+      "start": 1949.64,
+      "end": 1951.64,
+      "text": "zu sagen, gut jetzt sind meine Dienstgeräte"
+    },
+    {
+      "start": 1951.64,
+      "end": 1953.64,
+      "text": "aus, wenn ich oft bin, bin ich wirklich oft"
+    },
+    {
+      "start": 1953.64,
+      "end": 1955.64,
+      "text": "und dann mache ich eben auch Sachen für mich"
+    },
+    {
+      "start": 1955.64,
+      "end": 1957.64,
+      "text": "keine Ahnung, ich koche unglaublich gern, ich wäre sehr gemusik"
+    },
+    {
+      "start": 1957.64,
+      "end": 1959.64,
+      "text": "einfach was mir wieder gut tut"
+    },
+    {
+      "start": 1959.64,
+      "end": 1961.64,
+      "text": "da kriege ich auch wieder Kraft, Energie"
+    },
+    {
+      "start": 1961.64,
+      "end": 1963.64,
+      "text": "genau"
+    },
+    {
+      "start": 1963.64,
+      "end": 1965.64,
+      "text": "und es kann schon mal vorkommen"
+    },
+    {
+      "start": 1965.64,
+      "end": 1967.64,
+      "text": "dass es ein schwerer Fall ist, der dir noch"
+    },
+    {
+      "start": 1967.64,
+      "end": 1969.64,
+      "text": "ein bisschen im Kopf bleibt"
+    },
+    {
+      "start": 1969.64,
+      "end": 1971.64,
+      "text": "aber ist jetzt nicht so, dass"
+    },
+    {
+      "start": 1971.64,
+      "end": 1973.64,
+      "text": "das mich das komplett so mitnimmt, ich gar"
+    },
+    {
+      "start": 1973.64,
+      "end": 1975.64,
+      "text": "nichts mehr machen kann"
+    },
+    {
+      "start": 1975.64,
+      "end": 1977.64,
+      "text": "der user"
+    },
+    {
+      "start": 1977.64,
+      "end": 1979.64,
+      "text": "hier hat danach auch gefragt"
+    },
+    {
+      "start": 1979.64,
+      "end": 1981.64,
+      "text": "ich stelle jetzt die Frage"
+    },
+    {
+      "start": 1981.64,
+      "end": 1983.64,
+      "text": "weil ich das gern hören würde"
+    },
+    {
+      "start": 1983.64,
+      "end": 1985.64,
+      "text": "er sagt nämlich"
+    },
+    {
+      "start": 1985.64,
+      "end": 1987.64,
+      "text": "er schreibt dann hier"
+    },
+    {
+      "start": 1987.64,
+      "end": 1989.64,
+      "text": "wenn du damit so einen schweren Fällen zu tun hast"
+    },
+    {
+      "start": 1989.64,
+      "end": 1991.64,
+      "text": "greifst du dann auch selber zur Flasche"
+    },
+    {
+      "start": 1991.64,
+      "end": 1993.64,
+      "text": "und was denkst du dir dann dabei"
+    },
+    {
+      "start": 1993.64,
+      "end": 1995.64,
+      "text": "oh, okay"
+    },
+    {
+      "start": 1995.64,
+      "end": 1997.64,
+      "text": "also nein, ich"
+    },
+    {
+      "start": 1997.64,
+      "end": 1999.64,
+      "text": "kann nicht sagen, ich greife nicht"
+    },
+    {
+      "start": 1999.64,
+      "end": 2001.64,
+      "text": "zur Flasche oder zu anderen"
+    },
+    {
+      "start": 2001.64,
+      "end": 2003.64,
+      "text": "Mitteln"
+    },
+    {
+      "start": 2003.64,
+      "end": 2005.64,
+      "text": "genau und deswegen"
+    },
+    {
+      "start": 2005.64,
+      "end": 2007.64,
+      "text": "kann ich jetzt nicht sagen ja, was habe ich dabei gedacht"
+    },
+    {
+      "start": 2007.64,
+      "end": 2009.64,
+      "text": "natürlich"
+    },
+    {
+      "start": 2009.64,
+      "end": 2011.64,
+      "text": "ist es schon, ich sage jetzt mal"
+    },
+    {
+      "start": 2011.64,
+      "end": 2013.64,
+      "text": "wenn ich einen Fall habe von selbstgefährdung ist"
+    },
+    {
+      "start": 2013.64,
+      "end": 2015.64,
+      "text": "wenn jemand zu mir sagt, wenn es sich raus steht"
+    },
+    {
+      "start": 2015.64,
+      "end": 2017.64,
+      "text": "eine Person möchte sich was antun"
+    },
+    {
+      "start": 2017.64,
+      "end": 2019.64,
+      "text": "muss man schon relativ schnell umschalten"
+    },
+    {
+      "start": 2019.64,
+      "end": 2021.64,
+      "text": "und so okay, jetzt haben wir schon"
+    },
+    {
+      "start": 2021.64,
+      "end": 2023.64,
+      "text": "wirklich eine Krise da, das ist nochmal"
+    },
+    {
+      "start": 2023.64,
+      "end": 2025.64,
+      "text": "die Situation"
+    },
+    {
+      "start": 2025.64,
+      "end": 2027.64,
+      "text": "ja, dem sich im Nachhinein schon irgendwie"
+    },
+    {
+      "start": 2027.64,
+      "end": 2029.64,
+      "text": "auch noch beschäftigt, aber da haben wir auch"
+    },
+    {
+      "start": 2029.64,
+      "end": 2031.64,
+      "text": "Möglichkeiten, zum Beispiel ich kann"
+    },
+    {
+      "start": 2031.64,
+      "end": 2033.64,
+      "text": "mir dann auch andere professionelle"
+    },
+    {
+      "start": 2033.64,
+      "end": 2035.64,
+      "text": "Hilfe holen um zum Beispiel"
+    },
+    {
+      "start": 2035.64,
+      "end": 2037.64,
+      "text": "die Sache zu sprechen oder ähnliches zu tun"
+    },
+    {
+      "start": 2037.64,
+      "end": 2039.64,
+      "text": "da muss man natürlich"
+    },
+    {
+      "start": 2039.64,
+      "end": 2041.64,
+      "text": "in so einem Bereich schon darauf achten"
+    },
+    {
+      "start": 2041.64,
+      "end": 2043.64,
+      "text": "dass man ja auch stabil ist"
+    },
+    {
+      "start": 2043.64,
+      "end": 2045.64,
+      "text": "und bleibt, dann kann man natürlich"
+    },
+    {
+      "start": 2045.64,
+      "end": 2047.64,
+      "text": "den Personen auch nicht so helfen"
+    },
+    {
+      "start": 2047.64,
+      "end": 2049.64,
+      "text": "wenn man das alles mit nach Hause nimmt"
+    },
+    {
+      "start": 2049.64,
+      "end": 2051.64,
+      "text": "aber die richtige Lösung"
+    },
+    {
+      "start": 2051.64,
+      "end": 2053.64,
+      "text": "sage ich jetzt mal, ist auch nicht dann einfach"
+    },
+    {
+      "start": 2053.64,
+      "end": 2055.64,
+      "text": "auf Buchtmittel zurückzugreifen"
+    },
+    {
+      "start": 2055.64,
+      "end": 2057.64,
+      "text": "um das zu bewältigen, es gibt ja"
+    },
+    {
+      "start": 2057.64,
+      "end": 2059.64,
+      "text": "manche, es gibt ja auch"
+    },
+    {
+      "start": 2059.64,
+      "end": 2061.64,
+      "text": "eben solche Personen die auf zum Beispiel"
+    },
+    {
+      "start": 2061.64,
+      "end": 2063.64,
+      "text": "Alkohol zurückgreifen, weil sie manche"
+    },
+    {
+      "start": 2063.64,
+      "end": 2065.64,
+      "text": "Sachen überdrängen möchten oder so, das wäre"
+    },
+    {
+      "start": 2065.64,
+      "end": 2067.64,
+      "text": "etwas ähnliches und es würde"
+    },
+    {
+      "start": 2067.64,
+      "end": 2069.64,
+      "text": "dann auch, es wäre nicht hilfreich"
+    },
+    {
+      "start": 2069.64,
+      "end": 2071.64,
+      "text": "genau, ihr habt also hier gehört"
+    },
+    {
+      "start": 2071.64,
+      "end": 2073.64,
+      "text": "nicht hilfreich Feuer mit Feuer"
+    },
+    {
+      "start": 2073.64,
+      "end": 2075.64,
+      "text": "zu bekämpfen bitte, ja"
+    },
+    {
+      "start": 2075.64,
+      "end": 2077.64,
+      "text": "sucht euch wenn möglich wahrscheinlich"
+    },
+    {
+      "start": 2077.64,
+      "end": 2079.64,
+      "text": "gesunde Sachen um damit zu kaufen"
+    },
+    {
+      "start": 2079.64,
+      "end": 2081.64,
+      "text": "ich habe schon gesagt was ihm hilft"
+    },
+    {
+      "start": 2081.64,
+      "end": 2083.64,
+      "text": "Musik hören, vielleicht zu kochen"
+    },
+    {
+      "start": 2083.64,
+      "end": 2085.64,
+      "text": "es gibt auch gesunde Sachen"
+    },
+    {
+      "start": 2085.64,
+      "end": 2087.64,
+      "text": "man muss sich dann nicht besaufen"
+    },
+    {
+      "start": 2087.64,
+      "end": 2089.64,
+      "text": "ich wollte"
+    },
+    {
+      "start": 2089.64,
+      "end": 2091.64,
+      "text": "ich fand die Frage so ihrwitzig"
+    },
+    {
+      "start": 2091.64,
+      "end": 2093.64,
+      "text": "aber ich stelle sie dir jetzt, weil ich da gerne"
+    },
+    {
+      "start": 2093.64,
+      "end": 2095.64,
+      "text": "meine professionelle Antwort darauf hören, sehr gut"
+    },
+    {
+      "start": 2097.64,
+      "end": 2099.64,
+      "text": "Nando, wir kommen jetzt tatsächlich"
+    },
+    {
+      "start": 2099.64,
+      "end": 2101.64,
+      "text": "wir haben nicht mehr viele Fragen"
+    },
+    {
+      "start": 2101.64,
+      "end": 2103.64,
+      "text": "aber wir haben noch eine provokante Frage"
+    },
+    {
+      "start": 2103.64,
+      "end": 2105.64,
+      "text": "für dich, das ist jetzt die provokante Frage"
+    },
+    {
+      "start": 2105.64,
+      "end": 2107.64,
+      "text": "ähm"
+    },
+    {
+      "start": 2107.64,
+      "end": 2109.64,
+      "text": "glaubt ihr"
+    },
+    {
+      "start": 2109.64,
+      "end": 2111.64,
+      "text": "was ihr macht, bringt was"
+    },
+    {
+      "start": 2111.64,
+      "end": 2113.64,
+      "text": "beziehungsweise wie sieht eine wissenschaftliche"
+    },
+    {
+      "start": 2113.64,
+      "end": 2115.64,
+      "text": "Evaluation hier aus"
+    },
+    {
+      "start": 2115.64,
+      "end": 2117.64,
+      "text": "ok, soll ich provokant antworten?"
+    },
+    {
+      "start": 2117.64,
+      "end": 2119.64,
+      "text": "gerne, das wird mir sehr gefallen"
+    },
+    {
+      "start": 2119.64,
+      "end": 2121.64,
+      "text": "um ehrlich zu sein"
+    },
+    {
+      "start": 2121.64,
+      "end": 2123.64,
+      "text": "ich wollte schon provokant darauf antworten, aber macht"
+    },
+    {
+      "start": 2123.64,
+      "end": 2125.64,
+      "text": "das bitte du"
+    },
+    {
+      "start": 2125.64,
+      "end": 2127.64,
+      "text": "ja, da wollte ich jetzt nur ein bisschen"
+    },
+    {
+      "start": 2127.64,
+      "end": 2129.64,
+      "text": "nähen"
+    },
+    {
+      "start": 2129.64,
+      "end": 2131.64,
+      "text": "also ich habe mich auch bewusst"
+    },
+    {
+      "start": 2131.64,
+      "end": 2133.64,
+      "text": "dafür entschieden aus meinem alten"
+    },
+    {
+      "start": 2133.64,
+      "end": 2135.64,
+      "text": "Direktor zu gehen"
+    },
+    {
+      "start": 2135.64,
+      "end": 2137.64,
+      "text": "um einfach, ich wollte im digitalen Bereich"
+    },
+    {
+      "start": 2137.64,
+      "end": 2139.64,
+      "text": "auch in der sozialen Arbeit"
+    },
+    {
+      "start": 2139.64,
+      "end": 2141.64,
+      "text": "ich wollte was bewirken"
+    },
+    {
+      "start": 2141.64,
+      "end": 2143.64,
+      "text": "in diesem Bereich und wollte hier auch"
+    },
+    {
+      "start": 2143.64,
+      "end": 2145.64,
+      "text": "mitwirken, damit man"
+    },
+    {
+      "start": 2145.64,
+      "end": 2147.64,
+      "text": "Personen erreicht, die"
+    },
+    {
+      "start": 2147.64,
+      "end": 2149.64,
+      "text": "durch Corona zum Beispiel"
+    },
+    {
+      "start": 2149.64,
+      "end": 2151.64,
+      "text": "niemand mehr hatten, Ansprechpersonen"
+    },
+    {
+      "start": 2151.64,
+      "end": 2153.64,
+      "text": "es war einfach so meine Motivation"
+    },
+    {
+      "start": 2153.64,
+      "end": 2155.64,
+      "text": "weil das lange nicht geklappt hat"
+    },
+    {
+      "start": 2155.64,
+      "end": 2157.64,
+      "text": "ein einfach so ein digitales Angebot"
+    },
+    {
+      "start": 2157.64,
+      "end": 2159.64,
+      "text": "und ähm"
+    },
+    {
+      "start": 2159.64,
+      "end": 2161.64,
+      "text": "ich bin fest davon überzeugt"
+    },
+    {
+      "start": 2161.64,
+      "end": 2163.64,
+      "text": "das ist auf jeden Fall was dringend was wir machen"
+    },
+    {
+      "start": 2163.64,
+      "end": 2165.64,
+      "text": "haben wir auch"
+    },
+    {
+      "start": 2165.64,
+      "end": 2167.64,
+      "text": "was auch der andere Punkt ist durch die Evaluation"
+    },
+    {
+      "start": 2167.64,
+      "end": 2169.64,
+      "text": "es gibt eine öffentlich"
+    },
+    {
+      "start": 2169.64,
+      "end": 2171.64,
+      "text": "einsehbare Evaluation auf der Homepage"
+    },
+    {
+      "start": 2171.64,
+      "end": 2173.64,
+      "text": "von Digital Speedwork"
+    },
+    {
+      "start": 2173.64,
+      "end": 2175.64,
+      "text": "da kann man einfach auch nachlesen"
+    },
+    {
+      "start": 2175.64,
+      "end": 2177.64,
+      "text": "wie wir arbeiten"
+    },
+    {
+      "start": 2177.64,
+      "end": 2179.64,
+      "text": "was unsere Arbeit auch für mehr Wert hat"
+    },
+    {
+      "start": 2179.64,
+      "end": 2181.64,
+      "text": "ich glaube fest daran"
+    },
+    {
+      "start": 2181.64,
+      "end": 2183.64,
+      "text": "gibt uns auch echt was wir jetzt die letzten"
+    },
+    {
+      "start": 2183.64,
+      "end": 2185.64,
+      "text": "2,5 Jahre gemacht haben, dass wir viele Leute"
+    },
+    {
+      "start": 2185.64,
+      "end": 2187.64,
+      "text": "erreicht haben und auch unterstützen konnten"
+    },
+    {
+      "start": 2187.64,
+      "end": 2189.64,
+      "text": "auch von den Personen selbst die"
+    },
+    {
+      "start": 2189.64,
+      "end": 2191.64,
+      "text": "Unterstützung der geholfen hat"
+    },
+    {
+      "start": 2191.64,
+      "end": 2193.64,
+      "text": "und eben, dass sie so"
+    },
+    {
+      "start": 2193.64,
+      "end": 2195.64,
+      "text": "einfach Hilfe bekommen können"
+    },
+    {
+      "start": 2195.64,
+      "end": 2197.64,
+      "text": "genau und"
+    },
+    {
+      "start": 2197.64,
+      "end": 2199.64,
+      "text": "das schließt aber auch mit der Frage von"
+    },
+    {
+      "start": 2199.64,
+      "end": 2201.64,
+      "text": "vorhin jeder der irgendwie ein bisschen"
+    },
+    {
+      "start": 2201.64,
+      "end": 2203.64,
+      "text": "Unterstützung will und möchte"
+    },
+    {
+      "start": 2203.64,
+      "end": 2205.64,
+      "text": "der bekommt sie auch"
+    },
+    {
+      "start": 2205.64,
+      "end": 2207.64,
+      "text": "deswegen bin ich auch da ganz sicher"
+    },
+    {
+      "start": 2207.64,
+      "end": 2209.64,
+      "text": "was bringt was wir machen"
+    },
+    {
+      "start": 2209.64,
+      "end": 2211.64,
+      "text": "cool, cool, denke ich"
+    },
+    {
+      "start": 2211.64,
+      "end": 2213.64,
+      "text": "auf jeden Fall auch, ja"
+    },
+    {
+      "start": 2213.64,
+      "end": 2215.64,
+      "text": "also um Gottes Willen"
+    },
+    {
+      "start": 2215.64,
+      "end": 2217.64,
+      "text": "aber ich hab die Frage trotzdem mal"
+    },
+    {
+      "start": 2217.64,
+      "end": 2219.64,
+      "text": "gibt da die Fragen so weiter"
+    },
+    {
+      "start": 2219.64,
+      "end": 2221.64,
+      "text": "aber ich glaube jeder da denkt"
+    },
+    {
+      "start": 2221.64,
+      "end": 2223.64,
+      "text": "ja, dass das irgendwie nichts bringt"
+    },
+    {
+      "start": 2223.64,
+      "end": 2225.64,
+      "text": "da, das glaube ich nicht ganz verstanden was der da macht"
+    },
+    {
+      "start": 2227.64,
+      "end": 2229.64,
+      "text": "ne, ne, wir sind"
+    },
+    {
+      "start": 2229.64,
+      "end": 2231.64,
+      "text": "es ist so"
+    },
+    {
+      "start": 2231.64,
+      "end": 2233.64,
+      "text": "ja, das wäre halt die provokante Antwort darauf"
+    },
+    {
+      "start": 2233.64,
+      "end": 2235.64,
+      "text": "gewesen, mal ganz, ich sag's mal ganz ehrlich"
+    },
+    {
+      "start": 2235.64,
+      "end": 2237.64,
+      "text": "auch ohne professionell"
+    },
+    {
+      "start": 2237.64,
+      "end": 2239.64,
+      "text": "also auch ohne da irgendwie ein Profi zu sein"
+    },
+    {
+      "start": 2239.64,
+      "end": 2241.64,
+      "text": "professionelles Sozialarbeiter zu sein"
+    },
+    {
+      "start": 2241.64,
+      "end": 2243.64,
+      "text": "jeder der irgendwie mal eine Problemsituation hatte"
+    },
+    {
+      "start": 2243.64,
+      "end": 2245.64,
+      "text": "weiß wie sehr es einfach hilft"
+    },
+    {
+      "start": 2245.64,
+      "end": 2247.64,
+      "text": "auch mit jemanden darüber sprechen zu können"
+    },
+    {
+      "start": 2247.64,
+      "end": 2249.64,
+      "text": "auch wenn dieser jetzt kein Profi ist"
+    },
+    {
+      "start": 2249.64,
+      "end": 2251.64,
+      "text": "wenn dieserjenige dann auch noch"
+    },
+    {
+      "start": 2251.64,
+      "end": 2253.64,
+      "text": "um das professionell macht"
+    },
+    {
+      "start": 2253.64,
+      "end": 2255.64,
+      "text": "und sich da auch wirklich auskennt"
+    },
+    {
+      "start": 2255.64,
+      "end": 2257.64,
+      "text": "wie kann das bitte nicht helfen"
+    },
+    {
+      "start": 2257.64,
+      "end": 2259.64,
+      "text": "sorry, aber"
+    },
+    {
+      "start": 2259.64,
+      "end": 2261.64,
+      "text": "sehr gerne"
+    },
+    {
+      "start": 2261.64,
+      "end": 2263.64,
+      "text": "ich mach mich gern unbeliebt"
+    },
+    {
+      "start": 2263.64,
+      "end": 2265.64,
+      "text": "für dich bei den News"
+    },
+    {
+      "start": 2265.64,
+      "end": 2267.64,
+      "text": "das nehm ich auch nicht dafür, nein"
+    },
+    {
+      "start": 2267.64,
+      "end": 2269.64,
+      "text": "Nando, jemand wollte auch noch unbedingt wissen"
+    },
+    {
+      "start": 2269.64,
+      "end": 2271.64,
+      "text": "was du denn"
+    },
+    {
+      "start": 2271.64,
+      "end": 2273.64,
+      "text": "ja, wir haben jetzt super viel von dir gehört"
+    },
+    {
+      "start": 2273.64,
+      "end": 2275.64,
+      "text": "das ist der Typ, das wissen wir"
+    },
+    {
+      "start": 2275.64,
+      "end": 2277.64,
+      "text": "was hättest du eigentlich so von uns hier"
+    },
+    {
+      "start": 2277.64,
+      "end": 2279.64,
+      "text": "von Mauerstraßenmetten"
+    },
+    {
+      "start": 2279.64,
+      "end": 2281.64,
+      "text": "und wenn du das sagen darfst"
+    },
+    {
+      "start": 2281.64,
+      "end": 2283.64,
+      "text": "hat sich hier schon mal jemand gemeldet"
+    },
+    {
+      "start": 2283.64,
+      "end": 2285.64,
+      "text": "oder hattet ihr hier schon Aufträge bei uns"
+    },
+    {
+      "start": 2287.64,
+      "end": 2289.64,
+      "text": "also was halt ich von der Truppe"
+    },
+    {
+      "start": 2289.64,
+      "end": 2291.64,
+      "text": "ich kann jetzt erstmal allgemein sagen"
+    },
+    {
+      "start": 2291.64,
+      "end": 2293.64,
+      "text": "ich mag bzw. liebe"
+    },
+    {
+      "start": 2293.64,
+      "end": 2295.64,
+      "text": "redet einfach für"
+    },
+    {
+      "start": 2295.64,
+      "end": 2297.64,
+      "text": "ganz verschiedene Themen vielfalt"
+    },
+    {
+      "start": 2297.64,
+      "end": 2299.64,
+      "text": "die es da gibt"
+    },
+    {
+      "start": 2299.64,
+      "end": 2301.64,
+      "text": "und es hat echt jeder ne Nische für sich"
+    },
+    {
+      "start": 2301.64,
+      "end": 2303.64,
+      "text": "das finde ich super"
+    },
+    {
+      "start": 2303.64,
+      "end": 2305.64,
+      "text": "dass auch jede Community"
+    },
+    {
+      "start": 2305.64,
+      "end": 2307.64,
+      "text": "auch so speziell sein kann"
+    },
+    {
+      "start": 2307.64,
+      "end": 2309.64,
+      "text": "und möchte wie sie will"
+    },
+    {
+      "start": 2309.64,
+      "end": 2311.64,
+      "text": "ich glaube ich zifft"
+    },
+    {
+      "start": 2311.64,
+      "end": 2313.64,
+      "text": "ab und zu auch auf Mauerstraßenmetten"
+    },
+    {
+      "start": 2313.64,
+      "end": 2315.64,
+      "text": "aber in positiven Sinne"
+    },
+    {
+      "start": 2315.64,
+      "end": 2317.64,
+      "text": "ich mag es"
+    },
+    {
+      "start": 2317.64,
+      "end": 2319.64,
+      "text": "mag auch gern Ironie"
+    },
+    {
+      "start": 2319.64,
+      "end": 2321.64,
+      "text": "wenn er schon auch empfänglich dafür"
+    },
+    {
+      "start": 2321.64,
+      "end": 2323.64,
+      "text": "und deswegen ist es"
+    },
+    {
+      "start": 2323.64,
+      "end": 2325.64,
+      "text": "ein sehr, sehr guter Sub"
+    },
+    {
+      "start": 2325.64,
+      "end": 2327.64,
+      "text": "das haben wir doch sehr, sehr gern"
+    },
+    {
+      "start": 2327.64,
+      "end": 2329.64,
+      "text": "und die zweite Frage da würde ich"
+    },
+    {
+      "start": 2329.64,
+      "end": 2331.64,
+      "text": "einfach auch auf den Datenschutz verweisen"
+    },
+    {
+      "start": 2331.64,
+      "end": 2333.64,
+      "text": "mit dem Hinweis"
+    },
+    {
+      "start": 2333.64,
+      "end": 2335.64,
+      "text": "dass uns das eben auch sehr wichtig ist"
+    },
+    {
+      "start": 2335.64,
+      "end": 2337.64,
+      "text": "wenn sich Personen anwenden"
+    },
+    {
+      "start": 2337.64,
+      "end": 2339.64,
+      "text": "dass wir auf jeden Fall die Schweigepflicht"
+    },
+    {
+      "start": 2339.64,
+      "end": 2341.64,
+      "text": "so weit wie es können wenn keine selbst"
+    },
+    {
+      "start": 2341.64,
+      "end": 2343.64,
+      "text": "oder Fremdgefährdung im Raum steht"
+    },
+    {
+      "start": 2343.64,
+      "end": 2345.64,
+      "text": "hier wenn sich an uns wendet"
+    },
+    {
+      "start": 2345.64,
+      "end": 2347.64,
+      "text": "keine Gefahrensituation fahren ist"
+    },
+    {
+      "start": 2347.64,
+      "end": 2349.64,
+      "text": "bleibt auch bei uns"
+    },
+    {
+      "start": 2349.64,
+      "end": 2351.64,
+      "text": "wichtig cool"
+    },
+    {
+      "start": 2351.64,
+      "end": 2353.64,
+      "text": "der coole Sachen puh"
+    },
+    {
+      "start": 2353.64,
+      "end": 2355.64,
+      "text": "mich hast du"
+    },
+    {
+      "start": 2355.64,
+      "end": 2357.64,
+      "text": "was soll ich sagen"
+    },
+    {
+      "start": 2357.64,
+      "end": 2359.64,
+      "text": "so für dich"
+    },
+    {
+      "start": 2359.64,
+      "end": 2361.64,
+      "text": "es bleibt echt nur noch, nur noch eine Frage übrig"
+    },
+    {
+      "start": 2361.64,
+      "end": 2363.64,
+      "text": "und dies darf ich euch mal"
+    },
+    {
+      "start": 2363.64,
+      "end": 2367.72,
+      "text": "ein Bier oder ein Tee ausgeben"
+    },
+    {
+      "start": 2367.72,
+      "end": 2369.72,
+      "text": "im privaten Sinne ja"
+    },
+    {
+      "start": 2369.72,
+      "end": 2371.72,
+      "text": "sehr cool"
+    },
+    {
+      "start": 2371.72,
+      "end": 2373.72,
+      "text": "wo seid ihr in Regensburg oder?"
+    },
+    {
+      "start": 2373.72,
+      "end": 2375.72,
+      "text": "genau in Regensburg"
+    },
+    {
+      "start": 2375.72,
+      "end": 2377.72,
+      "text": "da kommen wir auch mal rum dann"
+    },
+    {
+      "start": 2377.72,
+      "end": 2379.72,
+      "text": "ja, bin ich gespannt"
+    },
+    {
+      "start": 2379.72,
+      "end": 2381.72,
+      "text": "sehr gern"
+    },
+    {
+      "start": 2381.72,
+      "end": 2383.72,
+      "text": "Nando ich weiß nicht, hast du irgendwie noch was"
+    },
+    {
+      "start": 2383.72,
+      "end": 2385.72,
+      "text": "was du den Leuten mitgeben möchtest irgendwie so"
+    },
+    {
+      "start": 2385.72,
+      "end": 2387.72,
+      "text": "ja"
+    },
+    {
+      "start": 2387.72,
+      "end": 2389.72,
+      "text": "das ist eine Worte, hat sie einigermaßen gefahren"
+    },
+    {
+      "start": 2389.72,
+      "end": 2391.72,
+      "text": "ich weiß, das war jetzt kein Kapitalmarkt"
+    },
+    {
+      "start": 2391.72,
+      "end": 2393.72,
+      "text": "Podcast für die Zuhörer die deswegen hier sind"
+    },
+    {
+      "start": 2393.72,
+      "end": 2395.72,
+      "text": "ja, sorry"
+    },
+    {
+      "start": 2395.72,
+      "end": 2397.72,
+      "text": "hört andere Folgen, aber das ist einfach"
+    },
+    {
+      "start": 2397.72,
+      "end": 2399.72,
+      "text": "ein wichtiges Thema und"
+    },
+    {
+      "start": 2399.72,
+      "end": 2401.72,
+      "text": "du hast es ja am Anfang gesagt"
+    },
+    {
+      "start": 2403.72,
+      "end": 2405.72,
+      "text": "Spielsucht ist glaube ich auch bei uns"
+    },
+    {
+      "start": 2405.72,
+      "end": 2407.72,
+      "text": "ein wichtiges Thema auch wenn man mit"
+    },
+    {
+      "start": 2407.72,
+      "end": 2409.72,
+      "text": "hochspekulativen Derivaten spielt"
+    },
+    {
+      "start": 2409.72,
+      "end": 2411.72,
+      "text": "ist halt dann irgendwo wahrscheinlich auch"
+    },
+    {
+      "start": 2411.72,
+      "end": 2413.72,
+      "text": "Glücksspiel kann Glücksspiel sein"
+    },
+    {
+      "start": 2413.72,
+      "end": 2415.72,
+      "text": "gibt Symptome und deswegen war es mir halt einfach"
+    },
+    {
+      "start": 2415.72,
+      "end": 2417.72,
+      "text": "darauf wichtig, dich hier zu haben"
+    },
+    {
+      "start": 2417.72,
+      "end": 2419.72,
+      "text": "Nando, hast du irgendwelche letzten Worte"
+    },
+    {
+      "start": 2419.72,
+      "end": 2421.72,
+      "text": "was willst du irgendwelchen Leuten noch mitgeben?"
+    },
+    {
+      "start": 2421.72,
+      "end": 2423.72,
+      "text": "letzte Worte"
+    },
+    {
+      "start": 2423.72,
+      "end": 2425.72,
+      "text": "nochmal vielen vielen Dank für die Einladung"
+    },
+    {
+      "start": 2425.72,
+      "end": 2427.72,
+      "text": "es war jetzt echt schön mit dir"
+    },
+    {
+      "start": 2427.72,
+      "end": 2429.72,
+      "text": "drüber zu sprechen und du bist auch Knorke Typ"
+    },
+    {
+      "start": 2429.72,
+      "end": 2431.72,
+      "text": "hat echt Spaß gemacht"
+    },
+    {
+      "start": 2431.72,
+      "end": 2433.72,
+      "text": "und ja, wie gesagt"
+    },
+    {
+      "start": 2433.72,
+      "end": 2435.72,
+      "text": "jetzt wo Barmes kann sich natürlich jeder melden"
+    },
+    {
+      "start": 2435.72,
+      "end": 2437.72,
+      "text": "der irgendwie denkt, er hat da mal"
+    },
+    {
+      "start": 2437.72,
+      "end": 2439.72,
+      "text": "Gesprächsbedarf"
+    },
+    {
+      "start": 2439.72,
+      "end": 2441.72,
+      "text": "sonst finde ich sollte die Community"
+    },
+    {
+      "start": 2441.72,
+      "end": 2443.72,
+      "text": "so bleiben wie sie ist, weil sie es auch so besonders macht"
+    },
+    {
+      "start": 2443.72,
+      "end": 2445.72,
+      "text": "ah, das ist wunderbar"
+    },
+    {
+      "start": 2445.72,
+      "end": 2447.72,
+      "text": "wow, sehr sehr geil"
+    },
+    {
+      "start": 2447.72,
+      "end": 2449.72,
+      "text": "vielen vielen lieben Dank Nando"
+    },
+    {
+      "start": 2449.72,
+      "end": 2451.72,
+      "text": "vielen Dank euch fürs Zuhören"
+    },
+    {
+      "start": 2451.72,
+      "end": 2453.72,
+      "text": "ihr habt es gehört, wenn ihr da"
+    },
+    {
+      "start": 2453.72,
+      "end": 2455.72,
+      "text": "wenn euch da was auffällt, wenn euch da was"
+    },
+    {
+      "start": 2455.72,
+      "end": 2457.72,
+      "text": "irgendwie Sorgen macht, meldet euch gerne"
+    },
+    {
+      "start": 2457.72,
+      "end": 2459.72,
+      "text": "ihr habt es gehört, der Mann ist sehr sympathisch"
+    },
+    {
+      "start": 2459.72,
+      "end": 2461.72,
+      "text": "sehr offen, sehr kommunikativ, alles anonym"
+    },
+    {
+      "start": 2461.72,
+      "end": 2463.72,
+      "text": "auch Datenschutz wird groß geschrieben"
+    },
+    {
+      "start": 2463.72,
+      "end": 2465.72,
+      "text": "er hat jetzt auch nicht mal ein Podcast gesagt"
+    },
+    {
+      "start": 2465.72,
+      "end": 2467.72,
+      "text": "ob er vielleicht euch alle schon kennt"
+    },
+    {
+      "start": 2467.72,
+      "end": 2469.72,
+      "text": "oder auch nicht"
+    },
+    {
+      "start": 2469.72,
+      "end": 2471.72,
+      "text": "das heißt, nehmt den Service an"
+    },
+    {
+      "start": 2471.72,
+      "end": 2473.72,
+      "text": "es kostet nichts"
+    },
+    {
+      "start": 2473.72,
+      "end": 2475.72,
+      "text": "und wir hören uns nächste Woche wieder"
+    },
+    {
+      "start": 2475.72,
+      "end": 2477.72,
+      "text": "danke fürs Zuhören, ewig liebe"
+    },
+    {
+      "start": 2477.72,
+      "end": 2479.72,
+      "text": "euer Manchella"
+    }
+  ]
+}
