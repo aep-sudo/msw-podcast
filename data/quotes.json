@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T02:56:31Z",
+  "updated": "2026-12-29T15:17:39Z",
   "source": "yahoo",
   "checked_against": "cnbc",
   "delayed": true,
@@ -7,223 +7,224 @@
     {
       "symbol": "AAPL",
       "name": "AAPL",
-      "price": 343.76,
-      "change_pct": -0.55,
+      "price": 343.64,
+      "change_pct": -0.03,
       "group": "mag7",
       "spark": [
-        342.01,
         341.54,
         342.43,
         345.67,
-        343.76
+        343.76,
+        343.64
       ]
     },
     {
       "symbol": "MSFT",
       "name": "MSFT",
-      "price": 463.73,
-      "change_pct": -0.62,
+      "price": 461.8,
+      "change_pct": -0.42,
       "group": "mag7",
       "spark": [
-        458.76,
         458.91,
         460.21,
         466.63,
-        463.73
+        463.73,
+        461.82
       ]
     },
     {
       "symbol": "NVDA",
       "name": "NVDA",
-      "price": 141.85,
-      "change_pct": 0.01,
+      "price": 142.048,
+      "change_pct": 0.14,
       "group": "mag7",
       "spark": [
-        141.44,
         134.93,
         140.81,
         141.83,
-        141.85
+        141.85,
+        142.065
       ]
     },
     {
       "symbol": "GOOGL",
       "name": "GOOGL",
-      "price": 290.16,
-      "change_pct": -0.94,
+      "price": 287.88,
+      "change_pct": -0.79,
       "group": "mag7",
       "spark": [
-        290.16,
         289.92,
         289.42,
         292.91,
-        290.16
+        290.16,
+        287.85
       ]
     },
     {
       "symbol": "AMZN",
       "name": "AMZN",
-      "price": 274.04,
-      "change_pct": -0.06,
+      "price": 273.64,
+      "change_pct": -0.15,
       "group": "mag7",
       "spark": [
-        269.62,
         272.83,
         273.24,
         274.21,
-        274.04
+        274.04,
+        273.65
       ]
     },
     {
       "symbol": "META",
       "name": "META",
-      "price": 729.11,
-      "change_pct": -1.06,
+      "price": 727.577,
+      "change_pct": -0.21,
       "group": "mag7",
       "spark": [
-        722.49,
         732.04,
         730.22,
         736.89,
-        729.11
+        729.11,
+        727.5769
       ]
     },
     {
       "symbol": "TSLA",
       "name": "TSLA",
-      "price": 385.83,
-      "change_pct": -1.95,
+      "price": 387.8,
+      "change_pct": 0.51,
       "group": "mag7",
       "spark": [
-        391.54,
         392.16,
         394.02,
         393.52,
-        385.83
+        385.83,
+        387.8363
       ]
     },
     {
       "symbol": "AMD",
       "name": "AMD",
-      "price": 484.13,
-      "change_pct": 0.63,
+      "price": 482.13,
+      "change_pct": -0.41,
       "group": "tech",
       "spark": [
-        504.94,
         475.64,
         487.62,
         481.1,
-        484.13
+        484.13,
+        482.04
       ]
     },
     {
       "symbol": "AVGO",
       "name": "AVGO",
-      "price": 404.12,
-      "change_pct": 1.44,
+      "price": 405.225,
+      "change_pct": 0.27,
       "group": "tech",
       "spark": [
-        399.79,
         388.94,
         399.65,
         398.38,
-        404.12
+        404.12,
+        405.225
       ]
     },
     {
       "symbol": "NFLX",
       "name": "NFLX",
-      "price": 64.6,
-      "change_pct": -1.51,
+      "price": 64.12,
+      "change_pct": -0.74,
       "group": "tech",
       "spark": [
-        63.07,
         63.2,
         64.75,
         65.59,
-        64.6
+        64.6,
+        64.12
       ]
     },
     {
       "symbol": "PLTR",
       "name": "PLTR",
-      "price": 206.82,
-      "change_pct": -0.64,
+      "price": 208.641,
+      "change_pct": 0.88,
       "group": "tech",
       "spark": [
-        207.04,
         205.75,
         207.83,
         208.16,
-        206.82
+        206.82,
+        208.6414
       ]
     },
     {
       "symbol": "SPX",
       "name": "S&P 500",
-      "price": 7418.97,
+      "price": 7406.79,
       "change_pct": -0.16,
       "group": "index",
       "spark": [
-        7349.1602,
         7318.0698,
         7378.4399,
         7430.9302,
-        7418.9702
+        7418.9702,
+        7406.5298
       ]
     },
     {
       "symbol": "NDX",
       "name": "Nasdaq 100",
-      "price": 27924.635,
-      "change_pct": -0.28,
+      "price": 27913.213,
+      "change_pct": -0.04,
       "group": "index",
       "spark": [
-        27897.9199,
         27528.2598,
         27865.0391,
         28003.5098,
-        27924.6348
+        27924.6309,
+        27916.4766
       ]
     },
     {
       "symbol": "DJI",
       "name": "Dow",
-      "price": 50481.92,
-      "change_pct": -0.11,
+      "price": 50454.42,
+      "change_pct": -0.05,
       "group": "index",
       "spark": [
-        49799.8281,
         49781.2305,
         50106.4609,
         50539.1484,
-        50481.9219
+        50481.9219,
+        50453.8398
       ]
     },
     {
       "symbol": "VIX",
       "name": "VIX",
-      "price": 15.43,
-      "change_pct": 4.12,
+      "price": 15.55,
+      "change_pct": 0.78,
       "group": "index",
       "spark": [
-        17.35,
         15.68,
         14.82,
-        15.43
+        15.43,
+        15.55
       ]
     },
     {
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 48805.12,
-      "change_pct": -0.33,
+      "price": 48274.86,
+      "change_pct": -1.41,
       "group": "crypto",
       "spark": [
         49856.1289,
         49297.6445,
         49236.9883,
-        48805.8906
+        48965.0312,
+        48275.3594
       ]
     }
   ]
