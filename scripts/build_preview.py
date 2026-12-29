@@ -405,6 +405,9 @@ def render_home(episodes: list[dict], show_image: str, cover_src: str) -> str:
       <a class="tag" href="https://open.spotify.com/artist/68SB9lo98IauZxugk7CCTY" target="_blank" rel="noopener noreferrer">Spotify · monchella420</a>
       <a class="tag" href="https://music.apple.com/de/artist/monchella420/1759540379" target="_blank" rel="noopener noreferrer">Apple Music · monchella420</a>
     </div>
+    <div class="spotify-embed">
+      <iframe title="Grün bei Schließung von monchella420 auf Spotify" src="https://open.spotify.com/embed/track/6GSvFtSczYIrEON5sxuQ1K?utm_source=generator&amp;theme=0" width="100%" height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+    </div>
   </section>
 </main>
 """
