@@ -405,7 +405,7 @@ def render(episodes: list[dict]) -> str:
       <p class="lede">Jahresrückblick des mauerstrassenwetten Podcast. Zahlen aus dem Feed, Gäste aus Titeln und Shownotes, Zitate nur aus vorhandenen Transkripten.</p>
       <div class="actions">
         <a class="btn primary" href="{SPOTIFY_SHOW}" target="_blank" rel="noopener noreferrer">Spotify</a>
-        <a class="btn" href="https://podcasts.apple.com/de/podcast/mauerstrassenwetten-podcast/id6849402416" target="_blank" rel="noopener noreferrer">Apple Podcasts</a>
+        <a class="btn" href="https://podcasts.apple.com/de/podcast/mauerstrassenwetten-podcast/id1572657389" target="_blank" rel="noopener noreferrer">Apple Podcasts</a>
         <a class="btn" href="https://www.youtube.com/channel/UCKLsFpd0BHsOrMY_cb8tZLA" target="_blank" rel="noopener noreferrer">YouTube</a>
       </div>
     </div>
