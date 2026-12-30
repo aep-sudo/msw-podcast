@@ -1,0 +1,3842 @@
+{
+  "slug": "66-visa-run-in-vietnam",
+  "title": "#66 Visa Run in Vietnam",
+  "language": "de",
+  "model": "small",
+  "compute_type": "int8",
+  "vad": true,
+  "audio_seconds": 4537.3,
+  "transcribe_seconds": 887.5,
+  "segments": [
+    {
+      "start": 0.37,
+      "end": 6.77,
+      "text": "Ja, herzlich willkommen zum Mauerstraßenwetten-Podcast. Heute wieder mit einem Gast, den wir"
+    },
+    {
+      "start": 6.77,
+      "end": 12.33,
+      "text": "schon ganz, ganz, ganz lange nicht mehr gehört haben. Einer, der bei den ersten Podcast damals"
+    },
+    {
+      "start": 12.33,
+      "end": 17.13,
+      "text": "noch mit dabei war. Wir haben Dronix dabei. Dronix, wie geht's dir? Mir geht's super, danke."
+    },
+    {
+      "start": 17.13,
+      "end": 21.49,
+      "text": "Ja, schön, dass du wieder dabei bist. Hat ein bisschen gedauert. Ich glaube, ich weiß gar nicht,"
+    },
+    {
+      "start": 21.49,
+      "end": 26.17,
+      "text": "wie lange der erste Podcast mit dir zurück ist. Aber ewig. Ewig, oder? Ewig, ja. Aber jetzt"
+    },
+    {
+      "start": 26.21,
+      "end": 31.29,
+      "text": "soll ich mich mal wieder breitschlagen lassen. Wir konnten ihn wieder gewinnen, wieder irgendwie"
+    },
+    {
+      "start": 31.29,
+      "end": 38.53,
+      "text": "überzeugen. Ja, natürlich, meinem Scham muss man auch erst mal wieder stehen können. Ja, eben. Irgendwann"
+    },
+    {
+      "start": 38.53,
+      "end": 45.73,
+      "text": "konnte ich einfach nicht mehr rein sagen. Genau. Lass uns direkt loslegen. Wir haben einiges an cool,"
+    },
+    {
+      "start": 45.73,
+      "end": 54.81,
+      "text": "wir haben viele coole Themen dabei. Wir sprechen natürlich über Wiesum, Wiesa und Vietnam. Das"
+    },
+    {
+      "start": 54.81,
+      "end": 58.65,
+      "text": "ist ganz, ganz cool. Dronix hat die Fragen geliedert. Ich bin das ziemlich cool, ziemlich cool"
+    },
+    {
+      "start": 58.65,
+      "end": 64.17,
+      "text": "aufbereitet. Wir sprechen natürlich auch über seine aktuelle Investments und ein Update. Und dann"
+    },
+    {
+      "start": 64.17,
+      "end": 69.85,
+      "text": "natürlich schließen wir am Ende ab mit der Frage, wie denn die Arbeit bei einer Zentralbank so ist."
+    },
+    {
+      "start": 69.85,
+      "end": 75.97,
+      "text": "Ihr seht, es ist jetzt nicht ein klassischer Podcast. Ja, also es ist nicht so wie damals der"
+    },
+    {
+      "start": 75.97,
+      "end": 79.49,
+      "text": "Podcast, den wir mit ihm auch aufgenommen haben, wo es hat wirklich fast nur um Investments"
+    },
+    {
+      "start": 79.53,
+      "end": 85.09,
+      "text": "ging, glaube ich. Ja, so ungefähr. Also ich link ein bisschen zurück, aber ich glaube, es war sehr"
+    },
+    {
+      "start": 85.09,
+      "end": 90.73,
+      "text": "investmental. Es geht auch ein bisschen so um die Sachen drumherum, die eigentlich auch ziemlich cool"
+    },
+    {
+      "start": 90.73,
+      "end": 95.09,
+      "text": "sind. Ja, also damals war es ja noch, glaube ich, so. Da habe ich halt total viel auch zur"
+    },
+    {
+      "start": 95.09,
+      "end": 100.33,
+      "text": "technischen Analyse erzählt und da habe ich so viel aktiv noch rumgetradet. Und da ich das im"
+    },
+    {
+      "start": 100.33,
+      "end": 105.69,
+      "text": "Moment jetzt nicht mehr so wirklich mache, wirklich kann ich schlecht was dazu sagen. Ja,"
+    },
+    {
+      "start": 105.69,
+      "end": 110.21,
+      "text": "ja, das macht ja auch Sinn. Ich meine, warum nicht? Und die anderen Themen sind ja auch ziemlich cool."
+    },
+    {
+      "start": 110.21,
+      "end": 113.85,
+      "text": "Also für diejenigen von euch, die das vielleicht nicht mitgekriegt haben, die vielleicht nicht so"
+    },
+    {
+      "start": 113.85,
+      "end": 120.25,
+      "text": "aktiv auf Mauerstraßenmetten unterwegs sind, ja, die haben vielleicht was zu lachen. Für euch haben"
+    },
+    {
+      "start": 120.25,
+      "end": 123.61,
+      "text": "wir Themen heute auf jeden Fall. Und ich glaube auch für die, die die Story vielleicht schon"
+    },
+    {
+      "start": 123.61,
+      "end": 128.13,
+      "text": "kennen, ist es auch nochmal cool, sich das nochmal anzuhören. Und vielleicht erfahren wir"
+    },
+    {
+      "start": 128.13,
+      "end": 131.49,
+      "text": "ja auch in Podcasts Sachen, die so im Daily gar nicht gefallen sind. Weißt du,"
+    },
+    {
+      "start": 131.49,
+      "end": 135.13,
+      "text": "dass es überhaupt möglich ist, weil da gibt es ja so viel Information. Ronik,"
+    },
+    {
+      "start": 135.13,
+      "end": 139.65,
+      "text": "sollen wir direkt einfach mal loslegen, wenn sie jetzt kommen. Also das verquatschen wir uns die"
+    },
+    {
+      "start": 139.65,
+      "end": 145.61,
+      "text": "ganze Zeit. Und zwar, wir fangen an mit dem ersten Punkt, Visum visa. Was ist ein Visum"
+    },
+    {
+      "start": 145.61,
+      "end": 152.57,
+      "text": "und warum brauche ich das eigentlich? Ja, genau. Also das ist so ziemlich eigentlich die lustigste"
+    },
+    {
+      "start": 152.57,
+      "end": 158.53,
+      "text": "Geschichte, die so im Subreddit wahrscheinlich auch einige mitbekommen haben, als ich letztes"
+    },
+    {
+      "start": 158.53,
+      "end": 164.97,
+      "text": "Jahr im Dezember meine Vietnam-Reise geplant habe, beziehungsweise Südostasien-Reise generell."
+    },
+    {
+      "start": 164.97,
+      "end": 172.17,
+      "text": "Und da ist einiges schief gelaufen. Ich will mal nicht zu viel vorwegnemen, wie es ausgegangen ist,"
+    },
+    {
+      "start": 172.17,
+      "end": 177.09,
+      "text": "aber es war halt echt lustig. Der Daily hat da auch mitgefiebert, wie sonst was hinterher"
+    },
+    {
+      "start": 177.09,
+      "end": 183.77,
+      "text": "wurden, Memes darüber erstellt. Es war so lustig. Ja, es ging eigentlich um nichts anderes"
+    },
+    {
+      "start": 183.77,
+      "end": 191.29,
+      "text": "im Daily damals. Also in dem Moment hätte irgendwie der Jan Marschaleck vom Wire-Karten-Interview"
+    },
+    {
+      "start": 191.29,
+      "end": 196.85,
+      "text": "geben können und das hätte nicht mal jemand gepostet im Daily, weil das alles um dich drum herum"
+    },
+    {
+      "start": 196.85,
+      "end": 202.57,
+      "text": "und mit dem Visum war einfach viel geiler. Ja, weil es halt echt kritisch auch war. Man ist"
+    },
+    {
+      "start": 202.57,
+      "end": 206.29,
+      "text": "irgendwo so weit weg in dem Land. Na ja, jedenfalls, ich will mal jetzt nicht lange drumherum"
+    },
+    {
+      "start": 206.29,
+      "end": 212.33,
+      "text": "reden, was ist überhaupt genau schief gegangen. Also es war so, ich hatte die Reise geplant,"
+    },
+    {
+      "start": 212.77,
+      "end": 218.33,
+      "text": "relativ spontan, also was heißt relativ, vielleicht so ein Monat im Voraus geplant und"
+    },
+    {
+      "start": 218.33,
+      "end": 225.33,
+      "text": "ich hatte alles geregelt, was ich regeln wollte. Ich wollte wirklich nur einen Flug buchen und dann"
+    },
+    {
+      "start": 225.33,
+      "end": 232.81,
+      "text": "den Rest alles vor Ort machen, weil in Südostasien ist es halt relativ einfach. Und das habe ich"
+    },
+    {
+      "start": 232.81,
+      "end": 238.09,
+      "text": "wohl ein bisschen zu ernst genommen, das ist nur den Flugbuchen und nichts anderes Plane,"
+    },
+    {
+      "start": 238.85,
+      "end": 247.93,
+      "text": "weil mein Flug ging montags, genau mein Flug ging montags und am Sonntagmittag habe ich aus"
+    },
+    {
+      "start": 247.93,
+      "end": 252.65,
+      "text": "irgendeinem Grund, ich habe irgendwas gegoogelt oder ich weiß nicht mehr genau, genau, ich hatte"
+    },
+    {
+      "start": 252.65,
+      "end": 257.53,
+      "text": "irgendwas gegoogelt zu Vietnam und da stand dann irgendwie so, ja mit einem Touristenvisum"
+    },
+    {
+      "start": 257.53,
+      "end": 265.17,
+      "text": "können sie dies und das auch machen und ich so, warte mal, was? Touristenvisum? Jetzt"
+    },
+    {
+      "start": 265.17,
+      "end": 278.94,
+      "text": "stellt ihr dieses Gandalf-Miv-Boch. Touristenvisum? Und ich so, Scheiße, warte mal, ich brauche ja"
+    },
+    {
+      "start": 278.94,
+      "end": 286.06,
+      "text": "einen Visum und ich reialisiere Sonntagmittag, dass ich für meinen Flug am nächsten Tag kein Visum"
+    },
+    {
+      "start": 286.06,
+      "end": 292.7,
+      "text": "habe. Oh Junge. Und da geht ihr natürlich erstmal richtig, da machst du dir erstmal in die Hose,"
+    },
+    {
+      "start": 292.74,
+      "end": 297.74,
+      "text": "weil was willst du dann machen? Ich habe alles geguckt, ich bin richtig durchgedreht,"
+    },
+    {
+      "start": 297.74,
+      "end": 303.26,
+      "text": "ich habe geguckt, ob ich irgendwie Express Visum kriegen kann, aber selbst das war irgendwie"
+    },
+    {
+      "start": 303.26,
+      "end": 309.14,
+      "text": "viel teurer und hätte 24 Stunden gedauert und selbst das wäre nicht mal genug Zeit. Okay,"
+    },
+    {
+      "start": 309.14,
+      "end": 315.06,
+      "text": "du hattest nicht mal 24 Stunden. Ich hatte nicht mal 24 Stunden und ich so, fuck, was mache ich jetzt"
+    },
+    {
+      "start": 315.06,
+      "end": 320.22,
+      "text": "und ich habe alle Möglichkeiten, ich bin alles durchgegangen, ob ich den Flug absagen soll,"
+    },
+    {
+      "start": 320.26,
+      "end": 326.18,
+      "text": "Reise verschieben, was auch immer. Es hätte nichts irgendwie funktioniert oder wäre unmenschlich"
+    },
+    {
+      "start": 326.18,
+      "end": 334.14,
+      "text": "teuer gewesen und dann habe ich noch gesehen, dass man tatsächlich 15 Tage ohne Visum einreisen kann."
+    },
+    {
+      "start": 334.14,
+      "end": 343.78,
+      "text": "Problem ist, ich hatte halt vier Wochen geplant. Also das ging irgendwie auch nicht und in dem"
+    },
+    {
+      "start": 343.78,
+      "end": 350.58,
+      "text": "Prozess, wo ich dann geguckt habe, wie man das Visum beantragt, stand da auch noch der Reisepass"
+    },
+    {
+      "start": 350.58,
+      "end": 355.9,
+      "text": "muss sechs Monate gültig sein. Warum auch immer diese Angaben da sind, ich verstehe das auch nicht"
+    },
+    {
+      "start": 355.9,
+      "end": 362.46,
+      "text": "so ganz. Okay. Und dann gucke ich in mein Reisepass rein und sehe, der ist nur noch drei Monate"
+    },
+    {
+      "start": 362.46,
+      "end": 372.66,
+      "text": "gültig. Das heißt, ich hatte weder ein Visum, noch ein Reisepass. Einen Tag vor dem Flug. Ja,"
+    },
+    {
+      "start": 372.66,
+      "end": 383.58,
+      "text": "das ist so geil. Ich mein, einst davon ist halt schon Knockout, Kriterium eigentlich. Da wusste ich"
+    },
+    {
+      "start": 383.58,
+      "end": 387.18,
+      "text": "auch wirklich gar nicht, was ich überhaupt machen soll, weil ohne Reisepass geht es"
+    },
+    {
+      "start": 387.3,
+      "end": 393.9,
+      "text": "schon gar nicht und das geht auch nicht. Und dann habe ich versucht, rational zu denken und geguckt,"
+    },
+    {
+      "start": 393.9,
+      "end": 400.94,
+      "text": "dann bin ich tatsächlich Montags, ich hatte Glück, weil mein Flug war abends, Montagabends und bin"
+    },
+    {
+      "start": 400.94,
+      "end": 408.66,
+      "text": "dann Montagmorgen noch ins Bürgerbüro oder so heißt das hier im Rathaus und habe mir dann"
+    },
+    {
+      "start": 408.66,
+      "end": 413.58,
+      "text": "vorläufigen Reisepass ausstellen lassen und das ging auch sofort. Man musste natürlich viel"
+    },
+    {
+      "start": 413.58,
+      "end": 418.62,
+      "text": "Geld bezahlen, ich glaube es waren 90 Euro oder so. Und dann haben die mir dann vorläufigen"
+    },
+    {
+      "start": 418.62,
+      "end": 429.3,
+      "text": "Reisepass ausgestellt, der in Vietnam auch gültig sein sollte. Und dann bin ich halt mit dem"
+    },
+    {
+      "start": 429.3,
+      "end": 434.46,
+      "text": "Reisepass erst mal zum Flughafen. Ich hatte ja immer noch kein Visum, aber ich dachte mir so,"
+    },
+    {
+      "start": 434.46,
+      "end": 440.1,
+      "text": "ja keine Ahnung, vielleicht lassen die mich rein mit 15 Tage ohne Visum und ich gucke dann vor"
+    },
+    {
+      "start": 440.14,
+      "end": 446.18,
+      "text": "Ort, ob ich irgendwie ein Visum kriegen kann oder was auch immer. Und genau, dann bin ich zum"
+    },
+    {
+      "start": 446.18,
+      "end": 453.62,
+      "text": "Frankfurter Flughafen und wollte dann mit dem vorläufigen Reisepass und ohne Visum halt fliegen. Haben"
+    },
+    {
+      "start": 453.62,
+      "end": 457.26,
+      "text": "die mich natürlich erst mal nicht gelassen, weil ich habe gesagt, die haben so mein Flugticket"
+    },
+    {
+      "start": 457.26,
+      "end": 463.66,
+      "text": "geguckt und dann gesehen, der Typ ist ja ein Monat in Vietnam, der kann überhaupt"
+    },
+    {
+      "start": 463.66,
+      "end": 471.1,
+      "text": "gar nicht so lange bleiben. Und dann haben die so gesagt, also nee, so kommen sie hier nicht ins"
+    },
+    {
+      "start": 471.1,
+      "end": 476.3,
+      "text": "Flugzeug. Ich stand da schon am Check-in-Schalter und die wollten mich nicht flieger lassen."
+    },
+    {
+      "start": 476.3,
+      "end": 481.38,
+      "text": "Und dann bin ich so zur Seite gegangen am Check-in-Schalter und habe, ich weiß nicht wie,"
+    },
+    {
+      "start": 481.38,
+      "end": 486.38,
+      "text": "aber mir ist das dann plötzlich in den Sinn gekommen, weil die ja immer, weil die ja mein"
+    },
+    {
+      "start": 486.38,
+      "end": 490.46,
+      "text": "Rückflugticket gecheckt haben und das dann gesehen haben. Und dann ist mir in den Sinn"
+    },
+    {
+      "start": 490.46,
+      "end": 499.54,
+      "text": "gekommen, dass ich ja ein Beweis sozusagen besorgen könnte, dass ich nach 15 Tagen ausreise."
+    },
+    {
+      "start": 499.54,
+      "end": 505.5,
+      "text": "Und dann habe ich am Check-in-Schalter in Frankfurt an meinem Handy habe ich ein Bus-Ticket"
+    },
+    {
+      "start": 505.5,
+      "end": 510.94,
+      "text": "nach Cambodia gekauft. Online, einfach bei Google eingegeben, Bus-Ticket Kambodscha, das erste,"
+    },
+    {
+      "start": 510.94,
+      "end": 519.42,
+      "text": "was kam, einfach gekauft. Sozusagen als Beweis, dass ich halt nach 15 Tagen ausreise. Und dann"
+    },
+    {
+      "start": 519.46,
+      "end": 525.86,
+      "text": "habe ich den, das ein Check-in-Schalter gezeigt und der guckt mich nur so an und meint so, ja gut, okay."
+    },
+    {
+      "start": 525.86,
+      "end": 531.98,
+      "text": "Das hat geklappt, geil. Das hat tatsächlich nicht geklappt. Er meinte, ja okay, das ist mir"
+    },
+    {
+      "start": 531.98,
+      "end": 537.7,
+      "text": "Beweis genug und dann hat er mich eingechickt und dann konnte ich tatsächlich ohne Wiesum mit"
+    },
+    {
+      "start": 537.7,
+      "end": 544.42,
+      "text": "vorläufigen Reisepass nach Vietnam fliegen. Also irgendwie hat es dann doch noch hingehauen"
+    },
+    {
+      "start": 544.42,
+      "end": 549.46,
+      "text": "und diese ganze Story hat halt der Daily die ganze Zeit mitbekommen. Ja. Und allerhin da die"
+    },
+    {
+      "start": 549.46,
+      "end": 554.82,
+      "text": "ganze Zeit mitgefiebert. Kommt der jetzt noch ins Flugzeug rein? Das war, glaube ich,"
+    },
+    {
+      "start": 554.82,
+      "end": 559.66,
+      "text": "mit der Spamste, was passiert das in dem Jahr? Ja, in dem Jahr. Also das war auch wirklich,"
+    },
+    {
+      "start": 559.66,
+      "end": 566.82,
+      "text": "ich hatte die ganze Zeit so Herzrasen, das war wirklich... Du hast auch viel dazu geschrieben,"
+    },
+    {
+      "start": 566.82,
+      "end": 569.9,
+      "text": "muss man auch fähreweise sagen. Ja klar. Der Daily war komplett dabei,"
+    },
+    {
+      "start": 569.98,
+      "end": 574.42,
+      "text": "da komplett involviert. Ich brauchte auch irgendwie Unterstützung, weil ich bin so am"
+    },
+    {
+      "start": 574.42,
+      "end": 578.78,
+      "text": "Durchdrehen gewesen. Ich hatte so viel Geld bezahlt für die Flüge und da ist es wirklich nicht,"
+    },
+    {
+      "start": 578.78,
+      "end": 583.3,
+      "text": "also das wäre wirklich der Wahnsinn gewesen. Aber haben wir ein paar aus dem Daily helfen"
+    },
+    {
+      "start": 583.3,
+      "end": 590.58,
+      "text": "können oder? Ja, schon. Also es kam tatsächlich gute Vorschläge, was ich machen kann und so"
+    },
+    {
+      "start": 590.58,
+      "end": 597.34,
+      "text": "und ich mein auch, irgendwer hatte mir die Idee gegeben, dass ich einen Beweis für die"
+    },
+    {
+      "start": 597.38,
+      "end": 601.58,
+      "text": "Ausreise brauche und dann bin ich irgendwie auf das Bus-Ticket gekommen. Das habe ich dann"
+    },
+    {
+      "start": 601.58,
+      "end": 609.58,
+      "text": "halt plötzlich gemacht. Cool. Also das ist noch nicht ganz zu Ende. Nein, nein, bitte,"
+    },
+    {
+      "start": 609.58,
+      "end": 614.94,
+      "text": "nehmt ihr alle Zeit der Welt, weil die Geschichte ist nicht nur für Leute, die es nicht kennen,"
+    },
+    {
+      "start": 614.94,
+      "end": 618.86,
+      "text": "glaube ich, extrem interessant und extrem unterhaltsam. Ich glaube die Geschichte ist"
+    },
+    {
+      "start": 618.86,
+      "end": 622.62,
+      "text": "auch für Leute, die es kennen, sehr interessant, weil man hat, man kann trotzdem, ich weiß"
+    },
+    {
+      "start": 622.62,
+      "end": 626.9,
+      "text": "noch damals, es wurde so viel gepostet und da gab es den ganzen Memes dann noch"
+    },
+    {
+      "start": 626.94,
+      "end": 631.3,
+      "text": "und so weiter. Ich glaube nicht mal, ich wusste alle Facetten, z.B. das mit dem Bus, das wusste"
+    },
+    {
+      "start": 631.3,
+      "end": 637.1,
+      "text": "ich z.B. selber gar nicht. Habe ich jetzt auch erst gehört. Also nehmt ihr bitte fünf Stunden Zeit."
+    },
+    {
+      "start": 637.1,
+      "end": 645.38,
+      "text": "Wir machen Spielsinn draus. Ja, auf jeden Fall bin ich dann so tatsächlich nach Vietnam"
+    },
+    {
+      "start": 645.38,
+      "end": 650.62,
+      "text": "gekommen. Bin tatsächlich eingereist, die haben mich auch bei der Einreise durchgelassen mit dem"
+    },
+    {
+      "start": 650.62,
+      "end": 655.78,
+      "text": "vorläufigen Reisepass, hat auch alles geklappt. Aber das Problem war ja immer noch,"
+    },
+    {
+      "start": 656.34,
+      "end": 661.62,
+      "text": "dass ich kein Visum hatte und vier Wochen da bleiben konnte. Ich war zwar jetzt drin,"
+    },
+    {
+      "start": 661.62,
+      "end": 668.7,
+      "text": "aber ich hatte immer noch kein Visum. Und dann habe ich halt erst mal so ein bisschen meine"
+    },
+    {
+      "start": 668.7,
+      "end": 674.66,
+      "text": "Zeit genossen, so ungefähr elf Tage und dann ging mir so ein bisschen die Bummel auch, dass ich,"
+    },
+    {
+      "start": 674.66,
+      "end": 680.54,
+      "text": "ja gut, in vier Tagen muss ich eigentlich ausreisen. Und dann habe ich halt alle"
+    },
+    {
+      "start": 680.54,
+      "end": 685.34,
+      "text": "Möglichkeiten vor Ort, bin die durchgegangen, ob ich irgendwie ein Visum vor Ort kriegen kann,"
+    },
+    {
+      "start": 685.38,
+      "end": 691.7,
+      "text": "geht natürlich auch nicht. Ob ich irgendwie meine 15 Tage, ob ich die verlängern kann, ging auch nicht,"
+    },
+    {
+      "start": 691.7,
+      "end": 700.34,
+      "text": "ging alles nicht. Und dann habe ich da mit einer an der Rezeption, an dem Hostel, wo ich war,"
+    },
+    {
+      "start": 700.34,
+      "end": 707.38,
+      "text": "habe ich mit der lange diskutiert, was ich machen könnte. Und die meinte so ja, also du"
+    },
+    {
+      "start": 707.38,
+      "end": 712.14,
+      "text": "hast eigentlich keine Möglichkeit, außer halt tatsächlich auszureisen. Also wie sozusagen"
+    },
+    {
+      "start": 712.18,
+      "end": 717.06,
+      "text": "einen Visa Run zu machen. Das machen wohl öfter Leute da, die reisen dann aus und reisen wieder"
+    },
+    {
+      "start": 717.06,
+      "end": 722.78,
+      "text": "ein. Okay. Und ich hatte ja eh schon das Bus-Ticket nach Kampotscha. Und dann habe ich mir halt gedacht,"
+    },
+    {
+      "start": 722.78,
+      "end": 729.62,
+      "text": "gut, dann nutze ich das halt. Dann fahre ich halt wirklich nach Kampotscha. Und ich bin dann"
+    },
+    {
+      "start": 729.62,
+      "end": 733.82,
+      "text": "auch zu der Zeit, nach zwei Wochen war ich dann, also ich habe im Norden angefangen,"
+    },
+    {
+      "start": 733.82,
+      "end": 739.22,
+      "text": "war dann nach zwei Wochen unten im Süden in Ho Chi Minh City und von da aus ging auch"
+    },
+    {
+      "start": 739.26,
+      "end": 744.94,
+      "text": "der Bus, den ich gekauft hatte. Und ich habe dann tatsächlich zu dem Zeitpunkt dann diesen"
+    },
+    {
+      "start": 744.94,
+      "end": 752.38,
+      "text": "Bus genommen. Und das Problem war nur, da ich ja so hektisch am Flughafen alles gemacht habe,"
+    },
+    {
+      "start": 752.38,
+      "end": 757.14,
+      "text": "habe ich ja nicht irgendwie einen Visa Run oder sowas gebrucht, sondern ich habe wirklich ein"
+    },
+    {
+      "start": 757.14,
+      "end": 763.7,
+      "text": "Bus-Ticket von Ho Chi Minh City nach zu der Hauptstadt von Kampotscha gekauft."
+    },
+    {
+      "start": 763.98,
+      "end": 773.22,
+      "text": "Also der Bus ging in die Hauptstadt von Kampotscha. Ich wollte ja da aber gar nicht hin. Ich"
+    },
+    {
+      "start": 773.22,
+      "end": 778.42,
+      "text": "wollte ja nur über die Grenze und wieder zurück. Das war ja alles. Ich wollte ja überhaupt nicht"
+    },
+    {
+      "start": 778.42,
+      "end": 782.06,
+      "text": "nach Kampotscha. Ich wollte ja direkt wieder nach Vietnam und gar nicht irgendwie Zeit verschwenden."
+    },
+    {
+      "start": 782.06,
+      "end": 790.7,
+      "text": "Ja, dann bin ich mit dem Bus gefahren. Die Grenze ist auch nicht so weit weg. Und da ging"
+    },
+    {
+      "start": 790.7,
+      "end": 796.94,
+      "text": "dann wirklich der Horror schlechthin los, weil das ist halt so natürlich eine Landgrenze und du"
+    },
+    {
+      "start": 796.94,
+      "end": 801.98,
+      "text": "fährst da mit so einem Bus drüber und dieses Busunternehmen, die wollen dich natürlich alle"
+    },
+    {
+      "start": 801.98,
+      "end": 807.86,
+      "text": "abziehen und wollen dann deine Pässe einsammeln und mehr Geld von dir haben, weil man braucht"
+    },
+    {
+      "start": 807.86,
+      "end": 811.98,
+      "text": "halt auch ein Visa mit Kampotscha. Das war jetzt nicht meine nächste Frage,"
+    },
+    {
+      "start": 811.98,
+      "end": 816.5,
+      "text": "wäre das gewesen? Ja, richtig. Man braucht auch ein Visa in Kampotscha, aber das kann man"
+    },
+    {
+      "start": 816.5,
+      "end": 822.86,
+      "text": "halt on arrival machen. Aber das will halt dann immer das Busunternehmen für dich regeln und"
+    },
+    {
+      "start": 822.86,
+      "end": 825.98,
+      "text": "die ziehen dich dann dabei ab und also ein Scheiß. Dann habe ich halt gesagt, nee,"
+    },
+    {
+      "start": 825.98,
+      "end": 831.1,
+      "text": "nee, ich mache das alles selbst. Ich will das alles selber machen. Und ja, das haben auch einige"
+    },
+    {
+      "start": 831.1,
+      "end": 835.54,
+      "text": "andere noch gemacht. Und als wir dann an der Grenze waren, das Ganze läuft dann eigentlich so,"
+    },
+    {
+      "start": 835.54,
+      "end": 842.1,
+      "text": "du steigst an der Grenze aus dem Bus aus, ist wirklich zu Fuß durch die Grenze. So ein"
+    },
+    {
+      "start": 842.1,
+      "end": 847.74,
+      "text": "Niemandsland, wo eigentlich nur Schotter ist, ist dann durch die Ausreise Vietnam,"
+    },
+    {
+      "start": 847.74,
+      "end": 852.94,
+      "text": "läuft dann ein Stück durch den Niemandsland, geht dann ein Reise Kampotscha und das selber"
+    },
+    {
+      "start": 852.94,
+      "end": 856.98,
+      "text": "halt wieder rückwärts, wenn da jetzt ein Visa-Run machen wird. Und für die Leute,"
+    },
+    {
+      "start": 856.98,
+      "end": 859.82,
+      "text": "die nach Kampotscha wollen, die steigen dann auf der anderen Seite, steigen in irgendeinen"
+    },
+    {
+      "start": 859.82,
+      "end": 864.98,
+      "text": "anderen Bus wieder ein und fahren dann weiter. So, ich also aus dem Bus ausgestiegen,"
+    },
+    {
+      "start": 864.98,
+      "end": 871.78,
+      "text": "bin in das Gebäude für die Ausreise Vietnam gegangen und die"
+    },
+    {
+      "start": 871.82,
+      "end": 877.9,
+      "text": "wollten mich nicht aufs Reisen lassen. Okay. Weil die haben diesen, das waren halt so"
+    },
+    {
+      "start": 877.9,
+      "end": 883.5,
+      "text": "Landgrenze, kannst du dir ja vorstellen, da sind, keiner spricht Englisch, es sind alles Leute,"
+    },
+    {
+      "start": 883.5,
+      "end": 887.54,
+      "text": "weiß ich nicht. Wir haben kein Bock, die wollen nur Geld machen, da stehen eh nicht was zu"
+    },
+    {
+      "start": 887.54,
+      "end": 893.78,
+      "text": "sagst. Und ich hatte ja nur diesen vorläufigen Reisepass, der eigentlich gehen sollte."
+    },
+    {
+      "start": 893.78,
+      "end": 900.06,
+      "text": "Aber die Beamten, die Grenzbeamten, die haben sich einfach quergestellt. Die haben sich"
+    },
+    {
+      "start": 900.06,
+      "end": 905.7,
+      "text": "meinen Reisepass angeguckt, meinen Vorläufigen und meinen so, nee, nee, okay, du kommst"
+    },
+    {
+      "start": 905.7,
+      "end": 913.02,
+      "text": "hier nicht raus. Aber ich musste ja. Ja, ja, klar, klar. Und mein, unter uns gesprochen ging"
+    },
+    {
+      "start": 913.02,
+      "end": 916.74,
+      "text": "dann nicht mal so irgendwie hier eine Schachtel, Zigaretten oder irgendwie so was. Ja, das"
+    },
+    {
+      "start": 916.74,
+      "end": 926.26,
+      "text": "wollte ich jetzt gerade sagen. Also wirklich, also dieser Grenzbeamte guck ich so an und"
+    },
+    {
+      "start": 926.58,
+      "end": 930.54,
+      "text": "ich habe so lange mit dem diskutiert, ich auf Englisch, der auf Vietnamesisch, ich habe"
+    },
+    {
+      "start": 930.54,
+      "end": 934.78,
+      "text": "kein Wort verstanden, der hat nix verstanden. Okay. Und der war schon richtig genervt und"
+    },
+    {
+      "start": 934.78,
+      "end": 938.9,
+      "text": "auch aggressiv, hat mich angeschrien und alles. Und irgendwann guckt er mich so mit"
+    },
+    {
+      "start": 938.9,
+      "end": 944.14,
+      "text": "einem ganz ernsten Gesicht an und meint so, macht so mit seiner Hand diese Bewegung,"
+    },
+    {
+      "start": 944.14,
+      "end": 948.74,
+      "text": "wenn man halt Geld macht. Ah, okay, okay. Mit dem Daumen und Zeigefinger, du weißt"
+    },
+    {
+      "start": 948.74,
+      "end": 954.5,
+      "text": "was. Ah, ja, ja. Guckt mich so an und sagt Money. Das war das einzige Wort,"
+    },
+    {
+      "start": 954.62,
+      "end": 960.74,
+      "text": "was der auf Englisch sagt. Mani. Und ich war natürlich schon vorbereitet. War das"
+    },
+    {
+      "start": 960.74,
+      "end": 965.58,
+      "text": "wirklich sein erstes Englisches Wort? Ja, und es war ungelogen sein erstes Englisches Wort."
+    },
+    {
+      "start": 965.58,
+      "end": 974.54,
+      "text": "Mache. Und ich war natürlich schon vorbereitet gewesen. Ich habe mir so vorher bei Google"
+    },
+    {
+      "start": 974.54,
+      "end": 980.66,
+      "text": "das so angeguckt, was passieren kann an so Landgrenzen in Südostasien. Und ich hatte"
+    },
+    {
+      "start": 980.7,
+      "end": 988.82,
+      "text": "dann glücklicherweise Dollar-Scheine dabei, in etwas kleineren Stückelungen. Und ich guckte"
+    },
+    {
+      "start": 988.82,
+      "end": 993.46,
+      "text": "ihn so an und drückte ihm so ein Zehndollar-Schein in die Hand. Und der guckte mich immer noch so"
+    },
+    {
+      "start": 993.46,
+      "end": 997.86,
+      "text": "ernst an, als wenn er sagen wollte, was soll das denn? Und er meinte, macht er noch mal diese"
+    },
+    {
+      "start": 997.86,
+      "end": 1001.74,
+      "text": "Bewegung, meint so More Money. Ah, komm, jetzt kann er noch ein zweites Wort. Jetzt kann er"
+    },
+    {
+      "start": 1001.74,
+      "end": 1006.98,
+      "text": "noch ein zweites Wort dabei mal, ja. Und ich gebe dem noch mal ein Zehndollar-Schein,"
+    },
+    {
+      "start": 1007.3,
+      "end": 1012.86,
+      "text": "der guckte mich an, gibt mir den Stempel. Ah, komm. Ja, dann hatte er mich rausgelassen. 20"
+    },
+    {
+      "start": 1012.86,
+      "end": 1019.06,
+      "text": "Dollar später hatte er mich rausgelassen. Ja, und dann war ich halt draußen im Niemannsland."
+    },
+    {
+      "start": 1019.06,
+      "end": 1027.7,
+      "text": "Und da habe ich dann Historie so wild. Ich weiß gar nicht, ob ich das überhaupt im Daily"
+    },
+    {
+      "start": 1027.7,
+      "end": 1032.38,
+      "text": "geteilt habe, weil ich es haupt jetzt mal einfach raus. Kann sein, dass ich es geschrieben"
+    },
+    {
+      "start": 1032.38,
+      "end": 1039.18,
+      "text": "habe. Aber da stand dann in diesem Niemannsland, also zwischen der Ausreise Vietnam und Einreise"
+    },
+    {
+      "start": 1039.18,
+      "end": 1048.1,
+      "text": "Kambodscha, stand ein junges Mädel, wahrscheinlich mein Alter oder so, mit Rucksack alles. Also die"
+    },
+    {
+      "start": 1048.1,
+      "end": 1055.5,
+      "text": "sah aus wie so eine Backpackerin. Und die sah schon so deutsch aus. Und ich bin dann näher"
+    },
+    {
+      "start": 1055.5,
+      "end": 1060.26,
+      "text": "gekommen und die habe ich gesehen, dass die in deutschen Pass in der Hand hält. Da habe ich"
+    },
+    {
+      "start": 1060.38,
+      "end": 1065.38,
+      "text": "die gefragt, ja, was machst du? Warum stehst du denn hier so rum? Die war sichtlich verzweifelt."
+    },
+    {
+      "start": 1065.38,
+      "end": 1071.54,
+      "text": "Okay. Und die hatte das Problem, die ist genau wie ich aus Vietnam ausgereist, stand dann"
+    },
+    {
+      "start": 1071.54,
+      "end": 1078.98,
+      "text": "da zwischen diesen beiden Grenzen und die musste ja in Kambodscha einreisen. Aber in Kambodscha"
+    },
+    {
+      "start": 1078.98,
+      "end": 1085.7,
+      "text": "brauchst du ja auch ein Visum. Die hatte kein Geld. Die hatte kein Geld für das Visum. Du"
+    },
+    {
+      "start": 1085.74,
+      "end": 1091.62,
+      "text": "musst ja irgendwie 30 Dollar oder so bezahlen. Ja. Und dann stand die da ausgereist aus Vietnam,"
+    },
+    {
+      "start": 1091.62,
+      "end": 1095.9,
+      "text": "kannst nicht zurück nach Vietnam, weil du bist ja schon draußen. Ja. Und die konnte aber auch nicht"
+    },
+    {
+      "start": 1095.9,
+      "end": 1101.1,
+      "text": "rein nach Kambodscha, weil die kein Geld hatte. Okay. Und da ist ja nichts, da ist kein Geldautomat"
+    },
+    {
+      "start": 1101.1,
+      "end": 1108.62,
+      "text": "oder irgendwie sowas gar nix. Die steckte da einfach fest und, äh, fehlt, okay. Also da"
+    },
+    {
+      "start": 1108.62,
+      "end": 1113.54,
+      "text": "habe ich mir auch gedacht, scheiße. Ja. Ich hatte das große Glück, dass ich irgendwie,"
+    },
+    {
+      "start": 1113.54,
+      "end": 1119.26,
+      "text": "ich hatte insgesamt 100 Dollar oder so dabei. Und ich habe der dann geholfen, wir sind dann zusammen"
+    },
+    {
+      "start": 1119.26,
+      "end": 1126.02,
+      "text": "zu der Einreise Kambodscha und ich habe die dann mit, also ich habe ihr das Visum dann bezahlt. Und"
+    },
+    {
+      "start": 1126.02,
+      "end": 1130.7,
+      "text": "wir sind dann zusammen eingereist. Wir mussten da in Kambodscha übrigens den Beamten nochmal"
+    },
+    {
+      "start": 1130.7,
+      "end": 1137.9,
+      "text": "bestechen. Ernst, das war ihr auch? Ja, bei beiden von uns. Aber 5 Dollar. Hey, aber das war"
+    },
+    {
+      "start": 1137.9,
+      "end": 1141.86,
+      "text": "nicht der gleiche, oder? Nee, nee, das war ja ein Beamt aus Kambodscha. Ach so, stimmt,"
+    },
+    {
+      "start": 1141.86,
+      "end": 1147.18,
+      "text": "stimmt, stimmt, ja, ja, klar, klar. Wir mussten den dann auch nochmal bestechen, warum auch immer,"
+    },
+    {
+      "start": 1147.18,
+      "end": 1151.02,
+      "text": "die wollten einfach Geld und du kannst halt nichts machen, wenn da einer vor dir steht und der"
+    },
+    {
+      "start": 1151.02,
+      "end": 1154.1,
+      "text": "sagt, der will Geld, dann gibst du ihm Geld. Ja, dann gibst du ihm Geld, ne? Ja, es geht nicht"
+    },
+    {
+      "start": 1154.1,
+      "end": 1162.74,
+      "text": "anders. Ja, dann habe ich die halt mit durchgezogen, so im Grunde und, ähm, die, dann waren wir"
+    },
+    {
+      "start": 1162.74,
+      "end": 1166.34,
+      "text": "in Kambodscha und dann mussten wir ja nur noch aus Kambodscha wieder ausreisen und in"
+    },
+    {
+      "start": 1166.34,
+      "end": 1170.3,
+      "text": "Vietnam wieder einreisen. Okay, also sie hat auch ein Visawan gemacht. Genau, sie hat"
+    },
+    {
+      "start": 1170.34,
+      "end": 1177.22,
+      "text": "dasselbe gemacht wie ich. Okay. Und die Rückreise, also das Ausreisen aus Kambodscha und Einreise"
+    },
+    {
+      "start": 1177.22,
+      "end": 1182.18,
+      "text": "Vietnam, das ging komischerweise sehr einfach. Also da hatten wir keine Probleme, wir mussten"
+    },
+    {
+      "start": 1182.18,
+      "end": 1188.06,
+      "text": "auch keinen bestechen oder so. Und, äh, ja, ich dachte mir so, das Geld von der sehe ich"
+    },
+    {
+      "start": 1188.06,
+      "end": 1192.58,
+      "text": "niemals wieder, aber tatsächlich hatte mir das später bei PayPal geschickt. Ah, okay."
+    },
+    {
+      "start": 1192.74,
+      "end": 1199.94,
+      "text": "Calls auf Bezahlkumpel? Nein, bitte nicht. Jetzt kommt der Kapitalwalt bis zum falschen"
+    },
+    {
+      "start": 1199.94,
+      "end": 1205.42,
+      "text": "Vermisstab. Genau, die ganze Story ging nur darum, dass ich sagen wollte, wie sind wir das"
+    },
+    {
+      "start": 1205.42,
+      "end": 1217.34,
+      "text": "Geld auf Paypal? Ja, ja. Nein, Spaß. Und beste, beste Paypal.de bisher. Das ist wirklich so,"
+    },
+    {
+      "start": 1217.34,
+      "end": 1228.06,
+      "text": "das ist der Bullcase. Okay. Ja, auf jeden Fall, dann waren wir dann wieder in Vietnam und mein"
+    },
+    {
+      "start": 1228.06,
+      "end": 1233.06,
+      "text": "Bus, der ging ja in die Hauptstadt von Kambodscha, das heißt, der war ja schon längst weg. Also ich"
+    },
+    {
+      "start": 1233.06,
+      "end": 1236.42,
+      "text": "stand da so ein bisschen, da hatte ich dann irgendwie auch nicht drüber nachgedacht, aber"
+    },
+    {
+      "start": 1236.42,
+      "end": 1240.5,
+      "text": "ich auch hinterher gemerkt, oh, du stehst jetzt hier wieder an der Grenze bei Vietnam und"
+    },
+    {
+      "start": 1240.5,
+      "end": 1244.94,
+      "text": "du hast eigentlich überhaupt gar keine Fahrt zurück. Ja, ja. Und da hatte ich halt das"
+    },
+    {
+      "start": 1244.98,
+      "end": 1248.5,
+      "text": "Glück, dass ich sie dann getroffen habe, die ich jetzt mit durchgezogen habe, also ihr"
+    },
+    {
+      "start": 1248.5,
+      "end": 1254.5,
+      "text": "das Wiesn bezahlt hat, weil die hatte tatsächlich einen Bus zurück und dann hat sie mich im Bus"
+    },
+    {
+      "start": 1254.5,
+      "end": 1259.78,
+      "text": "da quasi mit eingeschleust noch irgendwie. Ach, wie geil ist das denn? Ja, also haben wir uns"
+    },
+    {
+      "start": 1259.78,
+      "end": 1263.14,
+      "text": "gegenseitig ein bisschen geholfen. Ach, das ist ja cool. Sie war auch wirklich aus Deutschland,"
+    },
+    {
+      "start": 1263.14,
+      "end": 1265.9,
+      "text": "ja, du hast ja in Deutschland fast gesehen. Sie war aus Deutschland, ja, aber weiß ich nicht"
+    },
+    {
+      "start": 1265.9,
+      "end": 1269.86,
+      "text": "woher, keine Ahnung. Wir haben uns später auch noch, wir haben später noch paar Tage was"
+    },
+    {
+      "start": 1269.86,
+      "end": 1274.58,
+      "text": "zusammen gemacht, weil wir in derselben Stadt waren, aber ja, da haben wir uns gegenseitig"
+    },
+    {
+      "start": 1274.62,
+      "end": 1280.02,
+      "text": "irgendwie ein bisschen aus der Klemme geholfen. Ja, cool. Ja, und dann war ich endlich wieder"
+    },
+    {
+      "start": 1280.02,
+      "end": 1286.34,
+      "text": "in Vietnam und ich dachte mir so, boah, Junge, das war wirklich, also ich hatte durchgehend Herzrasen."
+    },
+    {
+      "start": 1286.34,
+      "end": 1294.94,
+      "text": "Ach, geil. Das ist doch cool. Ja. Das ist richtig cool. Ja, aber komm, aber jetzt mal,"
+    },
+    {
+      "start": 1294.94,
+      "end": 1299.34,
+      "text": "jetzt mal hier, wie man, wie man im Norden sagt, Butter bei den Fischen. Was eine"
+    },
+    {
+      "start": 1299.66,
+      "end": 1305.06,
+      "text": "geile Geschichte, oder? Also das war wirklich eine Geschichte, die habe ich auch zu Hause dann"
+    },
+    {
+      "start": 1305.06,
+      "end": 1310.38,
+      "text": "meiner Familie erzählt und alle saßen da auch nur so und haben gedacht, Alter, wenn das irgendwie"
+    },
+    {
+      "start": 1310.38,
+      "end": 1315.46,
+      "text": "uns bei WhatsApp geschrieben hätte, es wäre, dass alles passiert ist, wir wären zu Hause"
+    },
+    {
+      "start": 1315.46,
+      "end": 1321.74,
+      "text": "alle durchgedreht. Ja, wirklich, ich weiß auch nicht, wie das alles gut gegangen ist,"
+    },
+    {
+      "start": 1321.74,
+      "end": 1326.3,
+      "text": "da hätte es so viele Punkte geben können, so viele Stellen, wo es einfach hätte auch"
+    },
+    {
+      "start": 1326.3,
+      "end": 1331.46,
+      "text": "schieflaufen können. Ja, klar. Ich hatte so Angst teilweise, ich hatte noch nie so Angst"
+    },
+    {
+      "start": 1331.46,
+      "end": 1336.78,
+      "text": "wieder an der Grenze, wo die mich dann nicht rauslassen und all so ein Scheiß. Ja, klar, ich"
+    },
+    {
+      "start": 1336.78,
+      "end": 1341.02,
+      "text": "meine, da hast du ja auch Panik. Was machst du denn dann in dem Fall? Eben, ja. Du musst ja"
+    },
+    {
+      "start": 1341.02,
+      "end": 1346.58,
+      "text": "irgendwie raus, weil du kannst nicht drin bleiben und ach man, das ist alles wild. Aber dann hat"
+    },
+    {
+      "start": 1346.58,
+      "end": 1349.54,
+      "text": "das noch trotzdem noch eine schöne Urlaub. Wollen wir direkt zur nächsten Frage kommen?"
+    },
+    {
+      "start": 1349.54,
+      "end": 1351.98,
+      "text": "Ich glaube, wir haben gerade den perfekten Überleitungen, weil jetzt bist du nämlich"
+    },
+    {
+      "start": 1351.98,
+      "end": 1358.66,
+      "text": "wieder in Vietnam, oder? Genau, jetzt war ich wieder in Vietnam und das, also ich werde"
+    },
+    {
+      "start": 1358.66,
+      "end": 1361.94,
+      "text": "jetzt natürlich nicht alles zu Reise erzählen, was ich ja gemacht hatte, ich glaube das ist"
+    },
+    {
+      "start": 1361.94,
+      "end": 1368.94,
+      "text": "nicht mein Plan. Ja, ja, aber wollen wir so über den zweiten Punkt so falsche öffentliche"
+    },
+    {
+      "start": 1368.94,
+      "end": 1373.74,
+      "text": "Wahrnehmung auswandern, Jobmöglichkeiten und Investments in Vietnam kommen? Genau, ja,"
+    },
+    {
+      "start": 1374.02,
+      "end": 1382.22,
+      "text": "also machen wir und zwar vielleicht mal zusammengefasst zu sagen, ich war dann letztendlich den"
+    },
+    {
+      "start": 1382.22,
+      "end": 1387.06,
+      "text": "ganzen Monat in Vietnam, das war der Dezember, dann war ich den Januar wieder in Deutschland"
+    },
+    {
+      "start": 1387.06,
+      "end": 1394.18,
+      "text": "und da komme ich später noch mal zu, warum ich dann wieder geflogen bin, aber ich bin dann"
+    },
+    {
+      "start": 1394.18,
+      "end": 1401.38,
+      "text": "Ende Januar wieder nach Vietnam geflogen und war wieder ein Monat in Süden. Das erzähle ich"
+    },
+    {
+      "start": 1401.42,
+      "end": 1406.54,
+      "text": "später noch, warum ich das gemacht habe. Ja, auf jeden Fall war ich insgesamt zwei Monate"
+    },
+    {
+      "start": 1406.54,
+      "end": 1418.66,
+      "text": "in da. Cool. Und ich werde das mal jetzt nur anreißen und sagen, dass ich da auch jemanden"
+    },
+    {
+      "start": 1418.66,
+      "end": 1424.9,
+      "text": "kennengelernt habe und dass ich da immer noch Kontakte dahinten täglich habe und dass ich"
+    },
+    {
+      "start": 1424.9,
+      "end": 1431.34,
+      "text": "mittlerweile nach zwei Monaten und nach den Verbindungen, die ich jetzt dahin habe, ganz gut"
+    },
+    {
+      "start": 1431.34,
+      "end": 1437.02,
+      "text": "einschätzen kann, wie das Leben da so ist. Also nicht nur jetzt Urlaub machen und darum reisen,"
+    },
+    {
+      "start": 1437.02,
+      "end": 1441.94,
+      "text": "sondern auch wie das Leben halt so. Kennst du auch die Locals halt? Ja, ja, habe ich,"
+    },
+    {
+      "start": 1441.94,
+      "end": 1447.22,
+      "text": "habe ich tatsächlich, hätte ich nicht erwartet, aber schon einige kennengelernt. Wieso wurde"
+    },
+    {
+      "start": 1447.22,
+      "end": 1452.14,
+      "text": "das mich nicht bei einem Hübsch und Dronnix, den wir hier haben, der objektiv betrachtet,"
+    },
+    {
+      "start": 1452.18,
+      "end": 1457.62,
+      "text": "laut jeder Umfrage, die wir jemals durchgeführt haben, der hübscheste Investor auf Mauerstraßenwittern"
+    },
+    {
+      "start": 1457.62,
+      "end": 1462.46,
+      "text": "ist. Ich weiß bis heute nicht, ob das wahr ist oder ob das nur Getrolle ist oder keine Ahnung. Na klar,"
+    },
+    {
+      "start": 1462.46,
+      "end": 1467.06,
+      "text": "hey, ist das denn ernst? Das ist, hallo, hat auf jeden Community-Treffen, auf denen du"
+    },
+    {
+      "start": 1467.06,
+      "end": 1471.78,
+      "text": "bis jetzt warst, zumindest wo ich, wenn ich auch dabei war, habe ich das jedes Mal gehört."
+    },
+    {
+      "start": 1471.78,
+      "end": 1476.3,
+      "text": "Irgendwann musst du es doch auch mal glauben. Aber es soll ja nicht darum gehen, es soll"
+    },
+    {
+      "start": 1477.26,
+      "end": 1481.34,
+      "text": "wahrscheinlich nicht, ihr sitzt hier in Boxershorts und ungeduscht vor dem PC."
+    },
+    {
+      "start": 1481.34,
+      "end": 1484.54,
+      "text": "Oh, jetzt, jetzt bin ich traurig, dass ihr die Kameras nichts anhaben."
+    },
+    {
+      "start": 1484.54,
+      "end": 1491.02,
+      "text": "Nee, quasi ich will nicht gar nicht unterbrechen, es soll um Vietnam gehen,"
+    },
+    {
+      "start": 1491.02,
+      "end": 1495.1,
+      "text": "um die öffentliche Wahrnehmung, die falsch ist und ja. Also jetzt, wo ich so ein bisschen"
+    },
+    {
+      "start": 1495.1,
+      "end": 1500.46,
+      "text": "halt einschätzen kann, wie das Leben da so ist, finde ich halt und vor allem auch,"
+    },
+    {
+      "start": 1500.46,
+      "end": 1504.42,
+      "text": "nachdem ich von den ganzen Reisen meiner Familie und so auch berichtet habe,"
+    },
+    {
+      "start": 1504.7,
+      "end": 1511.42,
+      "text": "ist mir mal aufgefallen, wie unfassbar falsch und verzerrt die Wahrnehmung von dem Land"
+    },
+    {
+      "start": 1511.42,
+      "end": 1518.14,
+      "text": "Vietnam so überhaupt ist in der Öffentlichkeit. Ich hätte das gar nicht so erwartet, dass halt"
+    },
+    {
+      "start": 1518.14,
+      "end": 1525.14,
+      "text": "viele, vor allem so jetzt sage ich mal meine Großeltern, aber meine Eltern auch, dass sie halt"
+    },
+    {
+      "start": 1525.14,
+      "end": 1528.7,
+      "text": "wirklich davon ausgegangen sind. Ich weiß nicht, wie du das jetzt siehst, vielleicht siehst du"
+    },
+    {
+      "start": 1528.7,
+      "end": 1534.22,
+      "text": "das ja auch schon anders, dass Vietnam einfach ein dritte Weltland ist. Nee, hätte ich"
+    },
+    {
+      "start": 1534.22,
+      "end": 1539.18,
+      "text": "jetzt nicht gesagt. Ja, also davon sind halt echt voll viele in meiner Familie ausgegangen,"
+    },
+    {
+      "start": 1539.18,
+      "end": 1545.5,
+      "text": "so wirklich, dass die da alle arm sind und auf der Straße leben und die Kriminalität furchtbar ist"
+    },
+    {
+      "start": 1545.5,
+      "end": 1549.98,
+      "text": "und all so was. Ich glaube, das ist wirklich so die Wahrnehmung hier, die hier so vorherrscht,"
+    },
+    {
+      "start": 1549.98,
+      "end": 1554.78,
+      "text": "glaube ich, aber ich war selber noch nie da. Ich will tatsächlich nichts dagegen, Fun Fact,"
+    },
+    {
+      "start": 1554.78,
+      "end": 1557.3,
+      "text": "aber da spreche ich mir mal privat drüber, weil dann kannst du mir auf jeden Fall"
+    },
+    {
+      "start": 1557.3,
+      "end": 1566.02,
+      "text": "ein paar Tipps geben. Ich kann dir empfehlen, ein Wiesum zu besuchen. Mal gucken, weil deine"
+    },
+    {
+      "start": 1566.02,
+      "end": 1571.22,
+      "text": "Story hat sich schon cool angehört. Vielleicht mache ich einfach den Dronex. Nee, Quatsch,"
+    },
+    {
+      "start": 1571.22,
+      "end": 1576.98,
+      "text": "aber ich kenne jemanden, der ein halbes Jahr da gelebt hat und auf einer Sprachschule war"
+    },
+    {
+      "start": 1576.98,
+      "end": 1582.46,
+      "text": "und er hat mir einiges dazu erzählt und deswegen ist jetzt meine Meinung eine andere,"
+    },
+    {
+      "start": 1582.5,
+      "end": 1586.78,
+      "text": "als wahrscheinlich die öffentliche Meinung hier so ist. Ja, das kann gut sein. Aber ich glaube schon,"
+    },
+    {
+      "start": 1586.78,
+      "end": 1590.74,
+      "text": "also davor dachte ich das nämlich auch, also bevor ich mir das alles erzählt habe, dachte ich auch,"
+    },
+    {
+      "start": 1590.74,
+      "end": 1596.46,
+      "text": "ist halt so ein armes Land. Da war ich halt echt total überrascht, dass alle so gedacht haben,"
+    },
+    {
+      "start": 1596.46,
+      "end": 1604.38,
+      "text": "war voll das arme Land und da hat mich dann meine Großmutter auch so gefragt, wie bist du"
+    },
+    {
+      "start": 1604.38,
+      "end": 1611.66,
+      "text": "da abends alleine auf den Straßen rumgegangen? Ist das nicht gefährlich? Ich so, Oma, nee,"
+    },
+    {
+      "start": 1611.66,
+      "end": 1618.14,
+      "text": "also das ist ein ganz normales, ganz normale Innenstadt, da kannst du abends so auch um Nullur rumlaufen."
+    },
+    {
+      "start": 1618.14,
+      "end": 1623.06,
+      "text": "Ich will jetzt nicht liegen, wo du herkommst aus Deutschland, aber ich wollte grad sagen,"
+    },
+    {
+      "start": 1623.06,
+      "end": 1627.18,
+      "text": "ich kann es ja sagen, also es weiß wahrscheinlich sowieso jeder, wo ich herkomme, von daher ist"
+    },
+    {
+      "start": 1627.18,
+      "end": 1632.1,
+      "text": "es auch egal, aber ich habe ehrlich gesagt in Duisburg alle abends mehr Angst als da."
+    },
+    {
+      "start": 1632.1,
+      "end": 1642.3,
+      "text": "Also, ja, auf jeden Fall, es gibt natürlich, also das Land ist halt wirklich absolut nicht,"
+    },
+    {
+      "start": 1642.3,
+      "end": 1649.1,
+      "text": "wie man erwartet. Es gibt natürlich einige Punkte, die da schon schief laufen,"
+    },
+    {
+      "start": 1649.1,
+      "end": 1653.74,
+      "text": "jetzt so bedeutend sind. Da sind so die größten Punkte, die da halt schief laufen sind,"
+    },
+    {
+      "start": 1653.74,
+      "end": 1658.98,
+      "text": "ist wahrscheinlich Korruption allgemein. Ist ja immer noch ein kommunistisches Land und"
+    },
+    {
+      "start": 1658.98,
+      "end": 1668.98,
+      "text": "die Korruption ist extrem hoch. Also wirklich extrem hoch. Es ist im Grunde, es ist so hoch,"
+    },
+    {
+      "start": 1668.98,
+      "end": 1674.54,
+      "text": "dass die Leute in ihren täglichen Ausgaben oder in ihren monatlichen Ausgaben sage ich mal,"
+    },
+    {
+      "start": 1674.54,
+      "end": 1679.14,
+      "text": "wenn jetzt, weiß ich nicht, wenn du eine, keine Ahnung, ob du eine Excel-Tabelle führst über"
+    },
+    {
+      "start": 1679.14,
+      "end": 1685.34,
+      "text": "deine Ausgaben oder so im Monat, dann würde bei den Leuten in Vietnam wahrscheinlich Polizei-Bestechnungen"
+    },
+    {
+      "start": 1685.34,
+      "end": 1693.3,
+      "text": "mit drin stehen. So als fester Posten? Ja, also im Ernst jetzt, das ist auch jedes Business,"
+    },
+    {
+      "start": 1693.3,
+      "end": 1700.18,
+      "text": "ist das im Grunde ein Fixkost. Ach, kommon, geil. Also, wenn du da durch die Innenstadt läufst,"
+    },
+    {
+      "start": 1700.18,
+      "end": 1704.94,
+      "text": "ist im Grunde jedes Business illegal und alle bezahlen die Polizei, damit die die in Ruhe lassen."
+    },
+    {
+      "start": 1704.94,
+      "end": 1711.5,
+      "text": "Okay, okay, wow. Und das fängt bei den kleinsten Scheiß an und hört dann eben bei so was"
+    },
+    {
+      "start": 1711.5,
+      "end": 1716.3,
+      "text": "wie illegalen Business. Im Grunde ist alles illegal, eigentlich dürfen die da gar nichts und die Polizei"
+    },
+    {
+      "start": 1716.3,
+      "end": 1720.66,
+      "text": "macht halt nichts, weil sie bezahlt wird. Okay. Und das geht dann weiter über Führerschein. Wer"
+    },
+    {
+      "start": 1720.66,
+      "end": 1726.14,
+      "text": "da fahren und und und, die Leute fahren dann natürlich ohne Führerschein, da fahren achtjährige"
+    },
+    {
+      "start": 1726.14,
+      "end": 1731.02,
+      "text": "Kinder auf dem Motorrad und all so ein Zeug. Ach, okay, krass. Also die Korruption ist sehr"
+    },
+    {
+      "start": 1731.02,
+      "end": 1738.34,
+      "text": "hoch und das merkt man. Also wie in Duisburg. Also sowas wird's hier wirklich im tiefsten"
+    },
+    {
+      "start": 1738.38,
+      "end": 1744.7,
+      "text": "Loch nicht geben, wie das da ist. Krass. Und der zweite Punkt, was natürlich auch so in"
+    },
+    {
+      "start": 1744.7,
+      "end": 1752.74,
+      "text": "dem Leben da schwierig ist, ist was Versicherungen. Also man merkt natürlich, dass die da nicht so"
+    },
+    {
+      "start": 1752.74,
+      "end": 1758.78,
+      "text": "ein Sozialstaat haben wie hier und dass wenn du da, sag ich mal, ein normales Einkommen hast,"
+    },
+    {
+      "start": 1758.78,
+      "end": 1764.14,
+      "text": "wie der Durchschnitt, dann wirst du da keine Krankenversicherung beispielen. Okay. Das,"
+    },
+    {
+      "start": 1764.14,
+      "end": 1768.46,
+      "text": "da so läuft es halt dann nicht. Und dann hast du natürlich das Problem, keine Ahnung,"
+    },
+    {
+      "start": 1768.46,
+      "end": 1773.02,
+      "text": "du baust einen Unfall, brichst dir Knochen und wenn du keine Kohle hast, dann bist du halt am Arsch."
+    },
+    {
+      "start": 1773.02,
+      "end": 1780.42,
+      "text": "Oh shit. Also so läuft das halt. Also Krankenversicherung ist sowas ist eher nur haben"
+    },
+    {
+      "start": 1780.42,
+      "end": 1785.02,
+      "text": "nur Leute, die ein bisschen mehr Geld haben. Okay. Also das sind so die beiden Sachen,"
+    },
+    {
+      "start": 1785.02,
+      "end": 1789.18,
+      "text": "wo ich sage, okay, das ist natürlich jetzt so suboptimal für das Leben da,"
+    },
+    {
+      "start": 1790.14,
+      "end": 1797.14,
+      "text": "aber so ganz allgemein gesehen ist die Wahrnehmung so falsch, weil zum Beispiel habe ich auch mal"
+    },
+    {
+      "start": 1797.14,
+      "end": 1805.06,
+      "text": "nachgeguckt, dass die Armutsquote zum Beispiel so hoch klingt, aber es ist halt, das wird dann gemessen"
+    },
+    {
+      "start": 1805.06,
+      "end": 1811.22,
+      "text": "an wie viel Dollar die am Tag haben, was halt totaler Blödsinn ist, weil alles da so billig ist"
+    },
+    {
+      "start": 1811.22,
+      "end": 1815.22,
+      "text": "vor Ort, dass selbst die Leute, die zwei Dollar am Tag haben, dreimalzeiten essen können."
+    },
+    {
+      "start": 1815.82,
+      "end": 1824.58,
+      "text": "Okay, okay. Und es gibt da, es gibt kaum, man sieht kaum auch Obdachlose und so. Also auch,"
+    },
+    {
+      "start": 1824.58,
+      "end": 1833.82,
+      "text": "es gibt so billige Zimmer da, du kannst dir da teilweise in Zimmer mieten für 25 Euro im Monat."
+    },
+    {
+      "start": 1833.82,
+      "end": 1842.66,
+      "text": "Okay, wow. Also es gibt wenig Obdachlose, die Armutsquote ist nicht, also jeder kann"
+    },
+    {
+      "start": 1842.66,
+      "end": 1847.18,
+      "text": "da irgendwie essen und ein Dach über dem Kopf haben so. Das erwartet man jetzt auch nicht so"
+    },
+    {
+      "start": 1847.18,
+      "end": 1851.5,
+      "text": "unbedingt. Also ich zum Beispiel durch die USA mal gereist bin, da sah das ganz anders aus."
+    },
+    {
+      "start": 1851.5,
+      "end": 1859.82,
+      "text": "Ja, ja, klar. Ja, kennt man ja. Ja, ja. Und ja, man sieht nicht nur die USA, also jede"
+    },
+    {
+      "start": 1859.82,
+      "end": 1864.38,
+      "text": "westliche größere Stadt eigentlich, oder? Ja, jeden Fall. Teilweise auch jede westliche. Ja,"
+    },
+    {
+      "start": 1864.38,
+      "end": 1868.66,
+      "text": "brauchen wir gar nicht reden. Also während wir hier aufnehmen, ich gucke aus dem Fenster,"
+    },
+    {
+      "start": 1868.66,
+      "end": 1877.74,
+      "text": "sehe ich vier. Ja, so ungefähr. Aber weißt du, was ich meine? Ja, klar. Aber was mich am meisten"
+    },
+    {
+      "start": 1877.74,
+      "end": 1882.38,
+      "text": "auf jeden Fall beeindruckt hat, war, dass man halt von so einem Land nicht unbedingt erwartet,"
+    },
+    {
+      "start": 1882.38,
+      "end": 1888.14,
+      "text": "dass die auch technologisch fortschrittlich sind. Und da war ich wirklich total überrascht. Also"
+    },
+    {
+      "start": 1888.14,
+      "end": 1895.34,
+      "text": "wenn ich das mal mit Deutschland vergleiche, die sind besser entwickelt als wir. Das fängt"
+    },
+    {
+      "start": 1895.38,
+      "end": 1901.5,
+      "text": "beim Internet an, wo du überall 5G hast im Grunde. Das fängt, aber gut, so was kennt man ja. Das ist"
+    },
+    {
+      "start": 1901.5,
+      "end": 1906.9,
+      "text": "der Klassiker. Ja, das tut mir immer trotzdem immer weh, wenn ich's höre. Es tut mir immer"
+    },
+    {
+      "start": 1906.9,
+      "end": 1910.98,
+      "text": "trotzdem noch weh. Auch wenn es schon, es ist ja so so ein Running Meme mittlerweile schon halt,"
+    },
+    {
+      "start": 1910.98,
+      "end": 1914.58,
+      "text": "egal wo du bist, irgendwo in der Pampa, also jetzt auch irgendwo auf dem Bergen in der"
+    },
+    {
+      "start": 1914.58,
+      "end": 1919.94,
+      "text": "Schweiz oder so. Und vor zehn Jahren habe ich da mit Apple Pay gezahlt und dann fünf"
+    },
+    {
+      "start": 1919.94,
+      "end": 1923.86,
+      "text": "Jahre später gab es Apple Pay auch mal in Deutschland. Aber solche Geschichten tun trotzdem immer"
+    },
+    {
+      "start": 1923.86,
+      "end": 1930.86,
+      "text": "noch weh einfach. Ja, aber auch so generell die technologische Entwicklung da ist wirklich gut."
+    },
+    {
+      "start": 1930.86,
+      "end": 1938.7,
+      "text": "Also vor allem was zum Beispiel alle Zahlungen und Banking und so weiter angeht. Jeder Bank hat"
+    },
+    {
+      "start": 1938.7,
+      "end": 1945.14,
+      "text": "da eine supergeile Banking App, alles funktioniert mit, alles funktioniert digital, Fingerabdruck,"
+    },
+    {
+      "start": 1945.14,
+      "end": 1951.26,
+      "text": "Überweisungen und Geldabheben mit QR-Codes und und und. Da rennt keiner mehr, alles wird"
+    },
+    {
+      "start": 1951.26,
+      "end": 1958.02,
+      "text": "mit dem Handy gemacht. Die Geld senden zwischen Leuten, funktioniert super einfach. Über"
+    },
+    {
+      "start": 1958.02,
+      "end": 1965.1,
+      "text": "PayPal hoffentlich. Nee, alles, das ist halt das gute alles. Jede Bank hat da, also die"
+    },
+    {
+      "start": 1965.1,
+      "end": 1971.34,
+      "text": "nutzen da keinen wirklichen Zahlungsdienstleister wie jetzt Apple oder so, sondern jede Bank,"
+    },
+    {
+      "start": 1971.34,
+      "end": 1978.06,
+      "text": "du kannst halt, soll ich das sagen, okay, warum sendest du Geld zu einem Kumpel über"
+    },
+    {
+      "start": 1978.06,
+      "end": 1983.54,
+      "text": "PayPal? Damit es leichter ist. Genau, damit es sofort da ist, richtig. Und weil es halt kein Geld"
+    },
+    {
+      "start": 1983.54,
+      "end": 1990.78,
+      "text": "kostet. Ja. So, jetzt stell dir vor, deine Bank würde immer kostenlose Echtzeitüberweisungen mit"
+    },
+    {
+      "start": 1990.78,
+      "end": 1997.74,
+      "text": "einem ganz simplen QR-Code anbieten. Wofür bräuchtest du dann PayPal? Ja, ja, wild. Und so"
+    },
+    {
+      "start": 1997.74,
+      "end": 2001.38,
+      "text": "funktioniert das da. Du generierst einen QR-Code, du überweist Echtzeitüberweisungen,"
+    },
+    {
+      "start": 2001.38,
+      "end": 2006.58,
+      "text": "alles sofort da. Jede Bank hat das. Ich glaube, das geht hier auch, wenn beide"
+    },
+    {
+      "start": 2006.58,
+      "end": 2012.74,
+      "text": "bei der gleichen Bank sind, aber dann auch nicht mit dem QR-Code. Richtig. Und nur muss"
+    },
+    {
+      "start": 2012.74,
+      "end": 2016.94,
+      "text": "beide bei der gleichen Bank sein, ist auch ein Bullshit halt. Aber ja, krass. Das ist dann auch"
+    },
+    {
+      "start": 2016.94,
+      "end": 2022.18,
+      "text": "schon wieder schwierig, alleine, wenn du die Sparkasse, ist ja dann auch nicht gleich Sparkasse."
+    },
+    {
+      "start": 2022.18,
+      "end": 2025.9,
+      "text": "Ja, ja, genau. Da gibt es einen Dorf, dann gefühlt 4, die sich das irgendwie aufteilen,"
+    },
+    {
+      "start": 2025.9,
+      "end": 2030.5,
+      "text": "die Hut. Da geht es dann auch nicht hin und her. Ja. Und alles, weiß ich nicht,"
+    },
+    {
+      "start": 2030.5,
+      "end": 2036.98,
+      "text": "alles funktioniert so geil über Apps, auch hier Essenslieferungen und sonstige Lieferungen von"
+    },
+    {
+      "start": 2036.98,
+      "end": 2043.62,
+      "text": "irgendwelchen Online-Shops, du bestellst, das ist teilweise am selben Tag da. Alles funktioniert"
+    },
+    {
+      "start": 2043.62,
+      "end": 2049.82,
+      "text": "so einfach und so schnell und digital. Das ist so wild, ich bin in fucking Frankfurt und nicht mal"
+    },
+    {
+      "start": 2049.82,
+      "end": 2053.9,
+      "text": "ich hab hier bei Amazon's Same Day Delivery. Ich hatte das einmal, da habe ich aber in der"
+    },
+    {
+      "start": 2053.9,
+      "end": 2060.58,
+      "text": "Früh um halb sechs bestellt oder so und dann kam es am Abend bis 9. Du kannst da echt alles bestellen,"
+    },
+    {
+      "start": 2060.58,
+      "end": 2066.1,
+      "text": "das ist noch, die kommen dann mit ihrem Moped angefahren und das ist noch am selben Tag alles da"
+    },
+    {
+      "start": 2066.1,
+      "end": 2073.26,
+      "text": "und die rufen dich an und bringst dir quasi direkt in die Wohnung so ungefähr. Geht herauf."
+    },
+    {
+      "start": 2073.26,
+      "end": 2079.98,
+      "text": "Alles, das funktioniert da alles so einfach und so schnell. Es ist unglaublich. Und auch wenn"
+    },
+    {
+      "start": 2080.02,
+      "end": 2088.86,
+      "text": "ich da mal so in Privatwohnungen oder so würde man ja jetzt vielleicht auch mal so denken, die"
+    },
+    {
+      "start": 2088.86,
+      "end": 2093.54,
+      "text": "wohnen bestimmt in irgendwelchen Shopbracken teilweise, aber es ist halt gar nicht so, wenn"
+    },
+    {
+      "start": 2093.54,
+      "end": 2098.42,
+      "text": "du ein Stückchen aus der Stadt mal rausgehst, wo wirklich die Einwohner wohnen und ich nur"
+    },
+    {
+      "start": 2098.42,
+      "end": 2105.22,
+      "text": "Touristen sind, da stehen nagelneuer Häuser neu gebaut, es wird viel gebaut, es wird"
+    },
+    {
+      "start": 2105.34,
+      "end": 2111.9,
+      "text": "super modern und top aussehende Wohnungen errichtet und die Leute gehen mit Fingerabdruck"
+    },
+    {
+      "start": 2111.9,
+      "end": 2120.78,
+      "text": "durch ihre Haustür durch. Ach komm, geil. Ach das ist ja geil, okay. Also ich wusste"
+    },
+    {
+      "start": 2120.78,
+      "end": 2124.1,
+      "text": "einiges, aber so viel wusste ich tatsächlich auch noch nicht, also das finde ich auch neu."
+    },
+    {
+      "start": 2124.1,
+      "end": 2131.62,
+      "text": "Das ist wirklich ganz anders als man erwartet. Sind da wirklich technisch viel weiter"
+    },
+    {
+      "start": 2131.74,
+      "end": 2137.94,
+      "text": "entwickelt, als man sich vorstellen kann? Würdest du so weit gehen und sagen, die sind"
+    },
+    {
+      "start": 2137.94,
+      "end": 2141.46,
+      "text": "technisch weiterentwickelt oder würdest du vielleicht einfach sagen, wir sind technisch"
+    },
+    {
+      "start": 2141.46,
+      "end": 2148.82,
+      "text": "extrem unterentwickelt? Wahrscheinlich beides, ja. Also ich habe das Gefühl, das kann"
+    },
+    {
+      "start": 2148.82,
+      "end": 2153.26,
+      "text": "natürlich auch daran liegen, dass wahrscheinlich für irgendwelche technischen Fortschritte man"
+    },
+    {
+      "start": 2153.26,
+      "end": 2157.42,
+      "text": "hier wieder tausend Genehmigungen und Gesetze und was auch öffentlich braucht und da ist es"
+    },
+    {
+      "start": 2157.42,
+      "end": 2161.98,
+      "text": "halt nicht so, wenn du da auf irgendwas Bock hast, dann machst du das halt und wenn es illegal"
+    },
+    {
+      "start": 2161.98,
+      "end": 2167.58,
+      "text": "ist, dann gibst du der Polizei fünf Euro und dann passt. Korruption kann auch geil sein."
+    },
+    {
+      "start": 2167.58,
+      "end": 2179.1,
+      "text": "Ja okay. Wild. Ja, so viel schon mal zu dieser falschen Wahrnehmung, was mir nicht extrem"
+    },
+    {
+      "start": 2179.22,
+      "end": 2186.06,
+      "text": "aufgefallen ist. Ja cool, da freue ich mich auf mein Trip nächstes Jahr. Da kannst du mich auf jeden"
+    },
+    {
+      "start": 2186.06,
+      "end": 2192.54,
+      "text": "Fall da... Da muss ich. Wer dich machen müssen. Ich meine, du hast ja jetzt so viel erfahren,"
+    },
+    {
+      "start": 2192.54,
+      "end": 2197.46,
+      "text": "weißt du, du wirst noch über Auswandern, Dropmöglichkeiten oder Investments... Ja, das kann ich,"
+    },
+    {
+      "start": 2197.46,
+      "end": 2203.58,
+      "text": "das kann ich mal gerne machen. Und zwar, wie ich das vorhin halt schon gesagt habe,"
+    },
+    {
+      "start": 2203.7,
+      "end": 2208.86,
+      "text": "ich habe da jetzt so meine Kontakte, ich sag mal Kontakte, ich will jetzt nicht zu viel sagen,"
+    },
+    {
+      "start": 2208.86,
+      "end": 2215.74,
+      "text": "aber da kommt man natürlich schon so ins Denken, ob ich mir da wirklich vorstellen könnte, mal"
+    },
+    {
+      "start": 2215.74,
+      "end": 2221.42,
+      "text": "hin Auszuwandern. Ja. Und das ist halt wirklich eine Überlegung wert. Also ich weiß jetzt schon"
+    },
+    {
+      "start": 2221.42,
+      "end": 2228.06,
+      "text": "ganz genau, wenn Loris den Podcast hört, er wird sich kaputtladen. Okay. Warum was?"
+    },
+    {
+      "start": 2228.06,
+      "end": 2232.38,
+      "text": "Weil der schon am Anfang der Reise gesagt hat, nachdem ich da so geschwärmt habe und"
+    },
+    {
+      "start": 2232.38,
+      "end": 2236.78,
+      "text": "wiedergekommen bin, hat der schon gesagt, ja, wir sehen Dronix irgendwann dahinauswandern."
+    },
+    {
+      "start": 2236.78,
+      "end": 2247.86,
+      "text": "Jetzt bin ich im Podcast und sage, ja, ich könnte mir vorgestellt rausziehen. Ja, also man kann"
+    },
+    {
+      "start": 2247.86,
+      "end": 2253.54,
+      "text": "da wirklich, vor allem wenn man das Privileg hat, ein weißer Dude aus Europa zu sein,"
+    },
+    {
+      "start": 2253.54,
+      "end": 2260.22,
+      "text": "kann man da wirklich ein krasses Leben führen. Das liegt einfach daran, dass du als Europäer"
+    },
+    {
+      "start": 2260.34,
+      "end": 2266.54,
+      "text": "wirklich krasse Jobmöglichkeiten da ist. Erwartet man jetzt auch nicht. Ich weiß nicht, du hast"
+    },
+    {
+      "start": 2266.54,
+      "end": 2272.3,
+      "text": "vorhin gesagt, irgendein Kumpel von dir war da in der Sprachschule? Ja, ne Freundin, ja,"
+    },
+    {
+      "start": 2272.3,
+      "end": 2277.66,
+      "text": "die hat da Englisch unterrichtet. Genau, das ist das nämlich, was ich auch erzählen wollte."
+    },
+    {
+      "start": 2277.66,
+      "end": 2284.86,
+      "text": "Ach, geil. Und zwar sind diese Jobmöglichkeiten vor allem in Sprachschulen. Das liegt"
+    },
+    {
+      "start": 2284.86,
+      "end": 2291.94,
+      "text": "daran, dass die Bildung in der Schule eher schlecht ist, sag ich mal. Also die Schulen, die lernen"
+    },
+    {
+      "start": 2291.94,
+      "end": 2298.62,
+      "text": "da kein Englisch zum Beispiel. So was ist natürlich extrem hinderlich, vor allem für"
+    },
+    {
+      "start": 2298.62,
+      "end": 2305.02,
+      "text": "Tourismusindustrie oder wenn die irgendwo hin wollen zum Studieren und wenn man kein Englisch"
+    },
+    {
+      "start": 2305.02,
+      "end": 2311.94,
+      "text": "kann, ist halt schon scheiße. Deswegen sind eben solche Sprachschulen extrem stark"
+    },
+    {
+      "start": 2311.98,
+      "end": 2319.14,
+      "text": "nachgefragt. Und deswegen zahlen diese Sprachschulen auch gutes Geld. Und die suchen dann halt"
+    },
+    {
+      "start": 2319.14,
+      "end": 2325.26,
+      "text": "Europäer, die halt da Englisch unterrichten können zum Beispiel. Tatsächlich auch Deutsch"
+    },
+    {
+      "start": 2325.26,
+      "end": 2330.66,
+      "text": "ist am zweitstärksten nachgekommen. Ah, wirklich, okay. Es kommen echt viele, wollen hierhin"
+    },
+    {
+      "start": 2330.66,
+      "end": 2335.22,
+      "text": "kommen zum Studieren zum Beispiel und die müssen dann halt Deutsch können, auch auf,"
+    },
+    {
+      "start": 2335.54,
+      "end": 2342.42,
+      "text": "keine Ahnung, B1, C1, was auch immer es da gibt. Ja. Und ich glaube, du brauchst B2 tatsächlich,"
+    },
+    {
+      "start": 2342.42,
+      "end": 2348.18,
+      "text": "um in Deutschland. Ja, ich habe keine Ahnung. Auf jeden Fall, ich sage mal so, wenn ich,"
+    },
+    {
+      "start": 2348.18,
+      "end": 2353.5,
+      "text": "wenn ich jetzt auf der Stelle dahin auswandern würde, würde nach einer Woche ein Job haben,"
+    },
+    {
+      "start": 2353.5,
+      "end": 2357.7,
+      "text": "der gut bezahlt ist. Krass, okay. Also weil das so stark nachgefragt ist,"
+    },
+    {
+      "start": 2357.7,
+      "end": 2361.82,
+      "text": "die suchen händeringend nach Leuten, deren Muttersprache eben Deutsch oder Englisch ist"
+    },
+    {
+      "start": 2362.42,
+      "end": 2368.74,
+      "text": "und dein Job besteht dann im Grunde nur darin. Das Gute ist halt, es sind keine Kinder, die du da"
+    },
+    {
+      "start": 2368.74,
+      "end": 2374.58,
+      "text": "unterrichtest, weil ich komme zum Beispiel mit Kindern überhaupt nicht klar, ich bin kein Erziehungsbeauftragter."
+    },
+    {
+      "start": 2374.58,
+      "end": 2380.66,
+      "text": "Ja. Das sind halt alles junge Erwachsene, sage ich mal, 18 bis 21 oder irgendwie so was,"
+    },
+    {
+      "start": 2380.66,
+      "end": 2385.58,
+      "text": "die halt nach Deutschland kommen wollen zum Studieren und die können schon Grundkenntnisse,"
+    },
+    {
+      "start": 2385.58,
+      "end": 2389.26,
+      "text": "können schon ein bisschen Deutsch und dein Job würde dann darin bestehen,"
+    },
+    {
+      "start": 2389.38,
+      "end": 2395.14,
+      "text": "denen eine Konversation wirklich beizubringen. Cool. Also, dass sie wirklich sprechen können,"
+    },
+    {
+      "start": 2395.14,
+      "end": 2399.98,
+      "text": "nicht nur diese Theorie dahinter. Also, im Grunde, dein Job besteht darin,"
+    },
+    {
+      "start": 2399.98,
+      "end": 2405.58,
+      "text": "deine Muttersprache zu sprechen. Ja, dein Job besteht darin, dich mit Menschen zu"
+    },
+    {
+      "start": 2405.58,
+      "end": 2410.26,
+      "text": "unterhalten in deiner Muttersprache, in einem fremden Land, wo du wahrscheinlich auch gerne mehr von"
+    },
+    {
+      "start": 2410.26,
+      "end": 2417.16,
+      "text": "ihnen wissen würdest. Ja, ja. Geil. Das und so was ist halt eigentlich geil und wenn ich"
+    },
+    {
+      "start": 2417.16,
+      "end": 2425.92,
+      "text": "da mal, als ich da war und mir das so ein bisschen angeguckt habe, zahlen so ungefähr für den"
+    },
+    {
+      "start": 2425.92,
+      "end": 2430.28,
+      "text": "Einstieg schon 40 Millionen Dom. Ich weiß jetzt gerade nicht, außer wenn ich wie viel das ist,"
+    },
+    {
+      "start": 2430.28,
+      "end": 2434.69,
+      "text": "ich kann es mal eben nachgucken. Guckst mal nach, weil ich habe auch gar"
+    },
+    {
+      "start": 2434.69,
+      "end": 2441.09,
+      "text": "keinen Plan über den Umrechnungskurs. Ja, der ist ganz wild. Ja, das sind ungefähr 1600 Euro."
+    },
+    {
+      "start": 2441.61,
+      "end": 2454.29,
+      "text": "Oh, was? Nein. Und 1600 Euro netto, das ist krank viel. Das Durchschnittseinkommen in"
+    },
+    {
+      "start": 2454.29,
+      "end": 2461.09,
+      "text": "Vietnam ist 350 Dollar. Hör mir auf, ist das jetzt ernst? Ja. Also, das ist das fünffache"
+    },
+    {
+      "start": 2461.09,
+      "end": 2466.01,
+      "text": "oder so, das fünffache Durchschnittseinkommen. Wow. Und jetzt überleg dir mal, was du für"
+    },
+    {
+      "start": 2466.01,
+      "end": 2470.97,
+      "text": "ein Leben leben kannst, wenn du fünfmal so viel verdienst wie der Durchschnitt? Ja. Wie viel"
+    },
+    {
+      "start": 2470.97,
+      "end": 2477.45,
+      "text": "wäre das hier? Das ist ja 11-stellig. Ich will es nicht ausrechnen. Und überleg dir, was du"
+    },
+    {
+      "start": 2477.45,
+      "end": 2483.69,
+      "text": "für ein Leben leben könntest mit so einem Betrag. Das ist wirklich krass. Wow. Also,"
+    },
+    {
+      "start": 2483.69,
+      "end": 2487.85,
+      "text": "du kannst da leben wie ein König essen, wie ein König jeden Tag und das ist ja wahrscheinlich"
+    },
+    {
+      "start": 2488.81,
+      "end": 2495.65,
+      "text": "sweet meaten oder so was. Ich habe jetzt erwartet, dass man halt irgendwie durchkommt halt. Die"
+    },
+    {
+      "start": 2495.65,
+      "end": 2502.69,
+      "text": "Sprachschulen, die zahlen wirklich extrem gutes Geld. Wow. Also, fünf vietnamesische Verhältnisse."
+    },
+    {
+      "start": 2502.69,
+      "end": 2509.41,
+      "text": "Klar, jetzt ein, sechs netto in Deutschland wäre wieder was anderes. Ja, klar. Aber du, wenn ich"
+    },
+    {
+      "start": 2509.41,
+      "end": 2514.01,
+      "text": "mir die Jünger auf R-Finanzen angucke, das ist irgendwie ihr Ziel, was sie gerne mit Mitte"
+    },
+    {
+      "start": 2514.01,
+      "end": 2518.69,
+      "text": "50 erreichen wollen, dass sie irgendwann 1600 Euro im Monat zum Leben haben hier in Deutschland."
+    },
+    {
+      "start": 2518.69,
+      "end": 2526.69,
+      "text": "Zum Leben, ja. Aber halt insgesamt. Ja, ja, klar. Feier halt. Da kannst du halt wirklich so krasse,"
+    },
+    {
+      "start": 2526.69,
+      "end": 2532.21,
+      "text": "ich habe da, ich habe schon alles Mögliche gemacht. Ich habe schon nach Wohnungen da auch"
+    },
+    {
+      "start": 2532.21,
+      "end": 2539.65,
+      "text": "geguckt mit ein paar Kontakten und alles Mögliche. Also du kriegst da wirklich eine,"
+    },
+    {
+      "start": 2539.65,
+      "end": 2548.21,
+      "text": "die ich von da kenne, sage ich mal. Ich führe mich das immer um Schreibst, aber auf jeden Fall,"
+    },
+    {
+      "start": 2548.21,
+      "end": 2556.97,
+      "text": "die hat eine 90 Quadratmeter 3-Zimmer-Wohnung und zahlt dafür 250 Euro. Und das ist dann irgendwie"
+    },
+    {
+      "start": 2556.97,
+      "end": 2565.21,
+      "text": "20. Stock mit Panorama, View und Balkon und so. Aber hat sie Raufasertapete? Was ist das denn für"
+    },
+    {
+      "start": 2565.25,
+      "end": 2570.37,
+      "text": "eine Frage? Ja, aber das haben wir hier, Dronnix, weißt du? Damit können wir glänzen."
+    },
+    {
+      "start": 2570.37,
+      "end": 2580.49,
+      "text": "Oh Mann, das hört sich geil an, okay, krass. Ja, also man hat schon so, man hat schon krasse"
+    },
+    {
+      "start": 2580.49,
+      "end": 2586.49,
+      "text": "Möglichkeiten da und wenn man das alles mal so sieht, was man da mit dem Job da so leben"
+    },
+    {
+      "start": 2586.49,
+      "end": 2592.17,
+      "text": "könnte und die falsche Wahrnehmung eigentlich so generell ist, man könnte schon ein geiles Leben"
+    },
+    {
+      "start": 2592.17,
+      "end": 2599.85,
+      "text": "dafür, muss ich ganz ehrlich sagen. Ja, ich weiß, ich glaube, ich könnte sofort drei Leute anrufen,"
+    },
+    {
+      "start": 2599.85,
+      "end": 2606.53,
+      "text": "die das machen würden, wenn sie bei Plus, Minus, Null rauskommen würden. Ja, jetzt live im Podcast"
+    },
+    {
+      "start": 2606.53,
+      "end": 2610.97,
+      "text": "könnte ich diese Menschen anrufen, würde denen das Pitcheln fünf Minuten und die würden sagen,"
+    },
+    {
+      "start": 2610.97,
+      "end": 2616.45,
+      "text": "okay, lass morgen fliegen und lass einen Vizaworn machen. Ja, mittlerweile kann man sogar"
+    },
+    {
+      "start": 2616.45,
+      "end": 2622.93,
+      "text": "45 Tage ohne Vizum. Ach, was? Haben sie das hinsichtlich verlängert? Ja, wegen mir wahrscheinlich nicht,"
+    },
+    {
+      "start": 2622.93,
+      "end": 2629.33,
+      "text": "aber ich schätze, das war damals, glaube ich, immer noch so eine Covid-Sonderregelung. Ah, okay,"
+    },
+    {
+      "start": 2629.33,
+      "end": 2634.89,
+      "text": "okay, und die hatte ich dann erwischt, dann okay. Genau, ja. Du wolltest noch was über"
+    },
+    {
+      "start": 2634.89,
+      "end": 2639.01,
+      "text": "Investments in Vietnam sagen, ich sehe das richtig. Ja, ganz kurz, ja gerne, auch gerne. Dass ich mal"
+    },
+    {
+      "start": 2639.01,
+      "end": 2647.25,
+      "text": "im Investment-Podcast vielleicht auch mal irgendwas zu Investments sage und nicht nur über irgendwelche"
+    },
+    {
+      "start": 2647.25,
+      "end": 2656.17,
+      "text": "Geschichten von mir laber, man kann natürlich auch in Vietnam investieren, so ist es nicht. Vietnam"
+    },
+    {
+      "start": 2656.17,
+      "end": 2661.97,
+      "text": "braucht Geld, die Leute, also das Land braucht Kohle, die entwickeln sich schnell, da wird"
+    },
+    {
+      "start": 2661.97,
+      "end": 2668.57,
+      "text": "viel gebaut, da passiert viel, ja, die entwickeln sich und da muss Geld hinfließen. Es fehlt"
+    },
+    {
+      "start": 2668.61,
+      "end": 2678.65,
+      "text": "einfach an Geld. Das Problem ist, dass die Chinesen da halt sehr viel übernehmen, sage ich mal, sehr"
+    },
+    {
+      "start": 2678.65,
+      "end": 2684.69,
+      "text": "viel bauen und das ist halt diese Klassische, kennt man ja, dass die Chinesen dann viel zu viel"
+    },
+    {
+      "start": 2684.69,
+      "end": 2690.73,
+      "text": "bauen und am Ende alles wieder abreißen und das passiert da halt leider auch und dann sollte"
+    },
+    {
+      "start": 2690.73,
+      "end": 2697.97,
+      "text": "man eher irgendwelche Unternehmen da unterstützen, die halt vietnamesische und nicht umgekehrt."
+    },
+    {
+      "start": 2697.97,
+      "end": 2705.53,
+      "text": "Ja, ja, verstehe. Es gibt da ein paar Investments auf jeden Fall, glaubt eins der bekanntesten dürfte"
+    },
+    {
+      "start": 2705.53,
+      "end": 2713.89,
+      "text": "wahrscheinlich die Bin Group sein, glaubt die kann man an der New York Stock Exchange kaufen,"
+    },
+    {
+      "start": 2713.89,
+      "end": 2719.81,
+      "text": "wahrscheinlich nicht bei unseren Billig-Grocon, aber das ist so im Grunde das Unternehmen, was da"
+    },
+    {
+      "start": 2719.81,
+      "end": 2725.53,
+      "text": "praktisch alles besitzt, also die besitzen halt Wohnhäuser, die besitzen Hotels, die besitzen"
+    },
+    {
+      "start": 2725.57,
+      "end": 2734.01,
+      "text": "Restaurants, Freizeit-Parks, es ist halt viel Real Estate und die machen da echt alles, also das ist"
+    },
+    {
+      "start": 2734.01,
+      "end": 2738.85,
+      "text": "auch ein riesiges Unternehmen, ich weiß gar nicht, was das wert sind, aber das wäre so zum Beispiel"
+    },
+    {
+      "start": 2738.85,
+      "end": 2742.97,
+      "text": "Investment. Ich habe da natürlich jetzt noch nicht reingeguckt, das kann mal gerne jemand anders machen"
+    },
+    {
+      "start": 2742.97,
+      "end": 2748.37,
+      "text": "und sich die Fundamentals angucken. Ja, gerne, macht das mal, wenn ihr das hört. Ja, wenn da"
+    },
+    {
+      "start": 2748.37,
+      "end": 2755.2,
+      "text": "irgendjemand Bock drauf hat, kann das ja mal gerne machen. Ich schätze, ich wusste nicht,"
+    },
+    {
+      "start": 2755.2,
+      "end": 2761.64,
+      "text": "wie das da an Wert sinken sollte, was die da alles besitzen, das wird doch mit der Zeit eher alles"
+    },
+    {
+      "start": 2761.64,
+      "end": 2769.0,
+      "text": "mehr wert, wenn die sich so schnell entwickeln da alles. Ja, größten Vorteil halt einfach,"
+    },
+    {
+      "start": 2769.0,
+      "end": 2775.64,
+      "text": "wenn es dem Land gut geht, geht es doch den gut an. Ja, auf jeden Fall. Und die zweite"
+    },
+    {
+      "start": 2775.64,
+      "end": 2781.2,
+      "text": "Möglichkeit wäre eben, kennen bestimmt einige aus dem Sub, kennst du vielleicht auch die"
+    },
+    {
+      "start": 2781.2,
+      "end": 2788.32,
+      "text": "Aktie C, C-Limited. Ja. Ja, bestimmt auch schon mal gehört, läuft im Moment absolut katastrophal,"
+    },
+    {
+      "start": 2788.32,
+      "end": 2796.6,
+      "text": "ist irgendwie bei den letzten earnings 40 Prozent abgestürzt oder so. Okay, wow. Ja, muss man mal"
+    },
+    {
+      "start": 2796.6,
+      "end": 2803.36,
+      "text": "gucken, wann das ein gutes Investment sein könnte, weil C-Limited betreibt ja Shopee. Hast du das"
+    },
+    {
+      "start": 2803.36,
+      "end": 2810.72,
+      "text": "schon mal gehört? Nein. Shopee, das ist im Grunde des Amazon von da. Ah, okay, okay,"
+    },
+    {
+      "start": 2810.72,
+      "end": 2816.16,
+      "text": "also er hat mich auch gewundert, aber in Vietnam gibt es kein Amazon. Ah, auch interessant, okay."
+    },
+    {
+      "start": 2816.16,
+      "end": 2821.76,
+      "text": "Also alles, was wir hier bei Amazon bestellen, machen die da über Shopee und noch viel mehr. Also"
+    },
+    {
+      "start": 2821.76,
+      "end": 2829.56,
+      "text": "Shopee ist nicht nur Shoppen, das ist Lebensmittel, Kleidung, Elektronik, das ist Essenslieferung,"
+    },
+    {
+      "start": 2829.56,
+      "end": 2834.2,
+      "text": "das ist alles. Also die machen wirklich absolut alles. Okay krass, also so eine App für"
+    },
+    {
+      "start": 2834.2,
+      "end": 2841.48,
+      "text": "allesmäßig oder wie? Ja, und wirklich von absolut jedem letzten benutzt wahrscheinlich noch der Köter"
+    },
+    {
+      "start": 2841.48,
+      "end": 2850.12,
+      "text": "auf der Straße. Jeder, jeder, absolut jeder nutzt Shopee da. Krass, okay. Bin ich ziemlich interessant,"
+    },
+    {
+      "start": 2850.12,
+      "end": 2856.12,
+      "text": "ich bin jetzt da auch nicht so in den Fundamentals drin, ob das irgendwie ein gutes Investment ist,"
+    },
+    {
+      "start": 2856.12,
+      "end": 2861.08,
+      "text": "aber viele Menschen, das da nutzen, ist der Wahnsinn. Ist das sowas dann wie WeChat in"
+    },
+    {
+      "start": 2861.08,
+      "end": 2867.04,
+      "text": "China. WeChat, was ist das? Ach so, okay, das ist auch so eine App für alles irgendwie, da kannst du,"
+    },
+    {
+      "start": 2867.04,
+      "end": 2871.16,
+      "text": "also ich hatte, ich hatte Kommilitonen aus China, die haben darüber ihr Visum beantragt und so,"
+    },
+    {
+      "start": 2871.16,
+      "end": 2875.96,
+      "text": "das ist auch so eine App. Also es ist auch so eine App, da kannst du irgendwie Hotels drüber buchen,"
+    },
+    {
+      "start": 2875.96,
+      "end": 2884.76,
+      "text": "Fetten, Geld senden, Visas beantragen, Flüge buchen, alles in einer App. Ja, genau so ähnlich ist"
+    },
+    {
+      "start": 2884.76,
+      "end": 2891.24,
+      "text": "es auch. Ich glaube jetzt nicht ganz so krass mit Visum und Flüge buchen, aber halt alles, da kann man"
+    },
+    {
+      "start": 2891.24,
+      "end": 2897.88,
+      "text": "wirklich extrem viel machen und die App ist auch, die macht einfach süchtig, dann wendet man,"
+    },
+    {
+      "start": 2897.88,
+      "end": 2902.84,
+      "text": "weiß ich nicht, 10 Coupons an und kriegt dann noch, alles ist so Gamification, kennen wir ja. Ach ja,"
+    },
+    {
+      "start": 2902.84,
+      "end": 2909.08,
+      "text": "ja, so wie immer auf Aliexpress halt, die man sieht. Ja, ja, und nutzt wirklich jeder"
+    },
+    {
+      "start": 2909.08,
+      "end": 2915.24,
+      "text": "Vollforsten da, alles. Okay, ja, müsste man mal gucken, wann das ein gutes Investment sein können,"
+    },
+    {
+      "start": 2915.24,
+      "end": 2922.76,
+      "text": "die Konkurrenz ist eigentlich auch nur hier von Alibaba, dieses Lasada oder so, wie das heißt. Okay."
+    },
+    {
+      "start": 2922.76,
+      "end": 2928.04,
+      "text": "Die haben da auch so ein Konkurrent, na, ist ein bisschen kleiner, Alibaba ist eben chinesisch."
+    },
+    {
+      "start": 2928.04,
+      "end": 2937.3,
+      "text": "Okay, ja, interessant. Jetzt hatten wir sogar noch einen Finanzmarktbezug hier,"
+    },
+    {
+      "start": 2937.38,
+      "end": 2944.02,
+      "text": "was ist denn los? Wir machen ja alles heute. Wir machen Fortschritte. Fortschritte, das musst du"
+    },
+    {
+      "start": 2944.02,
+      "end": 2950.5,
+      "text": "entscheiden. Im Investment Podcast geht es auch mal um Investments. Ja, traurigerweise, wollen wir"
+    },
+    {
+      "start": 2950.5,
+      "end": 2956.1,
+      "text": "direkt leider zur vorletzten Frage kommen, wo es um, wo es um deine aktuellen Investments geht"
+    },
+    {
+      "start": 2956.1,
+      "end": 2960.26,
+      "text": "und vielleicht ein kleines Update, was du geben willst. Ja, das können wir gerne machen."
+    },
+    {
+      "start": 2960.98,
+      "end": 2970.66,
+      "text": "Ja, was, was habe ich so? Ich muss leider ehrlich gestehen, dass ich mein Depot in den letzten"
+    },
+    {
+      "start": 2970.66,
+      "end": 2980.54,
+      "text": "Monaten, sag ich mal, ein bisschen so, ich halte fast gar keine Hebel oder Derivate mehr. Ich habe"
+    },
+    {
+      "start": 2980.54,
+      "end": 2987.5,
+      "text": "nur noch Aktienpositionen, die ich gefühlt ewig halten kann, wo ich nicht ständig hingucken muss,"
+    },
+    {
+      "start": 2987.62,
+      "end": 2993.78,
+      "text": "ja, weil ich im Moment auch nicht mehr so wirklich das komme. Trade mal, wenn ich ein bisschen Zeit"
+    },
+    {
+      "start": 2993.78,
+      "end": 2997.78,
+      "text": "habe gerade, dann kaufe ich mal das ein oder andere, mach mal hier ein Trade und da ein Trade,"
+    },
+    {
+      "start": 2997.78,
+      "end": 3004.3,
+      "text": "geht meistens immer schief, aber das hält man ja. Okay. Und sonst habe ich halt alles,"
+    },
+    {
+      "start": 3004.3,
+      "end": 3010.34,
+      "text": "ich hab so zwölf, 13 Aktienpositionen, die ich einfach halten kann, ohne groß hinzugucken."
+    },
+    {
+      "start": 3010.34,
+      "end": 3018.46,
+      "text": "Ja, das sind so meine. Was sind das denn für Positionen oder? Ich sag mal, ich habe eine gute"
+    },
+    {
+      "start": 3018.46,
+      "end": 3025.14,
+      "text": "Mischung aus ein paar defensiven Werten, ich habe, oh Gott, soll ich das jetzt wirklich nennen,"
+    },
+    {
+      "start": 3025.14,
+      "end": 3030.38,
+      "text": "nachher gründ ich wieder irgendeine Bande. Wenn nicht, wenn du Angst vor Bandumbildung hast,"
+    },
+    {
+      "start": 3030.38,
+      "end": 3034.94,
+      "text": "dann... Nee, komm, ist doch scheißegal, da ist eh nicht viel Geld drin. Aber ich habe zum"
+    },
+    {
+      "start": 3034.94,
+      "end": 3041.74,
+      "text": "Beispiel wieder Ritter, ich halte auch Crocs, ich halte noch ein paar defensive Werte wie CVS,"
+    },
+    {
+      "start": 3041.74,
+      "end": 3049.82,
+      "text": "die jetzt auch letztens natürlich abgeklagt sind. Ich halte City Group, alles so ein bisschen,"
+    },
+    {
+      "start": 3049.82,
+      "end": 3057.18,
+      "text": "sie sind so ein bisschen lahm und defensiv. Und dann den Rest, den Großteil meines Depots,"
+    },
+    {
+      "start": 3057.18,
+      "end": 3062.06,
+      "text": "man kennt mich, ist immer noch ein Halbleiter, das ist immer noch die mehr als die Hälfte meines"
+    },
+    {
+      "start": 3062.82,
+      "end": 3074.28,
+      "text": "Depots. Da halte ich ein paar Werte, zum Beispiel die beiden Maschinenbauer, Applied Materials, KLA, das sind"
+    },
+    {
+      "start": 3074.28,
+      "end": 3085.2,
+      "text": "die beiden TSMC. Und dann natürlich, ich halte immer noch Micron Technology, die sich wundern,"
+    },
+    {
+      "start": 3085.2,
+      "end": 3091.88,
+      "text": "ja, ich halte das Ding immer noch bewegte ich absolut gar nicht. Und natürlich größte"
+    },
+    {
+      "start": 3091.88,
+      "end": 3098.12,
+      "text": "Position nach wie vor AMD. Größte Position auch immer, ja? Ja. Aber hat sich nicht viel geändert"
+    },
+    {
+      "start": 3098.12,
+      "end": 3102.2,
+      "text": "vom ersten Depot? Nee, tatsächlich nicht viel geändert, der Großteil ist immer noch Halbleiter."
+    },
+    {
+      "start": 3102.2,
+      "end": 3107.16,
+      "text": "Und es ist halt auch immer noch dieselbe, dementsprechend kann man sich vorstellen,"
+    },
+    {
+      "start": 3107.16,
+      "end": 3112.08,
+      "text": "mein Depot hat ganz gut performt. Während die Halbleiter sind alle hochgeballert bis zum"
+    },
+    {
+      "start": 3112.08,
+      "end": 3119.0,
+      "text": "Geht nicht mehr, die haben alles ausperformiert, was man sich auch im Nasteck, die sind so krank"
+    },
+    {
+      "start": 3119.04,
+      "end": 3123.52,
+      "text": "abgegangen, also mein Depot dementsprechend auch. Deswegen war es bis jetzt keine dumme"
+    },
+    {
+      "start": 3123.52,
+      "end": 3127.76,
+      "text": "Entscheidung so viel in Halbleiter drin zu haben und ich vermute, das wird sich auch nicht ändern."
+    },
+    {
+      "start": 3127.76,
+      "end": 3135.2,
+      "text": "Weil jetzt mal ganz im Ernst langfristig glaubt wirklich irgendwer daran, dass wir weniger"
+    },
+    {
+      "start": 3135.2,
+      "end": 3141.12,
+      "text": "Halbleiter brauchen. Ich glaube nicht. Also das ist wirklich so, das ist im Grunde schon"
+    },
+    {
+      "start": 3141.12,
+      "end": 3158.98,
+      "text": "der Investment Case an sich. Das kann ja wirklich nur hochgehen. Das Problem ist halt nur,"
+    },
+    {
+      "start": 3158.98,
+      "end": 3164.98,
+      "text": "wenn man jetzt die kaufen wollen würde, dass die Bewertungen eben doch recht sind. Das muss man"
+    },
+    {
+      "start": 3164.98,
+      "end": 3170.66,
+      "text": "ganz ehrlich sagen, die Bewertung von den Halbleiter sind im Moment echt bis zum Anschlag. Kann man"
+    },
+    {
+      "start": 3170.66,
+      "end": 3176.58,
+      "text": "sich auch historisch angucken. Ist halt nur Scheiße, weil man nicht weiß, wie sich diese"
+    },
+    {
+      "start": 3176.58,
+      "end": 3181.22,
+      "text": "Bewertung wieder korrigieren. Weil die Bewertung können sich entweder nach unten korrigieren,"
+    },
+    {
+      "start": 3181.22,
+      "end": 3186.94,
+      "text": "wie man jetzt zum Beispiel bei AMD im Moment sieht, ja Aktie fällt, Bewertung sinkt, ganz logisch."
+    },
+    {
+      "start": 3186.94,
+      "end": 3192.06,
+      "text": "Oder die können sich aber auch durch die Earnings korrigieren, wie man zum Beispiel bei"
+    },
+    {
+      "start": 3192.06,
+      "end": 3196.46,
+      "text": "Nvidia gerade sieht. Die Aktie hat sich verdreifacht, aber die Bewertung ist"
+    },
+    {
+      "start": 3196.78,
+      "end": 3203.42,
+      "text": "ungefähr gleich geblieben sogar. Sie können sich aber auch seitwärts korrigieren, wie man das"
+    },
+    {
+      "start": 3203.42,
+      "end": 3210.66,
+      "text": "zum Beispiel bei KLA sieht im Moment. Die Aktie ist 50 Prozent höher als vor einem halben Jahr oder so"
+    },
+    {
+      "start": 3210.66,
+      "end": 3216.66,
+      "text": "und läuft nur seitwärts, aber die Bewertung bleibt immer gleich, wo die so viel höher steht"
+    },
+    {
+      "start": 3216.66,
+      "end": 3222.1,
+      "text": "als vorher. Und dann läuft die einfach eine Zeit lang seitwärts bis die Earnings nachziehen."
+    },
+    {
+      "start": 3222.94,
+      "end": 3227.06,
+      "text": "Und das muss halt nicht heißen, dass man dann eine gute Chance kriegt, um wieder reinzukommen."
+    },
+    {
+      "start": 3227.06,
+      "end": 3233.98,
+      "text": "Das ist halt die Kacke, wenn man nicht drin ist. Ich bin also froh, das alles zu halten und ich"
+    },
+    {
+      "start": 3233.98,
+      "end": 3240.42,
+      "text": "werde da auch nicht rausgehen und das wird mich langfristig gleich machen. Hoffentlich."
+    },
+    {
+      "start": 3240.42,
+      "end": 3247.1,
+      "text": "Ist doch geil, schnell mal vor, wirf bisschen was ab, du machst nebenbei noch irgendwie so ein"
+    },
+    {
+      "start": 3247.1,
+      "end": 3254.02,
+      "text": "Sprachlehrer im Vietnam. Leben kann auch geil sein. Ja, das wäre ja Hammer. Am geilsten"
+    },
+    {
+      "start": 3254.02,
+      "end": 3261.3,
+      "text": "wäre natürlich irgendwann in Vietnam von, ich habe auch schon alles Mögliche ausgerechnet,"
+    },
+    {
+      "start": 3261.3,
+      "end": 3267.14,
+      "text": "wieviel Ausschüttung man haben müsste, um da zu leben. Das ist natürlich bedeutend weniger"
+    },
+    {
+      "start": 3267.14,
+      "end": 3273.1,
+      "text": "als hier. Das glaube ich. Du bräuchtest einen gewissen Betrag, den irgendwie in irgendeiner"
+    },
+    {
+      "start": 3273.1,
+      "end": 3279.66,
+      "text": "Dividende anzulegen und dann von Ausschüttungen zu leben. Ja, genau. Du brauchst halt viel,"
+    },
+    {
+      "start": 3279.66,
+      "end": 3285.86,
+      "text": "viel weniger als hier. Ja, ihr brauchst wahrscheinlich ein paar Millionen oder so damit. Ja, gar nicht."
+    },
+    {
+      "start": 3285.86,
+      "end": 3289.42,
+      "text": "Können wir mal in die Feierbewegung rüber gucken, weil er das nützen kann. Kannst du mal ein Post"
+    },
+    {
+      "start": 3289.42,
+      "end": 3293.66,
+      "text": "machen, warum nicht einfach im Vietnam leben mit Feier? Ist echt so, ja, man braucht viel"
+    },
+    {
+      "start": 3293.66,
+      "end": 3302.22,
+      "text": "weniger Kohle und kann von Ausschüttungen leben. Das wäre natürlich... Ja, klar."
+    },
+    {
+      "start": 3302.82,
+      "end": 3307.74,
+      "text": "Ich bin mal gespannt, wie es ausgeht. Das heißt, du bist zurzeit eher defensiv unterwegs und"
+    },
+    {
+      "start": 3307.74,
+      "end": 3314.26,
+      "text": "machst keine wilden Sprünge mehr. Wobei, du hast damals schon im Podcast gesagt, dass du davon"
+    },
+    {
+      "start": 3314.26,
+      "end": 3319.26,
+      "text": "abgräst, immer den höchsten Hebel zu nehmen. Ja, klar. Und ich muss auch ehrlich sagen,"
+    },
+    {
+      "start": 3319.26,
+      "end": 3326.26,
+      "text": "jetzt mal wirklich Props raus, dass teilweise immer noch im Gedächtnis gebietet, nachdem ich"
+    },
+    {
+      "start": 3326.3,
+      "end": 3333.34,
+      "text": "das in dem Podcast so alles gesagt habe. Danach haben sich total viele bei mir gemeldet"
+    },
+    {
+      "start": 3333.34,
+      "end": 3339.06,
+      "text": "sogar und meinten, es klingt so selbstverständlich, wenn man das sagt, mit Hebel und Kapital. Ja,"
+    },
+    {
+      "start": 3339.06,
+      "end": 3344.78,
+      "text": "das man lieber den Hebel verkleinern soll und Kapital höher und man erreicht dasselbe. Das"
+    },
+    {
+      "start": 3344.78,
+      "end": 3348.66,
+      "text": "haben sich wirklich so viele Leute damals bei mir gemeldet und meinten, ey, danke, ich"
+    },
+    {
+      "start": 3348.66,
+      "end": 3354.14,
+      "text": "werde viel weniger ausgeklopft jetzt. Das hat total Sinn ergeben. Warum soll ich jetzt so"
+    },
+    {
+      "start": 3354.18,
+      "end": 3358.3,
+      "text": "hohe Hebel benutzen, wenn ich einfach mehr Geld einsetzen kann und, und, und. Wenn man es hat,"
+    },
+    {
+      "start": 3358.3,
+      "end": 3364.14,
+      "text": "ihr habt, bevor es halt ja und wenn man wirklich, wenn man das Kapital hat, man kann auch nur mit"
+    },
+    {
+      "start": 3364.14,
+      "end": 3368.78,
+      "text": "Aktien handeln tatsächlich. Ja, das geht auch. Man braucht nicht unbedingt einen Hebel. Es ist"
+    },
+    {
+      "start": 3368.78,
+      "end": 3373.74,
+      "text": "erlaubt, ja. Es geht auch. Man muss halt wirklich nur mehr Geld einsetzen. Das ist das."
+    },
+    {
+      "start": 3373.74,
+      "end": 3378.78,
+      "text": "Und ich schätze, das machen mittlerweile auch viele im Daily, die dann irgendwie auf"
+    },
+    {
+      "start": 3378.78,
+      "end": 3386.46,
+      "text": "Margin handeln bei IBKR und handeln da nur mit Aktien. Wenn, wenn halt die Margin billiger ist"
+    },
+    {
+      "start": 3386.46,
+      "end": 3392.1,
+      "text": "als der Spread und die Kosten von dem Hebel, dann lohnt sich das halt. Ja, und du bist halt einfach"
+    },
+    {
+      "start": 3392.1,
+      "end": 3398.46,
+      "text": "sicherer unterwegs trotzdem noch. Richtig. Ja, klar. Das ist du. Es ist sehr, sehr häufig so,"
+    },
+    {
+      "start": 3398.46,
+      "end": 3404.58,
+      "text": "dass die Tipps, die halt sehr einfach sind, meistens auch einfach die Geisten sind. Also"
+    },
+    {
+      "start": 3404.62,
+      "end": 3409.26,
+      "text": "man muss halt nicht irgendwelche hochkomplexen Analysen fahren oder irgendwie sowas. Und"
+    },
+    {
+      "start": 3409.26,
+      "end": 3413.14,
+      "text": "manchmal ist es halt einfach, hey, irgendwie, wenn du das Geld hast, ja, dann machen die mal"
+    },
+    {
+      "start": 3413.14,
+      "end": 3416.94,
+      "text": "einen kleineren Hebel und gehen mit mehr Geld rein. Und du hast trotzdem was Besseres, wenn"
+    },
+    {
+      "start": 3416.94,
+      "end": 3422.02,
+      "text": "du in deiner Wette halt so sicher bist. Du hast erstens ein niedriges Risiko und wahrscheinlich"
+    },
+    {
+      "start": 3422.02,
+      "end": 3429.06,
+      "text": "den gleichen Return. Also von daher war ein geiler Tipp. Ja, wichtig. Also mein Depot sieht"
+    },
+    {
+      "start": 3429.06,
+      "end": 3433.1,
+      "text": "dementsprechend aus, sind alles nur Aktien. Und es ist halt so ein bisschen Hälfte,"
+    },
+    {
+      "start": 3434.1,
+      "end": 3438.66,
+      "text": "Hälfte Halbleiter, die natürlich ein bisschen mehr Risiko und mehr Volatilität sind. Und die"
+    },
+    {
+      "start": 3438.66,
+      "end": 3444.58,
+      "text": "andere Hälfte ist ein bisschen teilweise defensiv und ein ganz kleiner Teil,"
+    },
+    {
+      "start": 3444.58,
+      "end": 3451.1,
+      "text": "vielleicht so 10, 15 Prozent vom Deport ist auch irgendwelche spekulativen. Oh, willst du"
+    },
+    {
+      "start": 3451.1,
+      "end": 3454.78,
+      "text": "darüber sprechen oder lieber nicht? Ach, du liebe Zeit. Ja, einige Kenntnis"
+    },
+    {
+      "start": 3454.78,
+      "end": 3460.46,
+      "text": "wahrscheinlich noch. Ich halte auch immer noch GoPro. Okay, okay. Steht auch nur noch"
+    },
+    {
+      "start": 3461.06,
+      "end": 3467.02,
+      "text": "minus 65 Prozent. Gab es nicht auch eine Geschichte im Vietnam dazu? Oh Gott, stimmt."
+    },
+    {
+      "start": 3469.02,
+      "end": 3474.26,
+      "text": "Soll ich es kurz erzählen? Erzähl das kurz, ist gut. Das ist aber wirklich stimmt. Das"
+    },
+    {
+      "start": 3474.26,
+      "end": 3480.82,
+      "text": "habe ich ja voll vergessen. Ist mir auch gerade das gekommen? Ja, ne, als ich dann, als ich in"
+    },
+    {
+      "start": 3480.82,
+      "end": 3487.26,
+      "text": "Vietnam drin war, endlich, als ich angekommen bin, also wirklich, da hatte ich noch nicht diesen"
+    },
+    {
+      "start": 3487.26,
+      "end": 3493.74,
+      "text": "Visa Run, alles davor, wo ich gerade gelandet bin. Ich hatte mir für die Reise extra eine"
+    },
+    {
+      "start": 3493.74,
+      "end": 3500.42,
+      "text": "Nagel neue GoPro gekauft. Und ich habe mir die nicht gekauft, sondern ich weiß nicht, ob das"
+    },
+    {
+      "start": 3500.42,
+      "end": 3504.82,
+      "text": "jemand kennt, aber es gibt so eine Seite, die heißt Grover, da kann man sich so technisches"
+    },
+    {
+      "start": 3504.82,
+      "end": 3510.74,
+      "text": "Equipment nieten. Ja, ja. Und weil ich dachte mir so, ich brauche die Kamera sowieso nur für"
+    },
+    {
+      "start": 3510.74,
+      "end": 3514.94,
+      "text": "die Reise. Ich miete mir die für einen Monat, zahle irgendwie 50 Euro, bevor ich"
+    },
+    {
+      "start": 3514.98,
+      "end": 3521.1,
+      "text": "hier für 600 Euro eine Kamera kaufe. Klar. Da habe ich mir die Kamera gemietet, bin dann halt"
+    },
+    {
+      "start": 3521.1,
+      "end": 3525.26,
+      "text": "gelandet und habe auch schon auf dem Hinweg angefangen, so ein bisschen das Zeug, ein bisschen zu"
+    },
+    {
+      "start": 3525.26,
+      "end": 3531.66,
+      "text": "filmen. Ja, ich bin dann, bin dann vom Flughafen mit dem Bus in die Stadt gefahren und habe so ein"
+    },
+    {
+      "start": 3531.66,
+      "end": 3537.9,
+      "text": "bisschen die Busfahrt gefilmt, wo ich so überall lang gefahren bin. Und ich steig aus dem Bus"
+    },
+    {
+      "start": 3537.9,
+      "end": 3544.06,
+      "text": "aus mit meinem ganzen Zeug, als ich halt angekommen bin und fünf Minuten, nachdem ich"
+    },
+    {
+      "start": 3544.18,
+      "end": 3551.98,
+      "text": "draußen war und gelaufen bin, realisiere ich, fuck, wo ist die GoPro? Shit. Und ich mein Herz"
+    },
+    {
+      "start": 3551.98,
+      "end": 3558.14,
+      "text": "wieder mir in die Hose gerutscht, scheiße. Ich habe die Kamera im fucking Bus liegen lassen,"
+    },
+    {
+      "start": 3558.14,
+      "end": 3562.82,
+      "text": "noch nicht mal zwei Stunden, nachdem ich in Vietnam war. Ich hatte mir die Kamera vor"
+    },
+    {
+      "start": 3562.82,
+      "end": 3566.98,
+      "text": "einem Monat Reise gekauft und zwei Stunden, nachdem ich da war, lass ich die Bus liegen."
+    },
+    {
+      "start": 3566.98,
+      "end": 3572.58,
+      "text": "Ey, ich war so abgefuckt und ich wusste halt auch nicht, was ich machen soll. Ich"
+    },
+    {
+      "start": 3572.58,
+      "end": 3577.38,
+      "text": "habe alles versucht. Ich habe versucht, das Busunternehmen anzurufen. Ich habe versucht,"
+    },
+    {
+      "start": 3577.38,
+      "end": 3582.94,
+      "text": "meine Airline anzurufen, ob der Bus irgendwie von denen war. Ich habe versucht bis zur Enthaltestelle"
+    },
+    {
+      "start": 3582.94,
+      "end": 3589.38,
+      "text": "zu kommen und den Bus zu finden und alles, hat alles nicht geklappt natürlich. Ich dachte mir"
+    },
+    {
+      "start": 3589.38,
+      "end": 3595.34,
+      "text": "auch ganz ehrlich, wenn da irgendein Busfahrer, der 300 Dollar im Monat verdient, der findet da eine"
+    },
+    {
+      "start": 3595.34,
+      "end": 3604.06,
+      "text": "600 Dollar Kamera. Also was denkst du, was der macht damit? Stellt mal vor, genau. Stellt"
+    },
+    {
+      "start": 3604.06,
+      "end": 3610.58,
+      "text": "mir vor, du finanziert ein doppeltes Monatseinkommen auf der Straße. Da kann gerne mal jemand bei dir"
+    },
+    {
+      "start": 3610.58,
+      "end": 3615.7,
+      "text": "anrufen und sagen, sorry, hast du mein Ding gegeben. Ist eine ethische Frage. Weiß ich nicht. Aber"
+    },
+    {
+      "start": 3615.7,
+      "end": 3620.46,
+      "text": "es wäre schwer, glaube ich. Wenn du sehr wenig verdienst, sowieso als Busfahrer,"
+    },
+    {
+      "start": 3620.46,
+      "end": 3624.22,
+      "text": "wahrscheinlich denkst du dir schon, okay, ich sag mal so, der Tourist, der jetzt hier ist"
+    },
+    {
+      "start": 3624.22,
+      "end": 3628.42,
+      "text": "und der sich diese Kamera leisten kann. Der kann sowieso nichts machen. Der ist bald wieder weg,"
+    },
+    {
+      "start": 3628.42,
+      "end": 3634.06,
+      "text": "der hat einfach verkackt. Ja, und dann war die Kamera natürlich weg. Ich habe mir den Urlaub"
+    },
+    {
+      "start": 3634.06,
+      "end": 3637.9,
+      "text": "davon zwar nicht versauen lassen. Ich habe gedacht, komm, nachdem ich es dann akzeptiert hatte,"
+    },
+    {
+      "start": 3637.9,
+      "end": 3644.7,
+      "text": "habe ich gesagt, komm, nicht mehr drüber nachdenken, mach das Beste draus und gut ist. Du"
+    },
+    {
+      "start": 3644.7,
+      "end": 3650.94,
+      "text": "kannst es eh nicht mehr ändern. Und ja, ich hatte dann Gott sei Dank hinterher ein"
+    },
+    {
+      "start": 3650.98,
+      "end": 3658.3,
+      "text": "bisschen das Glück, weil die Kamera gemietet war, war es ja nicht meine. Das heißt,"
+    },
+    {
+      "start": 3658.3,
+      "end": 3664.9,
+      "text": "die Haftpflichtung ist sicher. Ach, geil. Die hat dann mit 250 Euro Selbstbeteiligung,"
+    },
+    {
+      "start": 3664.9,
+      "end": 3670.18,
+      "text": "oder so hat die das bezahlt. Ich musste halt die ganze Kamera von dieser Vermietungsfirma,"
+    },
+    {
+      "start": 3670.18,
+      "end": 3677.38,
+      "text": "ich musste die ganze Kamera kaufen, für 600 Euro. Das war das halt. Ja, nervig,"
+    },
+    {
+      "start": 3677.38,
+      "end": 3685.54,
+      "text": "aber jetzt, nachher, dann kann man drüber nachdenken. Was da alles schief gegangen ist und dann"
+    },
+    {
+      "start": 3685.54,
+      "end": 3690.34,
+      "text": "hat man halt trotzdem noch den Geil. Das ist doch das Beste dran. Und du hast, du hast auf"
+    },
+    {
+      "start": 3690.34,
+      "end": 3693.58,
+      "text": "jeden Fall was zu erzählen. Also, wir hätten eigentlich jetzt nur darüber sprechen können. Ich"
+    },
+    {
+      "start": 3693.58,
+      "end": 3697.78,
+      "text": "merke die ganze Zeit noch, wir haben noch eine letzte Frage. Ja, eine Frage haben wir noch."
+    },
+    {
+      "start": 3697.78,
+      "end": 3703.38,
+      "text": "Wollen wir darauf noch zu sprechen kommen, kurz oder auch lang? Auf jeden Fall. Ich glaube,"
+    },
+    {
+      "start": 3703.38,
+      "end": 3710.14,
+      "text": "dass es, das passt vielleicht nicht ganz in die vorherigen Sachen rein, aber es geht um die"
+    },
+    {
+      "start": 3710.14,
+      "end": 3714.26,
+      "text": "Arbeit in einer Zentralbank. Und ich weiß nicht, wie viel du erzählen darfst, wie viel du erzählen"
+    },
+    {
+      "start": 3714.26,
+      "end": 3719.38,
+      "text": "willst. Ja, ich muss halt ein bisschen aufpassen, was ich jetzt sage, von wegen Compliance-Regelungen"
+    },
+    {
+      "start": 3719.38,
+      "end": 3723.7,
+      "text": "und so. Aber so das ein oder andere kann ich auf jeden Fall schon sagen. Das Ding ist,"
+    },
+    {
+      "start": 3723.7,
+      "end": 3727.94,
+      "text": "man wird mich natürlich, wenn das jetzt wirklich jemand hören sollte, man wird mich"
+    },
+    {
+      "start": 3727.94,
+      "end": 3734.78,
+      "text": "sofort identifizieren können. Alleine von das Arbeitskollegen wissen, dass ich in Vietnam war"
+    },
+    {
+      "start": 3734.78,
+      "end": 3740.62,
+      "text": "so lange und jetzt erzähle ich die Vietnam-Story und also man wird mich identifizieren können."
+    },
+    {
+      "start": 3740.62,
+      "end": 3747.34,
+      "text": "Aber ein paar Sachen kann ich auf jeden Fall sagen. Und genau, das fängt eigentlich damit an,"
+    },
+    {
+      "start": 3747.34,
+      "end": 3754.82,
+      "text": "dass, ich hatte ja ganz am Anfang gesagt, dass ich im Februar ja nochmal nach Vietnam"
+    },
+    {
+      "start": 3754.82,
+      "end": 3761.06,
+      "text": "geflogen bin und ich war nur den Januar in Deutschland und ich konnte das machen, weil ich"
+    },
+    {
+      "start": 3761.06,
+      "end": 3770.1,
+      "text": "tatsächlich zum Semesterende, jetzt dieses Jahr im Hinterseemester, mein Studium abgebrochen."
+    },
+    {
+      "start": 3770.1,
+      "end": 3777.22,
+      "text": "Also das Semesterendet ja im ersten Viertel, also das war vor fünf Monaten oder so, habe ich"
+    },
+    {
+      "start": 3777.22,
+      "end": 3786.5,
+      "text": "zu dem Zeit, zu dem Termin mein Studium abgebrochen und ich habe mich praktisch komplett neu umorientiert,"
+    },
+    {
+      "start": 3786.5,
+      "end": 3792.9,
+      "text": "kann ich auch jedem nur empfehlen, die sich denken, ist es überhaupt das Richtige? Ja,"
+    },
+    {
+      "start": 3792.9,
+      "end": 3801.62,
+      "text": "ich bin zwar schon 27, ich weiß. Das ist nicht alt, Brä, das ist nicht alt. Mach,"
+    },
+    {
+      "start": 3801.62,
+      "end": 3806.46,
+      "text": "du musst ja auch so denken, du wirst ja den nächsten 40, 50 Jahre bis zur Rente in Vietnam,"
+    },
+    {
+      "start": 3806.46,
+      "end": 3811.98,
+      "text": "du willst ja auch irgendwas machen, was dir vielleicht taugt. Ja, richtig. Das Studium war es"
+    },
+    {
+      "start": 3811.98,
+      "end": 3817.34,
+      "text": "halt einfach nicht. Und dann habe ich mich tatsächlich nochmal dazu entschlossen mit 27 Neuern zu"
+    },
+    {
+      "start": 3817.34,
+      "end": 3823.26,
+      "text": "fahren. Ich will jetzt mal nicht zu viel Details nennen, wie so was halt warum auf jeden Fall,"
+    },
+    {
+      "start": 3823.26,
+      "end": 3830.78,
+      "text": "die Tatsache genügt ja. Aber ja, ich arbeite in einer Zentralbank, das war genauer gesagt,"
+    },
+    {
+      "start": 3831.18,
+      "end": 3836.38,
+      "text": "Deutsche Bundesbank, eine Zentralbank wäre ein bisschen merkwürdig."
+    },
+    {
+      "start": 3839.5,
+      "end": 3847.74,
+      "text": "Ja, was kann ich dazu? Genau, wie ist das vielleicht oder keine Ahnung, wie sieht da dein Tag aus?"
+    },
+    {
+      "start": 3849.1,
+      "end": 3857.5,
+      "text": "Ja, also erst mal, ich bin ja darauf gekommen, es ist halt nur mal der Bereich, der mich privat"
+    },
+    {
+      "start": 3857.58,
+      "end": 3861.98,
+      "text": "interessiert und es geht wahrscheinlich den meisten hier so, ja, sie sind finanzinteressiert,"
+    },
+    {
+      "start": 3862.94,
+      "end": 3867.1,
+      "text": "sie interessieren sich für Geldpolitik oder sonst irgendwas. Das ist ja das, was wir"
+    },
+    {
+      "start": 3867.1,
+      "end": 3873.26,
+      "text": "täglich machen im Sub. Das ist unsere private Interessen sind das. Und dann, was gibt es"
+    },
+    {
+      "start": 3873.26,
+      "end": 3879.34,
+      "text": "Geileres als genau in dem Bereich zu arbeiten. Das ist ja wie ein Traum. Und da bin ich dann"
+    },
+    {
+      "start": 3879.34,
+      "end": 3885.98,
+      "text": "irgendwann halt drauf gekommen und jetzt bin ich eben da. Und zurzeit wohne ich, wie gesagt,"
+    },
+    {
+      "start": 3885.98,
+      "end": 3891.34,
+      "text": "in Frankfurt, schon weiß, bin jetzt zwar gerade nicht da, sondern in einer Heimat."
+    },
+    {
+      "start": 3893.58,
+      "end": 3899.42,
+      "text": "Ich war davor in München und ja, wie gesagt, es ist eine klassische,"
+    },
+    {
+      "start": 3900.46,
+      "end": 3906.3,
+      "text": "würde man also nicht, eine klassische, aber es ist wie eine Ausbildung. Ich schreibe auch Klausuren"
+    },
+    {
+      "start": 3906.3,
+      "end": 3912.06,
+      "text": "und so, aber es ist halt sehr fachspezifisch. Man hat da jetzt nicht irgendwelche Schulfächer"
+    },
+    {
+      "start": 3912.14,
+      "end": 3919.34,
+      "text": "oder so wie bei einer normalen Ausbildung. Es ist halt schon eher, eher wie eine Banklehre"
+    },
+    {
+      "start": 3919.34,
+      "end": 3927.1,
+      "text": "oder so würde ich jetzt sagen. Der Unterschied ist nur, dass man sich immer das Gefühl hat,"
+    },
+    {
+      "start": 3927.1,
+      "end": 3932.86,
+      "text": "bei so einer Banklehre ist man am Ende wie so ein Verkäufer. Ich weiß nicht, ob das Sinn ergibt."
+    },
+    {
+      "start": 3932.86,
+      "end": 3937.9,
+      "text": "Ja, auf jeden Fall. Klar, so wie ein Versicherungsmarkler irgendwo."
+    },
+    {
+      "start": 3937.9,
+      "end": 3943.1,
+      "text": "Ja, man braucht halt Produkte, von denen man eventuell noch nicht mal selbst überzeugt ist."
+    },
+    {
+      "start": 3945.66,
+      "end": 3949.98,
+      "text": "Ja, man ist natürlich profitorientiert. Das bin ich zum Beispiel nicht. Also falls"
+    },
+    {
+      "start": 3949.98,
+      "end": 3953.42,
+      "text": "das irgendwer nicht wissen sollte, eine Zentralbank ist nicht profitorientiert."
+    },
+    {
+      "start": 3954.06,
+      "end": 3960.62,
+      "text": "Das ist vollkommen egal, ob wir Gewinn oder Verlust machen. Und da den Hintergedanken"
+    },
+    {
+      "start": 3960.62,
+      "end": 3964.54,
+      "text": "muss ich halt nie machen. Ist das jetzt gut für die Bank? Ist es schlecht für die Bank?"
+    },
+    {
+      "start": 3964.62,
+      "end": 3967.74,
+      "text": "Oder muss ich jetzt irgendwie Gewinn machen oder irgendwie sowas?"
+    },
+    {
+      "start": 3967.74,
+      "end": 3972.14,
+      "text": "Sowas denkt man natürlich nicht in erster Linie für andere Sachen."
+    },
+    {
+      "start": 3975.58,
+      "end": 3981.82,
+      "text": "Ich kann schon mal so sagen, die Arbeit ist auf jeden Fall ziemlich spannend. Man lernt halt,"
+    },
+    {
+      "start": 3981.82,
+      "end": 3988.14,
+      "text": "man sieht und lernt Dinge, die man sonst nur so aus der Theorie kennt, womit wir uns halt auch"
+    },
+    {
+      "start": 3988.14,
+      "end": 3994.3,
+      "text": "im Zap beschäftigen und so. Und es war zum Beispiel auch noch total geil zu sehen,"
+    },
+    {
+      "start": 3994.3,
+      "end": 4001.26,
+      "text": "wo ich jetzt in München war. Die Bundesbank ist ja so aufgebaut, dass die Filialen und"
+    },
+    {
+      "start": 4001.26,
+      "end": 4008.62,
+      "text": "eine Zentrale hat. Die Zentrale ist in Frankfurt, kennt wahrscheinlich jeder. Und dann gibt es halt"
+    },
+    {
+      "start": 4008.62,
+      "end": 4014.46,
+      "text": "noch diese Filialen überall in Deutschland verteilt. Und tatsächlich sind diese Filialen,"
+    },
+    {
+      "start": 4015.26,
+      "end": 4021.34,
+      "text": "die sorgen für die ganze Bargeldversorgung in der Wirtschaft. Das ist halt supergeil zu sehen,"
+    },
+    {
+      "start": 4021.34,
+      "end": 4029.34,
+      "text": "wie das überhaupt funktioniert. Die Kunden von diesen Filialen sind andere Banken. Also das,"
+    },
+    {
+      "start": 4029.34,
+      "end": 4035.1,
+      "text": "was du zum Beispiel am Geldautomat bei deiner Bank machst, das macht die Bank bei uns."
+    },
+    {
+      "start": 4037.1,
+      "end": 4040.3,
+      "text": "Also die kommen wirklich an und zahlen Geld ein und holen Geld ab."
+    },
+    {
+      "start": 4041.02,
+      "end": 4046.94,
+      "text": "Und da fahren dann halt Geldtransporter und, und, und. Also super, super spannend zu sehen."
+    },
+    {
+      "start": 4047.98,
+      "end": 4052.86,
+      "text": "Die Phase hatte ich vor Monaten, aber da bin ich jetzt auch nicht auf Dauer, sondern"
+    },
+    {
+      "start": 4053.5,
+      "end": 4060.54,
+      "text": "Zentrale in Frankfurt. Und da wird halt eben der ganze andere Kram gemacht, der jetzt nicht mit"
+    },
+    {
+      "start": 4060.54,
+      "end": 4066.62,
+      "text": "Bargeld zu tun hat. Da wird der Zahlungsverkehr abgewickelt mit Inland und Ausland. Da werden"
+    },
+    {
+      "start": 4066.7,
+      "end": 4072.38,
+      "text": "geldpolitische Beschlüsse umgesetzt. Da wird die Bankenaufsicht, zum Beispiel,"
+    },
+    {
+      "start": 4074.3,
+      "end": 4085.21,
+      "text": "dafür das auch. Ja, also dieser ganze theoretische und unbare Kram wird da gemacht."
+    },
+    {
+      "start": 4087.37,
+      "end": 4093.13,
+      "text": "Ja, und es ist einfach bis jetzt, es ist supergeil, man beschäftigt sich mal mit diesen"
+    },
+    {
+      "start": 4093.13,
+      "end": 4098.65,
+      "text": "ganzen Geschäften, die hinter den Kulissen abgehen. Man kennt das sonst nur. Man geht selber"
+    },
+    {
+      "start": 4098.65,
+      "end": 4103.61,
+      "text": "zur Bank. Aber was passiert wirklich bei der Bank im Hintergrund, ne? Weil auch wenn du"
+    },
+    {
+      "start": 4103.61,
+      "end": 4108.25,
+      "text": "jetzt eine Banklehre machst und du weißt, wie die Bank funktioniert, in der du arbeitest,"
+    },
+    {
+      "start": 4108.25,
+      "end": 4114.41,
+      "text": "du weißt ja irgendwie gar nicht, was passiert noch, noch mal dahinter der Bank. Die Bank"
+    },
+    {
+      "start": 4114.41,
+      "end": 4118.65,
+      "text": "ist ja selber auch nur ein Kunde von uns. Genau, genau. Das wissen, glaube ich, ganz,"
+    },
+    {
+      "start": 4118.65,
+      "end": 4122.41,
+      "text": "ganz wenige tatsächlich, dass es du ist. Und sowas, und sowas sieht man halt alles,"
+    },
+    {
+      "start": 4122.41,
+      "end": 4127.85,
+      "text": "kriegt man alles mit. Und ich finde es einfach supergeil bis jetzt. Man muss natürlich nur,"
+    },
+    {
+      "start": 4129.13,
+      "end": 4135.21,
+      "text": "was ich ein bisschen schwierig fand am Anfang, finde ich, dass man ein bisschen sein Gehirn"
+    },
+    {
+      "start": 4135.21,
+      "end": 4142.97,
+      "text": "abschalten muss, mit was für Summen man da handiert. Sowohl bar als auch unbar. Ja. Also"
+    },
+    {
+      "start": 4142.97,
+      "end": 4150.17,
+      "text": "wenn man da plötzlich, das glaube ich, wenn man da eine Tüte mit Bargeld in der Hand hält"
+    },
+    {
+      "start": 4150.25,
+      "end": 4155.93,
+      "text": "und das ist einfach ein Einfamilienhaus, dann wird einem kurz schlecht. Oder wenn man irgendwo"
+    },
+    {
+      "start": 4157.13,
+      "end": 4162.65,
+      "text": "zwei Milliarden hinüberweist. Und da denkt man sich auch so, Alter, jetzt bloß kein Tüte."
+    },
+    {
+      "start": 4165.69,
+      "end": 4171.37,
+      "text": "Aber irgendwann schaltet man das ab und geht es auf."
+    },
+    {
+      "start": 4174.33,
+      "end": 4177.69,
+      "text": "Aber da ist man wach, oder? Dann ist man wach, wenn es um solche Probleme gibt."
+    },
+    {
+      "start": 4177.69,
+      "end": 4184.73,
+      "text": "Man muss natürlich schon konzentriert sein. Ja, krass. Und du bist jetzt in Frankfurt. Wie"
+    },
+    {
+      "start": 4184.73,
+      "end": 4188.81,
+      "text": "lange bist du noch da? Wir müssen uns unbedingt mal treffen. Ja, auf jeden Fall. Also ich bin jetzt"
+    },
+    {
+      "start": 4190.89,
+      "end": 4195.29,
+      "text": "erst mal bis Mitte Oktober in Frankfurt. Dann fliege ich ja zwei Wochen nach Vietnam."
+    },
+    {
+      "start": 4196.25,
+      "end": 4200.65,
+      "text": "Das hätte ich eigentlich auch direkt sagen können. Ich fliege jetzt im Oktober wieder"
+    },
+    {
+      "start": 4200.65,
+      "end": 4203.69,
+      "text": "nach Vietnam. Ach, geil, okay. Sie können sich wahrscheinlich jetzt jeder ein bisschen"
+    },
+    {
+      "start": 4203.69,
+      "end": 4209.53,
+      "text": "ableiten. Ich sage es mal nicht, aber... Also wer es bis jetzt noch nicht mitgekriegt hat,"
+    },
+    {
+      "start": 4209.53,
+      "end": 4215.29,
+      "text": "ist irgendwo, der verdient es auch nicht, das zu wissen. Ja, genau. Ich fliege im Oktober"
+    },
+    {
+      "start": 4215.29,
+      "end": 4220.17,
+      "text": "wieder zwei Wochen hin. Und wenn ich wiederkomme, bin ich nochmal eine Woche in Frankfurt. Also ich"
+    },
+    {
+      "start": 4220.17,
+      "end": 4227.13,
+      "text": "bin insgesamt bis Anfang November in Frankfurt jetzt... Genau. Aber ich komme halt immer wieder."
+    },
+    {
+      "start": 4227.21,
+      "end": 4234.89,
+      "text": "Also das ist nur jetzt, ich wechseln nur noch hin und her zwischen dem Standort, wo die"
+    },
+    {
+      "start": 4234.89,
+      "end": 4240.57,
+      "text": "Lehrgänge sind, wo ich Klausuren schreibe und so weiter. Es ist immer so blockmäßig. Also dann"
+    },
+    {
+      "start": 4240.57,
+      "end": 4245.37,
+      "text": "bin ich so vier, fünf Wochen in dem, habe ich Lehrgänge und Seminare und so, schreibe dann"
+    },
+    {
+      "start": 4245.37,
+      "end": 4249.13,
+      "text": "Klausuren und dann komme ich wieder zurück nach Frankfurt. Also ich bin eigentlich bis"
+    },
+    {
+      "start": 4249.13,
+      "end": 4253.69,
+      "text": "nächstes Jahr November immer wieder in Frankfurt. Geil, ja das kriegen wir auf jeden"
+    },
+    {
+      "start": 4254.01,
+      "end": 4258.49,
+      "text": "Bein. Dann treffen wir uns auch noch mit der frischen Umwelt. Ja, habe ich ja letztens gemacht."
+    },
+    {
+      "start": 4259.37,
+      "end": 4262.33,
+      "text": "Ja, da wart er gut erstens. Ja, da waren wir beim Vietnamesenes."
+    },
+    {
+      "start": 4265.61,
+      "end": 4270.41,
+      "text": "Ja. Und ist der auch wirklich gut, lasst jetzt sich darüber... Wir haben ja ein Community-Treffen"
+    },
+    {
+      "start": 4270.41,
+      "end": 4275.05,
+      "text": "in Frankfurt, was bald ansteht. Ja, genau. Ja, in, was ist das, in drei Wochen oder so?"
+    },
+    {
+      "start": 4275.05,
+      "end": 4277.53,
+      "text": "In drei Wochen. Aber ich glaube, der Podcast kommt erst dann nach raus."
+    },
+    {
+      "start": 4279.45,
+      "end": 4282.57,
+      "text": "Weil wir haben jetzt so viele, ich glaube, das Community-Treffen ist tatsächlich ja"
+    },
+    {
+      "start": 4282.65,
+      "end": 4290.41,
+      "text": "hier, sehe ich gerade, am 23. und der Podcast kommt am 21. raus. Das heißt, wenn ihr super"
+    },
+    {
+      "start": 4290.41,
+      "end": 4296.41,
+      "text": "spontan seid und das jetzt hier angehört habt, in zwei Tagen könnt ihr mit uns in Frankfurt"
+    },
+    {
+      "start": 4296.41,
+      "end": 4299.45,
+      "text": "irgendwie was machen und vielleicht gehen wir auch zum Vietnamesen, warum denn nicht?"
+    },
+    {
+      "start": 4299.45,
+      "end": 4304.41,
+      "text": "Ja, ja. Also ich weiß nicht, ich hatte tatsächlich auch mit Frisch überlegt,"
+    },
+    {
+      "start": 4305.13,
+      "end": 4307.53,
+      "text": "aber ich weiß halt nicht, ob das Sinn macht, vielleicht haben auch Leute"
+    },
+    {
+      "start": 4307.53,
+      "end": 4311.29,
+      "text": "halt da voll Bock drauf und so. Aber du hattest ja schon gesagt, du willst gar nicht"
+    },
+    {
+      "start": 4311.29,
+      "end": 4316.17,
+      "text": "mit zur Messe kommen, ne? Ja, ja. Ja, ich weiß auch gar nicht. Also wir waren ja jetzt"
+    },
+    {
+      "start": 4316.17,
+      "end": 4320.81,
+      "text": "schon auf zwei Messen und beide waren irgendwie halt im Endeffekt Mist. Ja, das sind halt Messen."
+    },
+    {
+      "start": 4320.81,
+      "end": 4326.01,
+      "text": "Also Aktienmessen sind halt einfach... Also es war halt bis jetzt irgendwie immer so,"
+    },
+    {
+      "start": 4326.01,
+      "end": 4329.77,
+      "text": "dass wir uns getroffen haben, dann auf die Messe gegangen sind und dann haben wir hinter"
+    },
+    {
+      "start": 4329.77,
+      "end": 4332.57,
+      "text": "uns so gedacht, ja komm, wir hätten uns auch direkt irgendwo hinsetzen können und was trinken."
+    },
+    {
+      "start": 4332.57,
+      "end": 4336.65,
+      "text": "Ja, genau. So ist es halt meistens. Wir können ja gucken, ob wir da hin wollen."
+    },
+    {
+      "start": 4336.65,
+      "end": 4343.61,
+      "text": "Ich will den Leuten nicht irgendwie sachlichen Teil streichen oder so, aber"
+    },
+    {
+      "start": 4344.17,
+      "end": 4348.81,
+      "text": "also ich muss leider sagen, ich war schon leider auf vielen solcher Messen in meinem Leben und die"
+    },
+    {
+      "start": 4348.81,
+      "end": 4352.41,
+      "text": "waren halt alle, sind halt alle immer relativ langweilig. Kannst du halt nicht viel machen."
+    },
+    {
+      "start": 4352.41,
+      "end": 4357.53,
+      "text": "Das Geiste war halt einfach nur Stuttgart, war da hatten wir halt den Professor Dr. Holger Goldgraf,"
+    },
+    {
+      "start": 4357.53,
+      "end": 4361.85,
+      "text": "der uns halt rumgeführt hat. Das war halt cool. Das war echt nice. Ja, das..."
+    },
+    {
+      "start": 4361.85,
+      "end": 4365.37,
+      "text": "Ja, aber sonst, wenn du auf eine Messe gehst und dort halt auch niemanden kennst"
+    },
+    {
+      "start": 4365.37,
+      "end": 4369.53,
+      "text": "oder irgendwie ein Insider hast, der dir mal paar coole Sachen zeigt oder irgendwie so,"
+    },
+    {
+      "start": 4369.53,
+      "end": 4373.13,
+      "text": "ist es halt einfach, ja, es ist halt ein Verkaufsstand von irgendwelchen Anbietern da."
+    },
+    {
+      "start": 4373.13,
+      "end": 4378.81,
+      "text": "Ja, im Grunde ja. Jetzt war es immer nicht so wirklich interessant."
+    },
+    {
+      "start": 4378.81,
+      "end": 4382.65,
+      "text": "Ja, ansonsten, wenn dir den Podcast hört, kommt ja noch, ich weiß nicht,"
+    },
+    {
+      "start": 4382.65,
+      "end": 4386.65,
+      "text": "Dronex hast du noch irgendwelche, willst du noch was sagen? Wirklich dich grad ab oder?"
+    },
+    {
+      "start": 4386.65,
+      "end": 4390.41,
+      "text": "Nee, eigentlich hab ich jetzt, glaub ich, wirklich langsam alles gesagt."
+    },
+    {
+      "start": 4390.41,
+      "end": 4394.41,
+      "text": "Es war, weiß ich nicht, 70 Prozent über Vietnam, aber das passt schon."
+    },
+    {
+      "start": 4394.97,
+      "end": 4398.41,
+      "text": "Ey, ich fand's gar nicht, ich fand's gar nicht so. Ich finde, wir haben angefangen mit"
+    },
+    {
+      "start": 4398.41,
+      "end": 4403.05,
+      "text": "ein bisschen so eine sehr unterhaltsame Story, die aber auch ziemlich cool war."
+    },
+    {
+      "start": 4403.05,
+      "end": 4407.53,
+      "text": "Und dann haben wir trotzdem noch über Investments gesprochen. Wir haben über Halbleitern gesprochen."
+    },
+    {
+      "start": 4407.53,
+      "end": 4410.89,
+      "text": "Wir haben darüber gesprochen, dass man vielleicht nicht den höchsten Hebel nehmen sollte,"
+    },
+    {
+      "start": 4410.89,
+      "end": 4416.01,
+      "text": "wenn man auch das Kapital hat. Und wir haben noch über den ganz andere Facette gesprochen"
+    },
+    {
+      "start": 4416.01,
+      "end": 4419.77,
+      "text": "in deinem Leben und zwar über die Arbeit in einer Zentralbank, was, glaub ich, auch"
+    },
+    {
+      "start": 4419.77,
+      "end": 4424.01,
+      "text": "viele so, also ich glaub, wir haben viele Themen angesprochen, die viele Leute nicht wissen"
+    },
+    {
+      "start": 4424.97,
+      "end": 4429.45,
+      "text": "Vielleicht noch eine Sache ganz kurz mal, das soll jetzt nicht irgendwie Werbung sein oder so,"
+    },
+    {
+      "start": 4429.45,
+      "end": 4433.21,
+      "text": "absolut gar nicht, aber für Leute, die sich für eine Banklehre interessieren,"
+    },
+    {
+      "start": 4433.77,
+      "end": 4437.61,
+      "text": "vielleicht einfach mal drüber nachdenken, warum nicht direkt in der Zentralbank?"
+    },
+    {
+      "start": 4437.61,
+      "end": 4442.49,
+      "text": "Das Ding ist, wir brauchen junge Leute, wir brauchen neue Anwärter, Azubis,"
+    },
+    {
+      "start": 4442.49,
+      "end": 4446.41,
+      "text": "junge Leute, die da sind, das Durchschnittsalter in der Bundesbank ist katastrophal."
+    },
+    {
+      "start": 4447.13,
+      "end": 4454.33,
+      "text": "Ja, so mir gefällt es bis jetzt so gut. Die Bedingungen sind top, es ist ein Top-Arbeitgeber,"
+    },
+    {
+      "start": 4454.33,
+      "end": 4462.01,
+      "text": "kann man nicht anders sagen. Da wird man natürlich jetzt nicht reich mit, aber wem gute Bedingungen"
+    },
+    {
+      "start": 4462.01,
+      "end": 4467.37,
+      "text": "und gutes Arbeitsumfeld wichtiger sind als Reichwerden, dann kann man vielleicht einmal"
+    },
+    {
+      "start": 4467.37,
+      "end": 4474.49,
+      "text": "mal drüber nachdenken anstatt eine ganz einfache Banklehre. Das ist auch eine Alternative."
+    },
+    {
+      "start": 4475.21,
+      "end": 4480.89,
+      "text": "Und ich glaube, das war das beste Recruiting-Video aller Zeiten für die deutsche Bundesbank,"
+    },
+    {
+      "start": 4480.89,
+      "end": 4484.49,
+      "text": "tatsächlich, also damit kannst du sogar zu deinem Chef gehen jetzt mit diesem Podcast."
+    },
+    {
+      "start": 4484.49,
+      "end": 4491.45,
+      "text": "Das war richtig gut, das war richtig gut jetzt. Ich überleg's mir, Dronix, vielen Dank,"
+    },
+    {
+      "start": 4491.45,
+      "end": 4495.53,
+      "text": "dass du da warst. Kein Problem. Es hat mega viel Spaß gemacht mit dir, ich hoffe, du kommst"
+    },
+    {
+      "start": 4495.53,
+      "end": 4499.85,
+      "text": "dann wieder rum. Wir sehen uns spätestens in Frankfurt, aller spätestens auf dem Community"
+    },
+    {
+      "start": 4500.17,
+      "end": 4506.25,
+      "text": "treffen am 23. September in Frankfurt am Main, der Podcast kommt am 21. Raus an alle,"
+    },
+    {
+      "start": 4506.25,
+      "end": 4511.53,
+      "text": "die bis hierher zugehört haben. Und das sind, glaube ich, die wenigsten. Aber es war ein cooler"
+    },
+    {
+      "start": 4511.53,
+      "end": 4517.29,
+      "text": "Podcast. Danke, dass ihr dabei wart. Denkt dran, uns ein Abo dazulassen auf Spotify und auch gerne"
+    },
+    {
+      "start": 4517.29,
+      "end": 4522.09,
+      "text": "eine Bewertung auf Spotify oder Apple Podcast. Wir freuen uns da immer sehr, sehr darüber. Und"
+    },
+    {
+      "start": 4522.09,
+      "end": 4527.05,
+      "text": "ihr Hälfte im Podcast, der komplett werbefrei ist und hier zurecht kommt Dronix. Vielen"
+    },
+    {
+      "start": 4527.05,
+      "end": 4535.77,
+      "text": "herzlichen Dank an dich. Es ist die Liebe, man sieht sich. Sehr geil. In ewiger Liebe, euer Montsella."
+    }
+  ]
+}
