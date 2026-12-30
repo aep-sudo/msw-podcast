@@ -74,16 +74,16 @@ def spotify_stats_html() -> str:
 
 PLATFORMS = [
     ("Spotify", "https://open.spotify.com/show/4F53gWxLNexCYxnEAkcfZe"),
-    ("Apple Podcasts", "https://podcasts.apple.com/de/podcast/mauerstrassenwetten-podcast/id6849402416"),
+    ("Apple Podcasts", "https://podcasts.apple.com/de/podcast/mauerstrassenwetten-podcast/id1572657389"),
     ("YouTube", "https://www.youtube.com/channel/UCKLsFpd0BHsOrMY_cb8tZLA"),
     ("Amazon Music", "https://music.amazon.de/podcasts/e2310931-097e-4c97-8c76-6b1a92ccd970"),
     ("Deezer", "https://www.deezer.com/show/1003912842"),
     ("Podimo", "https://podimo.com/de/shows/mauerstrassenwetten-podcast"),
-    ("Overcast", "https://overcast.fm/itunes6849402416"),
+    ("Overcast", "https://overcast.fm/itunes1572657389"),
     ("Castro", "https://castro.fm/podcast/9a6c4aba-e215-425c-9b1b-39e260f2de70"),
     ("Fountain", "https://fountain.fm/show/L9A1EAfxJ4K1Oo84wwXT"),
     ("TuneIn", "https://tunein.com/radio/p4885604"),
-    ("Pocket Casts", "https://pca.st/itunes/6849402416"),
+    ("Pocket Casts", "https://pca.st/itunes/1572657389"),
     ("Castbox", "https://castbox.fm/channel/id7538725"),
     ("Podcast Addict", "https://podcastaddict.com/podcast/mauerstrassenwetten-podcast/7450861"),
     ("iHeartRadio", "https://www.iheart.com/podcast/269-mauerstrassenwetten-podcas-352809888/"),
@@ -356,7 +356,7 @@ def render_home(episodes: list[dict], show_image: str, cover_src: str) -> str:
       </div>
       <div class="actions">
         <a class="btn primary" href="https://open.spotify.com/show/4F53gWxLNexCYxnEAkcfZe" target="_blank" rel="noopener noreferrer">Spotify</a>
-        <a class="btn" href="https://podcasts.apple.com/de/podcast/mauerstrassenwetten-podcast/id6849402416" target="_blank" rel="noopener noreferrer">Apple Podcasts</a>
+        <a class="btn" href="https://podcasts.apple.com/de/podcast/mauerstrassenwetten-podcast/id1572657389" target="_blank" rel="noopener noreferrer">Apple Podcasts</a>
         <a class="btn" href="https://www.youtube.com/channel/UCKLsFpd0BHsOrMY_cb8tZLA" target="_blank" rel="noopener noreferrer">YouTube</a>
         <a class="btn" href="episoden/{html.escape(latest['slug'], quote=True)}/index.html">Zur Folge</a>
       </div>
