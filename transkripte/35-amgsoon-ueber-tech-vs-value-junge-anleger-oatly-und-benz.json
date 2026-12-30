@@ -1,0 +1,5037 @@
+{
+  "slug": "35-amgsoon-ueber-tech-vs-value-junge-anleger-oatly-und-benz",
+  "title": "#35 AMGsoon über Tech vs. Value, junge Anleger, Oatly und Benz",
+  "language": "de",
+  "model": "small",
+  "compute_type": "int8",
+  "vad": true,
+  "audio_seconds": 3763.0,
+  "transcribe_seconds": 979.4,
+  "segments": [
+    {
+      "start": 0.05,
+      "end": 6.25,
+      "text": "Ja, hallo und herzlich willkommen zu einer neuen Ausgabe des Mauerstraßen-Wetten-Podcast. Heute"
+    },
+    {
+      "start": 6.25,
+      "end": 10.85,
+      "text": "zu Gast, jemand mit dem wir schon einige Abende gemeinsam auf dem Discord-Server verbracht haben,"
+    },
+    {
+      "start": 10.85,
+      "end": 17.29,
+      "text": "einige Gespräche schon geführt haben. Der liebe AMG ist zu Gast, AMG Soon, mein Lieber, wie geht's dir?"
+    },
+    {
+      "start": 17.29,
+      "end": 22.45,
+      "text": "Mir geht's bestens, ich freue mich, im Podcast zu sein. Ja, schön, dass du da bist, bei dir"
+    },
+    {
+      "start": 22.45,
+      "end": 26.45,
+      "text": "freue ich mich ganz besonders. Wie gesagt, wir hatten schon das eine oder andere längere Gespräch im"
+    },
+    {
+      "start": 26.45,
+      "end": 30.57,
+      "text": "Discord. Ein paar ziemlich geile Sessions, das müssen wir auf jeden Fall mal wieder aufleben lassen."
+    },
+    {
+      "start": 30.57,
+      "end": 36.93,
+      "text": "Und freue mich, dass du zugesagt hast. Und wir haben auf jeden Fall auch einige schöne Themen heute für"
+    },
+    {
+      "start": 36.93,
+      "end": 41.17,
+      "text": "euch zu Hause, an den Hörgeräten, an den Kopfhörern im Auto, wobei ihr gerade unterwegs seid,"
+    },
+    {
+      "start": 41.17,
+      "end": 48.53,
+      "text": "aufgeschrieben oder vorbereitet. Wir werden natürlich sprechen beim Oatly-Mann-AMG über"
+    },
+    {
+      "start": 48.53,
+      "end": 55.21,
+      "text": "Haferlich, über Oatly. Dann werden wir über BMW, Benz und Bentley sprechen,"
+    },
+    {
+      "start": 55.21,
+      "end": 59.65,
+      "text": "Beamer, Benz oder Bentley. Wir werden über den Beerenmarkt als jungen Anleger sprechen."
+    },
+    {
+      "start": 59.65,
+      "end": 65.89,
+      "text": "AMG wird nochmal eine kleine Philosophie-Stunde machen, zu Value versus Tech. Und nochmal ein"
+    },
+    {
+      "start": 65.89,
+      "end": 73.49,
+      "text": "bisschen was zu VR, zu Meta, werden wir besprechen, bevor wir euch dann in den Heiligen Feierabend"
+    },
+    {
+      "start": 74.29,
+      "end": 80.09,
+      "text": "verabschieden. Hast du Bock? Aber sowas von. Sehr schön. Dann lass uns direkt mal loslegen."
+    },
+    {
+      "start": 80.09,
+      "end": 86.41,
+      "text": "Wie kommt es, dass du Oatly so hart feierst? Ich meine, das ist ja jetzt lange dein Flair gewesen,"
+    },
+    {
+      "start": 86.41,
+      "end": 94.13,
+      "text": "der Oatly-Mann. Wie kam es dazu? Also ich trinke allgemein relativ vielmählich. Und"
+    },
+    {
+      "start": 94.13,
+      "end": 100.93,
+      "text": "irgendwann habe ich, weil ich halt super mag, und da gibt es so ein ganzes Regal mit Hafermilch und"
+    },
+    {
+      "start": 100.93,
+      "end": 105.01,
+      "text": "so ja und so weiter. Und ich habe mich auch immer so durchprobiert, durch Kokosmilch und"
+    },
+    {
+      "start": 105.01,
+      "end": 111.89,
+      "text": "Mannmilch und sowas. Es hat mir also nichts davon geschmeckt. Und irgendwann habe ich es halt"
+    },
+    {
+      "start": 111.89,
+      "end": 115.69,
+      "text": "zu Oatly gegriffen, weil ich auch die Marke irgendwo mal gesehen habe. Also ich glaube,"
+    },
+    {
+      "start": 115.69,
+      "end": 120.33,
+      "text": "das war so die Zeit, als Oatly dann an die Börse gehen wollte. Und dann habe ich mir"
+    },
+    {
+      "start": 120.33,
+      "end": 123.09,
+      "text": "es halt geholt und es hat mir geschmeckt. Und dann habe ich mich so durch die ganzen"
+    },
+    {
+      "start": 123.09,
+      "end": 128.85,
+      "text": "Sorten probiert und mittlerweile muss ich sagen, Oatly, Kakao, das ist halt, das ist wie"
+    },
+    {
+      "start": 128.85,
+      "end": 135.57,
+      "text": "die Heroin für mich. Also bei jedem Einkauf kommt mindestens eine Packung Oatly in den Wagen."
+    },
+    {
+      "start": 135.57,
+      "end": 140.93,
+      "text": "Und ja, dadurch bin ich glaube ich auch aktionär geworden."
+    },
+    {
+      "start": 140.93,
+      "end": 147.49,
+      "text": "Okay, ja ich habe diese ganze Bande rund um Oatly, Kakao, auch um Deli mal mitbekommen."
+    },
+    {
+      "start": 147.49,
+      "end": 151.17,
+      "text": "Hatte mir dann auch mal eine gekauft. Und seitdem ich sie gekauft habe, steht sie auch"
+    },
+    {
+      "start": 151.17,
+      "end": 155.13,
+      "text": "schon im Kühlschrank und wartet darauf getrunken zu werden. Aber ich habe es noch nicht"
+    },
+    {
+      "start": 155.25,
+      "end": 159.69,
+      "text": "geschafft. Sie steht da bestimmt schon zwei Wochen. Vielleicht trinke ich heute Abend mal ein."
+    },
+    {
+      "start": 159.69,
+      "end": 164.53,
+      "text": "Ja, es wäre doch eine gute Zeit, gerade im Podcast, also nach dem Podcast,"
+    },
+    {
+      "start": 164.53,
+      "end": 168.93,
+      "text": "zu feiern des Tages. Einmal die Stimmeöl noch mal so vorm"
+    },
+    {
+      "start": 168.93,
+      "end": 173.25,
+      "text": "zum Bett gehen. Ja, natürlich. Oatly, Kakao, das geht ja immer."
+    },
+    {
+      "start": 173.25,
+      "end": 178.17,
+      "text": "Auf jeden Fall. Und war das dann einfach nur der Investment Case, dass du gesagt hast,"
+    },
+    {
+      "start": 178.17,
+      "end": 183.69,
+      "text": "okay, die Marke kenne ich, das Produkt mag ich gerne, da gehe ich rein oder hast du eine"
+    },
+    {
+      "start": 183.69,
+      "end": 187.77,
+      "text": "tieferere Analyse gemacht, wie bist du da vorgegangen? Also wenn man sich den Kurs der"
+    },
+    {
+      "start": 187.77,
+      "end": 192.21,
+      "text": "Aktie ankommt, muss man feststellen, dass die Analyse anscheinend nicht gründig genug war."
+    },
+    {
+      "start": 192.21,
+      "end": 197.17,
+      "text": "Also da habe ich nicht bis in die letzte Fußnote geschaut, wenn die Aktie von"
+    },
+    {
+      "start": 197.17,
+      "end": 203.37,
+      "text": "irgendwie 20 Euro auf 3 oder 4 Euro ist, glaube ich. Nein, echt? 3 Euro? Alter."
+    },
+    {
+      "start": 203.37,
+      "end": 207.97,
+      "text": "Also ich glaube 3,90 Euro oder so. Genauso erfolgreich wie Lang und"
+    },
+    {
+      "start": 207.97,
+      "end": 212.81,
+      "text": "Schwarz oder Bärchenwurst. Ich habe mir das unternehmen schon angeschaut,"
+    },
+    {
+      "start": 212.85,
+      "end": 218.93,
+      "text": "vor allem fand ich es halt spannend, weil unter dem Umweltaspekt, also so blöd wie es klingt,"
+    },
+    {
+      "start": 218.93,
+      "end": 226.77,
+      "text": "aber Hafermilch ist halt ein Zukunftsmarkt. Kuhmilch ist halt schlecht für die Umwelt,"
+    },
+    {
+      "start": 226.77,
+      "end": 230.81,
+      "text": "du brauchst halt viel Wasser, einmal für die Kühe, dann müssen die Kühe was essen."
+    },
+    {
+      "start": 230.81,
+      "end": 238.13,
+      "text": "So, kostet alles Wasser. Die Produktion, also die gesamte Milchproduktion für"
+    },
+    {
+      "start": 238.17,
+      "end": 243.09,
+      "text": "Sackfliege CO2 und Kühe produzieren auch noch Methan. Und da war es halt ganz spannend mal nach"
+    },
+    {
+      "start": 243.09,
+      "end": 247.61,
+      "text": "Alternativen zu suchen und wie gesagt, es war auch gerade die Zeit rund um Outdoor mit dem IPO."
+    },
+    {
+      "start": 247.61,
+      "end": 252.53,
+      "text": "Das Wachstum hat auch gestimmt. Und dann bin ich halt reingegangen in die Aktie."
+    },
+    {
+      "start": 252.53,
+      "end": 257.93,
+      "text": "Leider glaube ich ein bisschen zu hoch. Was ist denn dein Einkaufskurs, dein"
+    },
+    {
+      "start": 257.93,
+      "end": 261.13,
+      "text": "Einstandskurs? Ich müsste jetzt glaube ich nachgucken, aber ich schätze,"
+    },
+    {
+      "start": 261.13,
+      "end": 266.57,
+      "text": "ich bin irgendwie bei 8 oder 9 Euro mit mehrmal liegen runter durchschnitten."
+    },
+    {
+      "start": 266.73,
+      "end": 271.01,
+      "text": "Ja, okay, aber dann ist es ja noch verkraftbar. Ich meine jetzt nicht so eine komplette Position mit"
+    },
+    {
+      "start": 271.01,
+      "end": 275.57,
+      "text": "20 Euro als EK und dann hängen die jetzt um die 4 Euro rum. Das wäre natürlich auch bitter."
+    },
+    {
+      "start": 275.57,
+      "end": 280.61,
+      "text": "Ja, es wird bitter. Also ich sage mal, die Performance ist halt trotzdem nicht das,"
+    },
+    {
+      "start": 280.61,
+      "end": 284.81,
+      "text": "was man sich erhofft hat. Ja, gut, ich meine wir sind ja nicht zum Spaß,"
+    },
+    {
+      "start": 284.81,
+      "end": 288.21,
+      "text": "sondern zum Taschen halten. Insofern bist du damit ganz gut aufgestellt, glaube ich."
+    },
+    {
+      "start": 288.21,
+      "end": 294.97,
+      "text": "Ja, ja, also da habe ich mir wirklich Vorbild an ganz MSW, also wirklich MSW ist einfach"
+    },
+    {
+      "start": 294.97,
+      "end": 301.61,
+      "text": "mein Vorbild beim Investieren. Ja, sehr gut. Und wann bist du dann erst malig so bei"
+    },
+    {
+      "start": 301.61,
+      "end": 308.61,
+      "text": "Adli Rhein und wie habe ich das nachgekauft? Ich glaube, ein, zwei Monate nach dem IPO,"
+    },
+    {
+      "start": 308.61,
+      "end": 312.37,
+      "text": "also kurz nach dem IPO ging es nochmal nach oben. Also das war auch ganz komisch."
+    },
+    {
+      "start": 312.37,
+      "end": 319.09,
+      "text": "Da war die Bewertung schon absolut heftig und dann ging es halt zu runter und irgendwann"
+    },
+    {
+      "start": 319.09,
+      "end": 322.73,
+      "text": "habe ich mir gedacht, okay, du öffnest halt mal eine Position und dann habe ich"
+    },
+    {
+      "start": 322.77,
+      "end": 326.81,
+      "text": "wahrscheinlich drei, vier Mal nachgekauft, die jetzt mittlerweile länger nicht,"
+    },
+    {
+      "start": 326.81,
+      "end": 332.13,
+      "text": "also jetzt wahrscheinlich ein halbes Jahr nicht mehr nachgekauft. Ich lass die erst mal so ein bisschen liegen."
+    },
+    {
+      "start": 332.13,
+      "end": 340.17,
+      "text": "Hast du das Vertrauen verloren? Nee, eigentlich nicht. Also das Problem war,"
+    },
+    {
+      "start": 340.17,
+      "end": 347.05,
+      "text": "also an sich ist der Markt ganz geil für Adli. Also ich kann nur empfehlen mal in den Quartalsbericht"
+    },
+    {
+      "start": 347.05,
+      "end": 352.13,
+      "text": "rein zu gucken von diesem Jahr. Da ist so eine richtig geile Zusammenstellung wie der Hafer"
+    },
+    {
+      "start": 352.13,
+      "end": 358.29,
+      "text": "Milchmarkt wächst und so weiter und wie okay im Vergleich dazu da Teilen da auch am Wachsen ist."
+    },
+    {
+      "start": 358.29,
+      "end": 365.61,
+      "text": "Also das Wachstum stimmt halt, bloß die Bewertung war halt ein bisschen zu hoch."
+    },
+    {
+      "start": 365.61,
+      "end": 371.77,
+      "text": "Denkst du, das hängt so allgemein damit? Also ich meine, es ist ja kein E-Commerce-Unternehmen,"
+    },
+    {
+      "start": 371.77,
+      "end": 375.81,
+      "text": "aber allgemein so die ganzen IPOs, die jetzt gekommen sind, ob es jetzt unprofitable"
+    },
+    {
+      "start": 375.81,
+      "end": 380.01,
+      "text": "Techbooten sind oder E-Commerce-Unternehmen oder sonstwas, die haben ja alle ganz gut auf die"
+    },
+    {
+      "start": 380.01,
+      "end": 384.09,
+      "text": "Nase bekommen oder auch ein Bärchenwurst, da frage ich mich gerade sind die Tech,"
+    },
+    {
+      "start": 384.09,
+      "end": 390.37,
+      "text": "was sind die? Konsumgüter? Ich habe keine Ahnung, das ist auch kein Investment für mich."
+    },
+    {
+      "start": 390.37,
+      "end": 399.37,
+      "text": "Ist ja auch aus Bärenfleisch insofern nicht so unbedingt nachhaltig. Aber denkst du,"
+    },
+    {
+      "start": 399.37,
+      "end": 402.01,
+      "text": "das hängt damit zusammen, dass die so auf die Mütze bekommen haben oder einfach,"
+    },
+    {
+      "start": 402.01,
+      "end": 407.25,
+      "text": "woran liegt das? Also zum einen war die Bewertung schon beim IPO viel zu hoch."
+    },
+    {
+      "start": 408.09,
+      "end": 413.81,
+      "text": "Da wurden schon mehrere Jahre Wachstum eingepreist, was 2021 nicht nur mit den komisch war,"
+    },
+    {
+      "start": 413.81,
+      "end": 418.89,
+      "text": "also wenn du dir zum Beispiel Cloudflare oder sowas anguckst, die Aktie stand mal bei 200 Euro,"
+    },
+    {
+      "start": 418.89,
+      "end": 426.13,
+      "text": "glaube ich. Mittlerweile ist die bei 40, glaube ich. Und dann kamen halt ein paar Sagen,"
+    },
+    {
+      "start": 426.13,
+      "end": 430.29,
+      "text": "die einfach ja dem Modell, also den Geschäftsmodell von Naughty geschadet haben."
+    },
+    {
+      "start": 430.29,
+      "end": 436.53,
+      "text": "Die haben zum Beispiel eine Zusammenarbeit mit McDonalds in China, aber China hat"
+    },
+    {
+      "start": 437.29,
+      "end": 443.49,
+      "text": "bleibt halt bei dieser harten Corona-Politik. Und wenn Lockdown ist, dann geht halt keiner in McDonalds"
+    },
+    {
+      "start": 443.49,
+      "end": 451.97,
+      "text": "und holt sich dort halt seine Hafermilch. Und Naughty baut auch massiv Fabriken aus und die Supplychain"
+    },
+    {
+      "start": 451.97,
+      "end": 457.69,
+      "text": "war auch einfach durch China sehr stark beeinträchtig. Und der letzte Punkt natürlich Inflation. Du"
+    },
+    {
+      "start": 457.69,
+      "end": 462.97,
+      "text": "kannst ja nicht einfach den Preis seiner Hafermilch um 10 Prozent erhöhen. Also klar, die Konsumgüter"
+    },
+    {
+      "start": 463.01,
+      "end": 468.13,
+      "text": "sind bereit, irgendein Preis zu zahlen. Aber 5 Euro würde ich für die Packung jetzt auch nicht zahlen wollen."
+    },
+    {
+      "start": 468.13,
+      "end": 474.73,
+      "text": "Ne, wobei, also die Discounter haben ja auch immer vieles oder häufig Eigenmarken dazu,"
+    },
+    {
+      "start": 474.73,
+      "end": 478.97,
+      "text": "die dann auch deutlich günstiger taxieren. Und ich frage mich immer, wie kann sein,"
+    },
+    {
+      "start": 478.97,
+      "end": 483.85,
+      "text": "dass Kuhmilch, keine Ahnung, so um Euro kostet. Also ich selber kaufe keine Kuhmilch,"
+    },
+    {
+      "start": 483.85,
+      "end": 487.53,
+      "text": "deswegen weiß jetzt nicht genau, wie der Kurs da ist. Habs aber so eine Erinnerung,"
+    },
+    {
+      "start": 487.53,
+      "end": 491.29,
+      "text": "dass es immer sehr günstig war. Und sowas wie Otley, so eine Hafermilch oder Erbsenmilch"
+    },
+    {
+      "start": 491.37,
+      "end": 495.37,
+      "text": "oder sonst was, kostet immer ein Arsch voll Geld. Da wird bis zum Beispiel bei 270,"
+    },
+    {
+      "start": 495.37,
+      "end": 501.89,
+      "text": "280, 3 Euro teilweise. Wo kommt da diese, also wo kommt da die Marge her? Wird"
+    },
+    {
+      "start": 501.89,
+      "end": 507.85,
+      "text": "zu wenig produziert, dass die Produktionskosten so hoch sind? Also das Ding bei Otley ist,"
+    },
+    {
+      "start": 507.85,
+      "end": 512.61,
+      "text": "die haben eine viel größere Nachbarn nach ihrem Produkten, als sie produzieren können."
+    },
+    {
+      "start": 512.61,
+      "end": 519.89,
+      "text": "Das war so der Fato, den sie schon die ganzen letzten Jahre zuvor zurückgehalten hat. Und die"
+    },
+    {
+      "start": 519.89,
+      "end": 524.41,
+      "text": "streben auch in der Zukunft eine sehr hohe Marge an. Also ich glaube 30 Prozent oder sowas,"
+    },
+    {
+      "start": 524.41,
+      "end": 531.65,
+      "text": "was ja Wahnsinn ist bei Hafermilch. Ich meine es ist Wasser und Hafer. Aber es ist halt so"
+    },
+    {
+      "start": 531.65,
+      "end": 536.89,
+      "text": "ein bisschen eine Hip-Marke. Das ist das, was sich die irgendwelche Teenager Girls oder auch"
+    },
+    {
+      "start": 536.89,
+      "end": 543.73,
+      "text": "Teenager Jungs, ich will da jetzt nicht auf eine Gruppe gehen, bei Starbucks holen und sich dann"
+    },
+    {
+      "start": 543.73,
+      "end": 548.33,
+      "text": "gut fühlen, weil sie etwas für die Umwelt getan haben, hat natürlich ein ganz anderes Image"
+    },
+    {
+      "start": 548.33,
+      "end": 555.85,
+      "text": "als so eine Countermarke. Voll. Und man darf auch nicht vergessen, ich meine, das siehst"
+    },
+    {
+      "start": 555.85,
+      "end": 560.17,
+      "text": "man ja auch bei uns im Daily, die ganzen Café-Arschlöcher, wie sie auch immer gerne genannt werden,"
+    },
+    {
+      "start": 560.17,
+      "end": 565.13,
+      "text": "in verschiedenen anderen Podcasts. Aber die ganzen Leute, die sich so mega darauf abfeiern,"
+    },
+    {
+      "start": 565.13,
+      "end": 569.21,
+      "text": "richtig geilen Kaffee zu machen, da habe ich auch in meinem Freundeskreis viele,"
+    },
+    {
+      "start": 569.21,
+      "end": 573.77,
+      "text": "die dann auf Otley schwören, einfach auf die Barista Edition, weil die halt mit am besten"
+    },
+    {
+      "start": 573.81,
+      "end": 579.53,
+      "text": "Schäumen, am geilsten schmeckt und so, und die eben auch kein Bock auf Kuhmilch haben. Also das"
+    },
+    {
+      "start": 579.53,
+      "end": 584.93,
+      "text": "glaube ich auch, ist dann immer so ein Bubble-Effekt, wie du schon sagst. Ja, also ich habe die Barista"
+    },
+    {
+      "start": 584.93,
+      "end": 590.89,
+      "text": "nie probiert, weil ich trinke auch keinen Kaffee, ich gehöre nicht zu der Bande oder sehr selten."
+    },
+    {
+      "start": 590.89,
+      "end": 596.73,
+      "text": "Von daher ist es für mich schwer, einzuschätzen, wie da mit Barista ist, aber ich fand es"
+    },
+    {
+      "start": 596.73,
+      "end": 599.85,
+      "text": "tatsächlich lustig. Es gab ein paar Leute, die haben sich auch in Daily darüber geschrieben,"
+    },
+    {
+      "start": 599.89,
+      "end": 604.49,
+      "text": "dass sie sich Otley geholt haben, die Barista Edition, weil klang so cool mit Barista,"
+    },
+    {
+      "start": 604.49,
+      "end": 609.01,
+      "text": "und dann haben sie das versucht, so halt ohne etwas Weiteres zu trinken, und dann"
+    },
+    {
+      "start": 609.01,
+      "end": 614.49,
+      "text": "haben sie festgestellt, dass es schmeckt ja nicht. Ja, ich meine, die ist natürlich extra dafür da,"
+    },
+    {
+      "start": 614.49,
+      "end": 619.21,
+      "text": "damit du die geil aufschäumen kannst. Und da ist sie wohl deutlich besser als andere, ne?"
+    },
+    {
+      "start": 619.21,
+      "end": 623.69,
+      "text": "Ja, habe ich auch immer so gehört, und das werde ich jetzt auch nicht anzweifeln in diesem"
+    },
+    {
+      "start": 623.69,
+      "end": 633.33,
+      "text": "Podcast. Der Umsatz muss ja eingepackt werden. Wie sehen da die, ich weiß nicht, ob du das"
+    },
+    {
+      "start": 633.33,
+      "end": 637.41,
+      "text": "vorbereitet hast, aber wie sehen da die Ausblicke aus, in die Zukunft, was sagen die so an"
+    },
+    {
+      "start": 637.41,
+      "end": 643.29,
+      "text": "Umsatzwachstum und so weiter, wie es aussehen wird? Also die unterteint das auch immer in"
+    },
+    {
+      "start": 643.29,
+      "end": 651.09,
+      "text": "Geschäfte, in Europa, in Asien und in die USA, glaube ich. Also die schreben ungefähr"
+    },
+    {
+      "start": 651.17,
+      "end": 658.29,
+      "text": "ein Wachstum von 30 bis 40 Prozent pro Jahr an. In Europa wird es mittlerweile echt, also läuft"
+    },
+    {
+      "start": 658.29,
+      "end": 664.61,
+      "text": "langsam, also ich glaube nur noch so um 10 Prozent. In den USA läuft es überragend, also da haben"
+    },
+    {
+      "start": 664.61,
+      "end": 671.21,
+      "text": "die über 40 Prozent Wachstum und auch in Asien wachsen die um die 30 Prozent pro Jahr. Es ist"
+    },
+    {
+      "start": 671.21,
+      "end": 677.29,
+      "text": "halt alles davon abhängig, wann die es schaffen, ihre Fabriken hochzuziehen. Ja,"
+    },
+    {
+      "start": 677.89,
+      "end": 685.49,
+      "text": "und dann auch an der Nachfrage auf dem Hafermarkt. Ja klar, das ist halt ein Problem derzeit, weil die"
+    },
+    {
+      "start": 685.49,
+      "end": 689.77,
+      "text": "Preise ja auch ein bisschen durch die Decke gegangen sind, aufgrund von Ukrainekrieg und so weiter."
+    },
+    {
+      "start": 689.77,
+      "end": 697.25,
+      "text": "Nicht die Gangsterzeit. Ja, auf jeden Fall. Und wie sieht es da mit den"
+    },
+    {
+      "start": 697.25,
+      "end": 705.01,
+      "text": "earnings aus? Also wie profitabel sind die? Seit wann kauft MSW profitable Unternehmen,"
+    },
+    {
+      "start": 705.01,
+      "end": 712.25,
+      "text": "ich bitte nicht. Da kann ich aber fragen, ne? Nee, also es war ja jetzt, ich glaube von Jahr zu Jahr,"
+    },
+    {
+      "start": 712.25,
+      "end": 718.29,
+      "text": "sogar größerer Verluste, viel aufgrund von Investitionen natürlich und Inflation und"
+    },
+    {
+      "start": 718.29,
+      "end": 724.65,
+      "text": "Corona, also das sah jetzt nicht sehr gut aus, wenn ich mich rechnen sehe. Okay,"
+    },
+    {
+      "start": 724.65,
+      "end": 733.25,
+      "text": "was ja eigentlich komisch ist, wenn Sie 30 Prozent Marge anstreben im LEH, im Lebensmittel"
+    },
+    {
+      "start": 733.25,
+      "end": 738.57,
+      "text": "Einzelhandel, woher sonst so, ich glaube, ein bis drei Prozent normal sind bei normalen Produkten"
+    },
+    {
+      "start": 738.57,
+      "end": 743.65,
+      "text": "und du dann eher so auf den Eigenmarken, die die 10, 20, 30 Prozent hast, deswegen machen die"
+    },
+    {
+      "start": 743.65,
+      "end": 749.65,
+      "text": "ganzen Discounter das ja auch, dass sie dann trotzdem unprofitabel sind. Na ja, es ist halt,"
+    },
+    {
+      "start": 749.65,
+      "end": 755.53,
+      "text": "es ist halt ein Start-up, was richtig viel Kohle bekommen hat, was richtig schnell wächst und"
+    },
+    {
+      "start": 755.53,
+      "end": 760.33,
+      "text": "die hatten halt keine Zeit, ihre Prozesse und alles in Einklang zu bringen. Also die arbeiten"
+    },
+    {
+      "start": 760.33,
+      "end": 765.61,
+      "text": "wahrscheinlich sehr ineffizient und dazu kommen halt, wie gesagt, die vielen Investitionen,"
+    },
+    {
+      "start": 765.61,
+      "end": 771.57,
+      "text": "das kostet ja auch alles Geld. Also ich glaube, die werden noch bisschen brauchen, bis die ja"
+    },
+    {
+      "start": 771.57,
+      "end": 778.13,
+      "text": "profitabel sind, also bis die schwarze Zahlen einfahren. Ja, ist da was zu Pognos gezielt, wann die das sind?"
+    },
+    {
+      "start": 779.13,
+      "end": 783.89,
+      "text": "Nicht, dass ich wüsste, also ich habe den Geschäftsbericht nochmal überflogen, aber ich hätte jetzt"
+    },
+    {
+      "start": 783.89,
+      "end": 789.61,
+      "text": "keine Jahreszahl im Kopf, müsste man dann nachschauen. Aber ich stehe mir mal an, das wird eher geschehen"
+    },
+    {
+      "start": 789.61,
+      "end": 798.41,
+      "text": "als bei Gamestop, von daher bin ich sehr polisch. Noch mal kleiner Gruß raus, ne? Sehr, sehr gut,"
+    },
+    {
+      "start": 798.41,
+      "end": 803.77,
+      "text": "okay. Auch ohne den NFT Marktplatz, ja. Ja, der ja vor allen Dingen nicht so wirklich funktioniert,"
+    },
+    {
+      "start": 803.77,
+      "end": 810.29,
+      "text": "ne? Das ist ja nur eine Beta. Das wird ja eine Stock, das wird ja ein ganz Tuvis-Axien"
+    },
+    {
+      "start": 810.29,
+      "end": 816.97,
+      "text": "kaufen können auf der Blockchain. Ganz sicher. Ja. Lass ich einfach mal so im Raum stehen,"
+    },
+    {
+      "start": 816.97,
+      "end": 821.89,
+      "text": "da habe ich mich selber nicht mit beschäftigt, ich habe nur immer mitbekommen, dass die Seite aus"
+    },
+    {
+      "start": 821.89,
+      "end": 827.37,
+      "text": "Deutschland auf nun 403 läuft, irgendwie verbinden und dass man sich mit dem VPN dann über USA"
+    },
+    {
+      "start": 827.37,
+      "end": 832.85,
+      "text": "einloggen muss, aber das wird schon als eine Richtigkeit haben bei dem. Ja, wie bei Ortli,"
+    },
+    {
+      "start": 832.85,
+      "end": 840.49,
+      "text": "ich probiere den Held. Genau, okay. AMG, ich meine, du hast ja eine bestimmte Automarke in deinem Namen."
+    },
+    {
+      "start": 840.49,
+      "end": 845.01,
+      "text": "Jetzt stelle ich einfach mal die offene Frage, wo ich wahrscheinlich auch die Antwort gar nicht"
+    },
+    {
+      "start": 845.01,
+      "end": 852.61,
+      "text": "weiß. Bist du eher so Beamer-Benz oder Bentley-Fahrer? Also da müsste ich definitiv Bentley sagen"
+    },
+    {
+      "start": 852.61,
+      "end": 861.85,
+      "text": "bei meinen Namen, meiner Nickname. Nee, das ist schon der Mercedes. Sehr geil. Da hat"
+    },
+    {
+      "start": 861.85,
+      "end": 867.49,
+      "text": "es dir auch erzählt, wolltest du ein bisschen zu erzählen, wie die so aufgestellt sind, ne?"
+    },
+    {
+      "start": 867.49,
+      "end": 872.29,
+      "text": "Ja, genau. Also ein bisschen habe ich mich mit dem Unternehmen auseinandergesetzt."
+    },
+    {
+      "start": 872.29,
+      "end": 881.21,
+      "text": "Dann erzähl mal. Also Mercedes ist halt derzeit einfach ein Play meiner Meinung nach, weil die"
+    },
+    {
+      "start": 881.25,
+      "end": 886.57,
+      "text": "Bewertung mittlerweile absolut lächerlich ist. Also die werden mit einem KGPOW von zwei bis drei"
+    },
+    {
+      "start": 886.57,
+      "end": 893.49,
+      "text": "bewertet. Also gefühlt so, als würden die morgen Pleite gehen, was ich glaube nicht passieren wird,"
+    },
+    {
+      "start": 893.49,
+      "end": 900.45,
+      "text": "aber ich kann mich natürlich hören. Und die Fahren halt fette Gewinne ein,"
+    },
+    {
+      "start": 900.45,
+      "end": 910.73,
+      "text": "sind sogar am Wachsen und vor allem sind sie im Bereich der E-Mobilität bei E-Autos eigentlich"
+    },
+    {
+      "start": 910.73,
+      "end": 916.69,
+      "text": "ziemlich gut aufgestellt. Auch mittlerweile gegenüber Tesla. Bloß ich glaube, viele haben"
+    },
+    {
+      "start": 916.69,
+      "end": 923.97,
+      "text": "echt Angst davor, dass wir keinen Gas mehr bekommen. Und da würde uns natürlich auch"
+    },
+    {
+      "start": 923.97,
+      "end": 930.17,
+      "text": "ja die ganze Wirtschaft ein bisschen um die Ohren fliegen. Von daher haben da viele,"
+    },
+    {
+      "start": 930.17,
+      "end": 934.73,
+      "text": "denke ich mal, ziemlich viele Angst und werden erst mal deutsche Werte,"
+    },
+    {
+      "start": 934.73,
+      "end": 942.05,
+      "text": "nicht deutsche Werte investieren. Also ich meine klar, wenn dann der Gas oder"
+    },
+    {
+      "start": 942.05,
+      "end": 947.69,
+      "text": "Gas rationiert werden würde, dann das ganze produzierende Gewerbe bricht ein. Dadurch fehlen"
+    },
+    {
+      "start": 947.69,
+      "end": 951.97,
+      "text": "dann Vorprodukte, die dann für ein Automobilbau gebraucht werden oder eben die Energie,"
+    },
+    {
+      "start": 951.97,
+      "end": 957.29,
+      "text": "um ein Auto zu bauen. Wie sind gerade die anderen Marken bewertet? Hast du das so auf dem"
+    },
+    {
+      "start": 957.29,
+      "end": 960.13,
+      "text": "Schirm? Also was haben die so für ein KGPOW? Dass man einfach so ein Gefühl dafür bekommt,"
+    },
+    {
+      "start": 960.13,
+      "end": 965.61,
+      "text": "wie die einfach jetzt unterwegs sind? Also VW und BMW liegen alle ungefähr auf"
+    },
+    {
+      "start": 965.61,
+      "end": 973.01,
+      "text": "dem selben Niveau. Die ganzen deutschen Hersteller sind gar sich gleich quasi Tesla,"
+    },
+    {
+      "start": 973.01,
+      "end": 978.49,
+      "text": "natürlich in die komplett andere Richtung. Also als ich letztes Mal Tesla gecheckt habe,"
+    },
+    {
+      "start": 978.49,
+      "end": 982.61,
+      "text": "waren die glaube ich bei 90 oder so. Ich weiß nicht, ob die jetzt ein bisschen"
+    },
+    {
+      "start": 982.61,
+      "end": 988.27,
+      "text": "runter sind wegen der Korrektur, aber viele andere halten sich auch im relativ"
+    },
+    {
+      "start": 988.27,
+      "end": 994.39,
+      "text": "einstelligen Bereich. Also gerade auch die Japaner und so. Ford wurde ja auch ganz schön"
+    },
+    {
+      "start": 994.39,
+      "end": 1001.43,
+      "text": "runtergeprügelt. Und jetzt hattest du vorhin schon angesprochen, dass die Elektroauto so ein bisschen"
+    },
+    {
+      "start": 1001.43,
+      "end": 1006.07,
+      "text": "oder da auch schon gut Traktion drauf ist, wenn ich das richtig in Erinnerung habe."
+    },
+    {
+      "start": 1006.07,
+      "end": 1011.95,
+      "text": "Hast du da so eine Größe wie viel Marktanteil, die bei dem Bereich schon haben,"
+    },
+    {
+      "start": 1011.95,
+      "end": 1016.35,
+      "text": "vielleicht zu Tesla? Oder ist Tesla da einfach so ein kranker Vorreiter, dass da gefühlt nichts"
+    },
+    {
+      "start": 1016.35,
+      "end": 1022.71,
+      "text": "zu holen ist? Also ich glaube, der gesamte E-Markt ist noch halt vielen Bewegungen. Also klar, Tesla"
+    },
+    {
+      "start": 1022.71,
+      "end": 1027.55,
+      "text": "ist definitiv der Vorreiter im Bereich Immobilität auch zu Recht. Sie haben es ja damit angefangen,"
+    },
+    {
+      "start": 1027.55,
+      "end": 1033.79,
+      "text": "so richtig. Mercedes hat halt relativ gut aufgeholt mit der ganzen EQ-Reihe. Also ich weiß nicht,"
+    },
+    {
+      "start": 1033.79,
+      "end": 1038.59,
+      "text": "ob du es mal gesehen hast mit EQS, EQR und EQC. Nein, nicht wirklich. Das wäre auch noch"
+    },
+    {
+      "start": 1038.59,
+      "end": 1043.11,
+      "text": "eine Frage gewesen, welche Modelle die überhaupt haben. Ja, also zu meinen die ganze EQ-Reihe,"
+    },
+    {
+      "start": 1043.15,
+      "end": 1048.31,
+      "text": "die sie ganz elektrisch machen und dann halt viele Modelle mittlerweile zumindest auch Hybrid"
+    },
+    {
+      "start": 1048.31,
+      "end": 1057.03,
+      "text": "oder auch schon auf E-Auto umgestellt. Deswegen, da holen sie halt auf. Es sind halt alle hinter Tesla,"
+    },
+    {
+      "start": 1057.03,
+      "end": 1063.43,
+      "text": "kann man nicht anders sehen. Richtig ist halt, dass sie damit auch angefangen haben überhaupt."
+    },
+    {
+      "start": 1063.43,
+      "end": 1069.59,
+      "text": "Das haben ja deutsche Hersteller glaube ich insgesamt ganz schön vergessen oder überhaupt"
+    },
+    {
+      "start": 1069.59,
+      "end": 1075.03,
+      "text": "gar nicht damit angefangen. Und der größte Vorteil von Mercedes ist halt diese Premium-Marke."
+    },
+    {
+      "start": 1075.03,
+      "end": 1081.71,
+      "text": "Also ich weiß, es ist mein Empfinden Mercedes so als Marke ist für mich ultra Premium. Ich weiß"
+    },
+    {
+      "start": 1081.71,
+      "end": 1086.39,
+      "text": "nicht, ob du das anders siehst. Nee, sehe ich genauso. Also das war auch mein erster Gedanke,"
+    },
+    {
+      "start": 1086.39,
+      "end": 1093.07,
+      "text": "als wir angefangen haben, über Mercedes zu sprechen, wobei ich es eher so im altären"
+    },
+    {
+      "start": 1093.07,
+      "end": 1099.19,
+      "text": "Premium-Bereich sehe, so die SUVs oder so. Das ist immer so, wie ich Mercedes wahrnehme oder eben die"
+    },
+    {
+      "start": 1099.19,
+      "end": 1106.31,
+      "text": "AMGs, die dann bei den jungen, jungs unterwegs oder wichtig sind, dass sie da einen schönen AMG"
+    },
+    {
+      "start": 1106.31,
+      "end": 1113.07,
+      "text": "fahren und damit dann schön die Leute beeindrucken können. Ja, vor der Skischa-Bahn. Ja, einerseits"
+    },
+    {
+      "start": 1113.07,
+      "end": 1119.71,
+      "text": "das, aber auch sonst so, ob es jetzt eine Ampel ist oder keine Ahnung. Ich meine, wenn man sich"
+    },
+    {
+      "start": 1119.71,
+      "end": 1125.39,
+      "text": "den AMG zu siebt teilt, jeder kann einmal pro Woche fahren, dann ist auf der Riste gerade nicht so hoch."
+    },
+    {
+      "start": 1125.39,
+      "end": 1133.19,
+      "text": "Und welchen AMG hast du im Blick? Wenn ich mir so die Performance am Markt angucke,"
+    },
+    {
+      "start": 1133.19,
+      "end": 1138.79,
+      "text": "dann wahrscheinlich erst mal gar keinen. Da wird es eher die 4500. Genau, aber ich bin auch"
+    },
+    {
+      "start": 1138.79,
+      "end": 1145.31,
+      "text": "großer Fan der Zugbahn. Deswegen erst mal gar keinen außer der Mercedes, der macht mal"
+    },
+    {
+      "start": 1145.31,
+      "end": 1151.87,
+      "text": "langsam auch die 20.000. Dann werde ich mal langsam den Contrigerator anschweißen. Sehr gut."
+    },
+    {
+      "start": 1151.87,
+      "end": 1156.19,
+      "text": "Was mir jetzt gerade noch einfällt, um nochmal kurz zurückzukommen zu Oatly und vielleicht"
+    },
+    {
+      "start": 1156.19,
+      "end": 1161.83,
+      "text": "dann auch auf Mercedes-Benz. Wie groß sind die, also prozentual, wie groß sind die Positionen von"
+    },
+    {
+      "start": 1161.83,
+      "end": 1171.59,
+      "text": "denen bei dir im Depot? Also, Oatly war mal gut 15%, glaube ich. Aber das ist jetzt"
+    },
+    {
+      "start": 1171.91,
+      "end": 1177.15,
+      "text": "weniger geworden. Natürlich, weil ich so viel mehr Position gekauft habe, wenn ich bei Oatly"
+    },
+    {
+      "start": 1177.15,
+      "end": 1185.23,
+      "text": "gefallen ist. Und Mercedes ist derzeit tatsächlich nicht null. Ich hatte die Position,"
+    },
+    {
+      "start": 1185.23,
+      "end": 1191.63,
+      "text": "habe kurz nach dem Ukraine-Krieg eröffnet, habe dann auch Coa, also ich habe das vielleicht"
+    },
+    {
+      "start": 1191.63,
+      "end": 1198.59,
+      "text": "ein Monat gehalten und danach geschlossen, alleine weil diese Agens rund um das russische Gas."
+    },
+    {
+      "start": 1199.59,
+      "end": 1206.03,
+      "text": "Aber Mercedes ist ganz oben auf der Watchlist, deswegen mal schauen. Ich sehe mich da eigentlich"
+    },
+    {
+      "start": 1206.03,
+      "end": 1210.35,
+      "text": "nicht wieder reingehen, aber ich warte wahrscheinlich erst mal, wie sich das alles entwickelt,"
+    },
+    {
+      "start": 1210.35,
+      "end": 1217.19,
+      "text": "rund um diese Turbine von Siemens. Also, du machst da eher so den Handelsplatzstil,"
+    },
+    {
+      "start": 1217.19,
+      "end": 1221.59,
+      "text": "dass du sagst, ne, wenn ich selber eine DD mache, die ist so marktbewiegend,"
+    },
+    {
+      "start": 1221.59,
+      "end": 1225.91,
+      "text": "da bewege ich mich in Teufels Küche und da hast du deine eigene Polizie, dass du sagst,"
+    },
+    {
+      "start": 1225.91,
+      "end": 1229.47,
+      "text": "ne, will ich dann doch erst mal nicht investiert, wenn ich darüber spreche."
+    },
+    {
+      "start": 1229.47,
+      "end": 1236.23,
+      "text": "Also, es muss halt nicht sein, das Ding ist auch, es gab halt am Gesamtmarkt ganz viele"
+    },
+    {
+      "start": 1236.23,
+      "end": 1240.91,
+      "text": "interessante Unternehmen, die man nachkaufen konnte, sehr günstig. Und da habe ich halt"
+    },
+    {
+      "start": 1240.91,
+      "end": 1245.83,
+      "text": "mich mit einem Investment bei AMD, was ja teilweise bei Pauen 70 Euro gehandelt wurde,"
+    },
+    {
+      "start": 1245.83,
+      "end": 1250.51,
+      "text": "halt doch deutlich wohler gefühlt, als bei Mercedes, wo klar die Bewertung ist,"
+    },
+    {
+      "start": 1250.83,
+      "end": 1255.51,
+      "text": "sauniedrig, aber wenn ihr die ganze Lieferketten, die oben fliegt, schwierig."
+    },
+    {
+      "start": 1255.51,
+      "end": 1263.39,
+      "text": "Klar, absolut. Und gleichzeitig dann die Lieferketten, die sowieso schon angespannt sind."
+    },
+    {
+      "start": 1263.39,
+      "end": 1267.79,
+      "text": "Das heißt, wobei natürlich jetzt gerade praktisch ist, dass dann die Rabatte"
+    },
+    {
+      "start": 1267.79,
+      "end": 1271.47,
+      "text": "relativ gering sind, allgemein im Automobilmarkt, weil einfach die Nachfrage da ist und man"
+    },
+    {
+      "start": 1271.47,
+      "end": 1277.43,
+      "text": "die auch ohne Rabatte wegbekommt. Was sind noch so oder was wäre noch positive"
+    },
+    {
+      "start": 1277.43,
+      "end": 1280.83,
+      "text": "Einflussfaktoren, die es in der Weltschaffungskatte geben könnte? Also klar,"
+    },
+    {
+      "start": 1280.83,
+      "end": 1285.91,
+      "text": "davor haben wir über negative gesprochen, aber gibt es noch irgendwelche"
+    },
+    {
+      "start": 1285.91,
+      "end": 1289.55,
+      "text": "unerschlossenen Märkte, die vielleicht bei Benz noch ordentlich reinknallen könnten?"
+    },
+    {
+      "start": 1289.55,
+      "end": 1293.63,
+      "text": "Können Sie über die Performance in der Formel 1 noch ein bisschen, was, was"
+    },
+    {
+      "start": 1293.63,
+      "end": 1297.39,
+      "text": "bekommen, wie sieht es da aus? Also, zu einem Wechseln Mercedes ist natürlich"
+    },
+    {
+      "start": 1297.39,
+      "end": 1300.87,
+      "text": "auch ganz geil durch die Formel 1, wie du es erwähnt hast. Also, die sind"
+    },
+    {
+      "start": 1300.87,
+      "end": 1305.59,
+      "text": "dieses Jahr, glaube ich, auf Platz 3, wenn ich mich recht entsinne, also ein bisschen"
+    },
+    {
+      "start": 1305.59,
+      "end": 1310.67,
+      "text": "schwächer als die Jahre zuvor, aber immer noch ganz stark."
+    },
+    {
+      "start": 1310.67,
+      "end": 1315.91,
+      "text": "Zum einen ist halt der ganze Automarkt in Bewegung. Der war schon immer umkämpft,"
+    },
+    {
+      "start": 1315.91,
+      "end": 1320.99,
+      "text": "gerade bei Verbrennern. Und jetzt bei den E-Autos kam noch mal mega"
+    },
+    {
+      "start": 1320.99,
+      "end": 1326.83,
+      "text": "Konkurrenz dazu. Also, du hast Tesla, Tesla hatte ja fast gar keinen Anteil am"
+    },
+    {
+      "start": 1326.83,
+      "end": 1332.99,
+      "text": "Verbrennermarkt. Dann hast du NIO, dann hast du Riven und Lucid und so weiter."
+    },
+    {
+      "start": 1333.55,
+      "end": 1336.95,
+      "text": "Deswegen, dass halt der ganze Markt in Bewegung, wenn du den guten Namen im"
+    },
+    {
+      "start": 1336.95,
+      "end": 1342.83,
+      "text": "E-Auto-Bereich aufbauen kannst, dann hast du nicht schlechte Chancen. Und, was ich auch"
+    },
+    {
+      "start": 1342.83,
+      "end": 1348.59,
+      "text": "ganz spannend finde bei Mercedes, ist halt, dass sie jetzt diese Premium-Strategie"
+    },
+    {
+      "start": 1348.59,
+      "end": 1353.39,
+      "text": "fahren wollen. Also, ich gab ja mal so Versuche, Mercedes für alle anzubieten,"
+    },
+    {
+      "start": 1353.39,
+      "end": 1357.07,
+      "text": "aber das ist meiner Meinung halt nicht der Sinn. Du würdest ja auch nicht Apple-"
+    },
+    {
+      "start": 1357.07,
+      "end": 1361.47,
+      "text": "Produkte für 300 Euro anbieten, also Smartphones, iPhone."
+    },
+    {
+      "start": 1362.07,
+      "end": 1364.51,
+      "text": "Nee, klar, das ist dann nicht die Positionierung, das stimmt."
+    },
+    {
+      "start": 1365.51,
+      "end": 1372.11,
+      "text": "Aber welche E-Modelle haben Sie denn jetzt? Also, du hast jetzt schon IQA, IQS?"
+    },
+    {
+      "start": 1372.11,
+      "end": 1380.95,
+      "text": "Ja, IQS, IQA, IQC. Die hatte ja auch noch den elektrischen SUV."
+    },
+    {
+      "start": 1380.95,
+      "end": 1387.67,
+      "text": "Ich glaube, war das die G-Klasse? Weiß ich gar nicht. Also, sind halt auf jeden Fall ganz"
+    },
+    {
+      "start": 1387.67,
+      "end": 1392.43,
+      "text": "paar. Ich müsste da auch ganz ehrlich auf die Mercedes-Seite gucken. Habt ihr jetzt"
+    },
+    {
+      "start": 1392.43,
+      "end": 1396.03,
+      "text": "auch nicht jede seinsende Modelle im Kopf? Ja, alles gut."
+    },
+    {
+      "start": 1396.03,
+      "end": 1400.31,
+      "text": "Nee, also okay. Aber sind da schon stabil dann aufgestellt in"
+    },
+    {
+      "start": 1400.31,
+      "end": 1404.23,
+      "text": "unterschiedlichen Einhaltspreisklassen, Fahrzeugklassen, damit sie dann auch"
+    },
+    {
+      "start": 1404.23,
+      "end": 1409.15,
+      "text": "jeden dann in ihrem Segment bedienen können. Also sozusagen von dem"
+    },
+    {
+      "start": 1409.15,
+      "end": 1414.07,
+      "text": "kleinen Wagen bis zum SUV. Ja, also haben Sie eigentlich keine schlechte"
+    },
+    {
+      "start": 1414.07,
+      "end": 1416.83,
+      "text": "Arbeit geleistet, meiner Meinung nach. Also, es ist halt immer Geschmackssache,"
+    },
+    {
+      "start": 1416.87,
+      "end": 1421.75,
+      "text": "also es gibt Leute, die feiern BMW-Total vom Aussehen her, ist überhaupt nicht"
+    },
+    {
+      "start": 1421.75,
+      "end": 1428.35,
+      "text": "meins. Und dann Mercedes so halt mit seinen eigenen Stil. Ich weiß nicht, manche,"
+    },
+    {
+      "start": 1428.35,
+      "end": 1434.03,
+      "text": "keine Ahnung, findest du, feierst du BMW oder so? Ich muss ehrlich sagen, ich finde Porsche"
+    },
+    {
+      "start": 1434.03,
+      "end": 1439.91,
+      "text": "ziemlich gut. Vor allen Dingen so alte Porsches. Ansonsten so als Alltagswagen,"
+    },
+    {
+      "start": 1439.91,
+      "end": 1444.31,
+      "text": "also ich bin jetzt ansonsten nicht wirklich Autofiel, sage ich mal, oder bin jetzt"
+    },
+    {
+      "start": 1444.35,
+      "end": 1448.55,
+      "text": "kein großer Autofan, außer dass ich gerne Formel 1 gucke, deswegen auch gerade so der"
+    },
+    {
+      "start": 1448.55,
+      "end": 1453.23,
+      "text": "kleine Hinweis darauf, dass sie auch in der Formel 1 sind. Ansonsten war ich eigentlich"
+    },
+    {
+      "start": 1453.23,
+      "end": 1458.39,
+      "text": "immer so bei den normalen Fahrzeugen so Audi-Bande. Ach so, echt?"
+    },
+    {
+      "start": 1458.39,
+      "end": 1466.47,
+      "text": "Ja, fand ich immer so ein schöner RS8 oder RS6, ne, RS8 gibt es ja gar nicht, aber RS6, RS4."
+    },
+    {
+      "start": 1466.47,
+      "end": 1473.23,
+      "text": "Ja, das ist sehr bärisch für Benz. Das sind schlechte Nachrichten, sowas darfst"
+    },
+    {
+      "start": 1473.23,
+      "end": 1476.79,
+      "text": "auch nicht erwähnen, wenn wir über Mercedes sprechen. Ja, ich muss ja auch, wir können ja"
+    },
+    {
+      "start": 1476.79,
+      "end": 1482.79,
+      "text": "hier nicht nur Konfirmations-Tobias geben, sondern wir wollen ja auch versuchen zu falsifizieren."
+    },
+    {
+      "start": 1482.79,
+      "end": 1488.39,
+      "text": "Wir sind ja wissenschaftlich unterwegs hier. Das ist ja eine reine Empirie, die wir machen."
+    },
+    {
+      "start": 1488.39,
+      "end": 1493.87,
+      "text": "Genau, überhaupt nicht durch persönliche Meinungen und Investitionen beeinflussen."
+    },
+    {
+      "start": 1493.87,
+      "end": 1497.71,
+      "text": "Nein, nein, bei Mercedes ist ja tatsächlich nicht. Also weder du"
+    },
+    {
+      "start": 1497.87,
+      "end": 1501.43,
+      "text": "investierst noch ich, bei Mercedes. Ja, wenn man zeigt, dass es zueinander."
+    },
+    {
+      "start": 1501.43,
+      "end": 1507.87,
+      "text": "Ja, ist so. Also NASDAQs auf 20.000, dann wird der Konfigurator angeschmissen."
+    },
+    {
+      "start": 1507.87,
+      "end": 1516.87,
+      "text": "So muss das laufen. Welchen AMG hast du denn vor Augen? Also irgendwie, ich kenne immer nur C63,"
+    },
+    {
+      "start": 1516.87,
+      "end": 1522.31,
+      "text": "glaube ich, als AMG, ne? Ja, der ist auch geil. Also, da gibt es halt echt viele Modelle,"
+    },
+    {
+      "start": 1522.31,
+      "end": 1528.75,
+      "text": "weißt du da, dass wir halt davon abhängen, ob der NASDAQ dann dieses Jahr die 20.000 oder die 25.000"
+    },
+    {
+      "start": 1528.75,
+      "end": 1534.63,
+      "text": "knackt, dann würde ich so vom Budget her dann entscheiden. Wobei, ab einer gewissen Summe,"
+    },
+    {
+      "start": 1534.63,
+      "end": 1538.75,
+      "text": "wäre ich, glaube ich, auch langsam ein bisschen schwach für Porsche werden, muss ich auch zugeben,"
+    },
+    {
+      "start": 1538.75,
+      "end": 1545.43,
+      "text": "finde ich auch sehr geil. Also Porsche, das wäre schon gar nicht so verkehrt, ne?"
+    },
+    {
+      "start": 1545.43,
+      "end": 1550.27,
+      "text": "Ja, also ich warte auf den Porsche IPO und dann werde ich mir ganz sicher von den"
+    },
+    {
+      "start": 1550.27,
+      "end": 1555.67,
+      "text": "ganzen Dividenden dann einkaufen können. Ja, ich meine, der Porsche CEO wird jetzt,"
+    },
+    {
+      "start": 1555.67,
+      "end": 1564.79,
+      "text": "oder geht jetzt zu VW, das kam jetzt, glaube ich, Freitag. Also, man, ich hatte hier noch Platz als"
+    },
+    {
+      "start": 1564.79,
+      "end": 1572.07,
+      "text": "Gast im Podcast, so als kleine Selbstbewerbung. Wer in den relevantesten deutschen Finanzpodcast"
+    },
+    {
+      "start": 1572.07,
+      "end": 1576.83,
+      "text": "kommen möchte, darf sich gerne bei mir melden oder können wir da mal über Porsche ein bisschen"
+    },
+    {
+      "start": 1576.83,
+      "end": 1582.67,
+      "text": "sprechen? Genau, wir brauchen einen Ausgleich zu Mercedes jetzt. Am besten dann auch nur jemanden"
+    },
+    {
+      "start": 1582.67,
+      "end": 1588.95,
+      "text": "von Alpro, damit da auch eine Gegenstimme zu Outliegern. Das wäre, das wäre schon was. Also,"
+    },
+    {
+      "start": 1588.95,
+      "end": 1596.11,
+      "text": "falls wer bei Porsche arbeitet und gute Connections hat. Es leidet in meine DMs damit,"
+    },
+    {
+      "start": 1596.11,
+      "end": 1602.67,
+      "text": "stellt Kontakt her. Das wäre geil. Ja, man muss sich auch ein bisschen steigern. Also,"
+    },
+    {
+      "start": 1602.67,
+      "end": 1609.43,
+      "text": "werden ja Tarek von überdicht. Dann haben wir auch langsamer Zeit, ein bisschen in die"
+    },
+    {
+      "start": 1609.43,
+      "end": 1614.71,
+      "text": "Autorühleindustrie rein zu tappen. Ja, ich meine, Tarek da schon mal drin zu haben ist schon mal so"
+    },
+    {
+      "start": 1614.71,
+      "end": 1621.49,
+      "text": "als ersten großen CEO, als ersten externen CEO schon mal eine stabile Nummer. Da ist die"
+    },
+    {
+      "start": 1621.49,
+      "end": 1626.27,
+      "text": "Hürde dann hoch. Also, eigentlich müssen wir dann jetzt direkt so mit den, ja, VW Porsche"
+    },
+    {
+      "start": 1626.39,
+      "end": 1632.71,
+      "text": "Benz CEOs nachführen und dann relativ schnell auch mit Elon für einmal ins Gespräch kommen."
+    },
+    {
+      "start": 1632.71,
+      "end": 1639.55,
+      "text": "Ja, irgendwann Bill Gates und Bezos und so. Man kann sich ja nicht aufhalten lassen."
+    },
+    {
+      "start": 1639.55,
+      "end": 1644.11,
+      "text": "Ist so. Ich würde dafür auch dann zu den Hinreisen für so ein Gespräch."
+    },
+    {
+      "start": 1644.11,
+      "end": 1651.35,
+      "text": "Brings auch ein Eis vorbei. Ja, das bleibt dann im Koffer nicht kalt, aber ja,"
+    },
+    {
+      "start": 1651.35,
+      "end": 1655.79,
+      "text": "würde ich dann vor Ort kaufen. Und du könntest auch einfach eine Pappung Outlie mitnehmen."
+    },
+    {
+      "start": 1655.79,
+      "end": 1664.19,
+      "text": "Ja, so. Aber davor schönes, schönes Aktien kaufen und dann wird Outlie so über viral gehen"
+    },
+    {
+      "start": 1664.19,
+      "end": 1668.91,
+      "text": "durch den Podcast und dann machst du Krette gewinnen und kannst dir den Porsche dann leisten oder"
+    },
+    {
+      "start": 1668.91,
+      "end": 1676.91,
+      "text": "den Benz CEOs. So, so nämlich. Das ist doch, das ist doch ein gutes Fazit dazu."
+    },
+    {
+      "start": 1676.91,
+      "end": 1685.07,
+      "text": "Wir haben ja jetzt schon darüber gesprochen, dass du mit deiner Position bei Outlie so 50"
+    },
+    {
+      "start": 1685.07,
+      "end": 1690.59,
+      "text": "pro 60 Prozent dann im Minus sein müsstest. Du hast so eine kleine Philosophie Stunde angekündigt."
+    },
+    {
+      "start": 1690.59,
+      "end": 1699.39,
+      "text": "Ja, wie, wie du als junger Anleger den Beerenmarkt erlebst. Genau, erzähl mal."
+    },
+    {
+      "start": 1699.39,
+      "end": 1706.59,
+      "text": "Also ich sage mal, Beerenmarkt ist glaube ich für alle nicht sehr schön, außer für Leute,"
+    },
+    {
+      "start": 1706.59,
+      "end": 1709.87,
+      "text": "die shortgegangen sind. Ich weiß nicht, bist du massiv shortgegangen oder?"
+    },
+    {
+      "start": 1710.83,
+      "end": 1717.55,
+      "text": "Nee, gar nicht, gar nicht. Also ich glaube, Zonk war ja massiv short. Aber wahrscheinlich auch so,"
+    },
+    {
+      "start": 1717.55,
+      "end": 1722.03,
+      "text": "wie ich ihn kenne, so getimt, dass er dann die Rallys geschortet hat und wenn es runtergegangen ist,"
+    },
+    {
+      "start": 1722.03,
+      "end": 1728.67,
+      "text": "Long war. Ich glaube, ich erinnere mich an Discord haben, wo er dann massiv shorts gekauft hat und"
+    },
+    {
+      "start": 1728.67,
+      "end": 1733.03,
+      "text": "wir haben ihm alle ausgelacht und meinten, dass Kalasch Faxen das zu machen und hat er das"
+    },
+    {
+      "start": 1733.03,
+      "end": 1736.43,
+      "text": "verkauft und ich glaube, am nächsten Tag ging es irgendwie massiv shortgegangen oder nächsten"
+    },
+    {
+      "start": 1736.43,
+      "end": 1741.79,
+      "text": "Woche. Ja, ist so, ist so. Da war ich feiern dem Abend. Ja, das war richtig geil. Also deswegen auch"
+    },
+    {
+      "start": 1741.79,
+      "end": 1746.59,
+      "text": "nochmal die Empfehlungen kommen in den Discord für die besten Finanztipps. Genau. Ist noch"
+    },
+    {
+      "start": 1746.59,
+      "end": 1754.43,
+      "text": "hier schief begangen. Nee, aber also Beerenmarkt ist ja allgemein schlecht für die meisten"
+    },
+    {
+      "start": 1754.43,
+      "end": 1759.31,
+      "text": "Anleger, die nicht shortgehen, aber gerade, glaube ich, für junge. Also die meisten,"
+    },
+    {
+      "start": 1759.31,
+      "end": 1764.07,
+      "text": "also es gab ja so ein bisschen Boom nach dem Corona Crash, da kam ja das ja überall in"
+    },
+    {
+      "start": 1764.11,
+      "end": 1771.87,
+      "text": "die Nachrichten, wie die Börse da aufholt und auch 2021 hat ja alles nach oben geballert,"
+    },
+    {
+      "start": 1771.87,
+      "end": 1778.27,
+      "text": "dass ich glaube, der Nestec hat Paun 20 Prozent gemacht. Ist ja schon der Wahnsinn. Und da sind"
+    },
+    {
+      "start": 1778.27,
+      "end": 1784.39,
+      "text": "wahrscheinlich auch viele eingestiegen, auch ich. Also ich habe gleich anfangen 21 mitgestartet"
+    },
+    {
+      "start": 1784.39,
+      "end": 1790.47,
+      "text": "und ja, das war halt eine richtig geile Zeit an sich, weil es ging die ganze Zeit hoch."
+    },
+    {
+      "start": 1790.47,
+      "end": 1794.95,
+      "text": "Du hast irgendein Scheiß gekauft und es ging nach oben. Du hast irgendein unprofitabler"
+    },
+    {
+      "start": 1794.95,
+      "end": 1799.71,
+      "text": "Tech Booter gekauft, da ging es halt nach oben. Du hast eine unprofitabler Tech Booter, hat"
+    },
+    {
+      "start": 1799.71,
+      "end": 1803.87,
+      "text": "dann einen Tag 4 Prozent verloren. Da war ja halt egal, weil er es am nächsten Tag 6 Prozent"
+    },
+    {
+      "start": 1803.87,
+      "end": 1816.11,
+      "text": "gemacht hat. Außer Audi. Da ging es in die Richtung. Aber jetzt ist das so 2022 und"
+    },
+    {
+      "start": 1816.11,
+      "end": 1824.03,
+      "text": "plötzlich fällt halt einfach alles. Also wirklich alles. Und gerade, wenn man das noch"
+    },
+    {
+      "start": 1824.03,
+      "end": 1829.63,
+      "text": "nicht mitgemacht hat, also junge Investoren haben ja weder 2008 mitgemacht, noch den Corona"
+    },
+    {
+      "start": 1829.63,
+      "end": 1833.95,
+      "text": "Crash noch andere gekriegt worden. Und dabei mal erwischst du das schlechteste Halbjahr,"
+    },
+    {
+      "start": 1833.95,
+      "end": 1840.91,
+      "text": "glaube ich, seit über 50 Jahren. Das tut halt weh. Also wie hast du das dann"
+    },
+    {
+      "start": 1840.91,
+      "end": 1847.63,
+      "text": "gemerkt? Was hat das mit dir gemacht? Also ich habe auf jeden Fall viel weniger ins"
+    },
+    {
+      "start": 1847.63,
+      "end": 1858.67,
+      "text": "Depot geschaut und allgemein auch weniger getradet. Also wenn du Gewinne machst, dann schließt du die"
+    },
+    {
+      "start": 1858.67,
+      "end": 1861.79,
+      "text": "Position irgendwann und dann kaufst du dir das nächste, weil du bist ganz sicher damit"
+    },
+    {
+      "start": 1861.79,
+      "end": 1869.03,
+      "text": "Gewinn machen. Wenn es halt nach unten geht, dann kaufst du das und dann ist es"
+    },
+    {
+      "start": 1869.15,
+      "end": 1874.31,
+      "text": "natürlich ein Langzeitenvestment, was du sehr lange halten wolltest. Schon immer du wirst"
+    },
+    {
+      "start": 1874.31,
+      "end": 1877.79,
+      "text": "begeistert von den Fundamenten, das für die nächsten 15 Jahre hast du schon damit der Achse"
+    },
+    {
+      "start": 1877.79,
+      "end": 1884.51,
+      "text": "genannt. Ja, von daher habe ich auf jeden Fall gemerkt, dass das nicht so Spaß macht."
+    },
+    {
+      "start": 1884.51,
+      "end": 1891.27,
+      "text": "Und ja, es war auch sehr interessant zu sehen, wie sich das auf Social Media das"
+    },
+    {
+      "start": 1891.27,
+      "end": 1896.75,
+      "text": "Verhalten der Leute ändert. Also ich weiß nicht, ob doch außerhalb von MSW auch irgendwelchen"
+    },
+    {
+      "start": 1897.35,
+      "end": 1902.55,
+      "text": "anderen Reddit-Subs unterwegs sind oder so. Ja, wenig. Ich muss echt sagen,"
+    },
+    {
+      "start": 1902.55,
+      "end": 1910.43,
+      "text": "ich genieße die Zeit auf MSW und die Atmosphäre da und alles andere ist eigentlich so bis auf"
+    },
+    {
+      "start": 1910.43,
+      "end": 1915.11,
+      "text": "Hydro-Homies oder so, wo mal lustige Bilder kommen, relativ langweilig, muss ich sagen."
+    },
+    {
+      "start": 1915.11,
+      "end": 1920.95,
+      "text": "Oder nicht so, dass ich mich da besonders engagiere. Ich schaue mir halt gerne auch die"
+    },
+    {
+      "start": 1921.71,
+      "end": 1926.03,
+      "text": "ab und zu mal Scrave mal die anderen Subs durch, die irgendwas mit Aktien zu tun haben."
+    },
+    {
+      "start": 1926.03,
+      "end": 1931.87,
+      "text": "Und dann fand ich das auch immer irgendwie interessant. So zum Beispiel Nvidia ist mir da im"
+    },
+    {
+      "start": 1931.87,
+      "end": 1938.95,
+      "text": "Gedichtes geblieben. Ich hatte irgendwann eine Bewertung von knapp 100 KGV oder annähernd."
+    },
+    {
+      "start": 1938.95,
+      "end": 1945.27,
+      "text": "Und da hieß es so, ja du, kein Ding, das ist so ein super Unternehmen, so eine super Aktie."
+    },
+    {
+      "start": 1945.27,
+      "end": 1951.43,
+      "text": "Die werden nur noch wachsen, die können gar nicht schrumpfen. Und sobald der Nestig"
+    },
+    {
+      "start": 1951.43,
+      "end": 1954.83,
+      "text": "bisschen gefallen ist, hier ist es da, nee, das ist fundamental, ist das eigentlich gar nicht so"
+    },
+    {
+      "start": 1954.83,
+      "end": 1961.11,
+      "text": "geil und da musst du wirklich aufpassen. Das ist gar keine so gute Aktie. Es ist total"
+    },
+    {
+      "start": 1961.11,
+      "end": 1967.83,
+      "text": "überteuert und für 10er KGV würde ich es vielleicht kaufen. Ja, das ist so typisch."
+    },
+    {
+      "start": 1967.83,
+      "end": 1973.35,
+      "text": "Also auch Dronex, da gehen auch noch mal Grüße raus. Dronex postet ja auch häufig dann"
+    },
+    {
+      "start": 1973.39,
+      "end": 1977.11,
+      "text": "irgendwie Screenshots von Jodl, wo dann die Retail Investoren, also wirklich die absoluten,"
+    },
+    {
+      "start": 1977.11,
+      "end": 1982.31,
+      "text": "die absoluten Leute, die gar keine Ahnung haben, so scheint es zumindest in den Fragen,"
+    },
+    {
+      "start": 1982.31,
+      "end": 1987.83,
+      "text": "die dann immer am absoluten Tiefpunkt verkaufen oder fragen, ja, sollt ich jetzt verkaufen?"
+    },
+    {
+      "start": 1987.83,
+      "end": 1992.67,
+      "text": "Oder auch bei Finanzen? Da bekommt man ja immer viel auch mit. Und ich glaube echt,"
+    },
+    {
+      "start": 1992.67,
+      "end": 1997.71,
+      "text": "wenn man einfach so die Sentiments aus den Foren, aus den Subreddits,"
+    },
+    {
+      "start": 1998.71,
+      "end": 2005.23,
+      "text": "Konter hat, also hier andersrum spielt, dass man da ganz gut wegkommen müsste. Auch ich meine,"
+    },
+    {
+      "start": 2005.23,
+      "end": 2010.31,
+      "text": "wenn man den Daily inventieren würde, das ist ja auch eigentlich freier Geldfehler."
+    },
+    {
+      "start": 2010.31,
+      "end": 2016.47,
+      "text": "MSW-Inventieren ist sowieso ein freier Geldfehler bei vielen Places nicht mehr an, aber auch einigen."
+    },
+    {
+      "start": 2016.47,
+      "end": 2021.39,
+      "text": "Das gefällt mir auch dazu ein, man sagt ja immer, das Glück ist ja mit den Mutigen,"
+    },
+    {
+      "start": 2021.39,
+      "end": 2027.47,
+      "text": "wenn man sich jetzt aber die Play so von MSW anguckt, so mit hohen Hebel und irgendwelchen"
+    },
+    {
+      "start": 2027.47,
+      "end": 2032.27,
+      "text": "Pennystocks und so weiter, müsste man eigentlich feststellen, dass MSW nicht mutig ist,"
+    },
+    {
+      "start": 2032.27,
+      "end": 2036.83,
+      "text": "sondern anscheinend einfach ziemlich dumm. Und deswegen ist mein Standardspruch,"
+    },
+    {
+      "start": 2036.83,
+      "end": 2040.15,
+      "text": "das Glück ist mir die Doofen. Jeder, der mich kennt, der hat diese"
+    },
+    {
+      "start": 2040.15,
+      "end": 2046.75,
+      "text": "Spruch schon 100.000 mal gehört, weil es ist einfach, es passt einfach. Ja, wenn MSW"
+    },
+    {
+      "start": 2046.75,
+      "end": 2051.75,
+      "text": "massiv Gewinne einfahren würde, dann nennen wir das Glück auf unserer Seite. Ja, ist so."
+    },
+    {
+      "start": 2052.43,
+      "end": 2059.07,
+      "text": "Nee, aber ja, es ist halt krass, wie die Psyche der Leute sich ändert, abhängig davon, wie der Markt steht."
+    },
+    {
+      "start": 2059.07,
+      "end": 2065.75,
+      "text": "Deswegen, also da merkt man, glaube ich, auch viele junge Anleger, die damit nicht"
+    },
+    {
+      "start": 2065.75,
+      "end": 2069.35,
+      "text": "vertraut sind. Ich meine, wenn du schon ein Crash mitgemacht hast, dann nimmt"
+    },
+    {
+      "start": 2069.35,
+      "end": 2075.67,
+      "text": "ich das gar nicht so mit. Einerseits, weil du natürlich über die Jahre hinweg"
+    },
+    {
+      "start": 2075.67,
+      "end": 2080.95,
+      "text": "wahrscheinlich schon schöne Gewinne aufgebaut hast, dadurch, dass du"
+    },
+    {
+      "start": 2080.95,
+      "end": 2085.19,
+      "text": "dann selbst bei einer Korrektur rutschst du nicht so vor den rote Zahlen. Wenn du"
+    },
+    {
+      "start": 2085.19,
+      "end": 2090.47,
+      "text": "natürlich als irgendwann gleich Ende 2021 angefangen hast und hast angefangen,"
+    },
+    {
+      "start": 2090.47,
+      "end": 2095.11,
+      "text": "am Allzeithoch zu kaufen, dann bist du richtig schnell in roten Zahlen, obwohl"
+    },
+    {
+      "start": 2095.11,
+      "end": 2099.03,
+      "text": "du nichts falsch gemacht hast eigentlich. Absolut, ja. Und dann hast du halt diesen"
+    },
+    {
+      "start": 2099.03,
+      "end": 2101.67,
+      "text": "psychologischen Vorteil und zum anderen hast du es halt einfach mitgemacht."
+    },
+    {
+      "start": 2101.67,
+      "end": 2106.03,
+      "text": "Es ist für dich nichts Neues. Als junger Anleger musst du dabei die Erfahrungen"
+    },
+    {
+      "start": 2106.03,
+      "end": 2111.31,
+      "text": "erst mal machen. Ja, wobei, ich finde, also ich finde das"
+    },
+    {
+      "start": 2111.31,
+      "end": 2116.59,
+      "text": "ein spannenden Punkt und hast du da für dich auch schon Ableitung für getroffen, wie"
+    },
+    {
+      "start": 2116.59,
+      "end": 2120.43,
+      "text": "du dann irgendwie dich anders strategisch aufstellst? Oder klar, du hast jetzt"
+    },
+    {
+      "start": 2120.43,
+      "end": 2122.99,
+      "text": "gesagt, du guckst da nicht mehr ins Depot, was machst du noch, um damit dann"
+    },
+    {
+      "start": 2122.99,
+      "end": 2127.23,
+      "text": "besser klarzukommen? Also ich muss sagen, dass mich das, glaube ich,"
+    },
+    {
+      "start": 2127.23,
+      "end": 2135.79,
+      "text": "psychologisch nicht ganz so betrifft, dass ich da relativ entspannt bin."
+    },
+    {
+      "start": 2136.27,
+      "end": 2140.27,
+      "text": "Auf jeden Fall, was mir wichtig ist, ist halt, sich anzugucken. Okay, was habe ich für"
+    },
+    {
+      "start": 2140.27,
+      "end": 2146.27,
+      "text": "Fehler gemacht und da aus diesen Fehlern zu lernen, um dann eben falls wieder so"
+    },
+    {
+      "start": 2146.27,
+      "end": 2151.47,
+      "text": "etwas vorkommt, dann besser gewachsen ist, um einfach seine Strategie"
+    },
+    {
+      "start": 2151.47,
+      "end": 2157.39,
+      "text": "anzupassen. Weil, ja, ich sage mal, es ist, als junger Anleger, hast du halt den"
+    },
+    {
+      "start": 2157.39,
+      "end": 2162.11,
+      "text": "Vorteil, du verzockst oder verlierst absolut nicht allzu viel Geld."
+    },
+    {
+      "start": 2162.43,
+      "end": 2169.87,
+      "text": "Voll. Wenn du mit 45 erst mal sowas erlebst, wie jetzt, ist es halt natürlich kritischer,"
+    },
+    {
+      "start": 2169.87,
+      "end": 2173.71,
+      "text": "als wenn du das mit 20 machst, sondern verlierst ein paar 100 Euro oder paar"
+    },
+    {
+      "start": 2173.71,
+      "end": 2179.39,
+      "text": "wenige 1000 Euro. Ja, ich meine, stell dir vor, du hast dann mit 45 viel"
+    },
+    {
+      "start": 2179.39,
+      "end": 2182.99,
+      "text": "angespart, packst das auf einmal oder in relativ kurzem Zeitraum dann ins Depot,"
+    },
+    {
+      "start": 2183.63,
+      "end": 2188.03,
+      "text": "kaufst Aktien, ETFs, Hebel, was auch immer und dann geht es halt so runter, wie es"
+    },
+    {
+      "start": 2188.11,
+      "end": 2192.27,
+      "text": "jetzt runter geht und dann stehst du bei minus 30, minus 40 Prozent, so, ja, wenn"
+    },
+    {
+      "start": 2192.27,
+      "end": 2195.79,
+      "text": "dir dann die Düse geht, dann sind halt da schnell ein paar 10.000 Pack, wenn du"
+    },
+    {
+      "start": 2195.79,
+      "end": 2200.35,
+      "text": "dann verkaufst. Ja, ja klar, deswegen, da hast du als junger Anleger einfach den"
+    },
+    {
+      "start": 2200.35,
+      "end": 2204.83,
+      "text": "Vorteil, also klar, für den Studenten, also sind paar 100 Euro natürlich auch"
+    },
+    {
+      "start": 2204.83,
+      "end": 2209.79,
+      "text": "viel. Klar, klar, aber wenn man es auf die Lebenszeit dann hochrechnet, ist"
+    },
+    {
+      "start": 2209.79,
+      "end": 2213.71,
+      "text": "es halt ein Klacks. Ja, natürlich, also ich will halt die Verluste nicht"
+    },
+    {
+      "start": 2214.27,
+      "end": 2220.27,
+      "text": "reden, weil auch paar 100 oder 1, 2.000 Euro sind natürlich auch sehr viel Geld,"
+    },
+    {
+      "start": 2220.27,
+      "end": 2225.15,
+      "text": "kann man viele schöne Dinge damit machen, aber eben auf diese Lebenszeit gesehen,"
+    },
+    {
+      "start": 2225.15,
+      "end": 2228.27,
+      "text": "vor allem, wenn viele studieren, dann wirst du nach dem Studium wahrscheinlich"
+    },
+    {
+      "start": 2228.27,
+      "end": 2233.79,
+      "text": "einen relativ guten Job erwischen, da ist es halt nicht ganz so dramatisch und"
+    },
+    {
+      "start": 2233.79,
+      "end": 2236.91,
+      "text": "dann lieber die Zeit nutzen, in sich gehen, mal schauen, was habe ich"
+    },
+    {
+      "start": 2236.91,
+      "end": 2239.31,
+      "text": "falsch gemacht, was habe ich richtig gemacht, was kann ich besser machen."
+    },
+    {
+      "start": 2239.95,
+      "end": 2244.51,
+      "text": "Absolut. Ja, oder sich auch einfach so ganz stumpfen, das Mindset denken, so ja,"
+    },
+    {
+      "start": 2245.55,
+      "end": 2249.71,
+      "text": "was auch immer alle 5 Fluencer dann propagieren, bei Black Friday freust du dich"
+    },
+    {
+      "start": 2249.71,
+      "end": 2253.23,
+      "text": "bei minus 20 Prozent und kaufst ganz dick, aber jetzt, wenn es am Aktienmarkt ist,"
+    },
+    {
+      "start": 2253.23,
+      "end": 2257.07,
+      "text": "dann kackst du in die Hose, aber auch dazu vielleicht, so, ich bin jetzt auch"
+    },
+    {
+      "start": 2257.07,
+      "end": 2261.55,
+      "text": "noch nicht allzu lang, aber also seit 6 Jahren jetzt in etwa und hab dann"
+    },
+    {
+      "start": 2261.55,
+      "end": 2264.27,
+      "text": "natürlich schon, oder 2018 habe ich mitgemacht, da habe ich mir"
+    },
+    {
+      "start": 2264.27,
+      "end": 2266.91,
+      "text": "richtig in die Hose gekackt, muss ich sagen, da hatte ich dann minus 10 Prozent"
+    },
+    {
+      "start": 2266.91,
+      "end": 2270.27,
+      "text": "nur im Depot, ich dachte so, oh Scheiße, war das schon doll."
+    },
+    {
+      "start": 2270.27,
+      "end": 2274.19,
+      "text": "Und jetzt, selbst wenn ich dann bei einzelnen Positionen irgendwie"
+    },
+    {
+      "start": 2274.19,
+      "end": 2278.35,
+      "text": "bei minus 30, minus 40 Prozent stehe, denke ich mir so, ja, ist dann so,"
+    },
+    {
+      "start": 2278.35,
+      "end": 2284.03,
+      "text": "aber das ändert ja nix an meiner Investment-These und allgemein"
+    },
+    {
+      "start": 2284.03,
+      "end": 2287.31,
+      "text": "denke ich dann, ja, ich bin ja jetzt nicht auf kurze Frist hier, sondern"
+    },
+    {
+      "start": 2287.31,
+      "end": 2289.79,
+      "text": "das soll ja über einen langen Zeitraum halt geil werden."
+    },
+    {
+      "start": 2289.79,
+      "end": 2291.31,
+      "text": "Also so klassisches Taschen halt der Denken."
+    },
+    {
+      "start": 2294.19,
+      "end": 2296.75,
+      "text": "Wie gesagt, das war schon immer als Langzeitinvestition gedacht."
+    },
+    {
+      "start": 2296.75,
+      "end": 2299.71,
+      "text": "Ja, ja, ja, sehr wichtig und richtig."
+    },
+    {
+      "start": 2299.71,
+      "end": 2306.19,
+      "text": "Nee, aber ich fühle das, also es ist halt, wenn es nach oben geht,"
+    },
+    {
+      "start": 2306.19,
+      "end": 2309.55,
+      "text": "dann ärgern sich alle so, oh jetzt so eine richtig geile Tunke,"
+    },
+    {
+      "start": 2309.55,
+      "end": 2312.83,
+      "text": "da würde ich mein ganz amtes Geld zu mir schmeißen und dann voll"
+    },
+    {
+      "start": 2312.83,
+      "end": 2315.23,
+      "text": "die Gewinner hinfahren und sobald die Tunke kommt,"
+    },
+    {
+      "start": 2315.23,
+      "end": 2317.71,
+      "text": "scheiß ich jeder ein und wenn ich dann nese, dass die Leute"
+    },
+    {
+      "start": 2317.71,
+      "end": 2321.31,
+      "text": "bei 12.000 Punkten im Nest deck ihren Depot schließen,"
+    },
+    {
+      "start": 2322.83,
+      "end": 2324.99,
+      "text": "also wirklich ein ganz großes Uff."
+    },
+    {
+      "start": 2325.07,
+      "end": 2327.39,
+      "text": "Ist so, dann lieber so machen wie ohne,"
+    },
+    {
+      "start": 2327.39,
+      "end": 2329.55,
+      "text": "der sich dann einfach mal eine Trading-Pose gönnt"
+    },
+    {
+      "start": 2329.55,
+      "end": 2333.07,
+      "text": "und dann 60 Tage oder so nicht in MSW da ist"
+    },
+    {
+      "start": 2333.87,
+      "end": 2336.91,
+      "text": "und dann mal so seine Ruhe hat und da so ein bisschen abschaltet."
+    },
+    {
+      "start": 2338.19,
+      "end": 2341.15,
+      "text": "Statt dann das Depot zu verkaufen, wenn es absolut rot ist,"
+    },
+    {
+      "start": 2341.15,
+      "end": 2342.51,
+      "text": "also das ist ja auch Quatsch."
+    },
+    {
+      "start": 2342.51,
+      "end": 2345.07,
+      "text": "Ja, weil die Frage ist natürlich, okay,"
+    },
+    {
+      "start": 2345.07,
+      "end": 2346.91,
+      "text": "das ist einmal eines als Verkaufsbus, ja,"
+    },
+    {
+      "start": 2347.63,
+      "end": 2349.47,
+      "text": "aber wann scheiß du halt ein,"
+    },
+    {
+      "start": 2349.47,
+      "end": 2352.11,
+      "text": "so wenn du bei 12.000 Punkten im Nest deck verkaufst"
+    },
+    {
+      "start": 2352.83,
+      "end": 2354.19,
+      "text": "und dann eine kleine Rallye beginnt"
+    },
+    {
+      "start": 2354.75,
+      "end": 2356.91,
+      "text": "und irgendwann sind wir vielleicht bei 13.500,"
+    },
+    {
+      "start": 2356.91,
+      "end": 2360.19,
+      "text": "sich bei 13.500 wieder einzukaufen, ist das nämlich"
+    },
+    {
+      "start": 2360.19,
+      "end": 2362.27,
+      "text": "und vor allem wenn ich doppelt bitter wäre,"
+    },
+    {
+      "start": 2362.27,
+      "end": 2365.39,
+      "text": "wenn ich bei 13.500 einkaufe und es dann auf 10.000 runter geht,"
+    },
+    {
+      "start": 2365.95,
+      "end": 2366.59,
+      "text": "absolut lieb."
+    },
+    {
+      "start": 2367.23,
+      "end": 2369.55,
+      "text": "Deswegen, nee, deswegen einfach Pause gönnen,"
+    },
+    {
+      "start": 2369.55,
+      "end": 2373.63,
+      "text": "bis wir zurücklehren, den Podcast von MSW reinhören."
+    },
+    {
+      "start": 2374.35,
+      "end": 2377.31,
+      "text": "So, und dann übernehme ich direkt mal,"
+    },
+    {
+      "start": 2377.31,
+      "end": 2379.95,
+      "text": "was wäre ein MSW-Podcast ohne dummen Spruch von mir,"
+    },
+    {
+      "start": 2380.59,
+      "end": 2382.99,
+      "text": "if you can't stand the heat, stay out of the kitchen, ja."
+    },
+    {
+      "start": 2382.99,
+      "end": 2384.83,
+      "text": "Also schön, schön aus der Küche bleiben,"
+    },
+    {
+      "start": 2384.83,
+      "end": 2385.95,
+      "text": "wenn es hier zu heiß wird,"
+    },
+    {
+      "start": 2385.95,
+      "end": 2387.95,
+      "text": "sondern den Mund halt nicht so voll nehmen"
+    },
+    {
+      "start": 2387.95,
+      "end": 2389.71,
+      "text": "oder nicht so einen großen Löffel abbeißen."
+    },
+    {
+      "start": 2389.71,
+      "end": 2393.47,
+      "text": "Ja, also jeder muss auf seine Risikotoleranz kennen."
+    },
+    {
+      "start": 2394.51,
+      "end": 2397.07,
+      "text": "Wenn du natürlich in ein relativ risikowärs bist,"
+    },
+    {
+      "start": 2397.87,
+      "end": 2400.51,
+      "text": "dann investierst du halt in ITS und Staatsanleihen"
+    },
+    {
+      "start": 2400.51,
+      "end": 2403.07,
+      "text": "und rechnest damit, dass es wenige Prozent runtergeht."
+    },
+    {
+      "start": 2403.07,
+      "end": 2406.11,
+      "text": "Wenn du natürlich riskanter investierst,"
+    },
+    {
+      "start": 2406.11,
+      "end": 2408.11,
+      "text": "also so wie auf MSW mit Hebeln,"
+    },
+    {
+      "start": 2408.11,
+      "end": 2411.71,
+      "text": "mit kleinen, also mit Small Caps, Pennystocks, was auch immer,"
+    },
+    {
+      "start": 2412.83,
+      "end": 2414.11,
+      "text": "dann musst du halt damit rechnen,"
+    },
+    {
+      "start": 2414.11,
+      "end": 2416.35,
+      "text": "dass es halt auch tiefer runtergeht."
+    },
+    {
+      "start": 2417.15,
+      "end": 2418.11,
+      "text": "Ja, sicher."
+    },
+    {
+      "start": 2418.11,
+      "end": 2419.71,
+      "text": "Ich glaube, viele vergessen auch einfach,"
+    },
+    {
+      "start": 2419.71,
+      "end": 2421.39,
+      "text": "bei High Risk, High Reward,"
+    },
+    {
+      "start": 2421.39,
+      "end": 2422.67,
+      "text": "hast du halt nicht nur den Reward,"
+    },
+    {
+      "start": 2422.67,
+      "end": 2424.19,
+      "text": "sondern du hast auch dieses Risk."
+    },
+    {
+      "start": 2424.19,
+      "end": 2426.59,
+      "text": "Und das Risiko ist halt der Verlust."
+    },
+    {
+      "start": 2426.59,
+      "end": 2428.27,
+      "text": "Und damit musst du halt umgehen können."
+    },
+    {
+      "start": 2429.31,
+      "end": 2431.95,
+      "text": "Absolut. Das war auch sehr philosophisch, muss ich sagen."
+    },
+    {
+      "start": 2432.91,
+      "end": 2435.07,
+      "text": "Bei High Risk hat man auch hohes Risiko, ja."
+    },
+    {
+      "start": 2435.79,
+      "end": 2440.99,
+      "text": "Ja, aber ich glaube, dass vergessen halt tatsächlich viele,"
+    },
+    {
+      "start": 2440.99,
+      "end": 2444.75,
+      "text": "weil sie denken, okay, Risk ist halt die Volatilität."
+    },
+    {
+      "start": 2444.75,
+      "end": 2447.71,
+      "text": "Also, es verliert mal an einem Tag 6 Prozent,"
+    },
+    {
+      "start": 2447.71,
+      "end": 2449.79,
+      "text": "am nächsten steigt es halt um 8 Prozent nach Urma,"
+    },
+    {
+      "start": 2449.79,
+      "end": 2450.83,
+      "text": "aber das muss es halt nicht sein."
+    },
+    {
+      "start": 2450.83,
+      "end": 2452.75,
+      "text": "Das kann am nächsten Tag auch noch um 8 Prozent fallen."
+    },
+    {
+      "start": 2453.79,
+      "end": 2455.15,
+      "text": "Das muss man sich vor die Augen führen,"
+    },
+    {
+      "start": 2455.15,
+      "end": 2457.47,
+      "text": "vor allem, wenn man einen Bärenmarkt nicht gekannt hat."
+    },
+    {
+      "start": 2458.99,
+      "end": 2459.79,
+      "text": "Absolut."
+    },
+    {
+      "start": 2460.43,
+      "end": 2462.67,
+      "text": "Dann würde ich sagen, lass uns mal vom Bärenmarkt"
+    },
+    {
+      "start": 2462.67,
+      "end": 2464.91,
+      "text": "zum weiteren Teil der Philosophie-Stunde kommen."
+    },
+    {
+      "start": 2465.87,
+      "end": 2469.31,
+      "text": "Und zwar, wolltest du mal so ein bisschen"
+    },
+    {
+      "start": 2469.31,
+      "end": 2471.95,
+      "text": "einen kleinen Rand machen über Value versus Tag?"
+    },
+    {
+      "start": 2473.39,
+      "end": 2474.59,
+      "text": "Das Date ist yours, hau raus."
+    },
+    {
+      "start": 2475.95,
+      "end": 2478.19,
+      "text": "Also, einmal ist es halt, glaube ich, wichtig,"
+    },
+    {
+      "start": 2478.19,
+      "end": 2481.63,
+      "text": "mal für sich festzulegen, was ist für mich Value,"
+    },
+    {
+      "start": 2481.63,
+      "end": 2482.91,
+      "text": "was ist für mich Tag?"
+    },
+    {
+      "start": 2483.79,
+      "end": 2485.95,
+      "text": "Also, Tag ziehe ich halt alles,"
+    },
+    {
+      "start": 2485.95,
+      "end": 2490.67,
+      "text": "was also die ganzen Megacaps, Apple, Microsoft, bla, bla, bla."
+    },
+    {
+      "start": 2490.67,
+      "end": 2493.15,
+      "text": "Und natürlich auch die ganzen Semiboden,"
+    },
+    {
+      "start": 2493.23,
+      "end": 2496.75,
+      "text": "also jetzt vielleicht nicht so was wie Texas Instruments,"
+    },
+    {
+      "start": 2496.75,
+      "end": 2500.03,
+      "text": "sondern halt tatsächlich so was wie AMD und VIA."
+    },
+    {
+      "start": 2500.03,
+      "end": 2504.19,
+      "text": "Und Value sind für mich günstig bewertete Unternehmen,"
+    },
+    {
+      "start": 2504.19,
+      "end": 2506.99,
+      "text": "so einstelliger KGV, hohe Dividendenrenditell,"
+    },
+    {
+      "start": 2506.99,
+      "end": 2509.55,
+      "text": "relativ gute Bilanz, aber jetzt kein Geschäftsmodell,"
+    },
+    {
+      "start": 2509.55,
+      "end": 2511.31,
+      "text": "wo es unendlich nach oben geht."
+    },
+    {
+      "start": 2511.31,
+      "end": 2514.91,
+      "text": "Und wenn ich mir aber so die Bewertung der Value-Boden ansehe,"
+    },
+    {
+      "start": 2514.91,
+      "end": 2516.75,
+      "text": "denke ich mir, wo ist der Value?"
+    },
+    {
+      "start": 2516.75,
+      "end": 2519.15,
+      "text": "Also, jetzt ohne Witz, ich habe es heute extra nachgeguckt,"
+    },
+    {
+      "start": 2519.15,
+      "end": 2522.91,
+      "text": "und dann sehe ich, dass Coca-Cola ein KGV von 26 hat,"
+    },
+    {
+      "start": 2523.39,
+      "end": 2524.27,
+      "text": "Was?"
+    },
+    {
+      "start": 2524.27,
+      "end": 2528.59,
+      "text": "Ja, McDonalds hat auch 26,"
+    },
+    {
+      "start": 2528.59,
+      "end": 2531.07,
+      "text": "dann hast du Univella mit 17."
+    },
+    {
+      "start": 2531.07,
+      "end": 2534.99,
+      "text": "Und das sind nur ein Procter-Gambel, glaube ich, auch so 22."
+    },
+    {
+      "start": 2534.99,
+      "end": 2539.47,
+      "text": "Und du weißt, in der nächsten Video so, wo bleibt das Value?"
+    },
+    {
+      "start": 2539.47,
+      "end": 2540.03,
+      "text": "Ja."
+    },
+    {
+      "start": 2540.03,
+      "end": 2541.87,
+      "text": "Und dann guckst du die Tech-Aktien an,"
+    },
+    {
+      "start": 2541.87,
+      "end": 2545.87,
+      "text": "so mit richtig geilen Wachstum und richtig geilen Zukunftsansichten,"
+    },
+    {
+      "start": 2545.87,
+      "end": 2549.23,
+      "text": "und dann siehst du, Microsoft hat ein KGV von 27."
+    },
+    {
+      "start": 2549.87,
+      "end": 2553.39,
+      "text": "Microsoft ist genauso hochbewertet wie Coca-Cola oder McDonalds."
+    },
+    {
+      "start": 2554.11,
+      "end": 2555.79,
+      "text": "Ja, okay, das ist schon stumpf."
+    },
+    {
+      "start": 2555.79,
+      "end": 2557.79,
+      "text": "Vor allen Dingen, weil die ja auch hart profitabel sind."
+    },
+    {
+      "start": 2557.79,
+      "end": 2560.91,
+      "text": "Ich weiß gar nicht, wie die Zahlen bei Coca-Cola sind oder McDonalds,"
+    },
+    {
+      "start": 2560.91,
+      "end": 2563.87,
+      "text": "aber McDonalds ist ja sowieso eher ein Immobilienkonzern,"
+    },
+    {
+      "start": 2563.87,
+      "end": 2566.91,
+      "text": "als dass sie ein Burgerbude sind, muss man ja auch dazu sagen."
+    },
+    {
+      "start": 2567.63,
+      "end": 2568.91,
+      "text": "Aber das ist ja schon krass."
+    },
+    {
+      "start": 2569.47,
+      "end": 2570.83,
+      "text": "Ja, das ist geil."
+    },
+    {
+      "start": 2570.83,
+      "end": 2573.71,
+      "text": "Also, ich habe es ja auch aufgeschrieben."
+    },
+    {
+      "start": 2573.71,
+      "end": 2577.95,
+      "text": "Microsoft hat letztens Jahr 61 Milliarden Dollar gewinnt."
+    },
+    {
+      "start": 2578.67,
+      "end": 2582.19,
+      "text": "Der Gar Milliarden, das ist halt heftig, krass."
+    },
+    {
+      "start": 2582.19,
+      "end": 2585.55,
+      "text": "Ja, ja, und dann guckst, und vor allem, es wird ja noch besser."
+    },
+    {
+      "start": 2585.55,
+      "end": 2588.27,
+      "text": "Meta hat ein KGV von 13."
+    },
+    {
+      "start": 2588.83,
+      "end": 2593.55,
+      "text": "Meta ist einfach um die Hälfte billiger als Coca-Cola oder McDonalds."
+    },
+    {
+      "start": 2594.75,
+      "end": 2597.95,
+      "text": "Ja, wobei da, glaube ich, halt auch viel Risiko eingepreist ist, ne?"
+    },
+    {
+      "start": 2597.95,
+      "end": 2600.67,
+      "text": "Also, so die ganzen regulatorischen Themen bei Meta,"
+    },
+    {
+      "start": 2600.67,
+      "end": 2603.55,
+      "text": "der ganz allgemeinen Ecom krieg ich ja gerade voll auf die Fresse."
+    },
+    {
+      "start": 2604.11,
+      "end": 2608.19,
+      "text": "Snap jetzt nach der letzten Ernte, minus 38 Prozent."
+    },
+    {
+      "start": 2608.19,
+      "end": 2615.15,
+      "text": "Wahrscheinlich können die Anleger oder die Institutionellen"
+    },
+    {
+      "start": 2615.15,
+      "end": 2618.11,
+      "text": "dann das Risiko besser greifen bei so großen Buden,"
+    },
+    {
+      "start": 2618.11,
+      "end": 2620.51,
+      "text": "die schon etabliert sind, wie eine Coca-Cola, wie eine Unilever,"
+    },
+    {
+      "start": 2620.51,
+      "end": 2622.75,
+      "text": "wie ein McDonalds oder eine Coca-Cola,"
+    },
+    {
+      "start": 2622.75,
+      "end": 2625.79,
+      "text": "als dann eben in so einem regulatorisch wahrscheinlich noch"
+    },
+    {
+      "start": 2625.79,
+      "end": 2628.27,
+      "text": "schwierigen Umfeld wie jetzt bei den Tech-Konzern."
+    },
+    {
+      "start": 2628.27,
+      "end": 2631.23,
+      "text": "Ja, na klar, aber man muss sich halt vor Augen halten,"
+    },
+    {
+      "start": 2631.23,
+      "end": 2635.87,
+      "text": "was diese ganzen Buden an Geld schäfeln."
+    },
+    {
+      "start": 2635.87,
+      "end": 2639.87,
+      "text": "Also, bei Meta waren es 40 Milliarden Dollar letztes Jahr."
+    },
+    {
+      "start": 2639.87,
+      "end": 2645.47,
+      "text": "Also, das ist halt der Wahnsinn, was sie dir, also mit diesem Geld..."
+    },
+    {
+      "start": 2645.47,
+      "end": 2648.19,
+      "text": "Umsatz oder Gewinn?"
+    },
+    {
+      "start": 2648.19,
+      "end": 2650.19,
+      "text": "Gewinn, 40 Milliarden."
+    },
+    {
+      "start": 2650.19,
+      "end": 2651.23,
+      "text": "Ja, krass."
+    },
+    {
+      "start": 2651.23,
+      "end": 2654.27,
+      "text": "Ja, also, die können mit diesen 40 Milliarden,"
+    },
+    {
+      "start": 2654.27,
+      "end": 2658.27,
+      "text": "können sie zum einen, sie können halt an allen forschen,"
+    },
+    {
+      "start": 2658.27,
+      "end": 2661.31,
+      "text": "was sie wollen, so, sie starten einfach irgendein Projekt"
+    },
+    {
+      "start": 2661.31,
+      "end": 2663.71,
+      "text": "und schmeißen dort eine halbe Milliarde Dollar weg."
+    },
+    {
+      "start": 2663.71,
+      "end": 2667.87,
+      "text": "Na ja, ist es halt so, wird der Gewinn halt 39,5 Milliarden sein."
+    },
+    {
+      "start": 2667.87,
+      "end": 2668.67,
+      "text": "Ja."
+    },
+    {
+      "start": 2668.67,
+      "end": 2669.79,
+      "text": "So what peanuts."
+    },
+    {
+      "start": 2669.79,
+      "end": 2673.95,
+      "text": "So, zum anderen wirst du damit als Shareholder belohnen,"
+    },
+    {
+      "start": 2673.95,
+      "end": 2675.79,
+      "text": "weil sie einfach massivs Aktien zurückkaufen,"
+    },
+    {
+      "start": 2675.79,
+      "end": 2680.83,
+      "text": "bzw. Apple und Microsoft zahlen ja sogar Dividende irgendwie,"
+    },
+    {
+      "start": 2680.83,
+      "end": 2682.75,
+      "text": "ganz klein, aber trotzdem."
+    },
+    {
+      "start": 2682.75,
+      "end": 2684.83,
+      "text": "Also, halt, keine Ahnung."
+    },
+    {
+      "start": 2684.83,
+      "end": 2687.31,
+      "text": "Also, eine Aktie habe ich ja auch noch aufgeschrieben."
+    },
+    {
+      "start": 2687.39,
+      "end": 2695.55,
+      "text": "AMD hat ein KGV von 28 und halt Coca-Cola 26."
+    },
+    {
+      "start": 2695.55,
+      "end": 2698.99,
+      "text": "AMD wächst über 30 Prozent pro Jahr an."
+    },
+    {
+      "start": 2698.99,
+      "end": 2702.75,
+      "text": "Also, das ist halt..."
+    },
+    {
+      "start": 2702.75,
+      "end": 2704.11,
+      "text": "Also, meinst du, das ist eigentlich ein Freigeld,"
+    },
+    {
+      "start": 2704.11,
+      "end": 2705.55,
+      "text": "ich will ja da jetzt lang zugehen?"
+    },
+    {
+      "start": 2705.55,
+      "end": 2708.51,
+      "text": "Nein, es ist definitiv nicht."
+    },
+    {
+      "start": 2708.51,
+      "end": 2711.87,
+      "text": "Es ist schon schlimm genug, dass die Aktie im Podcast gemäht wurde."
+    },
+    {
+      "start": 2711.87,
+      "end": 2714.51,
+      "text": "Wahrscheinlich sind die morgen pleite."
+    },
+    {
+      "start": 2714.51,
+      "end": 2716.19,
+      "text": "Ja, eigentlich jetzt direkt short gehen."
+    },
+    {
+      "start": 2716.27,
+      "end": 2719.63,
+      "text": "Nee, das ist meine größte Position im Portfolio, ich wütte dich."
+    },
+    {
+      "start": 2719.63,
+      "end": 2722.75,
+      "text": "Also, wie viel Prozent vom Depot?"
+    },
+    {
+      "start": 2722.75,
+      "end": 2725.87,
+      "text": "Warte, ich glaube, ich muss kurz überlegen."
+    },
+    {
+      "start": 2725.87,
+      "end": 2728.27,
+      "text": "Ich glaube, 30 Prozent oder so."
+    },
+    {
+      "start": 2728.27,
+      "end": 2729.47,
+      "text": "Alter."
+    },
+    {
+      "start": 2729.47,
+      "end": 2731.95,
+      "text": "Also, du hast mit zwei Aktien 45 Prozent,"
+    },
+    {
+      "start": 2731.95,
+      "end": 2732.91,
+      "text": "dann ist die Post."
+    },
+    {
+      "start": 2732.91,
+      "end": 2737.07,
+      "text": "Mit Oatly, original Oatly, 15 Prozent,"
+    },
+    {
+      "start": 2737.07,
+      "end": 2739.87,
+      "text": "jetzt wahrscheinlich noch zehn oder so,"
+    },
+    {
+      "start": 2739.87,
+      "end": 2741.79,
+      "text": "plus 30 Prozent AMD."
+    },
+    {
+      "start": 2741.79,
+      "end": 2744.35,
+      "text": "Ja, also, letztes Jahr war es sogar noch krasser."
+    },
+    {
+      "start": 2744.67,
+      "end": 2747.79,
+      "text": "AMD, glaube ich, 60 Prozent meines Portfolios."
+    },
+    {
+      "start": 2747.79,
+      "end": 2751.47,
+      "text": "Ja, das ist meine Freundin,"
+    },
+    {
+      "start": 2751.47,
+      "end": 2753.39,
+      "text": "das ist die Definition von Barfus oder Lakshu."
+    },
+    {
+      "start": 2754.67,
+      "end": 2757.63,
+      "text": "Es ist halt, ich bin Risikoaverse im Vergleich zu"
+    },
+    {
+      "start": 2757.63,
+      "end": 2760.11,
+      "text": "den Resten von MSB, weil es gibt bestimmt viele,"
+    },
+    {
+      "start": 2760.11,
+      "end": 2761.95,
+      "text": "die sind irgendwie 100 Prozent drin,"
+    },
+    {
+      "start": 2761.95,
+      "end": 2763.23,
+      "text": "oder sogar noch gehebelt."
+    },
+    {
+      "start": 2764.43,
+      "end": 2766.67,
+      "text": "Ja, bei mir sind das halt konservative 30 Prozent"
+    },
+    {
+      "start": 2766.67,
+      "end": 2767.95,
+      "text": "des Portfolios."
+    },
+    {
+      "start": 2767.95,
+      "end": 2771.07,
+      "text": "Ja, ach, es ist ja gar kein Problem."
+    },
+    {
+      "start": 2771.15,
+      "end": 2775.23,
+      "text": "Aber auch da zu dem Risikofokus,"
+    },
+    {
+      "start": 2775.23,
+      "end": 2778.43,
+      "text": "bzw. alle Eier sozusagen in einem Nest,"
+    },
+    {
+      "start": 2778.43,
+      "end": 2780.03,
+      "text": "gibt es auch eine sehr spannende Aussage"
+    },
+    {
+      "start": 2780.03,
+      "end": 2782.27,
+      "text": "von Florian Heinemann von Project A Ventures,"
+    },
+    {
+      "start": 2782.27,
+      "end": 2785.95,
+      "text": "die machen so ein Venture Capital Fund aus Berlin,"
+    },
+    {
+      "start": 2785.95,
+      "end": 2788.19,
+      "text": "auch relativ bekannt im E-Commerce-Bereich,"
+    },
+    {
+      "start": 2789.79,
+      "end": 2791.15,
+      "text": "weiß ich gar nicht, wo die alles investiert haben,"
+    },
+    {
+      "start": 2791.15,
+      "end": 2793.47,
+      "text": "aber der meinte auch, um reich zu werden,"
+    },
+    {
+      "start": 2793.47,
+      "end": 2796.83,
+      "text": "musst du halt, das geht nicht mit dem ETF,"
+    },
+    {
+      "start": 2796.83,
+      "end": 2800.11,
+      "text": "das ist eher dann so mit Verbögensaufbau damit,"
+    },
+    {
+      "start": 2800.11,
+      "end": 2801.55,
+      "text": "aber um richtig reich zu werden,"
+    },
+    {
+      "start": 2801.55,
+      "end": 2803.07,
+      "text": "musst du halt mal Eier auf den Tisch legen,"
+    },
+    {
+      "start": 2803.07,
+      "end": 2804.75,
+      "text": "also das ist nicht das, was er gesagt hat,"
+    },
+    {
+      "start": 2804.75,
+      "end": 2808.43,
+      "text": "aber du musst dann große Positionen"
+    },
+    {
+      "start": 2808.43,
+      "end": 2810.59,
+      "text": "auch mal in ein absolutes Risiko eingehen,"
+    },
+    {
+      "start": 2810.59,
+      "end": 2812.59,
+      "text": "ob du jetzt ein Startup Investment ist,"
+    },
+    {
+      "start": 2812.59,
+      "end": 2815.15,
+      "text": "mit dem ersten Bonus, den du dann irgendwo bekommen hast,"
+    },
+    {
+      "start": 2816.11,
+      "end": 2817.71,
+      "text": "von irgendeinem Exit oder so,"
+    },
+    {
+      "start": 2817.71,
+      "end": 2819.71,
+      "text": "also klar, der ist natürlich sehr auf Gründer orientiert,"
+    },
+    {
+      "start": 2820.83,
+      "end": 2823.55,
+      "text": "oder halt so ein echt harten Fokus hat,"
+    },
+    {
+      "start": 2824.19,
+      "end": 2826.11,
+      "text": "oder dass man dann so einen harten Fokus hat,"
+    },
+    {
+      "start": 2826.11,
+      "end": 2828.43,
+      "text": "dass man sich auf eine Aktie fokussiert beispielsweise"
+    },
+    {
+      "start": 2828.43,
+      "end": 2830.91,
+      "text": "und dann da halt richtig rauf geht."
+    },
+    {
+      "start": 2830.91,
+      "end": 2832.03,
+      "text": "Jetzt sollte vielleicht nicht unbedingt,"
+    },
+    {
+      "start": 2832.03,
+      "end": 2834.03,
+      "text": "also meine Meinung, vielleicht nicht unbedingt GameStop sein,"
+    },
+    {
+      "start": 2834.67,
+      "end": 2837.87,
+      "text": "weil da der Zug, glaube ich, so ein bisschen abgefahren ist,"
+    },
+    {
+      "start": 2837.87,
+      "end": 2839.95,
+      "text": "aber ich glaube, das ist,"
+    },
+    {
+      "start": 2839.95,
+      "end": 2841.55,
+      "text": "oder das fand ich ein sehr, sehr spannender Ansatzpunkt,"
+    },
+    {
+      "start": 2841.55,
+      "end": 2842.91,
+      "text": "als ich das damals, das ich erst mal gehört habe."
+    },
+    {
+      "start": 2844.43,
+      "end": 2845.55,
+      "text": "Ja, also ich glaube, das ist auch das,"
+    },
+    {
+      "start": 2845.55,
+      "end": 2847.07,
+      "text": "was viele aber ja mit Weh verfolgen."
+    },
+    {
+      "start": 2847.07,
+      "end": 2849.95,
+      "text": "Also ich glaube, viele gehen davon aus,"
+    },
+    {
+      "start": 2849.95,
+      "end": 2852.27,
+      "text": "entweder ich werde richtig Kohle machen,"
+    },
+    {
+      "start": 2852.27,
+      "end": 2854.51,
+      "text": "oder ich werde halt richtig Verlust einfahren."
+    },
+    {
+      "start": 2854.51,
+      "end": 2858.35,
+      "text": "Also genau das Gegensatz zu R-Finanzen,"
+    },
+    {
+      "start": 2858.35,
+      "end": 2861.39,
+      "text": "wo es eher darum geht, so langfristig Vermögen aufzubauen,"
+    },
+    {
+      "start": 2862.11,
+      "end": 2864.03,
+      "text": "ist es halt eher so MSW Sting,"
+    },
+    {
+      "start": 2864.03,
+      "end": 2865.95,
+      "text": "entweder ich war Porsche oder ich war gar nichts."
+    },
+    {
+      "start": 2867.87,
+      "end": 2871.15,
+      "text": "Und deswegen, also ich stimme halt zu,"
+    },
+    {
+      "start": 2871.15,
+      "end": 2874.27,
+      "text": "auch zu den Valuebudden."
+    },
+    {
+      "start": 2874.27,
+      "end": 2875.55,
+      "text": "Ich finde das halt auch immer so lustig,"
+    },
+    {
+      "start": 2875.55,
+      "end": 2877.15,
+      "text": "weil die Valuebudden zahlen ja auch Dividende."
+    },
+    {
+      "start": 2877.79,
+      "end": 2880.59,
+      "text": "Und da siehst du ja auf Instagram massiv irgendwelche Seiten,"
+    },
+    {
+      "start": 2880.59,
+      "end": 2883.23,
+      "text": "so wie viele Dividende die da bekommen"
+    },
+    {
+      "start": 2883.23,
+      "end": 2886.59,
+      "text": "und wie toll dieses passive Einkommen ist, bla bla bla."
+    },
+    {
+      "start": 2886.59,
+      "end": 2888.11,
+      "text": "Und dann finde ich das halt so lustig,"
+    },
+    {
+      "start": 2888.11,
+      "end": 2890.03,
+      "text": "weil die Leute haben dann ein Depot von,"
+    },
+    {
+      "start": 2890.03,
+      "end": 2894.03,
+      "text": "keine Ahnung, 1000 Euro, vielleicht selbst 10.000 Euro."
+    },
+    {
+      "start": 2894.03,
+      "end": 2896.83,
+      "text": "Und dann bekommen sie diese 4% Dividende ausgezahlt."
+    },
+    {
+      "start": 2897.39,
+      "end": 2899.31,
+      "text": "Und das ist halt nichts,"
+    },
+    {
+      "start": 2899.31,
+      "end": 2901.95,
+      "text": "also damit wirst du doch niemals"
+    },
+    {
+      "start": 2901.95,
+      "end": 2904.19,
+      "text": "irgendein größeres Vermögen erreichen."
+    },
+    {
+      "start": 2904.19,
+      "end": 2906.03,
+      "text": "Wenn ich eine Million Euro hätte,"
+    },
+    {
+      "start": 2906.03,
+      "end": 2908.11,
+      "text": "okay, dann kann ich halt Dividende spielen."
+    },
+    {
+      "start": 2908.75,
+      "end": 2909.55,
+      "text": "Ja, voll."
+    },
+    {
+      "start": 2909.55,
+      "end": 2912.03,
+      "text": "Dann hast du halt 30.000 Euro netto im Jahr,"
+    },
+    {
+      "start": 2912.03,
+      "end": 2913.95,
+      "text": "oder ein bisschen weniger als 30.000 Euro netto,"
+    },
+    {
+      "start": 2913.95,
+      "end": 2915.79,
+      "text": "hast du dann einfach so noch on top, oder?"
+    },
+    {
+      "start": 2917.31,
+      "end": 2918.75,
+      "text": "Damit kommt man schon ganz gut weit,"
+    },
+    {
+      "start": 2918.75,
+      "end": 2919.95,
+      "text": "auf 12 Monate gesehen."
+    },
+    {
+      "start": 2919.95,
+      "end": 2921.95,
+      "text": "Ja, das ist halt schon ein schöner Urlaub, ne?"
+    },
+    {
+      "start": 2923.95,
+      "end": 2924.91,
+      "text": "5 Tage so."
+    },
+    {
+      "start": 2925.55,
+      "end": 2929.23,
+      "text": "Genau, ja, wenn du irgendwo so ein 2-starter Hotel am Start grant."
+    },
+    {
+      "start": 2931.15,
+      "end": 2931.95,
+      "text": "Absolut."
+    },
+    {
+      "start": 2931.95,
+      "end": 2935.31,
+      "text": "Ja, vorallem, was ich an der Dividendenstrategie nicht verstehe,"
+    },
+    {
+      "start": 2935.31,
+      "end": 2938.35,
+      "text": "ist, wenn du dann irgendwann über der Kapitalertrag,"
+    },
+    {
+      "start": 2938.35,
+      "end": 2940.75,
+      "text": "also über dem Freibetrag bist,"
+    },
+    {
+      "start": 2940.75,
+      "end": 2942.75,
+      "text": "zahlst du halt für jeden Euro, den du bekommst,"
+    },
+    {
+      "start": 2942.75,
+      "end": 2944.75,
+      "text": "26 Cent steuern."
+    },
+    {
+      "start": 2944.75,
+      "end": 2946.75,
+      "text": "Das heißt, wenn..."
+    },
+    {
+      "start": 2946.75,
+      "end": 2950.75,
+      "text": "Also, diese Strategie geht einfach nicht in meinen Kopf rein,"
+    },
+    {
+      "start": 2950.75,
+      "end": 2953.55,
+      "text": "weil du dann jedes Jahr mit jeder Dividende Geld verlierst."
+    },
+    {
+      "start": 2954.75,
+      "end": 2957.87,
+      "text": "Also, das kannst du auch anders verlieren mit Hebeln oder so."
+    },
+    {
+      "start": 2957.87,
+      "end": 2959.87,
+      "text": "Also, macht immer ein Begriff da draußen."
+    },
+    {
+      "start": 2959.87,
+      "end": 2960.75,
+      "text": "Also, das ist schon..."
+    },
+    {
+      "start": 2961.87,
+      "end": 2962.75,
+      "text": "Ja, komisch."
+    },
+    {
+      "start": 2962.75,
+      "end": 2964.19,
+      "text": "Ja, vorallem finde ich das halt lustig."
+    },
+    {
+      "start": 2964.19,
+      "end": 2965.71,
+      "text": "Man verfolgt eine Dividendenstrategie,"
+    },
+    {
+      "start": 2965.71,
+      "end": 2967.55,
+      "text": "die macht 3-4%"
+    },
+    {
+      "start": 2968.51,
+      "end": 2971.47,
+      "text": "Also, im Durchschnitt zahlen die Bund wahrscheinlich das."
+    },
+    {
+      "start": 2971.47,
+      "end": 2972.91,
+      "text": "Und dann hast du halt..."
+    },
+    {
+      "start": 2972.91,
+      "end": 2976.03,
+      "text": "Aber MScWorks, der macht, glaube ich, nach Inflation."
+    },
+    {
+      "start": 2976.03,
+      "end": 2978.03,
+      "text": "Also, okay, jetzt vielleicht nicht dieses Jahr."
+    },
+    {
+      "start": 2978.03,
+      "end": 2981.47,
+      "text": "Aber nach Inflation, nach Steuern, machst du damit irgendwie 8%."
+    },
+    {
+      "start": 2981.47,
+      "end": 2982.27,
+      "text": "Also..."
+    },
+    {
+      "start": 2982.27,
+      "end": 2984.27,
+      "text": "Ja, jetzt voran, voran, voran."
+    },
+    {
+      "start": 2984.27,
+      "end": 2986.27,
+      "text": "Also, echt? Also, ich dachte, ich dachte..."
+    },
+    {
+      "start": 2986.27,
+      "end": 2990.43,
+      "text": "Also, na dann hast du halt 5, oder du hast hier über die Dividenden."
+    },
+    {
+      "start": 2990.43,
+      "end": 2993.15,
+      "text": "Wo du meistens in Unternehmen investierst,"
+    },
+    {
+      "start": 2993.15,
+      "end": 2995.55,
+      "text": "die ich für jetzt nicht so spannend finde."
+    },
+    {
+      "start": 2995.63,
+      "end": 2997.63,
+      "text": "Aber vorallem nicht so zukünstsicher."
+    },
+    {
+      "start": 2997.63,
+      "end": 3000.27,
+      "text": "Ja, vorallem, was da geschildet wird, ist dann eben so eine Coca-Cola,"
+    },
+    {
+      "start": 3000.27,
+      "end": 3002.51,
+      "text": "eine Unilever 3M und so weiter,"
+    },
+    {
+      "start": 3002.51,
+      "end": 3004.35,
+      "text": "was dann halt so absolute zyklische Werte sind,"
+    },
+    {
+      "start": 3004.35,
+      "end": 3006.19,
+      "text": "die sich immer im gleichen Radius bewegen."
+    },
+    {
+      "start": 3006.19,
+      "end": 3009.63,
+      "text": "Und dann bekommst du halt 2 Euro pro Aktie-Dividende."
+    },
+    {
+      "start": 3009.63,
+      "end": 3011.95,
+      "text": "Ja, vorallem Univella habe ich mir auch mal näher angeguckt,"
+    },
+    {
+      "start": 3011.95,
+      "end": 3013.15,
+      "text": "weil ich das interessiert habe."
+    },
+    {
+      "start": 3013.15,
+      "end": 3017.15,
+      "text": "Die hatten letztes Jahr das stärkste Umsatzwachstum seit vielen Jahren."
+    },
+    {
+      "start": 3017.15,
+      "end": 3019.15,
+      "text": "Von 4,5%."
+    },
+    {
+      "start": 3019.15,
+      "end": 3023.95,
+      "text": "Und 2,9% kam dadurch, dass sie die Preise erhöht haben."
+    },
+    {
+      "start": 3023.95,
+      "end": 3025.95,
+      "text": "Und 1,6 nicht Menge."
+    },
+    {
+      "start": 3025.95,
+      "end": 3029.95,
+      "text": "Und jetzt hatten wir letztes Jahr auch eine Inflation von 16%,"
+    },
+    {
+      "start": 3029.95,
+      "end": 3033.07,
+      "text": "und das war das stärkste Wachstum seit Jahren."
+    },
+    {
+      "start": 3033.07,
+      "end": 3035.07,
+      "text": "Das heißt, die haben real einfach Geld gelohnt."
+    },
+    {
+      "start": 3035.07,
+      "end": 3038.11,
+      "text": "Und du als Anleger auch, weil du besitzt einen Teil der Aktie."
+    },
+    {
+      "start": 3038.11,
+      "end": 3040.11,
+      "text": "Also das versteh ich halt einfach überhaupt nicht."
+    },
+    {
+      "start": 3040.11,
+      "end": 3042.59,
+      "text": "Es ist halt ein absolut reifes Unternehmen."
+    },
+    {
+      "start": 3042.59,
+      "end": 3045.79,
+      "text": "Also da ist ja Foodbereich halt."
+    },
+    {
+      "start": 3045.79,
+      "end": 3050.83,
+      "text": "Nicht nur Food, aber allgemein so Lebensmittel, Drogerie."
+    },
+    {
+      "start": 3051.55,
+      "end": 3055.95,
+      "text": "Und ich finde es halt okay, man sagt jetzt ja, das ist so voll krisensicher."
+    },
+    {
+      "start": 3055.95,
+      "end": 3060.35,
+      "text": "Okay, klar, du wirst wahrscheinlich weiterhin essen in der Rezession,"
+    },
+    {
+      "start": 3060.35,
+      "end": 3062.83,
+      "text": "und du wirst wahrscheinlich auch Deo kaufen oder so."
+    },
+    {
+      "start": 3062.83,
+      "end": 3066.83,
+      "text": "Aber dann greifst du halt zu der günstigeren Variante am Ende des Tages."
+    },
+    {
+      "start": 3066.83,
+      "end": 3070.83,
+      "text": "Und das wirkt sich halt auch negativ auf deren Umsatz und deren Gewinn aus."
+    },
+    {
+      "start": 3070.83,
+      "end": 3075.31,
+      "text": "Von daher, ich verstehe das Investment Case einfach nicht ganz."
+    },
+    {
+      "start": 3075.31,
+      "end": 3078.27,
+      "text": "Wenn ich da einfach ein Nestigitär versparen kann,"
+    },
+    {
+      "start": 3078.27,
+      "end": 3083.23,
+      "text": "der wahrscheinlich auf viele Jahre die einzelne Buddha und ihre Devident ausbekommen wird."
+    },
+    {
+      "start": 3083.23,
+      "end": 3086.99,
+      "text": "So fährt er nicht, eine Zinserhöhung kommt, die ein komplett zerfickt."
+    },
+    {
+      "start": 3086.99,
+      "end": 3088.99,
+      "text": "Ja, dann kauft man halt die Tunkel."
+    },
+    {
+      "start": 3088.99,
+      "end": 3090.99,
+      "text": "Wir haben ja da drüber gesprochen, ne?"
+    },
+    {
+      "start": 3090.99,
+      "end": 3092.99,
+      "text": "Ja, sehr gut, du lernst dazu."
+    },
+    {
+      "start": 3092.99,
+      "end": 3094.99,
+      "text": "Ja, erst erst ist die Zeit."
+    },
+    {
+      "start": 3094.99,
+      "end": 3098.99,
+      "text": "Ich will jetzt aber auch nicht ganz Valuebudden verteufeln,"
+    },
+    {
+      "start": 3098.99,
+      "end": 3102.99,
+      "text": "weil es gibt meiner Meinung nach auch manche, die sind echt ziemlich geil."
+    },
+    {
+      "start": 3102.99,
+      "end": 3104.99,
+      "text": "Die will ich auch."
+    },
+    {
+      "start": 3104.99,
+      "end": 3106.99,
+      "text": "Also wo etwas bei mir gerade auf der Watch steht,"
+    },
+    {
+      "start": 3106.99,
+      "end": 3108.99,
+      "text": "das haben wir ja schon besprochen."
+    },
+    {
+      "start": 3108.99,
+      "end": 3110.99,
+      "text": "Deutsche Post zum Beispiel."
+    },
+    {
+      "start": 3110.99,
+      "end": 3112.99,
+      "text": "Find ich ziemlich spannend."
+    },
+    {
+      "start": 3112.99,
+      "end": 3114.99,
+      "text": "Super günstig bewertet."
+    },
+    {
+      "start": 3114.99,
+      "end": 3120.99,
+      "text": "Also ich habe den Geschäftsbericht gelesen, die streben irgendwie so ein Wachstum von rund 10% an."
+    },
+    {
+      "start": 3120.99,
+      "end": 3122.99,
+      "text": "Ist ja jetzt nicht überragend, aber immerhin etwas."
+    },
+    {
+      "start": 3122.99,
+      "end": 3126.99,
+      "text": "Und die zahlen auch ordentlich Dividente."
+    },
+    {
+      "start": 3126.99,
+      "end": 3128.99,
+      "text": "Also da kann man sich das bestimmt mal ins Portfolio legen,"
+    },
+    {
+      "start": 3128.99,
+      "end": 3132.99,
+      "text": "mal ein bisschen beimischen zu den ganzen Tech-Stöckern."
+    },
+    {
+      "start": 3132.99,
+      "end": 3134.99,
+      "text": "Ja, das finde ich halt."
+    },
+    {
+      "start": 3134.99,
+      "end": 3138.99,
+      "text": "Es gab ja auch viele Leute hier mega Gewinner gefahren mit so Valuebudden,"
+    },
+    {
+      "start": 3138.99,
+      "end": 3144.99,
+      "text": "mit Stahl letztes Jahr, Öl, Containern und so weiter."
+    },
+    {
+      "start": 3144.99,
+      "end": 3150.99,
+      "text": "Value ist halt nicht scheiße, aber die ganzen Sachen, die da auf Instagram geschildet werden,"
+    },
+    {
+      "start": 3150.99,
+      "end": 3152.99,
+      "text": "die sind meiner Meinung nach völlig übergewertet."
+    },
+    {
+      "start": 3152.99,
+      "end": 3154.99,
+      "text": "Ja, absolut."
+    },
+    {
+      "start": 3154.99,
+      "end": 3158.99,
+      "text": "Willst du zu Value und Tech noch irgendwas loswerden?"
+    },
+    {
+      "start": 3158.99,
+      "end": 3160.99,
+      "text": "Ja, das ist gerade dein Wort zum Sonntag."
+    },
+    {
+      "start": 3160.99,
+      "end": 3164.99,
+      "text": "Tech zwar geiler ist, aber Value auch gar nicht so schlimm."
+    },
+    {
+      "start": 3164.99,
+      "end": 3166.99,
+      "text": "Es kommt immer auch das Unternehmen an."
+    },
+    {
+      "start": 3166.99,
+      "end": 3168.99,
+      "text": "Okay."
+    },
+    {
+      "start": 3168.99,
+      "end": 3170.99,
+      "text": "Es kommt auch an, ja."
+    },
+    {
+      "start": 3170.99,
+      "end": 3172.99,
+      "text": "Es kommt auch die Technik drauf an."
+    },
+    {
+      "start": 3172.99,
+      "end": 3176.99,
+      "text": "Das war ein stabiler Move von Judith, ne?"
+    },
+    {
+      "start": 3176.99,
+      "end": 3178.99,
+      "text": "Ja, ich habe es übrigens gefeiert."
+    },
+    {
+      "start": 3178.99,
+      "end": 3180.99,
+      "text": "Das war, ich dachte, ich hör nicht."
+    },
+    {
+      "start": 3180.99,
+      "end": 3184.99,
+      "text": "Also da war ich sehr überrascht, wie sie drauf, also Schapur."
+    },
+    {
+      "start": 3184.99,
+      "end": 3186.99,
+      "text": "Hat mich sehr kalt erwischt, muss ich sagen."
+    },
+    {
+      "start": 3186.99,
+      "end": 3189.99,
+      "text": "Ich war, also ich sah, ich habe mir diesen Podcast angehört."
+    },
+    {
+      "start": 3189.99,
+      "end": 3192.99,
+      "text": "Ich hatte einfach innere Schmerzen, weil es so cringe war mit der Fragerunde,"
+    },
+    {
+      "start": 3192.99,
+      "end": 3194.99,
+      "text": "weil ich einfach wusste, was kommt."
+    },
+    {
+      "start": 3194.99,
+      "end": 3198.99,
+      "text": "Ich habe es zuletzt nicht gedacht, dass du die Frage stellst."
+    },
+    {
+      "start": 3198.99,
+      "end": 3201.99,
+      "text": "Ich habe da echt, also da hatte ich echt die Hose voll, muss ich sagen."
+    },
+    {
+      "start": 3201.99,
+      "end": 3205.99,
+      "text": "Aber ja, mein Dienst an der Maurerstraße, ne?"
+    },
+    {
+      "start": 3205.99,
+      "end": 3208.99,
+      "text": "Noch ist kein Anwalt, zu dem ich Fragen geflattert hat."
+    },
+    {
+      "start": 3208.99,
+      "end": 3210.99,
+      "text": "Insofern bin ich ganz zufrieden damit."
+    },
+    {
+      "start": 3210.99,
+      "end": 3212.99,
+      "text": "Noch nicht, wir machen dann eine kleine Spende."
+    },
+    {
+      "start": 3212.99,
+      "end": 3214.99,
+      "text": "Spende dazu."
+    },
+    {
+      "start": 3214.99,
+      "end": 3216.99,
+      "text": "Ja, ich würde drum."
+    },
+    {
+      "start": 3216.99,
+      "end": 3220.99,
+      "text": "Okay, ne, dann lasst uns nochmal zu einem anderen Rant kommen, ja?"
+    },
+    {
+      "start": 3220.99,
+      "end": 3221.99,
+      "text": "Wo ist denn hier die Inspiration?"
+    },
+    {
+      "start": 3221.99,
+      "end": 3223.99,
+      "text": "Wo sind denn die VR-Brillen?"
+    },
+    {
+      "start": 3223.99,
+      "end": 3227.99,
+      "text": "Also letztes Jahr war der Quote für VR-Brillen."
+    },
+    {
+      "start": 3227.99,
+      "end": 3230.99,
+      "text": "Also das möchte ich nochmal so erwähnen."
+    },
+    {
+      "start": 3230.99,
+      "end": 3236.99,
+      "text": "Ja, Meta hat 15 Millionen Meta Quest 2 verkauft."
+    },
+    {
+      "start": 3236.99,
+      "end": 3238.99,
+      "text": "Also, oder Oculus Quest 2 hieß es."
+    },
+    {
+      "start": 3238.99,
+      "end": 3243.99,
+      "text": "Damit haben sie mehr verkauft, als Microsoft Xbox vertickt hat."
+    },
+    {
+      "start": 3243.99,
+      "end": 3245.99,
+      "text": "Also eigentlich ziemlich krass."
+    },
+    {
+      "start": 3245.99,
+      "end": 3250.99,
+      "text": "Wir haben auch 2021 hatten, die einen Wachstum von 97%."
+    },
+    {
+      "start": 3250.99,
+      "end": 3257.99,
+      "text": "Also, Jungs, es ist noch Zeit, meine weiteren Taschen abzukaufen in Meta."
+    },
+    {
+      "start": 3257.99,
+      "end": 3260.99,
+      "text": "Ihr seid herzlich eingeladen."
+    },
+    {
+      "start": 3260.99,
+      "end": 3263.99,
+      "text": "Ich habe das nur noch im Kopf, dass jetzt Ferry sich, glaube ich,"
+    },
+    {
+      "start": 3263.99,
+      "end": 3265.99,
+      "text": "über die Weihnachtszeit auch Meta dann gekauft hat."
+    },
+    {
+      "start": 3265.99,
+      "end": 3268.99,
+      "text": "Also hier eine Oculus Rift gekauft hatte."
+    },
+    {
+      "start": 3268.99,
+      "end": 3270.99,
+      "text": "Nee, die Night Pass 2."
+    },
+    {
+      "start": 3270.99,
+      "end": 3274.99,
+      "text": "Also ich habe die geholt und dann hat sich Ferry auch eine geholt"
+    },
+    {
+      "start": 3274.99,
+      "end": 3276.99,
+      "text": "und noch paar andere User."
+    },
+    {
+      "start": 3276.99,
+      "end": 3278.99,
+      "text": "Also das ist ziemlich geil."
+    },
+    {
+      "start": 3278.99,
+      "end": 3280.99,
+      "text": "Also alle holen."
+    },
+    {
+      "start": 3280.99,
+      "end": 3283.99,
+      "text": "Ja, was jetzt der Mehrwert hinter den VR-Brillen, außer,"
+    },
+    {
+      "start": 3283.99,
+      "end": 3285.99,
+      "text": "dass Kühe dann besser Milch geben?"
+    },
+    {
+      "start": 3285.99,
+      "end": 3287.99,
+      "text": "Den hast du nicht an dir nartikel?"
+    },
+    {
+      "start": 3287.99,
+      "end": 3291.99,
+      "text": "Ja, der hat ja übelsten Shitstorm abbekommen,"
+    },
+    {
+      "start": 3291.99,
+      "end": 3293.99,
+      "text": "weil das typisch kapitalistisch ist,"
+    },
+    {
+      "start": 3293.99,
+      "end": 3295.99,
+      "text": "der gar nicht so aufs Tier wohnt,"
+    },
+    {
+      "start": 3295.99,
+      "end": 3298.99,
+      "text": "sondern wenn wir den hier jetzt eine VR-Brille kaufen,"
+    },
+    {
+      "start": 3298.99,
+      "end": 3300.99,
+      "text": "dann geben die mehr Milch."
+    },
+    {
+      "start": 3300.99,
+      "end": 3302.99,
+      "text": "Weil ihr denkt, die sind dann voll auf der Weide und so."
+    },
+    {
+      "start": 3302.99,
+      "end": 3304.99,
+      "text": "Und wir stellen die einfach in den Stall."
+    },
+    {
+      "start": 3304.99,
+      "end": 3307.99,
+      "text": "Ja, ich fand das voll genial, wirklich."
+    },
+    {
+      "start": 3307.99,
+      "end": 3309.99,
+      "text": "Das sind Geschäftsmodelle."
+    },
+    {
+      "start": 3309.99,
+      "end": 3313.99,
+      "text": "Genau mit diesen Gedanken wurde einfach die VR-Brille entwickelt,"
+    },
+    {
+      "start": 3313.99,
+      "end": 3314.99,
+      "text": "damit Kühe mehr Milch geben,"
+    },
+    {
+      "start": 3314.99,
+      "end": 3316.99,
+      "text": "weil sie denken, dass sie auf einer Weide sind."
+    },
+    {
+      "start": 3316.99,
+      "end": 3318.99,
+      "text": "Aber in dem Moment,"
+    },
+    {
+      "start": 3318.99,
+      "end": 3320.99,
+      "text": "da muss ich jetzt einhaken,"
+    },
+    {
+      "start": 3320.99,
+      "end": 3323.99,
+      "text": "der Gerät ist ja dann Investment in Oatly."
+    },
+    {
+      "start": 3323.99,
+      "end": 3325.99,
+      "text": "Denn bei Oatly hast du gesagt,"
+    },
+    {
+      "start": 3325.99,
+      "end": 3328.99,
+      "text": "oh, kuhmilch, total ungesund"
+    },
+    {
+      "start": 3328.99,
+      "end": 3330.99,
+      "text": "und mit VR-Brillen."
+    },
+    {
+      "start": 3330.99,
+      "end": 3331.99,
+      "text": "Und da schützt du das ja."
+    },
+    {
+      "start": 3331.99,
+      "end": 3335.99,
+      "text": "Fuck, jetzt hast du einfach mein Investment-Case zerstört."
+    },
+    {
+      "start": 3335.99,
+      "end": 3336.99,
+      "text": "Ist so."
+    },
+    {
+      "start": 3336.99,
+      "end": 3339.99,
+      "text": "Jetzt bin ich ziemlich schwarzlos."
+    },
+    {
+      "start": 3339.99,
+      "end": 3343.99,
+      "text": "Also muss ich jetzt mehr Meter kaufen,"
+    },
+    {
+      "start": 3343.99,
+      "end": 3345.99,
+      "text": "weil diese VR-Brillen produzieren"
+    },
+    {
+      "start": 3345.99,
+      "end": 3347.99,
+      "text": "und dann muss ich jetzt Oatly verkaufen,"
+    },
+    {
+      "start": 3347.99,
+      "end": 3349.99,
+      "text": "weil das ist ja eigentlich schlecht bei Oatly,"
+    },
+    {
+      "start": 3349.99,
+      "end": 3351.99,
+      "text": "einfach beides nachkaufen."
+    },
+    {
+      "start": 3351.99,
+      "end": 3353.99,
+      "text": "Einfach beides nachkaufen."
+    },
+    {
+      "start": 3353.99,
+      "end": 3355.99,
+      "text": "Ich weiß zwar noch nicht, mit welchen Geld,"
+    },
+    {
+      "start": 3355.99,
+      "end": 3357.99,
+      "text": "aber die Bank wird mir bestimmt irgendwelches leiden."
+    },
+    {
+      "start": 3357.99,
+      "end": 3358.99,
+      "text": "Ja."
+    },
+    {
+      "start": 3358.99,
+      "end": 3360.99,
+      "text": "Wenn der Podcast rauskommt,"
+    },
+    {
+      "start": 3360.99,
+      "end": 3361.99,
+      "text": "dann wirst du auch wissen,"
+    },
+    {
+      "start": 3361.99,
+      "end": 3364.99,
+      "text": "so wie das mit Margin und so alles bei IBKR funktioniert."
+    },
+    {
+      "start": 3364.99,
+      "end": 3366.99,
+      "text": "Oh, da bin ich mal gespannt."
+    },
+    {
+      "start": 3366.99,
+      "end": 3368.99,
+      "text": "Darüber wollte ich mich tatsächlich informieren."
+    },
+    {
+      "start": 3368.99,
+      "end": 3370.99,
+      "text": "Aber ich glaube, ich bin noch ein bisschen zu geringt,"
+    },
+    {
+      "start": 3370.99,
+      "end": 3372.99,
+      "text": "weil die nach für IBKR,"
+    },
+    {
+      "start": 3372.99,
+      "end": 3373.99,
+      "text": "da muss ich mal rein tun."
+    },
+    {
+      "start": 3373.99,
+      "end": 3375.99,
+      "text": "Aber da bin ich mal echt gespannt."
+    },
+    {
+      "start": 3375.99,
+      "end": 3377.99,
+      "text": "Also wir haben vielleicht noch kurz dazu,"
+    },
+    {
+      "start": 3377.99,
+      "end": 3379.99,
+      "text": "dass es am 20.07. und jetzt am 28.07."
+    },
+    {
+      "start": 3379.99,
+      "end": 3381.99,
+      "text": "kommt der nächste Podcast raus."
+    },
+    {
+      "start": 3381.99,
+      "end": 3384.99,
+      "text": "Da wird es ein neues Format geben."
+    },
+    {
+      "start": 3384.99,
+      "end": 3386.99,
+      "text": "Das wird ganz geil."
+    },
+    {
+      "start": 3386.99,
+      "end": 3388.99,
+      "text": "Ich kann es jetzt auch schon mal erzählen,"
+    },
+    {
+      "start": 3388.99,
+      "end": 3392.99,
+      "text": "weil dieser Podcast kommt ja erst zum 11.08. glaube ich raus."
+    },
+    {
+      "start": 3392.99,
+      "end": 3395.99,
+      "text": "Wir werden da mit mehreren Personen zusammen sitzen"
+    },
+    {
+      "start": 3395.99,
+      "end": 3397.99,
+      "text": "und einfach so ein bisschen Scheiße labern."
+    },
+    {
+      "start": 3397.99,
+      "end": 3399.99,
+      "text": "Natürlich fachlich absolut relevant."
+    },
+    {
+      "start": 3399.99,
+      "end": 3401.99,
+      "text": "Unter anderem eben auch,"
+    },
+    {
+      "start": 3401.99,
+      "end": 3403.99,
+      "text": "wie man bei IBKR ein Margin-Account erstellt"
+    },
+    {
+      "start": 3403.99,
+      "end": 3406.99,
+      "text": "und dann eben bei IBKR auf Margin."
+    },
+    {
+      "start": 3406.99,
+      "end": 3410.99,
+      "text": "Schön, ja, Aktien kauft."
+    },
+    {
+      "start": 3410.99,
+      "end": 3412.99,
+      "text": "Ich bin echt gespannt."
+    },
+    {
+      "start": 3412.99,
+      "end": 3417.99,
+      "text": "Es könnte sein, dass ich deswegen jetzt auch bei IBKR bin,"
+    },
+    {
+      "start": 3417.99,
+      "end": 3419.99,
+      "text": "aber kann doch nicht sein."
+    },
+    {
+      "start": 3419.99,
+      "end": 3422.99,
+      "text": "Also es ist also lang auf IBKR."
+    },
+    {
+      "start": 3422.99,
+      "end": 3425.99,
+      "text": "Das lasse ich einfach mal so unkommentiert."
+    },
+    {
+      "start": 3425.99,
+      "end": 3427.99,
+      "text": "Okay, ich bin echt gespannt."
+    },
+    {
+      "start": 3427.99,
+      "end": 3431.99,
+      "text": "Also mein Zukunftsinn ist schon wirklich gespannt."
+    },
+    {
+      "start": 3431.99,
+      "end": 3433.99,
+      "text": "Sehr gut."
+    },
+    {
+      "start": 3433.99,
+      "end": 3436.99,
+      "text": "Damals begangenheitlich."
+    },
+    {
+      "start": 3436.99,
+      "end": 3438.99,
+      "text": "Ja, auf jeden Fall."
+    },
+    {
+      "start": 3438.99,
+      "end": 3441.99,
+      "text": "Was willst du noch zu VR sagen?"
+    },
+    {
+      "start": 3441.99,
+      "end": 3446.99,
+      "text": "Es ist tatsächlich ziemlich geil, die Teile."
+    },
+    {
+      "start": 3446.99,
+      "end": 3448.99,
+      "text": "Normalerweise denkst du bei VR,"
+    },
+    {
+      "start": 3448.99,
+      "end": 3451.99,
+      "text": "die sind übelsteuer, so 800, 900 Euro."
+    },
+    {
+      "start": 3451.99,
+      "end": 3454.99,
+      "text": "Und dann brauchst du noch ein 3000 Euro Rechner,"
+    },
+    {
+      "start": 3454.99,
+      "end": 3457.99,
+      "text": "um damit überhaupt irgendwas zu spielen zu können."
+    },
+    {
+      "start": 3457.99,
+      "end": 3460.99,
+      "text": "Weißt du, was eine MetaQuest 2 kostet?"
+    },
+    {
+      "start": 3461.99,
+      "end": 3465.99,
+      "text": "Nee, wie gesagt, mein Erster geht aber 1200 Euro,"
+    },
+    {
+      "start": 3465.99,
+      "end": 3469.99,
+      "text": "aber das ist zu teuer, sagen wir mal so, 450 Euro."
+    },
+    {
+      "start": 3469.99,
+      "end": 3473.99,
+      "text": "Ja, 350 bis 400 Euro kostet eine Quest 2."
+    },
+    {
+      "start": 3473.99,
+      "end": 3476.99,
+      "text": "Und das Geile ist, du brauchst dafür keine Rechner."
+    },
+    {
+      "start": 3476.99,
+      "end": 3478.99,
+      "text": "Also du kannst einfach die Perille aufsetzen,"
+    },
+    {
+      "start": 3478.99,
+      "end": 3480.99,
+      "text": "die macht alles von selbst"
+    },
+    {
+      "start": 3480.99,
+      "end": 3483.99,
+      "text": "und dann kannst du halt einfach ungestürzt zocken."
+    },
+    {
+      "start": 3483.99,
+      "end": 3486.99,
+      "text": "Brauchst nur paar Meter, paar Quadratmeter Platz,"
+    },
+    {
+      "start": 3486.99,
+      "end": 3489.99,
+      "text": "um nicht mit der Faust gegen die Wand zu hauen."
+    },
+    {
+      "start": 3489.99,
+      "end": 3491.99,
+      "text": "Okay."
+    },
+    {
+      "start": 3491.99,
+      "end": 3494.99,
+      "text": "Also quasi aktiv sportmäßig,"
+    },
+    {
+      "start": 3494.99,
+      "end": 3496.99,
+      "text": "dass man da bei sich im Wohnzimmer steht"
+    },
+    {
+      "start": 3496.99,
+      "end": 3499.99,
+      "text": "und bisschen irgendwas zocken."
+    },
+    {
+      "start": 3499.99,
+      "end": 3501.99,
+      "text": "Ja genau, es gibt halt viele Games,"
+    },
+    {
+      "start": 3501.99,
+      "end": 3503.99,
+      "text": "die Meta hat da so eine Einstückung gemacht,"
+    },
+    {
+      "start": 3503.99,
+      "end": 3505.99,
+      "text": "du sitzt eigentlich quasi,"
+    },
+    {
+      "start": 3505.99,
+      "end": 3507.99,
+      "text": "du stehst einfach nur im Raum,"
+    },
+    {
+      "start": 3507.99,
+      "end": 3510.99,
+      "text": "bis hin zu, du schwitzt einfach komplett."
+    },
+    {
+      "start": 3510.99,
+      "end": 3512.99,
+      "text": "Also du kannst auch gerne,"
+    },
+    {
+      "start": 3512.99,
+      "end": 3514.99,
+      "text": "ich weiß nicht, ob du Star Wars Fans willst oder so?"
+    },
+    {
+      "start": 3514.99,
+      "end": 3516.99,
+      "text": "Nee."
+    },
+    {
+      "start": 3516.99,
+      "end": 3518.99,
+      "text": "Absolut gar nicht."
+    },
+    {
+      "start": 3518.99,
+      "end": 3520.99,
+      "text": "Ich ketch dich da."
+    },
+    {
+      "start": 3520.99,
+      "end": 3523.99,
+      "text": "Du wirst unsere Hörer damit ketchen."
+    },
+    {
+      "start": 3523.99,
+      "end": 3528.99,
+      "text": "Also es gibt ein paar ganz geile Star Wars Spiele tatsächlich"
+    },
+    {
+      "start": 3528.99,
+      "end": 3530.99,
+      "text": "für die Quest."
+    },
+    {
+      "start": 3530.99,
+      "end": 3533.99,
+      "text": "Und da kannst du eben wie so ein richtiger Jedi"
+    },
+    {
+      "start": 3533.99,
+      "end": 3535.99,
+      "text": "mit Lichtschwertern rumhandieren,"
+    },
+    {
+      "start": 3535.99,
+      "end": 3537.99,
+      "text": "der nämlich irgendwelche Roboter"
+    },
+    {
+      "start": 3537.99,
+      "end": 3539.99,
+      "text": "mit Lichtschwertern angreifen"
+    },
+    {
+      "start": 3539.99,
+      "end": 3541.99,
+      "text": "und Stormtrooper auf dich schießen."
+    },
+    {
+      "start": 3541.99,
+      "end": 3545.99,
+      "text": "Da kannst du schön blockieren, angreifen"
+    },
+    {
+      "start": 3545.99,
+      "end": 3547.99,
+      "text": "und sogar die Macht kannst du auch nutzen."
+    },
+    {
+      "start": 3547.99,
+      "end": 3550.99,
+      "text": "Also es Bockt schon mega,"
+    },
+    {
+      "start": 3550.99,
+      "end": 3551.99,
+      "text": "oder du kannst auch von mir aus"
+    },
+    {
+      "start": 3551.99,
+      "end": 3553.99,
+      "text": "in irgendeiner Zombie-Apocalypse-Zombies"
+    },
+    {
+      "start": 3553.99,
+      "end": 3555.99,
+      "text": "abknallen mit Waffen."
+    },
+    {
+      "start": 3555.99,
+      "end": 3556.99,
+      "text": "Also auf The Walking Dead,"
+    },
+    {
+      "start": 3556.99,
+      "end": 3557.99,
+      "text": "falls es irgendwelche Fans gibt,"
+    },
+    {
+      "start": 3557.99,
+      "end": 3559.99,
+      "text": "hat auch ein Spiel."
+    },
+    {
+      "start": 3559.99,
+      "end": 3561.99,
+      "text": "Es macht schon echt Bock, muss ich sagen."
+    },
+    {
+      "start": 3561.99,
+      "end": 3563.99,
+      "text": "Ich muss sagen, ich hätte Bock auf so ein Rennsimulator"
+    },
+    {
+      "start": 3563.99,
+      "end": 3565.99,
+      "text": "und dann so eine VR-Brille aufsetzen"
+    },
+    {
+      "start": 3565.99,
+      "end": 3567.99,
+      "text": "und dann in so ein Rennsimulator sitzen"
+    },
+    {
+      "start": 3567.99,
+      "end": 3569.99,
+      "text": "und irgendwie Nordschleife fahren oder so."
+    },
+    {
+      "start": 3569.99,
+      "end": 3571.99,
+      "text": "Da sehe ich mich."
+    },
+    {
+      "start": 3571.99,
+      "end": 3573.99,
+      "text": "Ja, das gibt es auch."
+    },
+    {
+      "start": 3573.99,
+      "end": 3575.99,
+      "text": "Also nicht für die Quest 2,"
+    },
+    {
+      "start": 3575.99,
+      "end": 3576.99,
+      "text": "die Quest 2 mit dem PC verbinden"
+    },
+    {
+      "start": 3576.99,
+      "end": 3577.99,
+      "text": "und dann kannst du auch so was wie"
+    },
+    {
+      "start": 3577.99,
+      "end": 3579.99,
+      "text": "Half-Life, Elix spielen und so."
+    },
+    {
+      "start": 3579.99,
+      "end": 3581.99,
+      "text": "Aber ich glaube, viele,"
+    },
+    {
+      "start": 3581.99,
+      "end": 3584.99,
+      "text": "viele neue Rennsimulationen haben auch"
+    },
+    {
+      "start": 3584.99,
+      "end": 3585.99,
+      "text": "so ein VR-Moto,"
+    },
+    {
+      "start": 3585.99,
+      "end": 3587.99,
+      "text": "das neue Comic-Lines definitiv."
+    },
+    {
+      "start": 3587.99,
+      "end": 3589.99,
+      "text": "Also es ist ja keine Nordschleifung drin."
+    },
+    {
+      "start": 3589.99,
+      "end": 3591.99,
+      "text": "Ja, das stimmt."
+    },
+    {
+      "start": 3591.99,
+      "end": 3593.99,
+      "text": "Aber so Spa oder so,"
+    },
+    {
+      "start": 3593.99,
+      "end": 3594.99,
+      "text": "oder Monster."
+    },
+    {
+      "start": 3594.99,
+      "end": 3595.99,
+      "text": "Ja, auch geil, ja."
+    },
+    {
+      "start": 3595.99,
+      "end": 3596.99,
+      "text": "Ja, das hat auch was."
+    },
+    {
+      "start": 3596.99,
+      "end": 3597.99,
+      "text": "Monster ist eine richtig geile Strecke,"
+    },
+    {
+      "start": 3597.99,
+      "end": 3599.99,
+      "text": "die kann man echt gut fahren."
+    },
+    {
+      "start": 3599.99,
+      "end": 3601.99,
+      "text": "Also meine Lieblingsstrecke ist Spa."
+    },
+    {
+      "start": 3601.99,
+      "end": 3603.99,
+      "text": "Aber Monster ist das zweite beste."
+    },
+    {
+      "start": 3603.99,
+      "end": 3605.99,
+      "text": "Super, ist geil."
+    },
+    {
+      "start": 3605.99,
+      "end": 3606.99,
+      "text": "Ja, okay, Suzuka."
+    },
+    {
+      "start": 3606.99,
+      "end": 3607.99,
+      "text": "Ja, die S ist da vorne,"
+    },
+    {
+      "start": 3607.99,
+      "end": 3609.99,
+      "text": "das ist natürlich geil."
+    },
+    {
+      "start": 3609.99,
+      "end": 3610.99,
+      "text": "Ich finde es schade,"
+    },
+    {
+      "start": 3610.99,
+      "end": 3611.99,
+      "text": "dass Spa jetzt aus dem Kalender fliegt,"
+    },
+    {
+      "start": 3611.99,
+      "end": 3612.99,
+      "text": "muss ich sagen,"
+    },
+    {
+      "start": 3612.99,
+      "end": 3614.99,
+      "text": "oder fliegen soll."
+    },
+    {
+      "start": 3614.99,
+      "end": 3616.99,
+      "text": "Ich weiß nicht, wie final das ist,"
+    },
+    {
+      "start": 3616.99,
+      "end": 3618.99,
+      "text": "aber das war irgendwie immer so eine"
+    },
+    {
+      "start": 3618.99,
+      "end": 3619.99,
+      "text": "geile Strecke auch,"
+    },
+    {
+      "start": 3619.99,
+      "end": 3620.99,
+      "text": "wenn es jetzt in den letzten Jahren"
+    },
+    {
+      "start": 3620.99,
+      "end": 3621.99,
+      "text": "immer sehr gefährlich war."
+    },
+    {
+      "start": 3621.99,
+      "end": 3622.99,
+      "text": "Also gefühlt,"
+    },
+    {
+      "start": 3622.99,
+      "end": 3623.99,
+      "text": "weil jedes Jahr ein heftiger Crash"
+    },
+    {
+      "start": 3623.99,
+      "end": 3624.99,
+      "text": "ab jetzt eben 2019"
+    },
+    {
+      "start": 3624.99,
+      "end": 3626.99,
+      "text": "bei der Formel 2, ne?"
+    },
+    {
+      "start": 3626.99,
+      "end": 3627.99,
+      "text": "Oder jetzt letztes Jahr"
+    },
+    {
+      "start": 3627.99,
+      "end": 3628.99,
+      "text": "Land of Norris,"
+    },
+    {
+      "start": 3628.99,
+      "end": 3629.99,
+      "text": "der abgeflogen ist"
+    },
+    {
+      "start": 3629.99,
+      "end": 3631.99,
+      "text": "oder die Formel WWE,"
+    },
+    {
+      "start": 3632.99,
+      "end": 3634.99,
+      "text": "wo die auch so einen heftigen Crash hatten"
+    },
+    {
+      "start": 3634.99,
+      "end": 3636.99,
+      "text": "da im Radiant,"
+    },
+    {
+      "start": 3636.99,
+      "end": 3637.99,
+      "text": "hier unten,"
+    },
+    {
+      "start": 3637.99,
+      "end": 3638.99,
+      "text": "und ein urosch Radiant raus,"
+    },
+    {
+      "start": 3638.99,
+      "end": 3640.99,
+      "text": "das war schon toll."
+    },
+    {
+      "start": 3640.99,
+      "end": 3642.99,
+      "text": "Ja, es ist halt,"
+    },
+    {
+      "start": 3642.99,
+      "end": 3644.99,
+      "text": "also zu einem am Start,"
+    },
+    {
+      "start": 3644.99,
+      "end": 3645.99,
+      "text": "das sieht ja auch viel"
+    },
+    {
+      "start": 3645.99,
+      "end": 3647.99,
+      "text": "bei dieser übelst schaffe Rechtskurve"
+    },
+    {
+      "start": 3647.99,
+      "end": 3648.99,
+      "text": "kommt,"
+    },
+    {
+      "start": 3648.99,
+      "end": 3649.99,
+      "text": "wenn dann alle abbrennen"
+    },
+    {
+      "start": 3649.99,
+      "end": 3650.99,
+      "text": "und dann halt den Berg hoch."
+    },
+    {
+      "start": 3650.99,
+      "end": 3651.99,
+      "text": "Es ist eigentlich gefährlich,"
+    },
+    {
+      "start": 3651.99,
+      "end": 3652.99,
+      "text": "aber es ist auch das Geile."
+    },
+    {
+      "start": 3652.99,
+      "end": 3654.99,
+      "text": "Also bei jedem Formel 1 Spiel"
+    },
+    {
+      "start": 3654.99,
+      "end": 3656.99,
+      "text": "dort einfach so durchzufahren,"
+    },
+    {
+      "start": 3656.99,
+      "end": 3657.99,
+      "text": "selbst ohne VR-Brill,"
+    },
+    {
+      "start": 3657.99,
+      "end": 3658.99,
+      "text": "hattest du immer so dieses Gefühl,"
+    },
+    {
+      "start": 3658.99,
+      "end": 3660.99,
+      "text": "dass du da richtig beschleunigst."
+    },
+    {
+      "start": 3660.99,
+      "end": 3661.99,
+      "text": "Ja."
+    },
+    {
+      "start": 3661.99,
+      "end": 3662.99,
+      "text": "Ja, also"
+    },
+    {
+      "start": 3662.99,
+      "end": 3664.99,
+      "text": "macht schon Bock die Strecke,"
+    },
+    {
+      "start": 3664.99,
+      "end": 3665.99,
+      "text": "wäre schade, wenn es hier rausgeht."
+    },
+    {
+      "start": 3665.99,
+      "end": 3667.99,
+      "text": "Ja, voll, voll."
+    },
+    {
+      "start": 3668.99,
+      "end": 3669.99,
+      "text": "Okay."
+    },
+    {
+      "start": 3669.99,
+      "end": 3671.99,
+      "text": "Hast du noch Themen,"
+    },
+    {
+      "start": 3671.99,
+      "end": 3672.99,
+      "text": "die du noch nicht angesprochen hast,"
+    },
+    {
+      "start": 3672.99,
+      "end": 3673.99,
+      "text": "wo ich die unterbrochen hab,"
+    },
+    {
+      "start": 3673.99,
+      "end": 3675.99,
+      "text": "die du loswerden möchtest?"
+    },
+    {
+      "start": 3675.99,
+      "end": 3676.99,
+      "text": "Weiter, über Oatly,"
+    },
+    {
+      "start": 3676.99,
+      "end": 3677.99,
+      "text": "Oatly hab ich schon geschildet."
+    },
+    {
+      "start": 3677.99,
+      "end": 3679.99,
+      "text": "Das war das wichtigste."
+    },
+    {
+      "start": 3679.99,
+      "end": 3680.99,
+      "text": "Ja."
+    },
+    {
+      "start": 3680.99,
+      "end": 3682.99,
+      "text": "Ansonsten,"
+    },
+    {
+      "start": 3682.99,
+      "end": 3684.99,
+      "text": "ich möchte noch schnell sagen,"
+    },
+    {
+      "start": 3684.99,
+      "end": 3686.99,
+      "text": "dass ich die ganzen"
+    },
+    {
+      "start": 3686.99,
+      "end": 3689.99,
+      "text": "Halbleiker-Bärin gar nicht mag."
+    },
+    {
+      "start": 3689.99,
+      "end": 3690.99,
+      "text": "Also ganz ehrlich,"
+    },
+    {
+      "start": 3690.99,
+      "end": 3692.99,
+      "text": "wie man bärisch auf Halbleiter sein kann,"
+    },
+    {
+      "start": 3692.99,
+      "end": 3694.99,
+      "text": "das verstehe ich halt einfach nicht."
+    },
+    {
+      "start": 3694.99,
+      "end": 3695.99,
+      "text": "Willst du da"
+    },
+    {
+      "start": 3695.99,
+      "end": 3697.99,
+      "text": "eine ganz bestimmte Person outcalling"
+    },
+    {
+      "start": 3697.99,
+      "end": 3699.99,
+      "text": "oder einfach alle komplett beleidigen?"
+    },
+    {
+      "start": 3699.99,
+      "end": 3700.99,
+      "text": "Einfach alle komplett beleidigen,"
+    },
+    {
+      "start": 3700.99,
+      "end": 3702.99,
+      "text": "also fühlt euch beleidigt."
+    },
+    {
+      "start": 3702.99,
+      "end": 3703.99,
+      "text": "Ich möchte ja,"
+    },
+    {
+      "start": 3703.99,
+      "end": 3704.99,
+      "text": "dass der Podcast für unter 18 bleibt."
+    },
+    {
+      "start": 3704.99,
+      "end": 3705.99,
+      "text": "Deswegen sage ich,"
+    },
+    {
+      "start": 3705.99,
+      "end": 3706.99,
+      "text": "das war nichts mehr."
+    },
+    {
+      "start": 3706.99,
+      "end": 3707.99,
+      "text": "Aber pinkt mich gerne"
+    },
+    {
+      "start": 3707.99,
+      "end": 3709.99,
+      "text": "im Daily,"
+    },
+    {
+      "start": 3709.99,
+      "end": 3711.99,
+      "text": "ihr schlimmen Menschen."
+    },
+    {
+      "start": 3713.99,
+      "end": 3714.99,
+      "text": "Okay, okay, okay."
+    },
+    {
+      "start": 3714.99,
+      "end": 3716.99,
+      "text": "Da ist da nichts mehr hinzuzufügen."
+    },
+    {
+      "start": 3716.99,
+      "end": 3717.99,
+      "text": "Abendgeben mal lieber."
+    },
+    {
+      "start": 3717.99,
+      "end": 3718.99,
+      "text": "Vielen Dank, dass du da warst."
+    },
+    {
+      "start": 3718.99,
+      "end": 3720.99,
+      "text": "Hat mir sehr viel Spaß gemacht."
+    },
+    {
+      "start": 3720.99,
+      "end": 3722.99,
+      "text": "Ich hoffe, dass wir uns bald mal wieder"
+    },
+    {
+      "start": 3722.99,
+      "end": 3723.99,
+      "text": "sowohl im Daily sehen"
+    },
+    {
+      "start": 3723.99,
+      "end": 3725.99,
+      "text": "als auch auf dem Discord hören."
+    },
+    {
+      "start": 3725.99,
+      "end": 3727.99,
+      "text": "Und dann bleibt mir nur zu sagen,"
+    },
+    {
+      "start": 3727.99,
+      "end": 3728.99,
+      "text": "grüßt mir deine Frau und meine Kinder."
+    },
+    {
+      "start": 3728.99,
+      "end": 3729.99,
+      "text": "Machs gut."
+    },
+    {
+      "start": 3729.99,
+      "end": 3730.99,
+      "text": "Ciao."
+    },
+    {
+      "start": 3730.99,
+      "end": 3734.04,
+      "text": "Ciao."
+    },
+    {
+      "start": 3734.04,
+      "end": 3735.04,
+      "text": "Also der Risikohinweis."
+    },
+    {
+      "start": 3735.04,
+      "end": 3736.04,
+      "text": "Also,"
+    },
+    {
+      "start": 3736.04,
+      "end": 3738.04,
+      "text": "alles, was ich sage,"
+    },
+    {
+      "start": 3738.04,
+      "end": 3740.04,
+      "text": "könnt ihr bitte nicht gegen nicht verwenden."
+    },
+    {
+      "start": 3740.04,
+      "end": 3741.04,
+      "text": "Alles, was ich sage,"
+    },
+    {
+      "start": 3741.04,
+      "end": 3742.04,
+      "text": "ist,"
+    },
+    {
+      "start": 3742.04,
+      "end": 3743.04,
+      "text": "ja,"
+    },
+    {
+      "start": 3743.04,
+      "end": 3745.04,
+      "text": "ich werde wahrscheinlich sowieso daneben liegen."
+    },
+    {
+      "start": 3745.04,
+      "end": 3748.04,
+      "text": "Treff bitte eure eigenen falschen Entscheidungen."
+    },
+    {
+      "start": 3748.04,
+      "end": 3749.04,
+      "text": "Und das einzig,"
+    },
+    {
+      "start": 3749.04,
+      "end": 3751.04,
+      "text": "was ich euch hiermit erklärt habe,"
+    },
+    {
+      "start": 3751.04,
+      "end": 3753.04,
+      "text": "heute im Tagesverlauf,"
+    },
+    {
+      "start": 3753.04,
+      "end": 3755.04,
+      "text": "ist, wie ihr weniger Rendite"
+    },
+    {
+      "start": 3755.04,
+      "end": 3757.04,
+      "text": "mit mehr Risiko generieren können."
+    },
+    {
+      "start": 3757.04,
+      "end": 3758.04,
+      "text": "Herzlichen Glückwunsch"
+    },
+    {
+      "start": 3758.04,
+      "end": 3760.04,
+      "text": "und euch noch ein schöner Handelsdach."
+    },
+    {
+      "start": 3760.04,
+      "end": 3762.04,
+      "text": "Bis dann und ciao."
+    }
+  ]
+}
