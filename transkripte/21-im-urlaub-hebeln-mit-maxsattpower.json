@@ -1,0 +1,6177 @@
+{
+  "slug": "21-im-urlaub-hebeln-mit-maxsattpower",
+  "title": "#21 Im Urlaub hebeln mit maxsattpower",
+  "language": "de",
+  "model": "small",
+  "compute_type": "int8",
+  "vad": true,
+  "audio_seconds": 2972.0,
+  "transcribe_seconds": 580.9,
+  "segments": [
+    {
+      "start": 0.59,
+      "end": 9.59,
+      "text": "Ja, herzlich willkommen zum Mauerstraßenwetten Podcast. Heute mit einem sehr, sehr interessanten Gast und zwar habe ich Max Sat Power bei mir. Max, wie geht's dir?"
+    },
+    {
+      "start": 9.59,
+      "end": 18.59,
+      "text": "Super, danke dir. Ja, mir geht's immer gut bei so guten Gästen, Max. Das freut mich sehr auf dem Podcast mit dir heute. Ich mich auch, danke."
+    },
+    {
+      "start": 18.59,
+      "end": 24.59,
+      "text": "Sehr gut. Wir haben eine ganz, ganz kleine Änderung und zwar werden wir den Disclaimer immer am Ende machen, weil er am Anfang einfach nervt."
+    },
+    {
+      "start": 25.59,
+      "end": 30.59,
+      "text": "Und wir werden euch sagen, an welchem Tag diese Aufnahme gemacht worden ist, weil der Podcast kommt ein bisschen später raus."
+    },
+    {
+      "start": 30.59,
+      "end": 38.59,
+      "text": "Wir haben heute den 2. Februar. Es ist 19.23 Uhr und nur, dass ihr Bescheid wisst, falls irgendwelche Kursinformationen genannt werden."
+    },
+    {
+      "start": 38.59,
+      "end": 45.59,
+      "text": "Ja, macht da dem Max kein Ärger, bedenkt, wann das alles gesagt worden ist hier."
+    },
+    {
+      "start": 45.59,
+      "end": 52.59,
+      "text": "Wir haben einiges dabei und zwar, wir springen gleich rein, Max. Mit der ersten Frage. Wie lange bist du schon an der Börse?"
+    },
+    {
+      "start": 53.59,
+      "end": 58.59,
+      "text": "Ja, klar. Das ist bei mir ganz klassisch. Corona crashed 2020 losgegangen."
+    },
+    {
+      "start": 58.59,
+      "end": 71.59,
+      "text": "Mich hat damals noch ein großes Interesse an der Luftfahrtbranche und habe dementsprechend auch einfach mal zum Spaß die Charts von Airbus und MTU und so weiter genau angeschaut."
+    },
+    {
+      "start": 71.59,
+      "end": 77.59,
+      "text": "Und habe mir halt da gedacht, krass, Fliegen geht nach Corona, bestimmt wieder weiter, warum auch nicht."
+    },
+    {
+      "start": 77.59,
+      "end": 84.59,
+      "text": "Und habe mir gedacht, eigentlich eine Chance auf den Verdoppler, weil die hat sich auch in die Hälfte runtergeklatscht."
+    },
+    {
+      "start": 84.59,
+      "end": 98.59,
+      "text": "Bin dann ganz boomerhaft, Google habe einfach Aktiendepot eingegeben und das erste Ergebnis genommen und bei Anvista ein Depot eröffnet und daran auch gleich am MTU und Airbus gekauft."
+    },
+    {
+      "start": 98.59,
+      "end": 102.59,
+      "text": "Bin aber dann ein halbes Jahr später zur Handelsrepublik rübergewechselt."
+    },
+    {
+      "start": 102.59,
+      "end": 110.59,
+      "text": "Habe dann da auch weitergemacht, ganz brav, 70 Prozent in den MSCI World und 30 in Emergy Markets eingezahlt."
+    },
+    {
+      "start": 110.59,
+      "end": 117.59,
+      "text": "Thomas von Finanzfluss wäre, glaube ich, stolz auf mich und habe dann auch immer dazugekauft bei freien Geld."
+    },
+    {
+      "start": 117.59,
+      "end": 123.59,
+      "text": "Ganz nach dem Motto, ja, Bayern holt, immer wieder paar Positionen dazugekauft."
+    },
+    {
+      "start": 123.59,
+      "end": 130.59,
+      "text": "Und hat dann auch funktioniert, dass ich bei MTU und Airbus war auch kein Hexenerg, die verdoppelt."
+    },
+    {
+      "start": 130.59,
+      "end": 140.59,
+      "text": "Und ja, so habe ich in die Börse reingefunden und bin dann lieber Instagram, über so klassische Finanzinfluencer, dann auch zu Gamestop gekommen."
+    },
+    {
+      "start": 140.59,
+      "end": 149.59,
+      "text": "Und dachte mir, geile Scheiße, man, die haben da für 10 Euro damals um die Dreh eingekauft, wo ich das dann rausgefunden habe."
+    },
+    {
+      "start": 149.59,
+      "end": 156.59,
+      "text": "Da war der Kurs bei 20 Euro, dachte mir, wow, jetzt haben die da einfach so kurze Zeit ihre Kohle verdoppelt."
+    },
+    {
+      "start": 156.59,
+      "end": 163.59,
+      "text": "Und bin dann über die Medien dann auch auf Reddit und Wall Street Bats aufmerksam geworden und da drin wurde einfach alles gehyped."
+    },
+    {
+      "start": 163.59,
+      "end": 172.59,
+      "text": "Und ich muss ganz ehrlich sagen, Gamestop war mir da einfach zu dem Zeitpunkt schon zu teuer, weil ich dachte, ja, verdoppler, da war Ende bei mir, mehr geht einfach nicht mehr."
+    },
+    {
+      "start": 172.59,
+      "end": 185.59,
+      "text": "Das war der Quetsch. Und habe mir dann die ganzen anderen Werte, AMC, Nokia, BlackBerry, dachte mir, ja, gut, wenn die schaffen, Gamestop auf fast 300 Euro hochzupumpen,"
+    },
+    {
+      "start": 185.59,
+      "end": 193.59,
+      "text": "dann wird das ja mit dem Rest wohl auch klappen. Dachte mir so, nehme jetzt Geld in die Hand, ich werde jetzt auch reich."
+    },
+    {
+      "start": 193.59,
+      "end": 203.59,
+      "text": "Und ja, es kam, wie es kommen muss, deswegen alles tippen hoch und habe dann auch die Positionen irgendwann verkauft, weil ich es einfach nicht mehr ansehen wollte."
+    },
+    {
+      "start": 203.59,
+      "end": 213.59,
+      "text": "Und ja, mei, schwammt rüber, mir wurde dann einfach der ganze Spam dann auf Wall Street Bats zu dumm, ich habe nur noch Raketen und irgendwelche Aktienticker gelesen,"
+    },
+    {
+      "start": 213.59,
+      "end": 219.59,
+      "text": "Emojis von Diamant-Händen, ich bin dann natürlich zum Fall zur Mauerstraße-Wetten gekommen."
+    },
+    {
+      "start": 219.59,
+      "end": 231.59,
+      "text": "Und ja, Mauerstraße-Wetten, Fluch und Ziegen, viele coole Ideen, viele neue Ideen, geiler Daily und bin dann auch ziemlich am Anfang dann gleich ein Nano-Reepromet rein."
+    },
+    {
+      "start": 231.59,
+      "end": 233.59,
+      "text": "Oh, okay, okay."
+    },
+    {
+      "start": 233.59,
+      "end": 241.59,
+      "text": "Ich habe dann auch einen guten Verdoppel hingelegt und habe dann auch noch meine Frau überredet und gesagt mir, ja, Spuck-Tests, das ist die Zukunft,"
+    },
+    {
+      "start": 241.59,
+      "end": 248.59,
+      "text": "ich ist dann auch gleich noch vierstellig mit rein und da haben wir eigentlich einen relativ guten Nummer gehabt."
+    },
+    {
+      "start": 248.59,
+      "end": 249.59,
+      "text": "Okay."
+    },
+    {
+      "start": 249.59,
+      "end": 256.59,
+      "text": "Aber ja, Mauerstraße ist auch Fluch und ich denke, somit können wir auch zum Thema 2 überleiten."
+    },
+    {
+      "start": 256.59,
+      "end": 264.59,
+      "text": "Sehr, sehr geil, Max, du brauchst mich ja gar nicht als Moderator, ja, du machst den Podcast alleine, du hast die Überleitungen drin, zack, zack,"
+    },
+    {
+      "start": 264.59,
+      "end": 266.59,
+      "text": "und das geht hier richtig effizient."
+    },
+    {
+      "start": 266.59,
+      "end": 270.59,
+      "text": "Nee, Quatsch, hört sich, hört sich, hört sich, sehr, sehr geil an, du hast es richtig angesprochen."
+    },
+    {
+      "start": 270.59,
+      "end": 274.59,
+      "text": "Lass diese Überleitung bitte gleich mit dir, weil sie passt wirklich sehr, sehr gut dazu."
+    },
+    {
+      "start": 274.59,
+      "end": 278.59,
+      "text": "Und zwar, was waren deine größten Fehler?"
+    },
+    {
+      "start": 278.59,
+      "end": 281.59,
+      "text": "Auf jeden Fall, dass ich zum Mauerstraße-Wetten gekommen bin."
+    },
+    {
+      "start": 281.59,
+      "end": 282.59,
+      "text": "Oh nein!"
+    },
+    {
+      "start": 282.59,
+      "end": 284.59,
+      "text": "Nein, Spaß, ich liebe es hier."
+    },
+    {
+      "start": 284.59,
+      "end": 286.59,
+      "text": "Okay, okay, okay."
+    },
+    {
+      "start": 286.59,
+      "end": 290.59,
+      "text": "Nee, es waren dann tatsächlich das Kennenlernen von Derivaten."
+    },
+    {
+      "start": 290.59,
+      "end": 297.59,
+      "text": "Ich habe am Anfang mit Klopfern, also mit Knockout-Zertifikaten, mit ein paar kleinen Ameisenpositionen immer angefangen."
+    },
+    {
+      "start": 297.59,
+      "end": 300.59,
+      "text": "Und ja, es ging mal gut, mal schlecht."
+    },
+    {
+      "start": 300.59,
+      "end": 309.59,
+      "text": "Und habe dann so ein Frühjahr 2021 aktiv damit angefangen, dass ich einen Geschwunghandel mit der Muschel, also mit Shell,"
+    },
+    {
+      "start": 309.59,
+      "end": 311.59,
+      "text": "und MTU-Betreib."
+    },
+    {
+      "start": 311.59,
+      "end": 315.59,
+      "text": "Es ging relativ fein, mit der Muschel konnte man sich ja immer so ein bisschen nach dem Ölpreis richten."
+    },
+    {
+      "start": 315.59,
+      "end": 321.59,
+      "text": "Und MTU war so in der Range von 210 bis 190 Euro eigentlich immer so ein Kandidat."
+    },
+    {
+      "start": 321.59,
+      "end": 323.59,
+      "text": "Das war es eigentlich so gut, wie immer es klappte."
+    },
+    {
+      "start": 323.59,
+      "end": 330.59,
+      "text": "Ich habe dann auch immer vermeintlich sicher in meinen Augen gute Ploptausschwellen genommen,"
+    },
+    {
+      "start": 330.59,
+      "end": 335.59,
+      "text": "was ich jetzt natürlich nie wieder machen würde, weil ich eigentlich viel zu eng war."
+    },
+    {
+      "start": 335.59,
+      "end": 341.59,
+      "text": "Also, wie gesagt, mittlerweile gehe ich dann vielleicht auch noch mit ein bisschen Spielgeld komplett bescheuteln,"
+    },
+    {
+      "start": 341.59,
+      "end": 348.59,
+      "text": "welche Indizes rein mit extrem hohen Hebeln und ja, einfach zum Spaß auf dem Nassen mal wieder..."
+    },
+    {
+      "start": 348.59,
+      "end": 352.59,
+      "text": "Was ist denn ein hoher Hebel? Nur, dass ich dich irgendwo einordnen kann."
+    },
+    {
+      "start": 352.59,
+      "end": 356.59,
+      "text": "Wir hatten Markus Koch drin, für den waren 3er, 4er Hebeln schon hoch."
+    },
+    {
+      "start": 356.59,
+      "end": 359.59,
+      "text": "Wir hatten Ronix drin, der spricht von 50er Hebeln."
+    },
+    {
+      "start": 359.59,
+      "end": 361.59,
+      "text": "Wie kann ich mir einen Max vorstellen?"
+    },
+    {
+      "start": 361.59,
+      "end": 365.59,
+      "text": "Ja, kommt drauf an, wie viel Geld ich einsetze."
+    },
+    {
+      "start": 365.59,
+      "end": 372.59,
+      "text": "Also, wenn Sie wirklich nur mal ein paar Euro sind, dann ja, keine Ahnung, schon sehr hoher, 2-stelliger Hebel."
+    },
+    {
+      "start": 372.59,
+      "end": 378.59,
+      "text": "Aber wenn es, sag ich mal, ein bisschen mehr wird, also wenn es dann in 3-stelligen Bereich geht,"
+    },
+    {
+      "start": 378.59,
+      "end": 380.59,
+      "text": "ein bisschen vorsichtiger."
+    },
+    {
+      "start": 380.59,
+      "end": 383.59,
+      "text": "Aber wie gesagt, wenn es Spielgeld ist, ist man dann auch eigentlich scheißegal."
+    },
+    {
+      "start": 383.59,
+      "end": 385.59,
+      "text": "Genau, Spielgeld ist Spielgeld dann in dem Fall."
+    },
+    {
+      "start": 385.59,
+      "end": 387.59,
+      "text": "Also, du machst das eigentlich relativ gut."
+    },
+    {
+      "start": 387.59,
+      "end": 391.59,
+      "text": "Das hat ja auch in Ronix damals so gesagt, wenn man das Kapital hat,"
+    },
+    {
+      "start": 391.59,
+      "end": 393.59,
+      "text": "einen kleineren Hebel nehmen, wenn man es eben nicht hat, wenn man ein bisschen spielen will,"
+    },
+    {
+      "start": 393.59,
+      "end": 395.59,
+      "text": "kann man auch mal einen größeren Hebel nehmen."
+    },
+    {
+      "start": 395.59,
+      "end": 396.59,
+      "text": "Genau, ja."
+    },
+    {
+      "start": 396.59,
+      "end": 401.59,
+      "text": "Und ja, wie gesagt, mein Problem war einfach, ich habe eigentlich nie Stopps hergenommen."
+    },
+    {
+      "start": 401.59,
+      "end": 407.59,
+      "text": "Ich habe keine Chatbilder wirklich angeschaut, keine anderen Indikatoren irgendwie zur Rad genommen."
+    },
+    {
+      "start": 407.59,
+      "end": 411.59,
+      "text": "Einfach rein in die Olga und wird schon flappen."
+    },
+    {
+      "start": 411.59,
+      "end": 415.59,
+      "text": "Und ja, wie gesagt, es ging viel zu lang, viel zu gut."
+    },
+    {
+      "start": 415.59,
+      "end": 417.59,
+      "text": "Ich war unbesiegbar."
+    },
+    {
+      "start": 417.59,
+      "end": 421.59,
+      "text": "Ich habe im freien Geld vieler gefunden."
+    },
+    {
+      "start": 421.59,
+      "end": 425.59,
+      "text": "Aber irgendwann hat die HSBC auch den Braten gerochen,"
+    },
+    {
+      "start": 425.59,
+      "end": 428.59,
+      "text": "dass ihr eine ist, der was scheinbar Geld verdienen will."
+    },
+    {
+      "start": 428.59,
+      "end": 429.59,
+      "text": "Ja."
+    },
+    {
+      "start": 429.59,
+      "end": 432.59,
+      "text": "Und dann ging auch die Pechsträhne los."
+    },
+    {
+      "start": 432.59,
+      "end": 433.59,
+      "text": "Okay, okay."
+    },
+    {
+      "start": 433.59,
+      "end": 435.59,
+      "text": "Das war letztes Jahr im Sommer, glaube ich."
+    },
+    {
+      "start": 435.59,
+      "end": 438.59,
+      "text": "Da war auch die AMD-Ernte."
+    },
+    {
+      "start": 438.59,
+      "end": 443.59,
+      "text": "Hat ja eigentlich immer geklappt, nach der Ernte kurz zu gehen bei AMD."
+    },
+    {
+      "start": 443.59,
+      "end": 445.59,
+      "text": "Und war eigentlich immer die sichere Nummer,"
+    },
+    {
+      "start": 445.59,
+      "end": 449.59,
+      "text": "weil die meistens runtergeklatscht sind, eigentlich kurz nach der Ernte."
+    },
+    {
+      "start": 449.59,
+      "end": 453.59,
+      "text": "Ich glaube, der C4 hat dieses Game auch mitgespielt."
+    },
+    {
+      "start": 453.59,
+      "end": 455.59,
+      "text": "Wir waren beide kurz drinnen."
+    },
+    {
+      "start": 455.59,
+      "end": 459.59,
+      "text": "Und dann ging der Run von knappem 70 auf 100 Euro los."
+    },
+    {
+      "start": 459.59,
+      "end": 463.59,
+      "text": "Max, darf ich nur kurz einwerfen, weil du C4 erwähnt hast."
+    },
+    {
+      "start": 463.59,
+      "end": 467.59,
+      "text": "Gibt es irgendein Play, in dem dieser Brähe nicht involviert ist?"
+    },
+    {
+      "start": 467.59,
+      "end": 470.59,
+      "text": "Ich habe das Gefühl, der ist in allem investiert."
+    },
+    {
+      "start": 470.59,
+      "end": 472.59,
+      "text": "Was auf Mauerstraßen, Westen, Wetten gepostet."
+    },
+    {
+      "start": 472.59,
+      "end": 475.59,
+      "text": "Egal was, aber C4 ist drin."
+    },
+    {
+      "start": 475.59,
+      "end": 477.59,
+      "text": "Ja, verrückter Kerl."
+    },
+    {
+      "start": 477.59,
+      "end": 479.59,
+      "text": "Okay, aber du warst auf jeden Fall..."
+    },
+    {
+      "start": 479.59,
+      "end": 482.59,
+      "text": "Ruf aus auf jeden Fall an dich."
+    },
+    {
+      "start": 482.59,
+      "end": 484.59,
+      "text": "Aber du warst dann auch mit ihm da drin, ja?"
+    },
+    {
+      "start": 484.59,
+      "end": 487.59,
+      "text": "Und es ging titten aufwärts."
+    },
+    {
+      "start": 487.59,
+      "end": 489.59,
+      "text": "Allerdings."
+    },
+    {
+      "start": 489.59,
+      "end": 493.59,
+      "text": "Keine Ahnung, ich habe da irgendwann bei 90 Euro die Reisleine gezogen."
+    },
+    {
+      "start": 493.59,
+      "end": 496.59,
+      "text": "Also vom Wert von AMD."
+    },
+    {
+      "start": 496.59,
+      "end": 498.59,
+      "text": "Und ja, meine Güte."
+    },
+    {
+      "start": 498.59,
+      "end": 501.59,
+      "text": "Passiert halt mal, davor ist alles gut gegangen."
+    },
+    {
+      "start": 501.59,
+      "end": 505.59,
+      "text": "Aber auch MTU und Shell wollten mir nicht mehr Geld geben."
+    },
+    {
+      "start": 505.59,
+      "end": 508.59,
+      "text": "Ich habe am laufenden Band dann nur noch Geld verbrannt."
+    },
+    {
+      "start": 508.59,
+      "end": 511.59,
+      "text": "Ich war einfach auch richtig gierig."
+    },
+    {
+      "start": 511.59,
+      "end": 514.59,
+      "text": "Ich habe dann auch Wasserstoffwerte wie Nell."
+    },
+    {
+      "start": 514.59,
+      "end": 517.59,
+      "text": "Die waren teilweise auf 120% plus."
+    },
+    {
+      "start": 517.59,
+      "end": 520.59,
+      "text": "Ich habe sie einfach wieder auf mein Einstandskurs runtergeritten."
+    },
+    {
+      "start": 520.59,
+      "end": 523.59,
+      "text": "Keine Stops gesetzt, also typische Anfängerfühler."
+    },
+    {
+      "start": 523.59,
+      "end": 526.59,
+      "text": "Und es ging halt dann auch wirklich so weiter,"
+    },
+    {
+      "start": 526.59,
+      "end": 528.59,
+      "text": "dass ich nach der Nachtschicht nicht mehr gepennt habe."
+    },
+    {
+      "start": 528.59,
+      "end": 530.59,
+      "text": "Immer auf Spurs and Opening gewartet."
+    },
+    {
+      "start": 530.59,
+      "end": 532.59,
+      "text": "Immer am Kurse checken."
+    },
+    {
+      "start": 532.59,
+      "end": 534.59,
+      "text": "Immer im Bäcker, jede halbe Stunde gestellt."
+    },
+    {
+      "start": 534.59,
+      "end": 536.59,
+      "text": "Preisalame haben gebummelt."
+    },
+    {
+      "start": 536.59,
+      "end": 538.59,
+      "text": "Und ich war irgendwann extrem ausgebrannt."
+    },
+    {
+      "start": 538.59,
+      "end": 540.59,
+      "text": "Ich habe auch dann im Kreis immer Probleme gekommen."
+    },
+    {
+      "start": 540.59,
+      "end": 542.59,
+      "text": "Oh, Scheiße, okay."
+    },
+    {
+      "start": 542.59,
+      "end": 544.59,
+      "text": "Ich war nicht mehr zum Handeln, war die ganze Nummer."
+    },
+    {
+      "start": 544.59,
+      "end": 547.59,
+      "text": "Ich habe dann auch für eine Zeit einen Schlussstrich gezogen."
+    },
+    {
+      "start": 547.59,
+      "end": 550.59,
+      "text": "Ich habe mir ein neues Deport angelegt bei Skalierbar."
+    },
+    {
+      "start": 550.59,
+      "end": 553.59,
+      "text": "Ich dachte mir, gut, da gibt es keine Derivate."
+    },
+    {
+      "start": 553.59,
+      "end": 555.59,
+      "text": "Da komme ich gar nicht erst in Versuchung."
+    },
+    {
+      "start": 555.59,
+      "end": 558.59,
+      "text": "Aber ich glaube, nach einer Woche ist dann schon das Pop-up aufgeploppt."
+    },
+    {
+      "start": 558.59,
+      "end": 561.59,
+      "text": "Sie können hier jetzt Derivate handeln."
+    },
+    {
+      "start": 561.59,
+      "end": 564.59,
+      "text": "Jetzt, Sie haben dich verfolgt, Max."
+    },
+    {
+      "start": 564.59,
+      "end": 566.59,
+      "text": "Sie haben gesagt, oh, wir haben einen neuen Kunden."
+    },
+    {
+      "start": 566.59,
+      "end": 568.59,
+      "text": "Moment, den kennen wir doch."
+    },
+    {
+      "start": 568.59,
+      "end": 570.59,
+      "text": "Lass gleich mal Derivate freischalten."
+    },
+    {
+      "start": 570.59,
+      "end": 573.59,
+      "text": "Ich glaube, es war tatsächlich so."
+    },
+    {
+      "start": 573.59,
+      "end": 576.59,
+      "text": "Und bin dann auch wieder zurück zur Handelsrepublik,"
+    },
+    {
+      "start": 576.59,
+      "end": 579.59,
+      "text": "weil ich bin mit Scalable irgendwie nicht so zufrieden."
+    },
+    {
+      "start": 579.59,
+      "end": 582.59,
+      "text": "Es hat mir einfach so nicht von der Bedienung gepasst,"
+    },
+    {
+      "start": 582.59,
+      "end": 585.59,
+      "text": "wie einfach die Handelsrepublik im Vergleich ist."
+    },
+    {
+      "start": 585.59,
+      "end": 587.59,
+      "text": "Vor allem die Derivate-Suche."
+    },
+    {
+      "start": 587.59,
+      "end": 590.59,
+      "text": "Ich weiß nicht, ob die mittlerweile verbessert wurde."
+    },
+    {
+      "start": 590.59,
+      "end": 592.59,
+      "text": "Aber, ja."
+    },
+    {
+      "start": 592.59,
+      "end": 594.59,
+      "text": "Und ich habe mir dann gedacht,"
+    },
+    {
+      "start": 594.59,
+      "end": 597.59,
+      "text": "es muss aber irgendwie ein bisschen entspannter gehen,"
+    },
+    {
+      "start": 597.59,
+      "end": 600.59,
+      "text": "Geld zu verlieren, hauptsächlich."
+    },
+    {
+      "start": 600.59,
+      "end": 603.59,
+      "text": "Und hat mir dann auch viel Fachliteratur zugelegt,"
+    },
+    {
+      "start": 603.59,
+      "end": 605.59,
+      "text": "viel gelesen."
+    },
+    {
+      "start": 605.59,
+      "end": 608.59,
+      "text": "Die Optionsscheinhölle auf unseren Unteren durchgelesen."
+    },
+    {
+      "start": 608.59,
+      "end": 610.59,
+      "text": "Wow."
+    },
+    {
+      "start": 611.59,
+      "end": 614.59,
+      "text": "Hat mir dann zu meinem Kapital, was ich schon hat, gesagt,"
+    },
+    {
+      "start": 614.59,
+      "end": 617.59,
+      "text": "so, jetzt probiere ich es nochmal auf ein bisschen klügeren Weg."
+    },
+    {
+      "start": 617.59,
+      "end": 622.59,
+      "text": "Und haben mir niedrigeren Bereich in fünfstelligen Kredit aufgenommen."
+    },
+    {
+      "start": 622.59,
+      "end": 627.59,
+      "text": "Das war letztes Jahr im Oktober, wo ein kleinerer Rücksetze,"
+    },
+    {
+      "start": 627.59,
+      "end": 629.59,
+      "text": "sag ich mal, war."
+    },
+    {
+      "start": 629.59,
+      "end": 632.59,
+      "text": "Und hab da auch alles relativ gut angelegt, breitgestreut."
+    },
+    {
+      "start": 632.59,
+      "end": 635.59,
+      "text": "Und dann auf Gottseidank alles am Top verkauft."
+    },
+    {
+      "start": 635.59,
+      "end": 638.59,
+      "text": "Kommt dann auch über den Drittel gleich wieder sondertelgen."
+    },
+    {
+      "start": 638.59,
+      "end": 640.59,
+      "text": "Okay, cool."
+    },
+    {
+      "start": 640.59,
+      "end": 643.59,
+      "text": "Aber, wie gesagt, ich bin ein gieriger Penner."
+    },
+    {
+      "start": 643.59,
+      "end": 646.59,
+      "text": "Hab auch dementsprechend gleich wieder hoch eingekauft,"
+    },
+    {
+      "start": 646.59,
+      "end": 648.59,
+      "text": "gegen meinen Willen."
+    },
+    {
+      "start": 648.59,
+      "end": 651.59,
+      "text": "Aber ich kann einfach kein freies Gelder meint, die Po sehen."
+    },
+    {
+      "start": 651.59,
+      "end": 654.59,
+      "text": "Du hast einen Max Cash."
+    },
+    {
+      "start": 654.59,
+      "end": 657.59,
+      "text": "Ja, ich halte es nicht aus."
+    },
+    {
+      "start": 657.59,
+      "end": 661.59,
+      "text": "Und natürlich, da waren auch ein paar Plays dabei, wie PayPal,"
+    },
+    {
+      "start": 661.59,
+      "end": 664.59,
+      "text": "also der mit Saludie."
+    },
+    {
+      "start": 664.59,
+      "end": 669.59,
+      "text": "Ruf aus an Dronix, der hat Gottseidank mit seiner negativen Posterei"
+    },
+    {
+      "start": 669.59,
+      "end": 673.59,
+      "text": "mich dazu gebracht, dass ich die bei 180 Euro schon abgestoßen hab."
+    },
+    {
+      "start": 673.59,
+      "end": 678.59,
+      "text": "Was jetzt auch gut war, wenn ich mir die Ernten an sie von gestern."
+    },
+    {
+      "start": 678.59,
+      "end": 680.59,
+      "text": "Ja."
+    },
+    {
+      "start": 680.59,
+      "end": 682.59,
+      "text": "Und ja, jetzt bin ich einfach ein ewiger Taschenhalter"
+    },
+    {
+      "start": 682.59,
+      "end": 686.59,
+      "text": "mit viel zu viel Tech und viel zu viel Langhosen-Option scheinen."
+    },
+    {
+      "start": 686.59,
+      "end": 689.59,
+      "text": "Aber ich glaub, das sind wir zurzeit alle."
+    },
+    {
+      "start": 689.59,
+      "end": 693.59,
+      "text": "Und hab dann noch eine schöne Glanzgeschichte"
+    },
+    {
+      "start": 693.59,
+      "end": 698.59,
+      "text": "aus einer Reise, die ich letztens auch mal unternommen hab."
+    },
+    {
+      "start": 698.59,
+      "end": 701.59,
+      "text": "Max, das gibt's doch nicht. Du bist viel zu effizient hier."
+    },
+    {
+      "start": 701.59,
+      "end": 704.59,
+      "text": "Was ist los? Du machst ja alles."
+    },
+    {
+      "start": 704.59,
+      "end": 706.59,
+      "text": "Du machst die Überleitung in ihrem ..."
+    },
+    {
+      "start": 706.59,
+      "end": 708.59,
+      "text": "Ich bin dir echt überflügt. Du machst mich arbeitslos, Max."
+    },
+    {
+      "start": 708.59,
+      "end": 709.59,
+      "text": "Weißt du das?"
+    },
+    {
+      "start": 709.59,
+      "end": 711.59,
+      "text": "Du weißt doch, ich hab nur diesen Ottgast im Leben."
+    },
+    {
+      "start": 711.59,
+      "end": 713.59,
+      "text": "Nimm mir den nicht weg."
+    },
+    {
+      "start": 713.59,
+      "end": 716.59,
+      "text": "Ja, vielleicht hast du auch noch einen vollen Verlusttopfer."
+    },
+    {
+      "start": 717.59,
+      "end": 718.59,
+      "text": "Ja, genau."
+    },
+    {
+      "start": 718.59,
+      "end": 721.59,
+      "text": "Zwei Sachen sind sicher in meinem Leben dieser Podcast"
+    },
+    {
+      "start": 721.59,
+      "end": 723.59,
+      "text": "und der Verlusttopf."
+    },
+    {
+      "start": 724.59,
+      "end": 728.59,
+      "text": "Okay, Max, ich lass weitermachen."
+    },
+    {
+      "start": 728.59,
+      "end": 730.59,
+      "text": "Die Geschichte ist wirklich ..."
+    },
+    {
+      "start": 730.59,
+      "end": 732.59,
+      "text": "Die Geschichte ist wirklich sehr, sehr geil."
+    },
+    {
+      "start": 732.59,
+      "end": 736.59,
+      "text": "Und ich freu mich so sehr, weil ich habe sie mir noch nicht durchgelesen."
+    },
+    {
+      "start": 736.59,
+      "end": 739.59,
+      "text": "Ich habe ein bisschen was von dir gehört diesbezüglich."
+    },
+    {
+      "start": 739.59,
+      "end": 741.59,
+      "text": "In der Vorbesprechung, ja, das stimmt."
+    },
+    {
+      "start": 741.59,
+      "end": 743.59,
+      "text": "Aber ich hab nicht weiter recherchiert"
+    },
+    {
+      "start": 743.59,
+      "end": 745.59,
+      "text": "und ich kennt sie auch nicht in ihrer Gänze."
+    },
+    {
+      "start": 745.59,
+      "end": 747.59,
+      "text": "Und deswegen freu ich mich sehr, sehr drauf,"
+    },
+    {
+      "start": 747.59,
+      "end": 749.59,
+      "text": "weil ich hab mir sagen lassen, dass sie sehr gut ist."
+    },
+    {
+      "start": 749.59,
+      "end": 753.59,
+      "text": "Max, wie kann man im Urlaub Geld verlieren?"
+    },
+    {
+      "start": 753.59,
+      "end": 756.59,
+      "text": "Ja, es ist gar nicht mal so schwer."
+    },
+    {
+      "start": 756.59,
+      "end": 757.59,
+      "text": "Okay."
+    },
+    {
+      "start": 757.59,
+      "end": 760.59,
+      "text": "Also, ja, das war letztes Jahr im Juni."
+    },
+    {
+      "start": 760.59,
+      "end": 762.59,
+      "text": "Ich habe meiner Frau ein Roadtrip gemacht,"
+    },
+    {
+      "start": 762.59,
+      "end": 765.59,
+      "text": "weil mit Corona war's halt einfach alles bisschen fick."
+    },
+    {
+      "start": 765.59,
+      "end": 768.59,
+      "text": "Da ist du irgendwie im Voraus, irgendwie flügebruchst und so weiter."
+    },
+    {
+      "start": 768.59,
+      "end": 769.59,
+      "text": "Ja."
+    },
+    {
+      "start": 769.59,
+      "end": 771.59,
+      "text": "Dann haben wir einfach relativ spontan gesagt,"
+    },
+    {
+      "start": 771.59,
+      "end": 773.59,
+      "text": "lass uns das Auto setzen, fahren wir einfach mal los."
+    },
+    {
+      "start": 774.59,
+      "end": 777.59,
+      "text": "Wir sind dann hier von Oberbayern über Frankfurt,"
+    },
+    {
+      "start": 777.59,
+      "end": 780.59,
+      "text": "waren auch im Phantasialand, Amsterdam, Brüssel"
+    },
+    {
+      "start": 780.59,
+      "end": 783.59,
+      "text": "und sind dann über Heidelberg wieder zurück."
+    },
+    {
+      "start": 783.59,
+      "end": 788.59,
+      "text": "Vorfeld gab's von meiner Frau ein Börsenverbot."
+    },
+    {
+      "start": 788.59,
+      "end": 789.59,
+      "text": "Okay."
+    },
+    {
+      "start": 789.59,
+      "end": 791.59,
+      "text": "Weil wir haben Urlaub."
+    },
+    {
+      "start": 791.59,
+      "end": 792.59,
+      "text": "Okay."
+    },
+    {
+      "start": 792.59,
+      "end": 793.59,
+      "text": "Na gut."
+    },
+    {
+      "start": 793.59,
+      "end": 796.59,
+      "text": "Dann, wir waren in Frankfurt ein bisschen seitziehend,"
+    },
+    {
+      "start": 796.59,
+      "end": 798.59,
+      "text": "mal Börse angeguckt und so weiter."
+    },
+    {
+      "start": 798.59,
+      "end": 800.59,
+      "text": "Damit wir noch mal sehen, wo das Geld ist."
+    },
+    {
+      "start": 800.59,
+      "end": 804.59,
+      "text": "Oder habt ihr die HSBC besucht?"
+    },
+    {
+      "start": 804.59,
+      "end": 808.59,
+      "text": "Die habe ich tatsächlich im letzten Oktober in Mexiko besucht."
+    },
+    {
+      "start": 808.59,
+      "end": 810.59,
+      "text": "Die stand da wirklich an jedem Eck."
+    },
+    {
+      "start": 810.59,
+      "end": 812.59,
+      "text": "Ah, okay, geil, okay."
+    },
+    {
+      "start": 812.59,
+      "end": 815.59,
+      "text": "Ja, man muss ja auch mal gucken, was mit seinem Geld passiert, ne?"
+    },
+    {
+      "start": 815.59,
+      "end": 818.59,
+      "text": "Ja, ich glaube, da können sich paar reiche Leute"
+    },
+    {
+      "start": 818.59,
+      "end": 821.59,
+      "text": "dann mit einem leckeren Langgusti oder keine Ahnung was."
+    },
+    {
+      "start": 821.59,
+      "end": 823.59,
+      "text": "Sehr geil, okay."
+    },
+    {
+      "start": 823.59,
+      "end": 825.59,
+      "text": "Genau, auf jeden Fall waren wir dann in Frankfurt,"
+    },
+    {
+      "start": 825.59,
+      "end": 828.59,
+      "text": "dann im Börseviertel bei Bestwashed in Town,"
+    },
+    {
+      "start": 828.59,
+      "end": 833.59,
+      "text": "so eine Currywurstkette auch relativ lecker."
+    },
+    {
+      "start": 833.59,
+      "end": 837.59,
+      "text": "Ja, wo wir gewartet haben zwischen den ganzen Anzugträgern,"
+    },
+    {
+      "start": 837.59,
+      "end": 841.59,
+      "text": "habe ich mal kurz in die Handelsrepublik reingeschaut,"
+    },
+    {
+      "start": 841.59,
+      "end": 843.59,
+      "text": "was so gerade passiert."
+    },
+    {
+      "start": 843.59,
+      "end": 845.59,
+      "text": "Das heißt, du musst aber deine Hände nicht abgeben,"
+    },
+    {
+      "start": 845.59,
+      "end": 847.59,
+      "text": "du darfst es noch behalten, du darfst es aber nicht mehr."
+    },
+    {
+      "start": 847.59,
+      "end": 849.59,
+      "text": "Eigentlich nicht mehr handeln."
+    },
+    {
+      "start": 849.59,
+      "end": 851.59,
+      "text": "Wichtig, ein bisschen freiheiten hatte ich noch."
+    },
+    {
+      "start": 851.59,
+      "end": 853.59,
+      "text": "Aber wie gesagt, das war mir zu der Zeit auch recht,"
+    },
+    {
+      "start": 853.59,
+      "end": 857.59,
+      "text": "das Börsenverbot, aber es hat die FOMO gekickt."
+    },
+    {
+      "start": 857.59,
+      "end": 859.59,
+      "text": "Die Kurse ging ein bisschen zurück,"
+    },
+    {
+      "start": 859.59,
+      "end": 863.59,
+      "text": "und einfach gleich richtig dick in irgendwelche Kaos eingegangen."
+    },
+    {
+      "start": 863.59,
+      "end": 866.59,
+      "text": "Aber wieder da dumm nach dem Motto,"
+    },
+    {
+      "start": 866.59,
+      "end": 869.59,
+      "text": "der Klopfhaus ist mein Stopp, keine Gesetzt."
+    },
+    {
+      "start": 869.59,
+      "end": 874.59,
+      "text": "Und ja, die nächsten Tage war noch keine großen Bewegungen,"
+    },
+    {
+      "start": 874.59,
+      "end": 877.59,
+      "text": "habe dann auch nichts verkauft, und ja, alles gut."
+    },
+    {
+      "start": 877.59,
+      "end": 879.59,
+      "text": "Stöcke gehen ja, wie bekanntlich, nur nach oben."
+    },
+    {
+      "start": 879.59,
+      "end": 882.59,
+      "text": "Eben, das ist ein physikalisches Gesetz."
+    },
+    {
+      "start": 882.59,
+      "end": 885.59,
+      "text": "Magst du, Aktien langfristig gehen nur nach oben,"
+    },
+    {
+      "start": 885.59,
+      "end": 887.59,
+      "text": "das ist Physik, ja."
+    },
+    {
+      "start": 887.59,
+      "end": 889.59,
+      "text": "Langfristig, ja."
+    },
+    {
+      "start": 889.59,
+      "end": 892.59,
+      "text": "Ja, gut, wir hatten auch noch eine coole Zeit"
+    },
+    {
+      "start": 892.59,
+      "end": 894.59,
+      "text": "in Phantasialand und in Amsterdam,"
+    },
+    {
+      "start": 894.59,
+      "end": 896.59,
+      "text": "und sind dann weiter Richtung Brüssel,"
+    },
+    {
+      "start": 896.59,
+      "end": 898.59,
+      "text": "haben da auch ein bisschen Sightseeing betrieben,"
+    },
+    {
+      "start": 898.59,
+      "end": 900.59,
+      "text": "und waren dann irgendwann spät Nachmittagen,"
+    },
+    {
+      "start": 900.59,
+      "end": 903.59,
+      "text": "so ein Riesen-Tab, die drei Stockwerke."
+    },
+    {
+      "start": 903.59,
+      "end": 906.59,
+      "text": "Die Lyrium hieß ja, das ist so ein pinker Elefant,"
+    },
+    {
+      "start": 906.59,
+      "end": 908.59,
+      "text": "von dem gibt es auf jeden Fall zum Stockbier,"
+    },
+    {
+      "start": 908.59,
+      "end": 910.59,
+      "text": "wenn wir uns in Deutschland zu kaufen."
+    },
+    {
+      "start": 910.59,
+      "end": 912.59,
+      "text": "Und da hat dann irgendeiner gleich gerochen,"
+    },
+    {
+      "start": 912.59,
+      "end": 914.59,
+      "text": "dass wir Deutsche sind, kam dann zu uns"
+    },
+    {
+      "start": 914.59,
+      "end": 916.59,
+      "text": "und haben uns da voll gelabert."
+    },
+    {
+      "start": 916.59,
+      "end": 918.59,
+      "text": "Ja, passt doch auf hier."
+    },
+    {
+      "start": 918.59,
+      "end": 920.59,
+      "text": "Die klauen wie die Raben."
+    },
+    {
+      "start": 920.59,
+      "end": 922.59,
+      "text": "Und immer noch, boah, junge Haltsmaul,"
+    },
+    {
+      "start": 922.59,
+      "end": 924.59,
+      "text": "es wird überall geklaut mit deiner Panik mache."
+    },
+    {
+      "start": 924.59,
+      "end": 927.59,
+      "text": "Ich will jetzt saufen und gelassen sein."
+    },
+    {
+      "start": 927.59,
+      "end": 930.59,
+      "text": "Ja, es kam wie es kommen musste."
+    },
+    {
+      "start": 930.59,
+      "end": 933.59,
+      "text": "Und zwölf war Sperrstunde wegen Corona."
+    },
+    {
+      "start": 933.59,
+      "end": 935.59,
+      "text": "Ich war voll wie eine Badewanne."
+    },
+    {
+      "start": 935.59,
+      "end": 937.59,
+      "text": "Okay."
+    },
+    {
+      "start": 937.59,
+      "end": 939.59,
+      "text": "Alle Gäste mussten dann raus,"
+    },
+    {
+      "start": 939.59,
+      "end": 941.59,
+      "text": "das Bier wurde so umgefüllt,"
+    },
+    {
+      "start": 941.59,
+      "end": 944.59,
+      "text": "dass draußen jeder gemütlich austrinken kann."
+    },
+    {
+      "start": 944.59,
+      "end": 947.59,
+      "text": "Ja, und auf einmal, es ging alles so mega schnell,"
+    },
+    {
+      "start": 947.59,
+      "end": 949.59,
+      "text": "sind dann irgendwelche Brees durch die Straße gegangen"
+    },
+    {
+      "start": 949.59,
+      "end": 952.59,
+      "text": "und haben da gemeinsam, sie mussten die Leute da abzocken."
+    },
+    {
+      "start": 952.59,
+      "end": 954.59,
+      "text": "Auf einmal war mein Handy aus der Hosentasche weg."
+    },
+    {
+      "start": 954.59,
+      "end": 957.59,
+      "text": "Meine Frau wollte die Kette vom Hals gerissen."
+    },
+    {
+      "start": 957.59,
+      "end": 959.59,
+      "text": "Oh Gott, okay."
+    },
+    {
+      "start": 959.59,
+      "end": 961.59,
+      "text": "Und ja, ein Viertel schon später habe ich auch gemerkt,"
+    },
+    {
+      "start": 961.59,
+      "end": 963.59,
+      "text": "dass meine Raben auch nicht mehr auf den Kopf ist."
+    },
+    {
+      "start": 963.59,
+      "end": 965.59,
+      "text": "Oh, okay, okay."
+    },
+    {
+      "start": 965.59,
+      "end": 967.59,
+      "text": "Ja, und erst mal ausgekotzt,"
+    },
+    {
+      "start": 967.59,
+      "end": 969.59,
+      "text": "dass das für eine Dreckstatt ist."
+    },
+    {
+      "start": 969.59,
+      "end": 971.59,
+      "text": "Ja, das war ein Hotelheim."
+    },
+    {
+      "start": 971.59,
+      "end": 973.59,
+      "text": "Und ja, es war erst mal irgendwie Stimmung."
+    },
+    {
+      "start": 973.59,
+      "end": 975.59,
+      "text": "Ja, gekippt, keiner mehr Bock gehabt oder irgendwas."
+    },
+    {
+      "start": 975.59,
+      "end": 976.59,
+      "text": "Klar."
+    },
+    {
+      "start": 976.59,
+      "end": 978.59,
+      "text": "Es war echt marig."
+    },
+    {
+      "start": 978.59,
+      "end": 980.59,
+      "text": "Und ja, am nächsten Tag,"
+    },
+    {
+      "start": 980.59,
+      "end": 982.59,
+      "text": "komplett verkatert und aufgewacht,"
+    },
+    {
+      "start": 982.59,
+      "end": 984.59,
+      "text": "ist mir dann eingefallen."
+    },
+    {
+      "start": 984.59,
+      "end": 986.59,
+      "text": "Scheiße, dein Handy ist ja weg."
+    },
+    {
+      "start": 986.59,
+      "end": 988.59,
+      "text": "Und nein, moment, du hast in Frankfurt auch,"
+    },
+    {
+      "start": 988.59,
+      "end": 990.59,
+      "text": "du hast eine Order ausgeführt auch."
+    },
+    {
+      "start": 990.59,
+      "end": 993.59,
+      "text": "Ja, natürlich, ich habe volles Rohr aufgestockt."
+    },
+    {
+      "start": 993.59,
+      "end": 995.59,
+      "text": "Ah, Junge, ich dachte,"
+    },
+    {
+      "start": 995.59,
+      "end": 998.59,
+      "text": "du hast dich einfach nochmal ein bisschen informieren wollen."
+    },
+    {
+      "start": 998.59,
+      "end": 1000.59,
+      "text": "Oh nein."
+    },
+    {
+      "start": 1000.59,
+      "end": 1003.59,
+      "text": "Ich bin da richtig dick im vierstelligen Bereich."
+    },
+    {
+      "start": 1003.59,
+      "end": 1005.59,
+      "text": "Nein."
+    },
+    {
+      "start": 1005.59,
+      "end": 1007.59,
+      "text": "Ich bin in Klopfe gegangen."
+    },
+    {
+      "start": 1007.59,
+      "end": 1009.59,
+      "text": "Alter, oh fuck."
+    },
+    {
+      "start": 1009.59,
+      "end": 1011.59,
+      "text": "Okay, scheiße."
+    },
+    {
+      "start": 1011.59,
+      "end": 1014.59,
+      "text": "Und dann, scheiße, das heißt, okay."
+    },
+    {
+      "start": 1014.59,
+      "end": 1018.59,
+      "text": "Und dann wurde dein Handy geklaut, quasi am nächsten Tag."
+    },
+    {
+      "start": 1018.59,
+      "end": 1020.59,
+      "text": "Ohne Stop-Loss."
+    },
+    {
+      "start": 1020.59,
+      "end": 1022.59,
+      "text": "Bingo."
+    },
+    {
+      "start": 1022.59,
+      "end": 1024.59,
+      "text": "Oh fuck."
+    },
+    {
+      "start": 1024.59,
+      "end": 1027.59,
+      "text": "Genau, dann halt rumprobiert, ich habe noch mein Tablet dabei,"
+    },
+    {
+      "start": 1027.59,
+      "end": 1029.59,
+      "text": "aber du kommst dann nicht mehr rein, ohne die Sinn."
+    },
+    {
+      "start": 1029.59,
+      "end": 1031.59,
+      "text": "Ja, das stimmt."
+    },
+    {
+      "start": 1031.59,
+      "end": 1033.59,
+      "text": "Dann gibt es halt noch so Puck, der wird irgendwann mal,"
+    },
+    {
+      "start": 1033.59,
+      "end": 1035.59,
+      "text": "wenn du dein Konto öffnest, überwiesen."
+    },
+    {
+      "start": 1035.59,
+      "end": 1037.59,
+      "text": "Ja."
+    },
+    {
+      "start": 1037.59,
+      "end": 1039.59,
+      "text": "Aber ich konnte auch nicht in meine Bank ab."
+    },
+    {
+      "start": 1039.59,
+      "end": 1043.59,
+      "text": "Da dachte ich mir ja gut, schlau, wie ich bin,"
+    },
+    {
+      "start": 1043.59,
+      "end": 1045.59,
+      "text": "gehe ich halt über ein Browser rein,"
+    },
+    {
+      "start": 1045.59,
+      "end": 1047.59,
+      "text": "meine Finanzapp."
+    },
+    {
+      "start": 1047.59,
+      "end": 1049.59,
+      "text": "Und schau, das war schnell."
+    },
+    {
+      "start": 1049.59,
+      "end": 1051.59,
+      "text": "Die History nach Problem war,"
+    },
+    {
+      "start": 1051.59,
+      "end": 1053.59,
+      "text": "die war am Browser nur drei Monate einsiehbar."
+    },
+    {
+      "start": 1053.59,
+      "end": 1055.59,
+      "text": "Okay."
+    },
+    {
+      "start": 1055.59,
+      "end": 1057.59,
+      "text": "Und es war dann auch noch Sonntag,"
+    },
+    {
+      "start": 1057.59,
+      "end": 1059.59,
+      "text": "ich habe keine Bank erreicht und keine Ahnung."
+    },
+    {
+      "start": 1059.59,
+      "end": 1061.59,
+      "text": "Es war dann alles scheiße."
+    },
+    {
+      "start": 1061.59,
+      "end": 1063.59,
+      "text": "Okay."
+    },
+    {
+      "start": 1063.59,
+      "end": 1065.59,
+      "text": "Und das Problem war, ich konnte halt mit keinem drüber reden."
+    },
+    {
+      "start": 1065.59,
+      "end": 1067.59,
+      "text": "Ich konnte meine Kumpel sich anschreiben, Handy weg."
+    },
+    {
+      "start": 1067.59,
+      "end": 1069.59,
+      "text": "Ja."
+    },
+    {
+      "start": 1069.59,
+      "end": 1071.59,
+      "text": "Keine Nummern da."
+    },
+    {
+      "start": 1071.59,
+      "end": 1073.59,
+      "text": "Und mit der Frau konnte ich erst recht nicht drüber reden,"
+    },
+    {
+      "start": 1073.59,
+      "end": 1075.59,
+      "text": "weil die wusste ja von nix."
+    },
+    {
+      "start": 1075.59,
+      "end": 1077.59,
+      "text": "Oh, scheiße, okay."
+    },
+    {
+      "start": 1077.59,
+      "end": 1079.59,
+      "text": "Oh fuck."
+    },
+    {
+      "start": 1079.59,
+      "end": 1081.59,
+      "text": "Ja, ich habe es dann einfach mal hingenommen und dachte,"
+    },
+    {
+      "start": 1081.59,
+      "end": 1083.59,
+      "text": "wird schon gut gehen."
+    },
+    {
+      "start": 1083.59,
+      "end": 1085.59,
+      "text": "Ich habe mich dann in Richtung Heidelberg."
+    },
+    {
+      "start": 1085.59,
+      "end": 1087.59,
+      "text": "Ich habe mir dann ein Hotel mal schnell das Handy"
+    },
+    {
+      "start": 1087.59,
+      "end": 1089.59,
+      "text": "von meiner Frau geliehen."
+    },
+    {
+      "start": 1089.59,
+      "end": 1092.59,
+      "text": "Ja, dann habe ich dann einfach mal ganz kurz"
+    },
+    {
+      "start": 1092.59,
+      "end": 1094.59,
+      "text": "in Google HabTag sein gegeben"
+    },
+    {
+      "start": 1094.59,
+      "end": 1096.59,
+      "text": "und habe dann gesehen wieder,"
+    },
+    {
+      "start": 1096.59,
+      "end": 1099.59,
+      "text": "um 9 Uhr glaube ich fast mal um die 1.000 Punkte"
+    },
+    {
+      "start": 1099.59,
+      "end": 1102.59,
+      "text": "langsam bis es mit der Grunde narschiert ist."
+    },
+    {
+      "start": 1102.59,
+      "end": 1105.59,
+      "text": "Okay, fuck, fuck, fuck, fuck."
+    },
+    {
+      "start": 1105.59,
+      "end": 1108.59,
+      "text": "Ich bin dann kurz in ihre Handelsrepublik herein."
+    },
+    {
+      "start": 1108.59,
+      "end": 1110.59,
+      "text": "Ich will nur mal kurz gucken,"
+    },
+    {
+      "start": 1110.59,
+      "end": 1112.59,
+      "text": "wie die Kurse stehen."
+    },
+    {
+      "start": 1112.59,
+      "end": 1114.59,
+      "text": "Ja."
+    },
+    {
+      "start": 1114.59,
+      "end": 1116.59,
+      "text": "Ich habe dann auch in der Derivatenliste geschaut"
+    },
+    {
+      "start": 1116.59,
+      "end": 1119.59,
+      "text": "und es waren halt einfach keine Kaos mehr auffindbar."
+    },
+    {
+      "start": 1119.59,
+      "end": 1122.59,
+      "text": "Oh, das ist ein sehr schlechtes Zeichen, ja."
+    },
+    {
+      "start": 1122.59,
+      "end": 1124.59,
+      "text": "Und dann dachte ich mir ja,"
+    },
+    {
+      "start": 1124.59,
+      "end": 1126.59,
+      "text": "vielleicht habe ich auch irgendwie was anderes gekauft."
+    },
+    {
+      "start": 1126.59,
+      "end": 1128.59,
+      "text": "Habe ich ja einfach schön geredet,"
+    },
+    {
+      "start": 1128.59,
+      "end": 1131.59,
+      "text": "aber ich habe einfach schon so ein richtig dummes Bauchgefühl gehabt."
+    },
+    {
+      "start": 1131.59,
+      "end": 1133.59,
+      "text": "Ein bisschen Bauch, wie so schlechtes Gewissen,"
+    },
+    {
+      "start": 1133.59,
+      "end": 1135.59,
+      "text": "so ein Bauchgefühl."
+    },
+    {
+      "start": 1135.59,
+      "end": 1137.59,
+      "text": "Ich weiß vielleicht Kenstein oder andere,"
+    },
+    {
+      "start": 1137.59,
+      "end": 1139.59,
+      "text": "wo man sich einfach ein bisschen scheiße fühlt,"
+    },
+    {
+      "start": 1139.59,
+      "end": 1141.59,
+      "text": "aber alles überspielt."
+    },
+    {
+      "start": 1141.59,
+      "end": 1143.59,
+      "text": "Ich glaube, auch nicht drüber reden."
+    },
+    {
+      "start": 1143.59,
+      "end": 1145.59,
+      "text": "Ja, ja, klar."
+    },
+    {
+      "start": 1145.59,
+      "end": 1147.59,
+      "text": "Und dann haben wir dann auch von dort auch"
+    },
+    {
+      "start": 1147.59,
+      "end": 1149.59,
+      "text": "gleich ein neues SIM-Karten, ein neues Handy bestellt."
+    },
+    {
+      "start": 1149.59,
+      "end": 1151.59,
+      "text": "Das waren dann alle schon daheim,"
+    },
+    {
+      "start": 1151.59,
+      "end": 1153.59,
+      "text": "wo wir wieder zu Hause angekommen sind."
+    },
+    {
+      "start": 1153.59,
+      "end": 1156.59,
+      "text": "Ja, dann kam auch dann das böse Erwachen."
+    },
+    {
+      "start": 1156.59,
+      "end": 1159.59,
+      "text": "Es war ein eher mittlerer,"
+    },
+    {
+      "start": 1159.59,
+      "end": 1162.59,
+      "text": "vierstelliger Verlust, aber auch mein größter Bestato."
+    },
+    {
+      "start": 1162.59,
+      "end": 1164.59,
+      "text": "Oh, shit."
+    },
+    {
+      "start": 1164.59,
+      "end": 1167.59,
+      "text": "Ja, es war die richtige Watsche für mich,"
+    },
+    {
+      "start": 1167.59,
+      "end": 1170.59,
+      "text": "weil es auch nicht gereicht hat."
+    },
+    {
+      "start": 1170.59,
+      "end": 1173.59,
+      "text": "Depressionen, dem Thema."
+    },
+    {
+      "start": 1173.59,
+      "end": 1176.59,
+      "text": "Ethereum hat auch noch einen draufgelegt."
+    },
+    {
+      "start": 1176.59,
+      "end": 1179.59,
+      "text": "Den habe ich damals bei einem Run-by-3.000 Euro gekauft."
+    },
+    {
+      "start": 1179.59,
+      "end": 1181.59,
+      "text": "Okay."
+    },
+    {
+      "start": 1181.59,
+      "end": 1183.59,
+      "text": "Der ist dann auch noch runtermärschiert auf 1.500 Euro."
+    },
+    {
+      "start": 1183.59,
+      "end": 1185.59,
+      "text": "Das wird mir dann einfach zu viel."
+    },
+    {
+      "start": 1185.59,
+      "end": 1187.59,
+      "text": "Ich habe dann die Andesrepublik gelöscht,"
+    },
+    {
+      "start": 1187.59,
+      "end": 1189.59,
+      "text": "Panda gelöscht."
+    },
+    {
+      "start": 1189.59,
+      "end": 1191.59,
+      "text": "Scheiß die Börse an, ich will es nicht mehr sehen."
+    },
+    {
+      "start": 1191.59,
+      "end": 1194.59,
+      "text": "Ich installiere es ein paar Jahren wieder"
+    },
+    {
+      "start": 1194.59,
+      "end": 1196.59,
+      "text": "und dann ist hoffentlich alles wieder gut."
+    },
+    {
+      "start": 1196.59,
+      "end": 1199.59,
+      "text": "Ja, eine Nacht drüber geschlafen"
+    },
+    {
+      "start": 1199.59,
+      "end": 1202.59,
+      "text": "und am nächsten Tag alles wieder installiert"
+    },
+    {
+      "start": 1202.59,
+      "end": 1204.59,
+      "text": "nach dem Motto"
+    },
+    {
+      "start": 1204.59,
+      "end": 1207.59,
+      "text": "Erleben will wie ein König."
+    },
+    {
+      "start": 1207.59,
+      "end": 1210.59,
+      "text": "Ich muss auch hebeln wie ein König."
+    },
+    {
+      "start": 1210.59,
+      "end": 1215.59,
+      "text": "Hatten wir dann auch durch Glück alle Verluste"
+    },
+    {
+      "start": 1215.59,
+      "end": 1217.59,
+      "text": "wieder zurückgeholt."
+    },
+    {
+      "start": 1217.59,
+      "end": 1219.59,
+      "text": "Okay, okay."
+    },
+    {
+      "start": 1219.59,
+      "end": 1222.59,
+      "text": "Aber nur um dann wieder auf die Fresse zu kriegen."
+    },
+    {
+      "start": 1222.59,
+      "end": 1225.59,
+      "text": "Aber unterm Strich bin ich Gott sei Dank"
+    },
+    {
+      "start": 1225.59,
+      "end": 1228.59,
+      "text": "nur 100.000 Euro aus meiner Klopferkarriere rausgegangen."
+    },
+    {
+      "start": 1228.59,
+      "end": 1230.59,
+      "text": "Okay."
+    },
+    {
+      "start": 1230.59,
+      "end": 1232.59,
+      "text": "Und jetzt keine Knockouts mehr?"
+    },
+    {
+      "start": 1232.59,
+      "end": 1234.59,
+      "text": "Nur noch in seltenen Fällen,"
+    },
+    {
+      "start": 1234.59,
+      "end": 1236.59,
+      "text": "also wie gesagt mal mit Spielgeld."
+    },
+    {
+      "start": 1236.59,
+      "end": 1239.59,
+      "text": "Aber ich greife jetzt eigentlich nur noch auf"
+    },
+    {
+      "start": 1239.59,
+      "end": 1241.59,
+      "text": "Optionscheine zurück."
+    },
+    {
+      "start": 1241.59,
+      "end": 1243.59,
+      "text": "Es ist einfach entspannter."
+    },
+    {
+      "start": 1243.59,
+      "end": 1245.59,
+      "text": "Man hat viel länger Zeit."
+    },
+    {
+      "start": 1245.59,
+      "end": 1247.59,
+      "text": "Klar, man hat es nicht die hohen Hebel,"
+    },
+    {
+      "start": 1247.59,
+      "end": 1249.59,
+      "text": "aber wie gesagt."
+    },
+    {
+      "start": 1249.59,
+      "end": 1251.59,
+      "text": "Max, weißt du was mich interessieren würde grad?"
+    },
+    {
+      "start": 1251.59,
+      "end": 1253.59,
+      "text": "Nein."
+    },
+    {
+      "start": 1253.59,
+      "end": 1255.59,
+      "text": "Ich meine, okay, schau mal."
+    },
+    {
+      "start": 1255.59,
+      "end": 1257.59,
+      "text": "Du hast die Order ausgeführt."
+    },
+    {
+      "start": 1257.59,
+      "end": 1260.59,
+      "text": "Dann seid ihr nach Brüssel, war das, glaube ich, gefahren."
+    },
+    {
+      "start": 1260.59,
+      "end": 1262.59,
+      "text": "Ja."
+    },
+    {
+      "start": 1262.59,
+      "end": 1264.59,
+      "text": "Und dann wurde da dein Handy geklaut."
+    },
+    {
+      "start": 1264.59,
+      "end": 1267.59,
+      "text": "Wenn du dein Handy gehabt hättest,"
+    },
+    {
+      "start": 1267.59,
+      "end": 1270.59,
+      "text": "du hättest ja den Markt in nicht aktiv verfolgen können,"
+    },
+    {
+      "start": 1270.59,
+      "end": 1272.59,
+      "text": "weil deine Frau weiß ja nicht,"
+    },
+    {
+      "start": 1272.59,
+      "end": 1275.59,
+      "text": "also wusste nicht, dass du, du hast ja ein Verbot gehabt."
+    },
+    {
+      "start": 1275.59,
+      "end": 1277.59,
+      "text": "Ja, genau."
+    },
+    {
+      "start": 1277.59,
+      "end": 1279.59,
+      "text": "Wie hast du dir das vorgestellt,"
+    },
+    {
+      "start": 1279.59,
+      "end": 1281.59,
+      "text": "Knockouts zu kaufen"
+    },
+    {
+      "start": 1281.59,
+      "end": 1284.59,
+      "text": "und die dann heimlich im Urlaub mit der Frau"
+    },
+    {
+      "start": 1285.59,
+      "end": 1288.59,
+      "text": "beobachten zu können?"
+    },
+    {
+      "start": 1288.59,
+      "end": 1290.59,
+      "text": "Also, bin ich grad ganz blöd,"
+    },
+    {
+      "start": 1290.59,
+      "end": 1292.59,
+      "text": "aber das war doch ein schlechter Plan"
+    },
+    {
+      "start": 1292.59,
+      "end": 1294.59,
+      "text": "von Anfang an irgendwie."
+    },
+    {
+      "start": 1294.59,
+      "end": 1297.59,
+      "text": "Das hätt doch gar nicht klappen können, Max."
+    },
+    {
+      "start": 1297.59,
+      "end": 1299.59,
+      "text": "Ja."
+    },
+    {
+      "start": 1299.59,
+      "end": 1302.59,
+      "text": "Ja, ich dachte mir das haut und schön wie hin."
+    },
+    {
+      "start": 1302.59,
+      "end": 1304.59,
+      "text": "Vielleicht muss ich da mal schnell aufs Klo."
+    },
+    {
+      "start": 1304.59,
+      "end": 1307.59,
+      "text": "Aber ich bin ja nicht umsonst hier,"
+    },
+    {
+      "start": 1307.59,
+      "end": 1309.59,
+      "text": "wenn man auf der Strasse weht."
+    },
+    {
+      "start": 1309.59,
+      "end": 1311.59,
+      "text": "Ja, klar, natürlich."
+    },
+    {
+      "start": 1311.59,
+      "end": 1313.59,
+      "text": "Und Gott, das will ich."
+    },
+    {
+      "start": 1313.59,
+      "end": 1316.59,
+      "text": "Max, ich möchte hier mit dir keine Glücksspielberatung machen."
+    },
+    {
+      "start": 1316.59,
+      "end": 1319.59,
+      "text": "Aber es war eine sehr dumme Idee natürlich."
+    },
+    {
+      "start": 1319.59,
+      "end": 1321.59,
+      "text": "Ja."
+    },
+    {
+      "start": 1321.59,
+      "end": 1323.59,
+      "text": "Ja, aber einfach Gierig, Fomo,"
+    },
+    {
+      "start": 1323.59,
+      "end": 1325.59,
+      "text": "einmal reingekickt und freies Geld."
+    },
+    {
+      "start": 1325.59,
+      "end": 1327.59,
+      "text": "Freie Geldfehler muss man zuschlagen."
+    },
+    {
+      "start": 1327.59,
+      "end": 1329.59,
+      "text": "Ne, Quatsch, kenne ich auf jeden Fall."
+    },
+    {
+      "start": 1329.59,
+      "end": 1331.59,
+      "text": "Ich habe mir noch gedacht,"
+    },
+    {
+      "start": 1331.59,
+      "end": 1334.59,
+      "text": "vielleicht hättest du irgendwie noch einen anderen Plan."
+    },
+    {
+      "start": 1334.59,
+      "end": 1337.59,
+      "text": "Hast du es denn am Ende zumindest aufgelöst,"
+    },
+    {
+      "start": 1337.59,
+      "end": 1340.59,
+      "text": "dass sie wusste, warum du vielleicht nicht so gut drauf war"
+    },
+    {
+      "start": 1340.59,
+      "end": 1342.59,
+      "text": "und wo ich daheim erzählt habe,"
+    },
+    {
+      "start": 1342.59,
+      "end": 1344.59,
+      "text": "dass das irgendwelche Altlasten waren,"
+    },
+    {
+      "start": 1344.59,
+      "end": 1346.59,
+      "text": "die was halt noch offen waren."
+    },
+    {
+      "start": 1346.59,
+      "end": 1348.59,
+      "text": "Aber dann habe ich gesagt, ich bin ja selber schuld,"
+    },
+    {
+      "start": 1348.59,
+      "end": 1350.59,
+      "text": "ich habe ja eigentlich Bösenverbot."
+    },
+    {
+      "start": 1350.59,
+      "end": 1352.59,
+      "text": "Und dann kam eigentlich nur die Antwort."
+    },
+    {
+      "start": 1352.59,
+      "end": 1354.59,
+      "text": "Okay, dann tut es mir jetzt nicht mehr leid."
+    },
+    {
+      "start": 1354.59,
+      "end": 1356.59,
+      "text": "Ah, jawoll."
+    },
+    {
+      "start": 1356.59,
+      "end": 1358.59,
+      "text": "Das kenne ich, das kenne ich."
+    },
+    {
+      "start": 1358.59,
+      "end": 1360.59,
+      "text": "Kenne ich diese Antwort."
+    },
+    {
+      "start": 1360.59,
+      "end": 1362.59,
+      "text": "Okay, okay, ich verstehe."
+    },
+    {
+      "start": 1362.59,
+      "end": 1364.59,
+      "text": "Aber ja, wie gesagt,"
+    },
+    {
+      "start": 1364.59,
+      "end": 1366.59,
+      "text": "Mai fliege ich nach New York mit der Frau."
+    },
+    {
+      "start": 1366.59,
+      "end": 1368.59,
+      "text": "Vielleicht deck ich mich wieder mit Klopfern ein"
+    },
+    {
+      "start": 1368.59,
+      "end": 1370.59,
+      "text": "und dann hecke ich mich auf der Mauerstraße."
+    },
+    {
+      "start": 1372.59,
+      "end": 1374.59,
+      "text": "Ja, genau."
+    },
+    {
+      "start": 1374.59,
+      "end": 1376.59,
+      "text": "Am besten vorm Flieger noch zu Börsenzeiten fliegen"
+    },
+    {
+      "start": 1376.59,
+      "end": 1378.59,
+      "text": "und decken und einfach sagen,"
+    },
+    {
+      "start": 1378.59,
+      "end": 1381.59,
+      "text": "ach komm, wer braucht schon Wi-Fi im Flugzeug?"
+    },
+    {
+      "start": 1381.59,
+      "end": 1383.59,
+      "text": "Geldverschwendung."
+    },
+    {
+      "start": 1385.59,
+      "end": 1387.59,
+      "text": "Ja, okay, geil, okay."
+    },
+    {
+      "start": 1387.59,
+      "end": 1389.59,
+      "text": "Aber es ist auch so,"
+    },
+    {
+      "start": 1389.59,
+      "end": 1392.59,
+      "text": "hat sie dir schon Bösenverbot ausgesprochen für New York?"
+    },
+    {
+      "start": 1392.59,
+      "end": 1395.59,
+      "text": "Nee, mittlerweile bin ich selber so schlau."
+    },
+    {
+      "start": 1395.59,
+      "end": 1397.59,
+      "text": "Okay, okay, okay."
+    },
+    {
+      "start": 1397.59,
+      "end": 1399.59,
+      "text": "Ja, ich habe viel gelernt daraus, ja."
+    },
+    {
+      "start": 1399.59,
+      "end": 1401.59,
+      "text": "Ja, klar."
+    },
+    {
+      "start": 1401.59,
+      "end": 1404.59,
+      "text": "Es gibt teilweise Fehler, Fehler, die muss man machen."
+    },
+    {
+      "start": 1404.59,
+      "end": 1407.59,
+      "text": "Aber das ist schon eine harte Geschichte."
+    },
+    {
+      "start": 1407.59,
+      "end": 1410.59,
+      "text": "Aber du bringst einen interessanten Punkt, um ehrlich zu sein."
+    },
+    {
+      "start": 1410.59,
+      "end": 1412.59,
+      "text": "Wir handeln so viel am Handy,"
+    },
+    {
+      "start": 1412.59,
+      "end": 1414.59,
+      "text": "sei es jetzt irgendwie Kryptos"
+    },
+    {
+      "start": 1414.59,
+      "end": 1416.59,
+      "text": "oder sei es jetzt irgendwie auch Knockouts"
+    },
+    {
+      "start": 1416.59,
+      "end": 1418.59,
+      "text": "oder Optionsteine, whatever."
+    },
+    {
+      "start": 1418.59,
+      "end": 1421.59,
+      "text": "Aber wir handeln also schon viel am Handy eigentlich."
+    },
+    {
+      "start": 1421.59,
+      "end": 1423.59,
+      "text": "Ja."
+    },
+    {
+      "start": 1423.59,
+      "end": 1425.59,
+      "text": "Wenn das mal weg ist, bis er komplett fickt."
+    },
+    {
+      "start": 1425.59,
+      "end": 1427.59,
+      "text": "Ja, kacke."
+    },
+    {
+      "start": 1427.59,
+      "end": 1429.59,
+      "text": "Also wie gesagt, ich habe jetzt auch immer"
+    },
+    {
+      "start": 1429.59,
+      "end": 1431.59,
+      "text": "noch irgendwo in meinem Geldbeutel"
+    },
+    {
+      "start": 1431.59,
+      "end": 1433.59,
+      "text": "einfach nur ein Zettel mit der Puck drinnen."
+    },
+    {
+      "start": 1433.59,
+      "end": 1435.59,
+      "text": "Ja."
+    },
+    {
+      "start": 1435.59,
+      "end": 1437.59,
+      "text": "Weil wie gesagt,"
+    },
+    {
+      "start": 1437.59,
+      "end": 1439.59,
+      "text": "man fühlt sich einfach nicht wohl,"
+    },
+    {
+      "start": 1439.59,
+      "end": 1441.59,
+      "text": "wenn man dann weiß,"
+    },
+    {
+      "start": 1441.59,
+      "end": 1443.59,
+      "text": "man hat irgendwelche Derivate,"
+    },
+    {
+      "start": 1443.59,
+      "end": 1445.59,
+      "text": "das sonst was am Laufen,"
+    },
+    {
+      "start": 1445.59,
+      "end": 1447.59,
+      "text": "vor allem jetzt in der volatilen Zeit,"
+    },
+    {
+      "start": 1447.59,
+      "end": 1449.59,
+      "text": "wenn man einfach nicht darauf zugreifen kann."
+    },
+    {
+      "start": 1449.59,
+      "end": 1451.59,
+      "text": "Ja, klar."
+    },
+    {
+      "start": 1451.59,
+      "end": 1453.59,
+      "text": "Da freue ich mich grad,"
+    },
+    {
+      "start": 1453.59,
+      "end": 1455.59,
+      "text": "wenn es kein Futurehandel mehr gibt für Kryptos."
+    },
+    {
+      "start": 1455.59,
+      "end": 1457.59,
+      "text": "Weil wenn du bedenkst,"
+    },
+    {
+      "start": 1457.59,
+      "end": 1459.59,
+      "text": "wenn du das mit Kryptos machst,"
+    },
+    {
+      "start": 1459.59,
+      "end": 1461.59,
+      "text": "das schön gehebelt rein"
+    },
+    {
+      "start": 1461.59,
+      "end": 1463.59,
+      "text": "und es ist eh Krypto-Markt 24-7 oft mal,"
+    },
+    {
+      "start": 1463.59,
+      "end": 1465.59,
+      "text": "so wärst du auch an einem Samstag,"
+    },
+    {
+      "start": 1465.59,
+      "end": 1467.59,
+      "text": "würdest du da deine Klatsche bekommen"
+    },
+    {
+      "start": 1467.59,
+      "end": 1469.59,
+      "text": "und so, oh, das könnte schon sehr schnell,"
+    },
+    {
+      "start": 1469.59,
+      "end": 1471.59,
+      "text": "sehr übel werden, wenn man da sein Handy fährt."
+    },
+    {
+      "start": 1471.59,
+      "end": 1473.59,
+      "text": "Ja, wirklich toll."
+    },
+    {
+      "start": 1473.59,
+      "end": 1475.59,
+      "text": "Also da kannst du dich die Kohle verbringen."
+    },
+    {
+      "start": 1475.59,
+      "end": 1477.59,
+      "text": "Danke, Max,"
+    },
+    {
+      "start": 1477.59,
+      "end": 1479.59,
+      "text": "dass du mir jetzt eine Furcht gegeben hast,"
+    },
+    {
+      "start": 1479.59,
+      "end": 1481.59,
+      "text": "die ich bisher noch nicht hatte in meinem Leben."
+    },
+    {
+      "start": 1481.59,
+      "end": 1483.59,
+      "text": "Wir werden jetzt mein Handy weg ist."
+    },
+    {
+      "start": 1483.59,
+      "end": 1485.59,
+      "text": "Und jetzt werde ich jedes Mal,"
+    },
+    {
+      "start": 1485.59,
+      "end": 1487.59,
+      "text": "jedes Mal werde ich jetzt dran denken wegen dir."
+    },
+    {
+      "start": 1487.59,
+      "end": 1489.59,
+      "text": "Besten ein zweit Handy und zwei SIM-Karte holen."
+    },
+    {
+      "start": 1489.59,
+      "end": 1491.59,
+      "text": "Danke dir, ich bin Drogendealer,"
+    },
+    {
+      "start": 1491.59,
+      "end": 1493.59,
+      "text": "damit kann ich nicht in Frankfurt rumlaufen."
+    },
+    {
+      "start": 1493.59,
+      "end": 1495.59,
+      "text": "Damit ich die Vollid-2 zufällig kontrolliere"
+    },
+    {
+      "start": 1495.59,
+      "end": 1497.59,
+      "text": "und ich finde zwei Handys"
+    },
+    {
+      "start": 1497.59,
+      "end": 1499.59,
+      "text": "mit zwei SIM-Karten,"
+    },
+    {
+      "start": 1499.59,
+      "end": 1501.59,
+      "text": "habe ich ganz andere Probleme."
+    },
+    {
+      "start": 1501.59,
+      "end": 1503.59,
+      "text": "Sorry, Officer, ich habe Futures offen."
+    },
+    {
+      "start": 1505.59,
+      "end": 1507.59,
+      "text": "Nein, nein, ich verkaufe keine Drogen,"
+    },
+    {
+      "start": 1507.59,
+      "end": 1509.59,
+      "text": "ich handle Optionen, okay?"
+    },
+    {
+      "start": 1509.59,
+      "end": 1511.59,
+      "text": "Okay."
+    },
+    {
+      "start": 1511.59,
+      "end": 1513.59,
+      "text": "Scheiße."
+    },
+    {
+      "start": 1517.59,
+      "end": 1519.59,
+      "text": "Max, wollen wir ein bisschen zum Thema"
+    },
+    {
+      "start": 1519.59,
+      "end": 1521.59,
+      "text": "Bärchenwurst kommen?"
+    },
+    {
+      "start": 1521.59,
+      "end": 1523.59,
+      "text": "Oh ja, lecker."
+    },
+    {
+      "start": 1523.59,
+      "end": 1525.59,
+      "text": "Und zwar für die,"
+    },
+    {
+      "start": 1525.59,
+      "end": 1527.59,
+      "text": "die jetzt kein Plan haben, worum es geht"
+    },
+    {
+      "start": 1527.59,
+      "end": 1529.59,
+      "text": "und die vielleicht auch auf der Mauerstraße sind"
+    },
+    {
+      "start": 1529.59,
+      "end": 1531.59,
+      "text": "und kein Plan haben, worum es da geht."
+    },
+    {
+      "start": 1531.59,
+      "end": 1533.59,
+      "text": "Was hat es mit Bärchenwurst auf sich?"
+    },
+    {
+      "start": 1533.59,
+      "end": 1535.59,
+      "text": "Warum sprechen wir immer darüber?"
+    },
+    {
+      "start": 1535.59,
+      "end": 1537.59,
+      "text": "Warum fällt das immer? Was ist das?"
+    },
+    {
+      "start": 1537.59,
+      "end": 1539.59,
+      "text": "Ich denke, die Bärchenwurstbande"
+    },
+    {
+      "start": 1539.59,
+      "end": 1541.59,
+      "text": "würde uns jetzt hassen,"
+    },
+    {
+      "start": 1541.59,
+      "end": 1543.59,
+      "text": "dass wir den Stock"
+    },
+    {
+      "start": 1543.59,
+      "end": 1545.59,
+      "text": "Podcast ansprechen."
+    },
+    {
+      "start": 1545.59,
+      "end": 1547.59,
+      "text": "Dann wird er wahrscheinlich noch mehr verbrügelt."
+    },
+    {
+      "start": 1547.59,
+      "end": 1549.59,
+      "text": "Komm, das schafft er."
+    },
+    {
+      "start": 1549.59,
+      "end": 1551.59,
+      "text": "Ist er noch im Community-Depot sogar?"
+    },
+    {
+      "start": 1551.59,
+      "end": 1553.59,
+      "text": "Ich glaube, es ist noch ein Community-Depot."
+    },
+    {
+      "start": 1553.59,
+      "end": 1555.59,
+      "text": "Ja, auch unter Minus."
+    },
+    {
+      "start": 1555.59,
+      "end": 1557.59,
+      "text": "Ja klar, es ist ja das Community-Depot."
+    },
+    {
+      "start": 1559.59,
+      "end": 1561.59,
+      "text": "Ich glaube, die beste Regel,"
+    },
+    {
+      "start": 1561.59,
+      "end": 1563.59,
+      "text": "die wir jemals angeführt haben"
+    },
+    {
+      "start": 1563.59,
+      "end": 1565.59,
+      "text": "auf der Mauerstraße war,"
+    },
+    {
+      "start": 1565.59,
+      "end": 1567.59,
+      "text": "dass wir die Werte handeln dürfen"
+    },
+    {
+      "start": 1567.59,
+      "end": 1569.59,
+      "text": "mit dem Community-Depot."
+    },
+    {
+      "start": 1569.59,
+      "end": 1571.59,
+      "text": "Ansonsten hätten wir jetzt schon"
+    },
+    {
+      "start": 1571.59,
+      "end": 1573.59,
+      "text": "einen Marching-Call gehabt"
+    },
+    {
+      "start": 1573.59,
+      "end": 1575.59,
+      "text": "und wären komplett weg."
+    },
+    {
+      "start": 1575.59,
+      "end": 1577.59,
+      "text": "Das war die beste Regel."
+    },
+    {
+      "start": 1577.59,
+      "end": 1579.59,
+      "text": "Aber lasst uns zurückkommen."
+    },
+    {
+      "start": 1579.59,
+      "end": 1581.59,
+      "text": "Bärchenwurst, was zum Weg?"
+    },
+    {
+      "start": 1581.59,
+      "end": 1583.59,
+      "text": "Ich bin über Mauerstraße"
+    },
+    {
+      "start": 1583.59,
+      "end": 1585.59,
+      "text": "tatsächlich auf Bärchenwurst"
+    },
+    {
+      "start": 1585.59,
+      "end": 1587.59,
+      "text": "aufmerksam geworden, kurz zu"
+    },
+    {
+      "start": 1587.59,
+      "end": 1589.59,
+      "text": "Namen."
+    },
+    {
+      "start": 1589.59,
+      "end": 1591.59,
+      "text": "Es geht um Tonys."
+    },
+    {
+      "start": 1591.59,
+      "end": 1593.59,
+      "text": "Tonys stellt Hörspielboxen"
+    },
+    {
+      "start": 1593.59,
+      "end": 1595.59,
+      "text": "und Tonys wird natürlich"
+    },
+    {
+      "start": 1595.59,
+      "end": 1597.59,
+      "text": "gleich über Tönniers abgeleitet"
+    },
+    {
+      "start": 1597.59,
+      "end": 1599.59,
+      "text": "den großen Fleischproduzenten"
+    },
+    {
+      "start": 1599.59,
+      "end": 1601.59,
+      "text": "und"
+    },
+    {
+      "start": 1601.59,
+      "end": 1603.59,
+      "text": "denke mal mit den süßen Ehrchen auf der Box"
+    },
+    {
+      "start": 1603.59,
+      "end": 1605.59,
+      "text": "kam dann sehr schnell der Name"
+    },
+    {
+      "start": 1605.59,
+      "end": 1607.59,
+      "text": "Bärchenwurst zustande."
+    },
+    {
+      "start": 1607.59,
+      "end": 1609.59,
+      "text": "Genau,"
+    },
+    {
+      "start": 1609.59,
+      "end": 1611.59,
+      "text": "ganz kurz zur Funktion"
+    },
+    {
+      "start": 1611.59,
+      "end": 1613.59,
+      "text": "die Bärchenwurstbox, also die Tonysbox"
+    },
+    {
+      "start": 1613.59,
+      "end": 1615.59,
+      "text": "ist einfach so eine kleine,"
+    },
+    {
+      "start": 1615.59,
+      "end": 1617.59,
+      "text": "stabile Hörspielbox für Kinder"
+    },
+    {
+      "start": 1617.59,
+      "end": 1619.59,
+      "text": "wo"
+    },
+    {
+      "start": 1619.59,
+      "end": 1621.59,
+      "text": "wir Magnet"
+    },
+    {
+      "start": 1621.59,
+      "end": 1623.59,
+      "text": "Figuren"
+    },
+    {
+      "start": 1623.59,
+      "end": 1625.59,
+      "text": "mit dem Aussehen"
+    },
+    {
+      "start": 1625.59,
+      "end": 1627.59,
+      "text": "von Kinderhelden quasi"
+    },
+    {
+      "start": 1627.59,
+      "end": 1629.59,
+      "text": "auf die Box draufgestellt werden"
+    },
+    {
+      "start": 1629.59,
+      "end": 1631.59,
+      "text": "und via NFC wird dann schnellstmöglich"
+    },
+    {
+      "start": 1631.59,
+      "end": 1633.59,
+      "text": "eine Übertragung hergestellt,"
+    },
+    {
+      "start": 1633.59,
+      "end": 1635.59,
+      "text": "dass halt dann auch das Hörspiel"
+    },
+    {
+      "start": 1635.59,
+      "end": 1637.59,
+      "text": "von der Figur auf der Box"
+    },
+    {
+      "start": 1637.59,
+      "end": 1639.59,
+      "text": "abgespielt wird."
+    },
+    {
+      "start": 1639.59,
+      "end": 1641.59,
+      "text": "Dann kann mit den Ohren dann die Lautstärke"
+    },
+    {
+      "start": 1641.59,
+      "end": 1643.59,
+      "text": "rauf und runterschalten"
+    },
+    {
+      "start": 1643.59,
+      "end": 1645.59,
+      "text": "per Schlagen oder Schütteln"
+    },
+    {
+      "start": 1645.59,
+      "end": 1647.59,
+      "text": "dann die Titel weiter vor"
+    },
+    {
+      "start": 1647.59,
+      "end": 1649.59,
+      "text": "und zurückschalten"
+    },
+    {
+      "start": 1649.59,
+      "end": 1651.59,
+      "text": "die Grundfunktion"
+    },
+    {
+      "start": 1651.59,
+      "end": 1653.59,
+      "text": "von der Tonysbox"
+    },
+    {
+      "start": 1653.59,
+      "end": 1655.59,
+      "text": "habe mich dann den Thema auch viel reingelesen"
+    },
+    {
+      "start": 1655.59,
+      "end": 1657.59,
+      "text": "und auch mein nahes Umfeld befragt"
+    },
+    {
+      "start": 1657.59,
+      "end": 1659.59,
+      "text": "also hauptsächlich die was auch Kinder haben"
+    },
+    {
+      "start": 1659.59,
+      "end": 1661.59,
+      "text": "und die haben teilweise"
+    },
+    {
+      "start": 1661.59,
+      "end": 1663.59,
+      "text": "dann auch 2 Tonysboxen daheim"
+    },
+    {
+      "start": 1663.59,
+      "end": 1665.59,
+      "text": "weil die 2 Kinder haben"
+    },
+    {
+      "start": 1665.59,
+      "end": 1667.59,
+      "text": "und"
+    },
+    {
+      "start": 1667.59,
+      "end": 1669.59,
+      "text": "jeder den was ich kenne was Kinder hat"
+    },
+    {
+      "start": 1669.59,
+      "end": 1671.59,
+      "text": "diese Tonysbox zuhause"
+    },
+    {
+      "start": 1671.59,
+      "end": 1673.59,
+      "text": "also wirklich jeder"
+    },
+    {
+      "start": 1673.59,
+      "end": 1675.59,
+      "text": "Fakt, ja tatsächlich"
+    },
+    {
+      "start": 1675.59,
+      "end": 1677.59,
+      "text": "ich war am Wochenende"
+    },
+    {
+      "start": 1677.59,
+      "end": 1679.59,
+      "text": "der die jetzt auch ein Kind haben"
+    },
+    {
+      "start": 1679.59,
+      "end": 1681.59,
+      "text": "und das erste was er mir gezeigt hat"
+    },
+    {
+      "start": 1681.59,
+      "end": 1683.59,
+      "text": "war diese Box"
+    },
+    {
+      "start": 1683.59,
+      "end": 1685.59,
+      "text": "und dann habe ich"
+    },
+    {
+      "start": 1685.59,
+      "end": 1687.59,
+      "text": "gerade schon so diese Dollarzeichen in meinem Augen gehabt"
+    },
+    {
+      "start": 1687.59,
+      "end": 1689.59,
+      "text": "mit dem Hinblick auf"
+    },
+    {
+      "start": 1689.59,
+      "end": 1691.59,
+      "text": "das Community die war wieder yes"
+    },
+    {
+      "start": 1691.59,
+      "end": 1693.59,
+      "text": "vielleicht drückt es jetzt dann bald"
+    },
+    {
+      "start": 1693.59,
+      "end": 1695.59,
+      "text": "aber ja sorry mach weiter, die hat echt jeder"
+    },
+    {
+      "start": 1695.59,
+      "end": 1697.59,
+      "text": "also jeder der in die"
+    },
+    {
+      "start": 1697.59,
+      "end": 1699.59,
+      "text": "ich glaube ich würde jetzt einfach mal bei der Hauptung aufstellen"
+    },
+    {
+      "start": 1699.59,
+      "end": 1701.59,
+      "text": "jedes Paar"
+    },
+    {
+      "start": 1701.59,
+      "end": 1703.59,
+      "text": "das ein Kind hat und unter 40 ist"
+    },
+    {
+      "start": 1703.59,
+      "end": 1705.59,
+      "text": "hat so eine Box zuhause wahrscheinlich"
+    },
+    {
+      "start": 1705.59,
+      "end": 1707.59,
+      "text": "also definitiv es ist einfach"
+    },
+    {
+      "start": 1707.59,
+      "end": 1709.59,
+      "text": "Wahnsinn"
+    },
+    {
+      "start": 1709.59,
+      "end": 1711.59,
+      "text": "wie gesagt ich kenne auch keinen anderen"
+    },
+    {
+      "start": 1711.59,
+      "end": 1713.59,
+      "text": "und da haben wir dann auch mal kurz reingelesen"
+    },
+    {
+      "start": 1713.59,
+      "end": 1715.59,
+      "text": "wie es mit der Konkurrenz aussieht"
+    },
+    {
+      "start": 1715.59,
+      "end": 1717.59,
+      "text": "es gibt ja oft nicht nur einen alleine"
+    },
+    {
+      "start": 1717.59,
+      "end": 1719.59,
+      "text": "und ich habe da mal ein bisschen"
+    },
+    {
+      "start": 1719.59,
+      "end": 1721.59,
+      "text": "rumgelesen die meisten anderen haben"
+    },
+    {
+      "start": 1721.59,
+      "end": 1723.59,
+      "text": "dann irgendwelche so Chips die was"
+    },
+    {
+      "start": 1723.59,
+      "end": 1725.59,
+      "text": "irgendwo reinwerfen kann in die Box"
+    },
+    {
+      "start": 1725.59,
+      "end": 1727.59,
+      "text": "oder die dann selber bespielen kann"
+    },
+    {
+      "start": 1727.59,
+      "end": 1729.59,
+      "text": "mit Hörspielen"
+    },
+    {
+      "start": 1729.59,
+      "end": 1731.59,
+      "text": "aber es ist in meinen Augen einfach nur Müll"
+    },
+    {
+      "start": 1731.59,
+      "end": 1733.59,
+      "text": "weil der Nerv von den Kindern ist einfach"
+    },
+    {
+      "start": 1733.59,
+      "end": 1735.59,
+      "text": "mit kleinen süß bemalten"
+    },
+    {
+      "start": 1735.59,
+      "end": 1737.59,
+      "text": "Figuren einfach getroffen"
+    },
+    {
+      "start": 1737.59,
+      "end": 1739.59,
+      "text": "und das hat einfach auch das A und O"
+    },
+    {
+      "start": 1739.59,
+      "end": 1741.59,
+      "text": "in meinen Augen und auch jetzt von Tony"
+    },
+    {
+      "start": 1741.59,
+      "end": 1743.59,
+      "text": "ist noch der einzige Geldtreiber bis jetzt"
+    },
+    {
+      "start": 1743.59,
+      "end": 1745.59,
+      "text": "die werden ein bisschen"
+    },
+    {
+      "start": 1745.59,
+      "end": 1747.59,
+      "text": "Hand bemahlen"
+    },
+    {
+      "start": 1747.59,
+      "end": 1749.59,
+      "text": "und die haben halt von den Hörspielen die ganzen"
+    },
+    {
+      "start": 1749.59,
+      "end": 1751.59,
+      "text": "Lizenzen von den großen von Disney"
+    },
+    {
+      "start": 1751.59,
+      "end": 1753.59,
+      "text": "und allen anderen Lieblingen von den Kindern"
+    },
+    {
+      "start": 1753.59,
+      "end": 1755.59,
+      "text": "Benjamin Blümchen, Pepper, Wurz, Bibi, Blocksberg"
+    },
+    {
+      "start": 1755.59,
+      "end": 1757.59,
+      "text": "schlag mich tot"
+    },
+    {
+      "start": 1757.59,
+      "end": 1759.59,
+      "text": "und"
+    },
+    {
+      "start": 1759.59,
+      "end": 1761.59,
+      "text": "diese kleinen Figuren sind auch in meinen Augen"
+    },
+    {
+      "start": 1761.59,
+      "end": 1763.59,
+      "text": "aber so ein kleines Mitbringsel"
+    },
+    {
+      "start": 1763.59,
+      "end": 1765.59,
+      "text": "die Oma kommt zum Kaffeekuchen und bringt"
+    },
+    {
+      "start": 1765.59,
+      "end": 1767.59,
+      "text": "einfach eine neue Taunisfigur mit"
+    },
+    {
+      "start": 1767.59,
+      "end": 1769.59,
+      "text": "weil die im Preissegment auch noch voll in Ordnung sind"
+    },
+    {
+      "start": 1769.59,
+      "end": 1771.59,
+      "text": "von 10 bis 15 Euro"
+    },
+    {
+      "start": 1771.59,
+      "end": 1773.59,
+      "text": "da geht keiner pleite"
+    },
+    {
+      "start": 1773.59,
+      "end": 1775.59,
+      "text": "und nimmt man doch seinem Enkel gerne mal mit oder"
+    },
+    {
+      "start": 1775.59,
+      "end": 1777.59,
+      "text": "Perfekt das kleines Geschenk"
+    },
+    {
+      "start": 1777.59,
+      "end": 1779.59,
+      "text": "eigentlich in der Preiskategorie"
+    },
+    {
+      "start": 1779.59,
+      "end": 1781.59,
+      "text": "muss man das schon mal überlegen"
+    },
+    {
+      "start": 1781.59,
+      "end": 1783.59,
+      "text": "das trifft ja auf jeden zu"
+    },
+    {
+      "start": 1783.59,
+      "end": 1785.59,
+      "text": "ich meine sei es jetzt mal die Oma die vorbeikommt"
+    },
+    {
+      "start": 1785.59,
+      "end": 1787.59,
+      "text": "sei es doch mal ein Freund der vorbeikommt"
+    },
+    {
+      "start": 1787.59,
+      "end": 1789.59,
+      "text": "irgendwie der jetzt gerade nichts hat"
+    },
+    {
+      "start": 1789.59,
+      "end": 1791.59,
+      "text": "und dachte mir eigentlich super Idee"
+    },
+    {
+      "start": 1791.59,
+      "end": 1793.59,
+      "text": "und die haben jetzt auch in den USA"
+    },
+    {
+      "start": 1793.59,
+      "end": 1795.59,
+      "text": "einen riesen Boom gehabt"
+    },
+    {
+      "start": 1795.59,
+      "end": 1797.59,
+      "text": "sind halt neben den Dachregeln"
+    },
+    {
+      "start": 1797.59,
+      "end": 1799.59,
+      "text": "auch noch in Frankreich, England und so weiter"
+    },
+    {
+      "start": 1799.59,
+      "end": 1801.59,
+      "text": "und haben halt jetzt durch den Börsengang"
+    },
+    {
+      "start": 1801.59,
+      "end": 1803.59,
+      "text": "190 Millionen eingenommen"
+    },
+    {
+      "start": 1803.59,
+      "end": 1805.59,
+      "text": "was halt hauptsächlich in die Expansion"
+    },
+    {
+      "start": 1805.59,
+      "end": 1807.59,
+      "text": "gesteckt wird"
+    },
+    {
+      "start": 1807.59,
+      "end": 1809.59,
+      "text": "damals beim Börsengang baug ich die Wertung"
+    },
+    {
+      "start": 1809.59,
+      "end": 1811.59,
+      "text": "auch noch bei einer Milliarde Euro"
+    },
+    {
+      "start": 1811.59,
+      "end": 1813.59,
+      "text": "die sind damals"
+    },
+    {
+      "start": 1813.59,
+      "end": 1815.59,
+      "text": "als Spack an die Börse"
+    },
+    {
+      "start": 1815.59,
+      "end": 1817.59,
+      "text": "ausgesprochen"
+    },
+    {
+      "start": 1817.59,
+      "end": 1819.59,
+      "text": "die Special Propose"
+    },
+    {
+      "start": 1819.59,
+      "end": 1821.59,
+      "text": "Acquisition Company"
+    },
+    {
+      "start": 1821.59,
+      "end": 1823.59,
+      "text": "also auf Deutsch eine Übernahmefirma"
+    },
+    {
+      "start": 1823.59,
+      "end": 1825.59,
+      "text": "mit Acquisition Zweck"
+    },
+    {
+      "start": 1825.59,
+      "end": 1827.59,
+      "text": "also eine Alternative zur IPO"
+    },
+    {
+      "start": 1827.59,
+      "end": 1829.59,
+      "text": "kurz für die was nicht wissen"
+    },
+    {
+      "start": 1829.59,
+      "end": 1831.59,
+      "text": "eine Spak sammelt einfach Geld über die Börse ein"
+    },
+    {
+      "start": 1831.59,
+      "end": 1833.59,
+      "text": "in dem Fall war es hier die"
+    },
+    {
+      "start": 1833.59,
+      "end": 1835.59,
+      "text": "Spak 468"
+    },
+    {
+      "start": 1835.59,
+      "end": 1837.59,
+      "text": "bei der Spak geht es halt meistens darum"
+    },
+    {
+      "start": 1837.59,
+      "end": 1839.59,
+      "text": "da es mal innerhalb von 2 Jahren"
+    },
+    {
+      "start": 1839.59,
+      "end": 1841.59,
+      "text": "Unternehmen sucht was halt übernommen wird"
+    },
+    {
+      "start": 1841.59,
+      "end": 1843.59,
+      "text": "was halt noch nicht an der Börse ist"
+    },
+    {
+      "start": 1843.59,
+      "end": 1845.59,
+      "text": "und dass es halt dann jeder Mann öffentlich"
+    },
+    {
+      "start": 1845.59,
+      "end": 1847.59,
+      "text": "machen kann"
+    },
+    {
+      "start": 1847.59,
+      "end": 1849.59,
+      "text": "jetzt hier bei der Spak 468"
+    },
+    {
+      "start": 1849.59,
+      "end": 1851.59,
+      "text": "die waren aus Luxemburg"
+    },
+    {
+      "start": 1851.59,
+      "end": 1853.59,
+      "text": "die haben Tonys ins Auge geschlossen"
+    },
+    {
+      "start": 1853.59,
+      "end": 1855.59,
+      "text": "und da wird halt bei einer offiziellen"
+    },
+    {
+      "start": 1855.59,
+      "end": 1857.59,
+      "text": "Hauptversammlung über die Übernahme"
+    },
+    {
+      "start": 1857.59,
+      "end": 1859.59,
+      "text": "von diesen Unternehmen abgestimmt"
+    },
+    {
+      "start": 1859.59,
+      "end": 1861.59,
+      "text": "wenn die Mehrheit dafür ist"
+    },
+    {
+      "start": 1861.59,
+      "end": 1863.59,
+      "text": "dann passt alles bei Tonys war die"
+    },
+    {
+      "start": 1863.59,
+      "end": 1865.59,
+      "text": "Zustimmung bei 100%"
+    },
+    {
+      "start": 1865.59,
+      "end": 1867.59,
+      "text": "und wenn"
+    },
+    {
+      "start": 1867.59,
+      "end": 1869.59,
+      "text": "das nicht klappt"
+    },
+    {
+      "start": 1869.59,
+      "end": 1871.59,
+      "text": "dann wird das Geld was halt über die Spak"
+    },
+    {
+      "start": 1871.59,
+      "end": 1873.59,
+      "text": "eingesammelt wurde"
+    },
+    {
+      "start": 1873.59,
+      "end": 1875.59,
+      "text": "wird einfach wieder an die Investoren quasi"
+    },
+    {
+      "start": 1875.59,
+      "end": 1877.59,
+      "text": "also an die Narber"
+    },
+    {
+      "start": 1877.59,
+      "end": 1879.59,
+      "text": "der Spak Anteile ausgezahlt"
+    },
+    {
+      "start": 1879.59,
+      "end": 1881.59,
+      "text": "hoffe ich habe es richtig erklärt"
+    },
+    {
+      "start": 1881.59,
+      "end": 1883.59,
+      "text": "wenn nicht dann"
+    },
+    {
+      "start": 1883.59,
+      "end": 1885.59,
+      "text": "müsst ihr selber googlen"
+    },
+    {
+      "start": 1885.59,
+      "end": 1887.59,
+      "text": "Nein, finde ich sehr gut erklärt"
+    },
+    {
+      "start": 1887.59,
+      "end": 1889.59,
+      "text": "Genau und damals"
+    },
+    {
+      "start": 1889.59,
+      "end": 1891.59,
+      "text": "gab es dann auch noch zu Spakzeiten"
+    },
+    {
+      "start": 1891.59,
+      "end": 1893.59,
+      "text": "die 468"
+    },
+    {
+      "start": 1893.59,
+      "end": 1895.59,
+      "text": "Mauerstraßenbande"
+    },
+    {
+      "start": 1895.59,
+      "end": 1897.59,
+      "text": "was halt einfach jetzt zur Bärchenbusbande"
+    },
+    {
+      "start": 1897.59,
+      "end": 1899.59,
+      "text": "konvertiert ist"
+    },
+    {
+      "start": 1899.59,
+      "end": 1901.59,
+      "text": "kurze Facts"
+    },
+    {
+      "start": 1901.59,
+      "end": 1903.59,
+      "text": "jetzt weltweit über 2,6 Millionen Toniboxen"
+    },
+    {
+      "start": 1903.59,
+      "end": 1905.59,
+      "text": "schon verkauft"
+    },
+    {
+      "start": 1905.59,
+      "end": 1907.59,
+      "text": "und man sagt halt auch"
+    },
+    {
+      "start": 1907.59,
+      "end": 1909.59,
+      "text": "durchschnitt hat ein Haushalt zu 10 bis 15 Figuren"
+    },
+    {
+      "start": 1909.59,
+      "end": 1911.59,
+      "text": "grob gesagt"
+    },
+    {
+      "start": 1911.59,
+      "end": 1913.59,
+      "text": "und so eine Figur kostet"
+    },
+    {
+      "start": 1913.59,
+      "end": 1915.59,
+      "text": "wie gesagt auch 10 bis 15 Euro"
+    },
+    {
+      "start": 1915.59,
+      "end": 1917.59,
+      "text": "plus den Preis"
+    },
+    {
+      "start": 1917.59,
+      "end": 1919.59,
+      "text": "ich glaube so eine Box die war bei 90 Euro"
+    },
+    {
+      "start": 1919.59,
+      "end": 1921.59,
+      "text": "um den Drehraum"
+    },
+    {
+      "start": 1921.59,
+      "end": 1923.59,
+      "text": "jetzt war noch am 31."
+    },
+    {
+      "start": 1923.59,
+      "end": 1925.59,
+      "text": "ersten die Ernten"
+    },
+    {
+      "start": 1925.59,
+      "end": 1927.59,
+      "text": "der Lös"
+    },
+    {
+      "start": 1927.59,
+      "end": 1929.59,
+      "text": "war 37%"
+    },
+    {
+      "start": 1929.59,
+      "end": 1931.59,
+      "text": "mehr gegen üben im Vorjahr"
+    },
+    {
+      "start": 1931.59,
+      "end": 1933.59,
+      "text": "gesteigert auf 185 Millionen"
+    },
+    {
+      "start": 1933.59,
+      "end": 1935.59,
+      "text": "es gab jetzt noch ein Problem"
+    },
+    {
+      "start": 1935.59,
+      "end": 1937.59,
+      "text": "dass halt durch Lieferketten Probleme"
+    },
+    {
+      "start": 1937.59,
+      "end": 1939.59,
+      "text": "das bereinigte Ergebnis also"
+    },
+    {
+      "start": 1939.59,
+      "end": 1941.59,
+      "text": "vor Zinsensteuern und Abschreibungen"
+    },
+    {
+      "start": 1941.59,
+      "end": 1943.59,
+      "text": "vermutlich"
+    },
+    {
+      "start": 1943.59,
+      "end": 1945.59,
+      "text": "einen mittleren bis höheren"
+    },
+    {
+      "start": 1945.59,
+      "end": 1947.59,
+      "text": "einstelligen negativen Prozentbereich"
+    },
+    {
+      "start": 1947.59,
+      "end": 1949.59,
+      "text": "erreichen wird"
+    },
+    {
+      "start": 1949.59,
+      "end": 1951.59,
+      "text": "mehr wurde nicht gesagt"
+    },
+    {
+      "start": 1953.59,
+      "end": 1955.59,
+      "text": "und das Umsatzziel fürs laufende Jahr"
+    },
+    {
+      "start": 1955.59,
+      "end": 1957.59,
+      "text": "war hochgeschraubt auf 250 Millionen"
+    },
+    {
+      "start": 1957.59,
+      "end": 1959.59,
+      "text": "wo vonein 52 Millionen nur von den Fettfingern kommen sollen"
+    },
+    {
+      "start": 1959.59,
+      "end": 1961.59,
+      "text": "aber"
+    },
+    {
+      "start": 1961.59,
+      "end": 1963.59,
+      "text": "entbildete Zahlen gibt es einfach"
+    },
+    {
+      "start": 1963.59,
+      "end": 1965.59,
+      "text": "erst am 28. April"
+    },
+    {
+      "start": 1965.59,
+      "end": 1967.59,
+      "text": "von denen waren eigentlich die Ernten"
+    },
+    {
+      "start": 1967.59,
+      "end": 1969.59,
+      "text": "für ein Arsch weil einfach keine konkreten Zahlen genannt wurden"
+    },
+    {
+      "start": 1969.59,
+      "end": 1971.59,
+      "text": "und deshalb war einfach gar"
+    },
+    {
+      "start": 1971.59,
+      "end": 1973.59,
+      "text": "nichts mit Tonis passiert"
+    },
+    {
+      "start": 1973.59,
+      "end": 1975.59,
+      "text": "es vom Kurs"
+    },
+    {
+      "start": 1975.59,
+      "end": 1977.59,
+      "text": "denke ich mal stark"
+    },
+    {
+      "start": 1977.59,
+      "end": 1979.59,
+      "text": "weil keine Infos"
+    },
+    {
+      "start": 1979.59,
+      "end": 1981.59,
+      "text": "warum soll ich dann auch da Kohle rein ballern"
+    },
+    {
+      "start": 1981.59,
+      "end": 1983.59,
+      "text": "okay"
+    },
+    {
+      "start": 1983.59,
+      "end": 1985.59,
+      "text": "das sind so kleine Boxen"
+    },
+    {
+      "start": 1985.59,
+      "end": 1987.59,
+      "text": "die über NFC funktionieren"
+    },
+    {
+      "start": 1987.59,
+      "end": 1989.59,
+      "text": "und du kaufst die Figuren"
+    },
+    {
+      "start": 1989.59,
+      "end": 1991.59,
+      "text": "die Figuren ist zum Beispiel jetzt keine Ahnung"
+    },
+    {
+      "start": 1991.59,
+      "end": 1993.59,
+      "text": "eine Mickey Mouse die setzt du dann da drauf"
+    },
+    {
+      "start": 1993.59,
+      "end": 1995.59,
+      "text": "und dann sinkt die und dann kannst du durch die Ohren"
+    },
+    {
+      "start": 1995.59,
+      "end": 1997.59,
+      "text": "vor und zurück"
+    },
+    {
+      "start": 1997.59,
+      "end": 1999.59,
+      "text": "also ja Ohren sind glaube ich die"
+    },
+    {
+      "start": 1999.59,
+      "end": 2001.59,
+      "text": "lautstärke erhöhen und wenn man der links auf"
+    },
+    {
+      "start": 2001.59,
+      "end": 2003.59,
+      "text": "die Seite klatscht dann kommt der nächste Track"
+    },
+    {
+      "start": 2003.59,
+      "end": 2005.59,
+      "text": "gibt auch Herspiele"
+    },
+    {
+      "start": 2005.59,
+      "end": 2007.59,
+      "text": "und wie gesagt die haben halt eigentlich"
+    },
+    {
+      "start": 2007.59,
+      "end": 2009.59,
+      "text": "alle Lizenzen von den großen"
+    },
+    {
+      "start": 2009.59,
+      "end": 2011.59,
+      "text": "und ich meine Disney ist halt"
+    },
+    {
+      "start": 2011.59,
+      "end": 2013.59,
+      "text": "auch sein Hauptleger von Kindersachen"
+    },
+    {
+      "start": 2013.59,
+      "end": 2015.59,
+      "text": "aber auch so deutsche Sachen wie Benjamin"
+    },
+    {
+      "start": 2015.59,
+      "end": 2017.59,
+      "text": "Blümchen, Bibi, Blocksberg"
+    },
+    {
+      "start": 2017.59,
+      "end": 2019.59,
+      "text": "keine Ahnung was Kinder hören"
+    },
+    {
+      "start": 2019.59,
+      "end": 2021.59,
+      "text": "aber laut meinem Freundeskreis"
+    },
+    {
+      "start": 2021.59,
+      "end": 2023.59,
+      "text": "und Umfeld"
+    },
+    {
+      "start": 2023.59,
+      "end": 2025.59,
+      "text": "ist einfach für jeder Mann eigentlich"
+    },
+    {
+      "start": 2025.59,
+      "end": 2027.59,
+      "text": "alles zugänglich was er hören will"
+    },
+    {
+      "start": 2027.59,
+      "end": 2029.59,
+      "text": "sollten wir"
+    },
+    {
+      "start": 2029.59,
+      "end": 2031.59,
+      "text": "bestimmte Bereiche vom Maurer Straßenwetten"
+    },
+    {
+      "start": 2031.59,
+      "end": 2033.59,
+      "text": "Podcast aufzeichnen und auch so eine Figur"
+    },
+    {
+      "start": 2033.59,
+      "end": 2035.59,
+      "text": "rausbringen"
+    },
+    {
+      "start": 2035.59,
+      "end": 2037.59,
+      "text": "das wäre doch vielleicht was so viel"
+    },
+    {
+      "start": 2039.59,
+      "end": 2041.59,
+      "text": "der einsame Stunden oder"
+    },
+    {
+      "start": 2041.59,
+      "end": 2043.59,
+      "text": "ich würde es mir kaufen"
+    },
+    {
+      "start": 2043.59,
+      "end": 2045.59,
+      "text": "ich fände das geil"
+    },
+    {
+      "start": 2045.59,
+      "end": 2047.59,
+      "text": "ich leg das so ein Teil drauf"
+    },
+    {
+      "start": 2047.59,
+      "end": 2049.59,
+      "text": "dann ducke ich auf die Ohren oder an die"
+    },
+    {
+      "start": 2049.59,
+      "end": 2051.59,
+      "text": "Seite und dann hör ich da irgendwie"
+    },
+    {
+      "start": 2051.59,
+      "end": 2053.59,
+      "text": "so ein Jingle Mann wie er was erzählt"
+    },
+    {
+      "start": 2053.59,
+      "end": 2055.59,
+      "text": "oder was es nicht"
+    },
+    {
+      "start": 2055.59,
+      "end": 2057.59,
+      "text": "wäre schon geil"
+    },
+    {
+      "start": 2057.59,
+      "end": 2059.59,
+      "text": "oder ne Markus Koch Figur"
+    },
+    {
+      "start": 2059.59,
+      "end": 2061.59,
+      "text": "ja, hey"
+    },
+    {
+      "start": 2061.59,
+      "end": 2063.59,
+      "text": "hat er schon, das muss Markus kochen"
+    },
+    {
+      "start": 2063.59,
+      "end": 2065.59,
+      "text": "wenn du das hier hörst"
+    },
+    {
+      "start": 2065.59,
+      "end": 2067.59,
+      "text": "vergisst die Hoodies"
+    },
+    {
+      "start": 2067.59,
+      "end": 2069.59,
+      "text": "und so weiter"
+    },
+    {
+      "start": 2069.59,
+      "end": 2071.59,
+      "text": "mit Tonjes Box raus"
+    },
+    {
+      "start": 2071.59,
+      "end": 2073.59,
+      "text": "mit so Markus Koch Figur"
+    },
+    {
+      "start": 2073.59,
+      "end": 2075.59,
+      "text": "die man drauf tun kann"
+    },
+    {
+      "start": 2075.59,
+      "end": 2077.59,
+      "text": "das wäre geil"
+    },
+    {
+      "start": 2077.59,
+      "end": 2079.59,
+      "text": "das würden sich Leute auf der Maustrasse kaufen"
+    },
+    {
+      "start": 2079.59,
+      "end": 2081.59,
+      "text": "also die Hoodies wahrscheinlich auch"
+    },
+    {
+      "start": 2081.59,
+      "end": 2083.59,
+      "text": "aber das wäre doch mal lustig"
+    },
+    {
+      "start": 2083.59,
+      "end": 2085.59,
+      "text": "ich sehe schon viele schreiende Kinder vor mir"
+    },
+    {
+      "start": 2085.59,
+      "end": 2087.59,
+      "text": "die Tony Box können, weil der Vater wieder davor sitzt"
+    },
+    {
+      "start": 2089.59,
+      "end": 2091.59,
+      "text": "nein, ich brauche jetzt das Börsenwischen"
+    },
+    {
+      "start": 2091.59,
+      "end": 2093.59,
+      "text": "Börsenwischen, geh weg"
+    },
+    {
+      "start": 2093.59,
+      "end": 2095.59,
+      "text": "wie setz ich mein Stop-Loss"
+    },
+    {
+      "start": 2095.59,
+      "end": 2097.59,
+      "text": "sagst du mir"
+    },
+    {
+      "start": 2097.59,
+      "end": 2099.59,
+      "text": "so eine Box"
+    },
+    {
+      "start": 2099.59,
+      "end": 2101.59,
+      "text": "ok cool"
+    },
+    {
+      "start": 2101.59,
+      "end": 2103.59,
+      "text": "und Börchenwurst"
+    },
+    {
+      "start": 2103.59,
+      "end": 2105.59,
+      "text": "ich selber habe mir auch"
+    },
+    {
+      "start": 2105.59,
+      "end": 2107.59,
+      "text": "während der Spark noch eine eigene Position aufgebaut"
+    },
+    {
+      "start": 2107.59,
+      "end": 2109.59,
+      "text": "dann habe ich mal mit so 125 Stück angefangen"
+    },
+    {
+      "start": 2111.59,
+      "end": 2113.59,
+      "text": "ging dann beim Listing in Frankfurt"
+    },
+    {
+      "start": 2113.59,
+      "end": 2115.59,
+      "text": "auch hoch, auf knapp bis 16 Euro"
+    },
+    {
+      "start": 2115.59,
+      "end": 2117.59,
+      "text": "aber ihr kennt mich"
+    },
+    {
+      "start": 2117.59,
+      "end": 2119.59,
+      "text": "keine Stops"
+    },
+    {
+      "start": 2121.59,
+      "end": 2123.59,
+      "text": "und nichts verkaufen"
+    },
+    {
+      "start": 2123.59,
+      "end": 2125.59,
+      "text": "und hat dann wirklich dann wo die wieder"
+    },
+    {
+      "start": 2125.59,
+      "end": 2127.59,
+      "text": "in meinem Einstandskurs waren"
+    },
+    {
+      "start": 2127.59,
+      "end": 2129.59,
+      "text": "wirklich extreme Papierhände"
+    },
+    {
+      "start": 2129.59,
+      "end": 2131.59,
+      "text": "weil einfach diese Tech-Tunken"
+    },
+    {
+      "start": 2131.59,
+      "end": 2133.59,
+      "text": "zu schön waren"
+    },
+    {
+      "start": 2133.59,
+      "end": 2135.59,
+      "text": "und bin dann brech gleich raus"
+    },
+    {
+      "start": 2135.59,
+      "end": 2137.59,
+      "text": "nach hinein war es gut vielleicht"
+    },
+    {
+      "start": 2137.59,
+      "end": 2139.59,
+      "text": "weil ich jetzt auch noch weiter gefallen sind"
+    },
+    {
+      "start": 2139.59,
+      "end": 2141.59,
+      "text": "aber jetzt sehe ich halt einfach"
+    },
+    {
+      "start": 2141.59,
+      "end": 2143.59,
+      "text": "eiertief in irgendwelchen"
+    },
+    {
+      "start": 2143.59,
+      "end": 2145.59,
+      "text": "Tech-Positionen und"
+    },
+    {
+      "start": 2145.59,
+      "end": 2147.59,
+      "text": "langen Optionscheinen drinnen"
+    },
+    {
+      "start": 2147.59,
+      "end": 2149.59,
+      "text": "aber werde definitiv"
+    },
+    {
+      "start": 2149.59,
+      "end": 2151.59,
+      "text": "wieder aufstocken, sobald wieder"
+    },
+    {
+      "start": 2151.59,
+      "end": 2153.59,
+      "text": "Position geschlossen, so der freies Geld da ist"
+    },
+    {
+      "start": 2153.59,
+      "end": 2155.59,
+      "text": "bin extrem bullish auf Langzeit"
+    },
+    {
+      "start": 2155.59,
+      "end": 2157.59,
+      "text": "aber ich denke die müssen sich einfach"
+    },
+    {
+      "start": 2157.59,
+      "end": 2159.59,
+      "text": "noch beweisen, man braucht viel Atem bei denen"
+    },
+    {
+      "start": 2159.59,
+      "end": 2161.59,
+      "text": "aber ich werde auf jeden Fall"
+    },
+    {
+      "start": 2161.59,
+      "end": 2163.59,
+      "text": "hoch wieder aufstocken, mein man sieht"
+    },
+    {
+      "start": 2163.59,
+      "end": 2165.59,
+      "text": "selbst bei About You"
+    },
+    {
+      "start": 2165.59,
+      "end": 2167.59,
+      "text": "es dauert einfach manchmal"
+    },
+    {
+      "start": 2167.59,
+      "end": 2169.59,
+      "text": "irgendwie ein bisschen was rumkommt"
+    },
+    {
+      "start": 2169.59,
+      "end": 2171.59,
+      "text": "vor allem bei so neuen Unternehmen"
+    },
+    {
+      "start": 2171.59,
+      "end": 2173.59,
+      "text": "das stimmt auf jeden Fall"
+    },
+    {
+      "start": 2173.59,
+      "end": 2175.59,
+      "text": "ist das auch in"
+    },
+    {
+      "start": 2175.59,
+      "end": 2177.59,
+      "text": "ich überlege jetzt grad"
+    },
+    {
+      "start": 2177.59,
+      "end": 2179.59,
+      "text": "es ist wirklich nur die Hardware"
+    },
+    {
+      "start": 2179.59,
+      "end": 2181.59,
+      "text": "es gibt jetzt da keine App dafür"
+    },
+    {
+      "start": 2181.59,
+      "end": 2183.59,
+      "text": "oder es ist jetzt auch nicht so ein Scheiß"
+    },
+    {
+      "start": 2183.59,
+      "end": 2185.59,
+      "text": "dass da irgendwie Werbung dazwischen kommt"
+    },
+    {
+      "start": 2185.59,
+      "end": 2187.59,
+      "text": "oder irgendetwas ganz krank ist"
+    },
+    {
+      "start": 2187.59,
+      "end": 2189.59,
+      "text": "wo die Probleme sind"
+    },
+    {
+      "start": 2189.59,
+      "end": 2191.59,
+      "text": "das wäre mir eigentlich nichts bekannt"
+    },
+    {
+      "start": 2191.59,
+      "end": 2193.59,
+      "text": "also du kannst ja wie gesagt diese Figuren"
+    },
+    {
+      "start": 2193.59,
+      "end": 2195.59,
+      "text": "kaufen wie im Spielzeughandel oder online"
+    },
+    {
+      "start": 2195.59,
+      "end": 2197.59,
+      "text": "und da ist wie gesagt"
+    },
+    {
+      "start": 2197.59,
+      "end": 2199.59,
+      "text": "die Audio Datei drauf gespeichert"
+    },
+    {
+      "start": 2199.59,
+      "end": 2201.59,
+      "text": "du steckst es drauf"
+    },
+    {
+      "start": 2201.59,
+      "end": 2203.59,
+      "text": "und dann geht es schon los"
+    },
+    {
+      "start": 2203.59,
+      "end": 2205.59,
+      "text": "und du bist bullish"
+    },
+    {
+      "start": 2205.59,
+      "end": 2207.59,
+      "text": "das müssen auch"
+    },
+    {
+      "start": 2207.59,
+      "end": 2209.59,
+      "text": "keine Internetverbindungen"
+    },
+    {
+      "start": 2209.59,
+      "end": 2211.59,
+      "text": "aufrauf damit und los geht"
+    },
+    {
+      "start": 2211.59,
+      "end": 2213.59,
+      "text": "weil irgendwie"
+    },
+    {
+      "start": 2213.59,
+      "end": 2215.59,
+      "text": "jeder hat so nicht denken"
+    },
+    {
+      "start": 2215.59,
+      "end": 2217.59,
+      "text": "wenn einfach mal die Fettfinger drüben"
+    },
+    {
+      "start": 2217.59,
+      "end": 2219.59,
+      "text": "das richtig merken"
+    },
+    {
+      "start": 2219.59,
+      "end": 2221.59,
+      "text": "keine Ahnung, lass so eine Kim Kardashian"
+    },
+    {
+      "start": 2221.59,
+      "end": 2223.59,
+      "text": "ein Foto machen, wo im Hintergrund vielleicht"
+    },
+    {
+      "start": 2223.59,
+      "end": 2225.59,
+      "text": "ein Bärchenwurst steht"
+    },
+    {
+      "start": 2225.59,
+      "end": 2227.59,
+      "text": "oder irgendwas, vielleicht"
+    },
+    {
+      "start": 2227.59,
+      "end": 2229.59,
+      "text": "also wie gesagt, es ist ein Play"
+    },
+    {
+      "start": 2229.59,
+      "end": 2231.59,
+      "text": "man weiß es nicht"
+    },
+    {
+      "start": 2231.59,
+      "end": 2233.59,
+      "text": "aber ich bin bullish"
+    },
+    {
+      "start": 2233.59,
+      "end": 2235.59,
+      "text": "auf Langzeit und wenn nicht"
+    },
+    {
+      "start": 2235.59,
+      "end": 2237.59,
+      "text": "dann tut's mir nichts, ja blöd gelaufen"
+    },
+    {
+      "start": 2237.59,
+      "end": 2239.59,
+      "text": "aber man weiß es nicht"
+    },
+    {
+      "start": 2239.59,
+      "end": 2241.59,
+      "text": "eben, das nächste Mal wird schlimmer"
+    },
+    {
+      "start": 2241.59,
+      "end": 2243.59,
+      "text": "aber Max"
+    },
+    {
+      "start": 2243.59,
+      "end": 2245.59,
+      "text": "warum der Name Bärchenwurst?"
+    },
+    {
+      "start": 2245.59,
+      "end": 2247.59,
+      "text": "ich bin jetzt blöd, ich check's noch nicht"
+    },
+    {
+      "start": 2247.59,
+      "end": 2249.59,
+      "text": "ich hab's am Anfang schon gesagt"
+    },
+    {
+      "start": 2249.59,
+      "end": 2251.59,
+      "text": "also Bärchenwurst Tonys"
+    },
+    {
+      "start": 2251.59,
+      "end": 2253.59,
+      "text": "ja"
+    },
+    {
+      "start": 2253.59,
+      "end": 2255.59,
+      "text": "und es gibt den großen Fleischhersteller"
+    },
+    {
+      "start": 2255.59,
+      "end": 2257.59,
+      "text": "der was Tony es heißt"
+    },
+    {
+      "start": 2257.59,
+      "end": 2259.59,
+      "text": "ach das, das hast du dann"
+    },
+    {
+      "start": 2259.59,
+      "end": 2261.59,
+      "text": "oh Gott, bin ich behindert, ja natürlich"
+    },
+    {
+      "start": 2261.59,
+      "end": 2263.59,
+      "text": "ich denke mir am Anfang so"
+    },
+    {
+      "start": 2263.59,
+      "end": 2265.59,
+      "text": "warum nennt er jetzt den Fleisch"
+    },
+    {
+      "start": 2265.59,
+      "end": 2267.59,
+      "text": "ich dachte mir"
+    },
+    {
+      "start": 2267.59,
+      "end": 2269.59,
+      "text": "ich dachte mir okay, er weh"
+    },
+    {
+      "start": 2269.59,
+      "end": 2271.59,
+      "text": "dass sich der Name ein bisschen ähnlich anhört"
+    },
+    {
+      "start": 2271.59,
+      "end": 2273.59,
+      "text": "oder wie auch immer, ja"
+    },
+    {
+      "start": 2273.59,
+      "end": 2275.59,
+      "text": "okay, natürlich"
+    },
+    {
+      "start": 2275.59,
+      "end": 2277.59,
+      "text": "oh Gott, oh Mann"
+    },
+    {
+      "start": 2277.59,
+      "end": 2279.59,
+      "text": "ja"
+    },
+    {
+      "start": 2279.59,
+      "end": 2281.59,
+      "text": "die Profesionalität hört nicht"
+    },
+    {
+      "start": 2281.59,
+      "end": 2283.59,
+      "text": "auf hier, Podcast"
+    },
+    {
+      "start": 2283.59,
+      "end": 2285.59,
+      "text": "wie im Sub so auch hier"
+    },
+    {
+      "start": 2285.59,
+      "end": 2287.59,
+      "text": "macht natürlich Sinn jetzt, ja"
+    },
+    {
+      "start": 2287.59,
+      "end": 2289.59,
+      "text": "Bärchenwurst"
+    },
+    {
+      "start": 2289.59,
+      "end": 2291.59,
+      "text": "wurde erklärt"
+    },
+    {
+      "start": 2291.59,
+      "end": 2293.59,
+      "text": "Max, weißt du noch"
+    },
+    {
+      "start": 2293.59,
+      "end": 2295.59,
+      "text": "legendären Bärchenwurst sagen, weißt du"
+    },
+    {
+      "start": 2295.59,
+      "end": 2297.59,
+      "text": "noch, weißt du ein Rufhaus aus die Band"
+    },
+    {
+      "start": 2297.59,
+      "end": 2299.59,
+      "text": "wer ist noch drin aktuell in der Band, den man so kennen könnte"
+    },
+    {
+      "start": 2299.59,
+      "end": 2301.59,
+      "text": "ach keine Ahnung, gefühlt mittlerweile jeder"
+    },
+    {
+      "start": 2301.59,
+      "end": 2303.59,
+      "text": "oh nein, oh das ist immer"
+    },
+    {
+      "start": 2303.59,
+      "end": 2305.59,
+      "text": "das ist immer ein sehr gutes Zeichen oder"
+    },
+    {
+      "start": 2305.59,
+      "end": 2307.59,
+      "text": "das ist ein gutes Zeichen, ja"
+    },
+    {
+      "start": 2307.59,
+      "end": 2309.59,
+      "text": "gutes Zeichen rauszugehen"
+    },
+    {
+      "start": 2309.59,
+      "end": 2311.59,
+      "text": "gutes Zeichen für die Bären"
+    },
+    {
+      "start": 2311.59,
+      "end": 2313.59,
+      "text": "schenke Klopfer"
+    },
+    {
+      "start": 2313.59,
+      "end": 2315.59,
+      "text": "der ist bestimmt auch schon auch häufig gefallen"
+    },
+    {
+      "start": 2315.59,
+      "end": 2317.59,
+      "text": "im Unterunter, oder"
+    },
+    {
+      "start": 2317.59,
+      "end": 2319.59,
+      "text": "in Bärchenwurst und Bären"
+    },
+    {
+      "start": 2319.59,
+      "end": 2321.59,
+      "text": "Max, wie"
+    },
+    {
+      "start": 2321.59,
+      "end": 2323.59,
+      "text": "du noch was sagen zu Bärchenwurst, können wir weiter"
+    },
+    {
+      "start": 2323.59,
+      "end": 2325.59,
+      "text": "wollen wir weiter, ja einfach nur"
+    },
+    {
+      "start": 2325.59,
+      "end": 2327.59,
+      "text": "ein Rufhaus an alle von der Bärchenwurstbande"
+    },
+    {
+      "start": 2327.59,
+      "end": 2329.59,
+      "text": "wir werden reich"
+    },
+    {
+      "start": 2329.59,
+      "end": 2331.59,
+      "text": "oh Gott, oh"
+    },
+    {
+      "start": 2331.59,
+      "end": 2333.59,
+      "text": "du legst es halt auch echt drauf an"
+    },
+    {
+      "start": 2333.59,
+      "end": 2335.59,
+      "text": "ah Scheiße, okay"
+    },
+    {
+      "start": 2335.59,
+      "end": 2337.59,
+      "text": "die anderen waren wenigstens immer ein bisschen"
+    },
+    {
+      "start": 2337.59,
+      "end": 2339.59,
+      "text": "vorsichtig, so ja"
+    },
+    {
+      "start": 2339.59,
+      "end": 2341.59,
+      "text": "wir hatten Thermo Fisher"
+    },
+    {
+      "start": 2341.59,
+      "end": 2343.59,
+      "text": "Thermo Fisher war ein bisschen aggressiv"
+    },
+    {
+      "start": 2343.59,
+      "end": 2345.59,
+      "text": "die haben gesagt, nichts kann diesen"
+    },
+    {
+      "start": 2345.59,
+      "end": 2347.59,
+      "text": "diese Aktie kaputt machen"
+    },
+    {
+      "start": 2347.59,
+      "end": 2349.59,
+      "text": "und jetzt kommst du nichts noch mal darauf"
+    },
+    {
+      "start": 2349.59,
+      "end": 2351.59,
+      "text": "weil wir sind noch mit"
+    },
+    {
+      "start": 2351.59,
+      "end": 2353.59,
+      "text": "in Community Depot da drin"
+    },
+    {
+      "start": 2353.59,
+      "end": 2355.59,
+      "text": "und, ja"
+    },
+    {
+      "start": 2355.59,
+      "end": 2357.59,
+      "text": "lass einfach mal gucken"
+    },
+    {
+      "start": 2357.59,
+      "end": 2359.59,
+      "text": "ja, wird schon tippen hoch gehen"
+    },
+    {
+      "start": 2359.59,
+      "end": 2361.59,
+      "text": "eben, eben, eben, okay"
+    },
+    {
+      "start": 2361.59,
+      "end": 2363.59,
+      "text": "die nächste Frage finde ich ehrlich gesagt"
+    },
+    {
+      "start": 2363.59,
+      "end": 2365.59,
+      "text": "ganz, ganz interessant und zwar"
+    },
+    {
+      "start": 2365.59,
+      "end": 2367.59,
+      "text": "warum ist deine Frau"
+    },
+    {
+      "start": 2367.59,
+      "end": 2369.59,
+      "text": "erfolgreicher als du an der Börse"
+    },
+    {
+      "start": 2371.59,
+      "end": 2373.59,
+      "text": "ja"
+    },
+    {
+      "start": 2373.59,
+      "end": 2375.59,
+      "text": "sie ist halt einfach"
+    },
+    {
+      "start": 2375.59,
+      "end": 2377.59,
+      "text": "ein Vorzeige-Explodierer"
+    },
+    {
+      "start": 2377.59,
+      "end": 2379.59,
+      "text": "boomer"
+    },
+    {
+      "start": 2381.59,
+      "end": 2383.59,
+      "text": "monatlich zweimal Ausführung"
+    },
+    {
+      "start": 2383.59,
+      "end": 2385.59,
+      "text": "von den Sparplänen, alles auf Langzeit"
+    },
+    {
+      "start": 2385.59,
+      "end": 2387.59,
+      "text": "Langzeit"
+    },
+    {
+      "start": 2387.59,
+      "end": 2389.59,
+      "text": "Tech, gute Streuung"
+    },
+    {
+      "start": 2389.59,
+      "end": 2391.59,
+      "text": "kümmert sich einfach ein Scheiß ums Depot"
+    },
+    {
+      "start": 2391.59,
+      "end": 2393.59,
+      "text": "schaut eigentlich so gut wie nie rein"
+    },
+    {
+      "start": 2393.59,
+      "end": 2395.59,
+      "text": "vielleicht mal alle zwei, drei Wochen oder wie ich sag"
+    },
+    {
+      "start": 2395.59,
+      "end": 2397.59,
+      "text": "ja, wie sieht's denn aus?"
+    },
+    {
+      "start": 2397.59,
+      "end": 2399.59,
+      "text": "guck halt mal rein, sind die Kurse gestiegen"
+    },
+    {
+      "start": 2399.59,
+      "end": 2401.59,
+      "text": "wenn ich weiß, dass ein grüner Tag war"
+    },
+    {
+      "start": 2401.59,
+      "end": 2403.59,
+      "text": "aber sonst ist einfach alles scheißegal"
+    },
+    {
+      "start": 2403.59,
+      "end": 2405.59,
+      "text": "wenn mal wieder irgendwie"
+    },
+    {
+      "start": 2405.59,
+      "end": 2407.59,
+      "text": "wenn sie freies Geld haben, die Po hat"
+    },
+    {
+      "start": 2407.59,
+      "end": 2409.59,
+      "text": "und es kommt immer dunkel"
+    },
+    {
+      "start": 2409.59,
+      "end": 2411.59,
+      "text": "wie sieht's aus, hau doch da Kohle rein"
+    },
+    {
+      "start": 2411.59,
+      "end": 2413.59,
+      "text": "hm, nee, ich hab grad keine Lust"
+    },
+    {
+      "start": 2413.59,
+      "end": 2415.59,
+      "text": "ähm, weil dann hast du dich was"
+    },
+    {
+      "start": 2415.59,
+      "end": 2417.59,
+      "text": "wenn du das ist nicht dunkel, dann musst du die Kohle rein"
+    },
+    {
+      "start": 2417.59,
+      "end": 2419.59,
+      "text": "Lass mich raten, sie ist nicht"
+    },
+    {
+      "start": 2419.59,
+      "end": 2421.59,
+      "text": "auf der Mauerstraße"
+    },
+    {
+      "start": 2421.59,
+      "end": 2423.59,
+      "text": "Nein"
+    },
+    {
+      "start": 2423.59,
+      "end": 2425.59,
+      "text": "woher wusste ich das jetzt nur"
+    },
+    {
+      "start": 2425.59,
+      "end": 2427.59,
+      "text": "hm, ja"
+    },
+    {
+      "start": 2427.59,
+      "end": 2429.59,
+      "text": "okay"
+    },
+    {
+      "start": 2429.59,
+      "end": 2431.59,
+      "text": "aber es lohnt sich meistens"
+    },
+    {
+      "start": 2431.59,
+      "end": 2433.59,
+      "text": "weil wenn sie dann Lust hat, sind die"
+    },
+    {
+      "start": 2433.59,
+      "end": 2435.59,
+      "text": "dann noch weiter getunkt"
+    },
+    {
+      "start": 2435.59,
+      "end": 2437.59,
+      "text": "also ähm, die Kohle ist ja noch viel besser"
+    },
+    {
+      "start": 2437.59,
+      "end": 2439.59,
+      "text": "ähm, aber ja, sie interessiert sich"
+    },
+    {
+      "start": 2439.59,
+      "end": 2441.59,
+      "text": "hat einfach null, ich laube auch alle Stöcke ein"
+    },
+    {
+      "start": 2441.59,
+      "end": 2443.59,
+      "text": "vielleicht hätt ich doch ein Händchen"
+    },
+    {
+      "start": 2443.59,
+      "end": 2445.59,
+      "text": "aber kann selber so nicht handeln"
+    },
+    {
+      "start": 2445.59,
+      "end": 2446.59,
+      "text": "ja, okay"
+    },
+    {
+      "start": 2446.59,
+      "end": 2447.59,
+      "text": "aber es hat einfach kein Interesse"
+    },
+    {
+      "start": 2447.59,
+      "end": 2449.59,
+      "text": "und wenn ja mein Gelaber gefällt, dann kauft"
+    },
+    {
+      "start": 2449.59,
+      "end": 2451.59,
+      "text": "es sie sonst halt nicht, aber schon hat"
+    },
+    {
+      "start": 2451.59,
+      "end": 2453.59,
+      "text": "hauptsächlich Unternehmen, die was sie halt kennt"
+    },
+    {
+      "start": 2453.59,
+      "end": 2454.59,
+      "text": "ja, okay"
+    },
+    {
+      "start": 2454.59,
+      "end": 2456.59,
+      "text": "aber ich verkaufe irgendwas wie Nano-Re-Pro"
+    },
+    {
+      "start": 2456.59,
+      "end": 2458.59,
+      "text": "als Architeke der Zukunft"
+    },
+    {
+      "start": 2458.59,
+      "end": 2460.59,
+      "text": "hat für ein Meter Mannfang genau, ja"
+    },
+    {
+      "start": 2460.59,
+      "end": 2461.59,
+      "text": "genau"
+    },
+    {
+      "start": 2461.59,
+      "end": 2462.59,
+      "text": "ja"
+    },
+    {
+      "start": 2462.59,
+      "end": 2464.59,
+      "text": "ähm, es kam auch bis kommen musste"
+    },
+    {
+      "start": 2464.59,
+      "end": 2466.59,
+      "text": "ich habe ja auch mal einen"
+    },
+    {
+      "start": 2466.59,
+      "end": 2468.59,
+      "text": "Open-End-Turbo-Glock"
+    },
+    {
+      "start": 2468.59,
+      "end": 2470.59,
+      "text": "empfohlen, ja"
+    },
+    {
+      "start": 2470.59,
+      "end": 2472.59,
+      "text": "hauptsächlich über das Risiko"
+    },
+    {
+      "start": 2472.59,
+      "end": 2473.59,
+      "text": "aufgeklärt"
+    },
+    {
+      "start": 2473.59,
+      "end": 2475.59,
+      "text": "und auch bis sämtig, ja"
+    },
+    {
+      "start": 2475.59,
+      "end": 2477.59,
+      "text": "da muss schon was großes passieren"
+    },
+    {
+      "start": 2477.59,
+      "end": 2479.59,
+      "text": "also, also bei dieser sicheren"
+    },
+    {
+      "start": 2479.59,
+      "end": 2481.59,
+      "text": "Glocktauschwelle"
+    },
+    {
+      "start": 2481.59,
+      "end": 2483.59,
+      "text": "da ist schon Weltkrieg, keine Ahnung"
+    },
+    {
+      "start": 2483.59,
+      "end": 2485.59,
+      "text": "also ich habe es so gut verkauft"
+    },
+    {
+      "start": 2485.59,
+      "end": 2487.59,
+      "text": "aber es ist auch nicht"
+    },
+    {
+      "start": 2487.59,
+      "end": 2489.59,
+      "text": "nichts passiert auch, oder"
+    },
+    {
+      "start": 2490.59,
+      "end": 2491.59,
+      "text": "ja"
+    },
+    {
+      "start": 2491.59,
+      "end": 2493.59,
+      "text": "der Kloppaushalt"
+    },
+    {
+      "start": 2499.19,
+      "end": 2501.19,
+      "text": "okay"
+    },
+    {
+      "start": 2501.19,
+      "end": 2502.19,
+      "text": "okay"
+    },
+    {
+      "start": 2504.19,
+      "end": 2505.19,
+      "text": "ja, gut, klar"
+    },
+    {
+      "start": 2505.19,
+      "end": 2507.19,
+      "text": "ich meine, Max, ich sage was"
+    },
+    {
+      "start": 2507.19,
+      "end": 2509.19,
+      "text": "mit seinem eigenen Geld verlieren"
+    },
+    {
+      "start": 2509.19,
+      "end": 2511.19,
+      "text": "das kann jeder halt, ne"
+    },
+    {
+      "start": 2511.19,
+      "end": 2513.19,
+      "text": "die Profis verlieren mit anderem Geld"
+    },
+    {
+      "start": 2513.19,
+      "end": 2515.19,
+      "text": "so, so nehm ich"
+    },
+    {
+      "start": 2515.19,
+      "end": 2517.19,
+      "text": "okay"
+    },
+    {
+      "start": 2517.19,
+      "end": 2519.19,
+      "text": "dann war das ihre erste"
+    },
+    {
+      "start": 2519.19,
+      "end": 2521.19,
+      "text": "und letzte Erfahrungen mit den Rivaten"
+    },
+    {
+      "start": 2521.19,
+      "end": 2523.19,
+      "text": "ja, es war erster und letzter"
+    },
+    {
+      "start": 2523.19,
+      "end": 2525.19,
+      "text": "Kloppaushalt, ich hab sie auch gar nicht"
+    },
+    {
+      "start": 2525.19,
+      "end": 2527.19,
+      "text": "getraut, dass ich jedes sage"
+    },
+    {
+      "start": 2527.19,
+      "end": 2529.19,
+      "text": "sie hat es eh nicht mitbekommen"
+    },
+    {
+      "start": 2529.19,
+      "end": 2531.19,
+      "text": "weil das teile ich mir bewegt, das waren 500 Euro"
+    },
+    {
+      "start": 2531.19,
+      "end": 2533.19,
+      "text": "aber ich hab da schon schlechtes Gewissen"
+    },
+    {
+      "start": 2533.19,
+      "end": 2535.19,
+      "text": "ja"
+    },
+    {
+      "start": 2535.19,
+      "end": 2537.19,
+      "text": "und ja, paar Tage später am Wochenende"
+    },
+    {
+      "start": 2537.19,
+      "end": 2539.19,
+      "text": "sind wir am Sommer am Balkon gesessen"
+    },
+    {
+      "start": 2539.19,
+      "end": 2541.19,
+      "text": "und Papier getrunken"
+    },
+    {
+      "start": 2541.19,
+      "end": 2543.19,
+      "text": "und hat gesagt, ja du Schatz, ich hab"
+    },
+    {
+      "start": 2543.19,
+      "end": 2545.19,
+      "text": "eine gute und schlechte Nachricht"
+    },
+    {
+      "start": 2545.19,
+      "end": 2547.19,
+      "text": "also die schlechte"
+    },
+    {
+      "start": 2547.19,
+      "end": 2549.19,
+      "text": "was ist ausgeklopft"
+    },
+    {
+      "start": 2549.19,
+      "end": 2551.19,
+      "text": "dann erst mal nur ein leerer Blick"
+    },
+    {
+      "start": 2551.19,
+      "end": 2553.19,
+      "text": "was ist ausgeklopft"
+    },
+    {
+      "start": 2555.19,
+      "end": 2557.19,
+      "text": "und dann, ja"
+    },
+    {
+      "start": 2557.19,
+      "end": 2559.19,
+      "text": "knockout, ein Open Ento"
+    },
+    {
+      "start": 2559.19,
+      "end": 2561.19,
+      "text": "weg, futsch, alles weg"
+    },
+    {
+      "start": 2561.19,
+      "end": 2563.19,
+      "text": "dann sind die Augen groß geworden"
+    },
+    {
+      "start": 2563.19,
+      "end": 2565.19,
+      "text": "aber ich hab dann gesagt, aber es gibt"
+    },
+    {
+      "start": 2565.19,
+      "end": 2567.19,
+      "text": "noch eine gute, du bist nicht allein"
+    },
+    {
+      "start": 2567.19,
+      "end": 2569.19,
+      "text": "ich hab mindestens das Vierfache verhebelt"
+    },
+    {
+      "start": 2571.19,
+      "end": 2573.19,
+      "text": "genau"
+    },
+    {
+      "start": 2573.19,
+      "end": 2575.19,
+      "text": "oh, Mann"
+    },
+    {
+      "start": 2575.19,
+      "end": 2577.19,
+      "text": "aber ja, wie gesagt"
+    },
+    {
+      "start": 2577.19,
+      "end": 2579.19,
+      "text": "sie wusste das Risiko"
+    },
+    {
+      "start": 2579.19,
+      "end": 2581.19,
+      "text": "und war jetzt auch nicht weiter schlimm"
+    },
+    {
+      "start": 2581.19,
+      "end": 2583.19,
+      "text": "denn dennoch"
+    },
+    {
+      "start": 2583.19,
+      "end": 2585.19,
+      "text": "jetzt sag ich mal, es war jetzt auch ein riesen Bullenmarkt"
+    },
+    {
+      "start": 2585.19,
+      "end": 2587.19,
+      "text": "mit durchschnittliche Performance"
+    },
+    {
+      "start": 2587.19,
+      "end": 2589.19,
+      "text": "von fast 30 bis 35%"
+    },
+    {
+      "start": 2589.19,
+      "end": 2591.19,
+      "text": "per ano gehabt, da kann ich noch räumen"
+    },
+    {
+      "start": 2591.19,
+      "end": 2593.19,
+      "text": "ja, ja"
+    },
+    {
+      "start": 2593.19,
+      "end": 2595.19,
+      "text": "und vielleicht, ja"
+    },
+    {
+      "start": 2595.19,
+      "end": 2597.19,
+      "text": "also es ist wirklich super gelaufen"
+    },
+    {
+      "start": 2597.19,
+      "end": 2599.19,
+      "text": "einfach kaufen, wegschauen"
+    },
+    {
+      "start": 2599.19,
+      "end": 2601.19,
+      "text": "klappt halt meistens doch am besten"
+    },
+    {
+      "start": 2601.19,
+      "end": 2603.19,
+      "text": "ich will es nicht glauben"
+    },
+    {
+      "start": 2603.19,
+      "end": 2605.19,
+      "text": "nein, sowas wollen wir nicht"
+    },
+    {
+      "start": 2605.19,
+      "end": 2607.19,
+      "text": "für Nick Quatsch, aber klar"
+    },
+    {
+      "start": 2607.19,
+      "end": 2609.19,
+      "text": "es war ein gutes Jahr"
+    },
+    {
+      "start": 2609.19,
+      "end": 2611.19,
+      "text": "ich glaube, während die es mir einfach"
+    },
+    {
+      "start": 2611.19,
+      "end": 2613.19,
+      "text": "nur gekauft hat und gewartet hat"
+    },
+    {
+      "start": 2613.19,
+      "end": 2615.19,
+      "text": "und nicht versucht hat"
+    },
+    {
+      "start": 2615.19,
+      "end": 2617.19,
+      "text": "irgendwie auf"
+    },
+    {
+      "start": 2617.19,
+      "end": 2619.19,
+      "text": "fallende Kurse zu setzen oder wie auch immer"
+    },
+    {
+      "start": 2619.19,
+      "end": 2621.19,
+      "text": "zu spekulieren auf kurzfristige Sachen"
+    },
+    {
+      "start": 2621.19,
+      "end": 2623.19,
+      "text": "hat ein sehr gutes Jahr gehabt"
+    },
+    {
+      "start": 2623.19,
+      "end": 2625.19,
+      "text": "letztes Jahr, würde ich sagen, ja"
+    },
+    {
+      "start": 2625.19,
+      "end": 2627.19,
+      "text": "ja, aber vielleicht sollte ich"
+    },
+    {
+      "start": 2627.19,
+      "end": 2629.19,
+      "text": "ja einfach mal wieder mehr Derivate"
+    },
+    {
+      "start": 2629.19,
+      "end": 2631.19,
+      "text": "oder vielleicht gleich vom Dirk den Ghetto vor empfehlen"
+    },
+    {
+      "start": 2631.19,
+      "end": 2633.19,
+      "text": "ich seh da endlich mal aus"
+    },
+    {
+      "start": 2635.19,
+      "end": 2637.19,
+      "text": "nicht Spaß"
+    },
+    {
+      "start": 2637.19,
+      "end": 2639.19,
+      "text": "okay, das heißt, sie hat auf jeden Fall"
+    },
+    {
+      "start": 2639.19,
+      "end": 2641.19,
+      "text": "ja, auf jeden Fall, also sie hat dich"
+    },
+    {
+      "start": 2641.19,
+      "end": 2643.19,
+      "text": "auf jeden Fall outperformt"
+    },
+    {
+      "start": 2643.19,
+      "end": 2645.19,
+      "text": "und so meinten anderen auch um ehrlich zu sein"
+    },
+    {
+      "start": 2645.19,
+      "end": 2647.19,
+      "text": "ich muss auch mal gucken"
+    },
+    {
+      "start": 2647.19,
+      "end": 2649.19,
+      "text": "wahrscheinlich hat sie mich auch ausperformt"
+    },
+    {
+      "start": 2649.19,
+      "end": 2651.19,
+      "text": "wenn ich mir so relativ sicher grad"
+    },
+    {
+      "start": 2651.19,
+      "end": 2653.19,
+      "text": "also hier rufe ich aus, auf jeden Fall"
+    },
+    {
+      "start": 2653.19,
+      "end": 2655.19,
+      "text": "wenn deine Frau, sie soll nicht"
+    },
+    {
+      "start": 2655.19,
+      "end": 2657.19,
+      "text": "zur Mauerstraße kommen"
+    },
+    {
+      "start": 2657.19,
+      "end": 2659.19,
+      "text": "es sei denn, sie will eine andere"
+    },
+    {
+      "start": 2659.19,
+      "end": 2661.19,
+      "text": "nicht"
+    },
+    {
+      "start": 2661.19,
+      "end": 2663.19,
+      "text": "ja, ja genau"
+    },
+    {
+      "start": 2663.19,
+      "end": 2665.19,
+      "text": "nee, Max"
+    },
+    {
+      "start": 2665.19,
+      "end": 2667.19,
+      "text": "dein Flair, wollen wir"
+    },
+    {
+      "start": 2667.19,
+      "end": 2669.19,
+      "text": "wollen wir drüber sprechen"
+    },
+    {
+      "start": 2669.19,
+      "end": 2671.19,
+      "text": "ja"
+    },
+    {
+      "start": 2671.19,
+      "end": 2673.19,
+      "text": "die Geschichte ist"
+    },
+    {
+      "start": 2673.19,
+      "end": 2675.19,
+      "text": "noch nicht so lange her, ne?"
+    },
+    {
+      "start": 2675.19,
+      "end": 2677.19,
+      "text": "das ist erst vor ein paar Tagen passiert, oder?"
+    },
+    {
+      "start": 2677.19,
+      "end": 2679.19,
+      "text": "richtig, ja"
+    },
+    {
+      "start": 2679.19,
+      "end": 2681.19,
+      "text": "und zwar, wie bist du zu deinem neuen Flair"
+    },
+    {
+      "start": 2681.19,
+      "end": 2683.19,
+      "text": "gekommen? Dein neuer Flair ist"
+    },
+    {
+      "start": 2683.19,
+      "end": 2685.19,
+      "text": "für alle anderen"
+    },
+    {
+      "start": 2685.19,
+      "end": 2687.19,
+      "text": "ich hab mir grad nicht gewusst, wie geht der genau"
+    },
+    {
+      "start": 2687.19,
+      "end": 2689.19,
+      "text": "ich glaube"
+    },
+    {
+      "start": 2689.19,
+      "end": 2691.19,
+      "text": "fällt"
+    },
+    {
+      "start": 2691.19,
+      "end": 2693.19,
+      "text": "Discord in den ganzen Wald"
+    },
+    {
+      "start": 2693.19,
+      "end": 2695.19,
+      "text": "ah, so, ja"
+    },
+    {
+      "start": 2695.19,
+      "end": 2697.19,
+      "text": "stimmt"
+    },
+    {
+      "start": 2697.19,
+      "end": 2699.19,
+      "text": "ja, wie kam's zu diesem"
+    },
+    {
+      "start": 2699.19,
+      "end": 2701.19,
+      "text": "ja, sehr interessanten Flair"
+    },
+    {
+      "start": 2701.19,
+      "end": 2703.19,
+      "text": "ja, es war letzten Freitag"
+    },
+    {
+      "start": 2703.19,
+      "end": 2705.19,
+      "text": "der 28. erste"
+    },
+    {
+      "start": 2705.19,
+      "end": 2707.19,
+      "text": "der nasse Frechtag"
+    },
+    {
+      "start": 2707.19,
+      "end": 2709.19,
+      "text": "hat sich endlich dazu entschieden"
+    },
+    {
+      "start": 2709.19,
+      "end": 2711.19,
+      "text": "die Richtung zu wechseln"
+    },
+    {
+      "start": 2711.19,
+      "end": 2713.19,
+      "text": "und endlich hier nach oben zu gehen"
+    },
+    {
+      "start": 2713.19,
+      "end": 2715.19,
+      "text": "und ja, ich war halt"
+    },
+    {
+      "start": 2715.19,
+      "end": 2717.19,
+      "text": "sehr euphorisch an den Tag"
+    },
+    {
+      "start": 2717.19,
+      "end": 2719.19,
+      "text": "es geht wieder los, alles wird wieder gut"
+    },
+    {
+      "start": 2719.19,
+      "end": 2721.19,
+      "text": "und dachte mir, cool, Freitag"
+    },
+    {
+      "start": 2721.19,
+      "end": 2723.19,
+      "text": "Frau nicht zu Hause, Discord stammt hisch"
+    },
+    {
+      "start": 2723.19,
+      "end": 2725.19,
+      "text": "meine Kehle war"
+    },
+    {
+      "start": 2725.19,
+      "end": 2727.19,
+      "text": "glaube ich, sehr gut mit BD40"
+    },
+    {
+      "start": 2727.19,
+      "end": 2729.19,
+      "text": "geschmiert, also Spierser"
+    },
+    {
+      "start": 2729.19,
+      "end": 2731.19,
+      "text": "runtergelaufen wie ne Eins"
+    },
+    {
+      "start": 2731.19,
+      "end": 2733.19,
+      "text": "und hab dann auch"
+    },
+    {
+      "start": 2733.19,
+      "end": 2735.19,
+      "text": "eine zu viel erwischt wohl"
+    },
+    {
+      "start": 2735.19,
+      "end": 2737.19,
+      "text": "und bin halt einfach irgendwann von dem ganzen"
+    },
+    {
+      "start": 2737.19,
+      "end": 2739.19,
+      "text": "stumpfen Finanzgelaber"
+    },
+    {
+      "start": 2739.19,
+      "end": 2741.19,
+      "text": "irgendwann müde geworden"
+    },
+    {
+      "start": 2741.19,
+      "end": 2743.19,
+      "text": "dann mein Notebook genommen mit ins Bett"
+    },
+    {
+      "start": 2743.19,
+      "end": 2745.19,
+      "text": "gelegt und gedacht ja, zuerst noch ein bisschen zu"
+    },
+    {
+      "start": 2745.19,
+      "end": 2747.19,
+      "text": "was die so labern"
+    },
+    {
+      "start": 2747.19,
+      "end": 2749.19,
+      "text": "und ja, es ging einfach schneller"
+    },
+    {
+      "start": 2749.19,
+      "end": 2751.19,
+      "text": "wie ich schauen konnte"
+    },
+    {
+      "start": 2751.19,
+      "end": 2753.19,
+      "text": "und bin einfach eingepennt"
+    },
+    {
+      "start": 2753.19,
+      "end": 2755.19,
+      "text": "Discord wurde nicht geschlossen"
+    },
+    {
+      "start": 2755.19,
+      "end": 2757.19,
+      "text": "und laut"
+    },
+    {
+      "start": 2757.19,
+      "end": 2759.19,
+      "text": "Warnzeugen hab ich halt in meinem Intus"
+    },
+    {
+      "start": 2759.19,
+      "end": 2761.19,
+      "text": "extrem laut geschmackt"
+    },
+    {
+      "start": 2761.19,
+      "end": 2763.19,
+      "text": "ich stell es mir auf relativ nervig vor"
+    },
+    {
+      "start": 2763.19,
+      "end": 2765.19,
+      "text": "wenn man da sich über wichtige"
+    },
+    {
+      "start": 2765.19,
+      "end": 2767.19,
+      "text": "Dinge unterhalten mag"
+    },
+    {
+      "start": 2767.19,
+      "end": 2769.19,
+      "text": "ja, klar"
+    },
+    {
+      "start": 2769.19,
+      "end": 2771.19,
+      "text": "wie viele waren denn drin"
+    },
+    {
+      "start": 2771.19,
+      "end": 2773.19,
+      "text": "ich weiß nicht, aber"
+    },
+    {
+      "start": 2773.19,
+      "end": 2775.19,
+      "text": "waren bestimmt schon noch ein paar da"
+    },
+    {
+      "start": 2775.19,
+      "end": 2777.19,
+      "text": "okay, ja klar"
+    },
+    {
+      "start": 2777.19,
+      "end": 2779.19,
+      "text": "ja, aber es hätten einfach selbst"
+    },
+    {
+      "start": 2779.19,
+      "end": 2781.19,
+      "text": "das Bett gehen können oder es war doch die Ansage"
+    },
+    {
+      "start": 2781.19,
+      "end": 2783.19,
+      "text": "Schluss für heute"
+    },
+    {
+      "start": 2783.19,
+      "end": 2785.19,
+      "text": "Max ist müde"
+    },
+    {
+      "start": 2785.19,
+      "end": 2787.19,
+      "text": "Ende für heute"
+    },
+    {
+      "start": 2787.19,
+      "end": 2789.19,
+      "text": "aber ja, es hat dann auch nicht lange gedauert"
+    },
+    {
+      "start": 2789.19,
+      "end": 2791.19,
+      "text": "ich glaube es war am nächsten Tag gleich"
+    },
+    {
+      "start": 2791.19,
+      "end": 2793.19,
+      "text": "Vormittag, wo ich mein neuen Flair hatte"
+    },
+    {
+      "start": 2793.19,
+      "end": 2795.19,
+      "text": "und das Nutzer"
+    },
+    {
+      "start": 2795.19,
+      "end": 2797.19,
+      "text": "mein Mai vom Air Freight"
+    },
+    {
+      "start": 2797.19,
+      "end": 2799.19,
+      "text": "wie es auch nicht lange auf sich warten"
+    },
+    {
+      "start": 2799.19,
+      "end": 2801.19,
+      "text": "ja, der gute Brei ist schnell bei sowas"
+    },
+    {
+      "start": 2801.19,
+      "end": 2803.19,
+      "text": "ich rufe aus hier an dich"
+    },
+    {
+      "start": 2803.19,
+      "end": 2805.19,
+      "text": "Air Freight"
+    },
+    {
+      "start": 2805.19,
+      "end": 2807.19,
+      "text": "ja"
+    },
+    {
+      "start": 2807.19,
+      "end": 2809.19,
+      "text": "bist du bekannt dafür, dass du schnachst"
+    },
+    {
+      "start": 2809.19,
+      "end": 2811.19,
+      "text": "oder warst du einfach nur so besoffen"
+    },
+    {
+      "start": 2811.19,
+      "end": 2813.19,
+      "text": "nee, hat auch eine Operation"
+    },
+    {
+      "start": 2813.19,
+      "end": 2815.19,
+      "text": "erst letztes Jahr"
+    },
+    {
+      "start": 2815.19,
+      "end": 2817.19,
+      "text": "wo mir quasi die Nasenscheide"
+    },
+    {
+      "start": 2817.19,
+      "end": 2819.19,
+      "text": "begradigt wurde"
+    },
+    {
+      "start": 2819.19,
+      "end": 2821.19,
+      "text": "aber es hat leider"
+    },
+    {
+      "start": 2821.19,
+      "end": 2823.19,
+      "text": "alles nix geholfen"
+    },
+    {
+      "start": 2823.19,
+      "end": 2825.19,
+      "text": "jetzt müsste ich mich im Rachen operieren lassen"
+    },
+    {
+      "start": 2825.19,
+      "end": 2827.19,
+      "text": "und alles rauslesen lassen"
+    },
+    {
+      "start": 2827.19,
+      "end": 2829.19,
+      "text": "schau"
+    },
+    {
+      "start": 2829.19,
+      "end": 2831.19,
+      "text": "putz auf mich"
+    },
+    {
+      "start": 2831.19,
+      "end": 2833.19,
+      "text": "oder auch meine Frau"
+    },
+    {
+      "start": 2833.19,
+      "end": 2835.19,
+      "text": "ach was"
+    },
+    {
+      "start": 2835.19,
+      "end": 2837.19,
+      "text": "also, wenn ich nach diesen ganzen Geschichten"
+    },
+    {
+      "start": 2837.19,
+      "end": 2839.19,
+      "text": "nicht jetzt in der letzten Stunde"
+    },
+    {
+      "start": 2839.19,
+      "end": 2841.19,
+      "text": "gehört habe"
+    },
+    {
+      "start": 2841.19,
+      "end": 2843.19,
+      "text": "noch immer bei dir ist, dann wird es nicht auch"
+    },
+    {
+      "start": 2843.19,
+      "end": 2845.19,
+      "text": "sehr, sehr lang bei dir bleiben"
+    },
+    {
+      "start": 2845.19,
+      "end": 2847.19,
+      "text": "das schnah ich den Störtern nicht"
+    },
+    {
+      "start": 2847.19,
+      "end": 2849.19,
+      "text": "du macht dir da gar keine Gedanken"
+    },
+    {
+      "start": 2849.19,
+      "end": 2851.19,
+      "text": "ja"
+    },
+    {
+      "start": 2851.19,
+      "end": 2853.19,
+      "text": "Max"
+    },
+    {
+      "start": 2853.19,
+      "end": 2855.19,
+      "text": "es war richtig geil mit dir"
+    },
+    {
+      "start": 2855.19,
+      "end": 2857.19,
+      "text": "es war auch Spaß gemacht"
+    },
+    {
+      "start": 2857.19,
+      "end": 2859.19,
+      "text": "willst du noch irgendwas sagen an die Leute raus"
+    },
+    {
+      "start": 2859.19,
+      "end": 2861.19,
+      "text": "wir haben gehört, alle so im Bärchenwurst kaufen"
+    },
+    {
+      "start": 2861.19,
+      "end": 2863.19,
+      "text": "und große Hebel"
+    },
+    {
+      "start": 2863.19,
+      "end": 2865.19,
+      "text": "rein mit Nicole"
+    },
+    {
+      "start": 2865.19,
+      "end": 2867.19,
+      "text": "mir hat es auch sehr viel Spaß gemacht"
+    },
+    {
+      "start": 2867.19,
+      "end": 2869.19,
+      "text": "war eine neue Erfahrung"
+    },
+    {
+      "start": 2869.19,
+      "end": 2871.19,
+      "text": "in erster Podcast"
+    },
+    {
+      "start": 2871.19,
+      "end": 2873.19,
+      "text": "würde ich auch gern wieder machen"
+    },
+    {
+      "start": 2873.19,
+      "end": 2875.19,
+      "text": "vielleicht bin ich mal so cool wie der Chinkoman"
+    },
+    {
+      "start": 2877.19,
+      "end": 2879.19,
+      "text": "und verhebeln mal ein bisschen mehr Geld"
+    },
+    {
+      "start": 2879.19,
+      "end": 2881.19,
+      "text": "oder trau mich mehr"
+    },
+    {
+      "start": 2881.19,
+      "end": 2883.19,
+      "text": "aber da drehen wir ein paar Jahre nochmal drüber"
+    },
+    {
+      "start": 2883.19,
+      "end": 2885.19,
+      "text": "ja, mir hat es riesen Spaß gemacht"
+    },
+    {
+      "start": 2885.19,
+      "end": 2887.19,
+      "text": "und"
+    },
+    {
+      "start": 2887.19,
+      "end": 2889.19,
+      "text": "liebe Grüße an alle"
+    },
+    {
+      "start": 2889.19,
+      "end": 2891.19,
+      "text": "und wir sehen uns im Daily"
+    },
+    {
+      "start": 2891.19,
+      "end": 2893.19,
+      "text": "sehr geil, vielen Dank Max"
+    },
+    {
+      "start": 2893.19,
+      "end": 2895.19,
+      "text": "ich mache jetzt noch kurz ein Disclaimer, Leute"
+    },
+    {
+      "start": 2895.19,
+      "end": 2897.19,
+      "text": "und dann habe ich es auch schon wieder geschafft"
+    },
+    {
+      "start": 2897.19,
+      "end": 2899.19,
+      "text": "also ich habe es jetzt eigentlich schon geschafft"
+    },
+    {
+      "start": 2899.19,
+      "end": 2901.19,
+      "text": "der Disclaimer ist aber auch sehr schön"
+    },
+    {
+      "start": 2901.19,
+      "end": 2903.19,
+      "text": "und zwar die Inhalte des Podcasts"
+    },
+    {
+      "start": 2903.19,
+      "end": 2905.19,
+      "text": "Subreddit und Discord"
+    },
+    {
+      "start": 2905.19,
+      "end": 2907.19,
+      "text": "dienen ausschließlich der Unterhaltung"
+    },
+    {
+      "start": 2907.19,
+      "end": 2909.19,
+      "text": "in seltenen Fällen auch mal der Information"
+    },
+    {
+      "start": 2909.19,
+      "end": 2911.19,
+      "text": "sind aber allesamt ausdrücklich keine Empfehlung"
+    },
+    {
+      "start": 2911.19,
+      "end": 2913.19,
+      "text": "oder Verwerb oder Veräußerung"
+    },
+    {
+      "start": 2913.19,
+      "end": 2915.19,
+      "text": "bestimmter Finanzinstrumente"
+    },
+    {
+      "start": 2915.19,
+      "end": 2917.19,
+      "text": "somit stellt dies keine Anlageberatung dar"
+    },
+    {
+      "start": 2917.19,
+      "end": 2919.19,
+      "text": "kurz vorm dies ist keine Anlageberatung"
+    },
+    {
+      "start": 2919.19,
+      "end": 2921.19,
+      "text": "im Westen Beratung oder Rechtsberatung"
+    },
+    {
+      "start": 2921.19,
+      "end": 2923.19,
+      "text": "und jetzt machen wir direkt noch das Intro"
+    },
+    {
+      "start": 2923.19,
+      "end": 2925.19,
+      "text": "denkt dran, der Podcast wurde aufgenommen"
+    },
+    {
+      "start": 2925.19,
+      "end": 2927.19,
+      "text": "am 2. Februar"
+    },
+    {
+      "start": 2927.19,
+      "end": 2929.19,
+      "text": "wir haben 20 Uhr 11 mit dem guten Max hier"
+    },
+    {
+      "start": 2929.19,
+      "end": 2931.19,
+      "text": "vielen Dank, dass ihr den Podcast"
+    },
+    {
+      "start": 2931.19,
+      "end": 2933.19,
+      "text": "bis zum Schluss angehört habt"
+    },
+    {
+      "start": 2933.19,
+      "end": 2935.19,
+      "text": "ich hoffe ihr konntet einiges mitnehmen"
+    },
+    {
+      "start": 2935.19,
+      "end": 2937.19,
+      "text": "wenn euch der Podcast gefallen hat"
+    },
+    {
+      "start": 2937.19,
+      "end": 2939.19,
+      "text": "abonniert uns gerne auf YouTube, Spotify, Apple Podcast"
+    },
+    {
+      "start": 2939.19,
+      "end": 2941.19,
+      "text": "oder wo auch immer"
+    },
+    {
+      "start": 2941.19,
+      "end": 2943.19,
+      "text": "lasst uns auch gerne eine Bewertung auf Apple Podcast"
+    },
+    {
+      "start": 2943.19,
+      "end": 2945.19,
+      "text": "oder Spotify da"
+    },
+    {
+      "start": 2945.19,
+      "end": 2947.19,
+      "text": "ein gefällt mir auf YouTube"
+    },
+    {
+      "start": 2947.19,
+      "end": 2949.19,
+      "text": "was ihr auch immer machen wollt"
+    },
+    {
+      "start": 2949.19,
+      "end": 2951.19,
+      "text": "wir versuchen alle 2 Wochen"
+    },
+    {
+      "start": 2951.19,
+      "end": 2953.19,
+      "text": "eventuell bald jede Woche"
+    },
+    {
+      "start": 2953.19,
+      "end": 2955.19,
+      "text": "immer Donnerstags einen interessanten Podcast"
+    },
+    {
+      "start": 2955.19,
+      "end": 2957.19,
+      "text": "für euch auf die Beine zu stellen"
+    },
+    {
+      "start": 2957.19,
+      "end": 2959.19,
+      "text": "und freuen uns immer enorm über euer Feedback"
+    },
+    {
+      "start": 2959.19,
+      "end": 2961.19,
+      "text": "sei es jetzt das Kommentar"
+    },
+    {
+      "start": 2961.19,
+      "end": 2963.19,
+      "text": "whatever wie auch immer ihr Bock habt"
+    },
+    {
+      "start": 2963.19,
+      "end": 2965.19,
+      "text": "danke fürs Zuhören"
+    },
+    {
+      "start": 2965.19,
+      "end": 2967.19,
+      "text": "in ewiger Liebe euer Montsella"
+    },
+    {
+      "start": 2967.19,
+      "end": 2969.19,
+      "text": "ich sag danke bis bald"
+    }
+  ]
+}
